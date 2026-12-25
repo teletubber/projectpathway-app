@@ -1,0 +1,797 @@
+{
+  "id": "richter-veresov",
+  "title": "Richter-Veresov Attack",
+  "opening": "Richter-Veresov Attack",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Richter-Veresov is 1.d4 Nf6 2.Nc3 d5 3.Bg5. We pin the f6 knight, which guards e4, then aim for f3 and e4 to open the center.",
+    "suits": "Players who want a sharp, little-known system with White.",
+    "keyIdeas": [
+      "Play d4, Nc3 and Bg5 to pin the knight.",
+      "Aim for e4, backed by f3 or after taking on f6.",
+      "Take on f6 when it breaks up Black's pawns.",
+      "Castle long and attack when the center opens.",
+      "Against ...e6, push e4 and e5 like a French Defense."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.f3 c6 5.e4 (Richter Variation)",
+      "kind": "main",
+      "group": "Main line: 3...Bf5",
+      "opening": "Richter-Veresov Attack: Richter Variation",
+      "intro": "This is the most direct way to play the Veresov.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready to push e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and stops e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Richter-Veresov Attack. The idea: pin the f6 knight, which guards e4. Then f3 and e4 can come.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "Black's bishop comes out and guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The Richter Variation. The idea: get ready for e4 anyway.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black makes room for ...Qb6."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: push e4 and open the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take the knight first, so it can't come back to d5.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "exf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take back. We have the center.",
+          "hint": "Take back on e4."
+        },
+        {
+          "san": "Be6",
+          "text": "Black's bishop steps back."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2, Nf3 and castle long. Use our big center.",
+        "them": "Black will play ...Bb4 and ...Qa5, and use the two bishops."
+      }
+    },
+    {
+      "id": "bxf6",
+      "title": "4.Bxf6 exf6 5.e3 (Veresov Variation)",
+      "kind": "variation",
+      "group": "Main line: 3...Bf5",
+      "opening": "Richter-Veresov Attack: Veresov Variation",
+      "intro": "We take on f6 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready to push e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and stops e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Richter-Veresov Attack. The idea: pin the f6 knight, which guards e4. Then f3 and e4 can come.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "Black's bishop comes out and guards e4."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The Veresov Variation. The idea: take the knight and double Black's pawns.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "exf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c6",
+          "text": "Black guards d5."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: offer to swap Black's good bishop.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nge2, Qf3 and castle.",
+        "them": "Black will play ...Be6 and ...Bd6."
+      }
+    },
+    {
+      "id": "two-knights",
+      "title": "3...Nbd7 4.Nf3 g6 5.e3 (Two Knights System)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Richter-Veresov Attack: Two Knights System, Grünfeld Defense",
+      "intro": "Black guards f6 with ...Nbd7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready to push e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and stops e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Richter-Veresov Attack. The idea: pin the f6 knight, which guards e4. Then f3 and e4 can come.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black guards f6 with the other knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Two Knights System. The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Ne5, f4 and Qf3, or a4 and Re1.",
+        "them": "Black will play ...c5 and ...b6."
+      }
+    },
+    {
+      "id": "two-knights-h6",
+      "title": "3...Nbd7 4.Nf3 h6 5.Bh4 e6 6.e3",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Richter-Veresov Attack: Two Knights System",
+      "intro": "Black asks the bishop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready to push e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and stops e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Richter-Veresov Attack. The idea: pin the f6 knight, which guards e4. Then f3 and e4 can come.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black guards f6 with the other knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Two Knights System. The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "h6",
+          "text": "Black asks the bishop."
+        },
+        {
+          "san": "Bh4",
+          "text": "The idea: keep the pin.",
+          "hint": "Move your bishop back to h4."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2 or Bd3, castle and a4.",
+        "them": "Black will play ...c5 and ...Qc7."
+      }
+    },
+    {
+      "id": "boyce",
+      "title": "3...Ne4 4.Nxe4 dxe4 5.Qd2 (Boyce Defense)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Richter-Veresov Attack: Boyce Defense",
+      "intro": "Black's knight jumps to e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready to push e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and stops e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Richter-Veresov Attack. The idea: pin the f6 knight, which guards e4. Then f3 and e4 can come.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "The Boyce Defense. Black's knight jumps away from the pin."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: swap.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: develop the queen and get ready to castle long.",
+          "hint": "Move your queen to d2."
+        }
+      ],
+      "plans": {
+        "us": "Castle long, then play e3 and f3 to break up e4.",
+        "them": "Black will play ...f6 and ...e5."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "3...c5 4.Bxf6 gxf6 5.e3",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Richter-Veresov Attack",
+      "intro": "Black hits d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready to push e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and stops e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Richter-Veresov Attack. The idea: pin the f6 knight, which guards e4. Then f3 and e4 can come.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take the knight before it can move. Black's pawns are broken.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "gxf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 calmly.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play dxc5 and Qh5, then castle long.",
+        "them": "Black will play ...e6 and ...Nc6."
+      }
+    },
+    {
+      "id": "malich",
+      "title": "3...c5 4.Bxf6 gxf6 5.e4 (Malich Gambit)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Richter-Veresov Attack: Malich Gambit",
+      "intro": "A gambit against ...c5.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready to push e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and stops e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Richter-Veresov Attack. The idea: pin the f6 knight, which guards e4. Then f3 and e4 can come.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: break up Black's pawns.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "gxf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e4",
+          "text": "The Malich Gambit. The idea: open the center while Black's king has no pawn cover.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "Stockfish prefers 5.e3. The Malich Gambit is a named attacking try, but Black is fine with good play."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and keep Black cramped.",
+          "hint": "Push your d-pawn to d5.",
+          "engineNote": "Stockfish prefers 6.dxc5 here."
+        },
+        {
+          "san": "f5",
+          "text": "Black guards e4 and opens the long diagonal for the bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play Qh5, Bb5+ and castle long. Attack fast.",
+        "them": "Black will play ...Bg7 and ...Qb6 and try to keep the extra pawn."
+      }
+    },
+    {
+      "id": "e6",
+      "title": "3...e6 4.e4 Be7 5.e5 Nfd7 6.h4",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Richter-Veresov Attack",
+      "intro": "Black plays ...e6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready to push e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and stops e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Richter-Veresov Attack. The idea: pin the f6 knight, which guards e4. Then f3 and e4 can come.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black guards d5."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: push e4 anyway. It's like a French Defense.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: chase the knight.",
+          "hint": "Push your e-pawn to e5.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nfd7",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: guard the bishop with the pawn. If Black takes on g5, the h-file opens.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "g5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qg4 or Bd3 and Qh5. Attack the kingside.",
+        "them": "Black will play ...c5 and ...Nc6."
+      }
+    },
+    {
+      "id": "h6",
+      "title": "3...h6 4.Bxf6 exf6 5.e3",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Richter-Veresov Attack",
+      "intro": "Black asks the bishop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready to push e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and stops e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Richter-Veresov Attack. The idea: pin the f6 knight, which guards e4. Then f3 and e4 can come.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "h6",
+          "text": "Black asks the bishop."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "exf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, Nge2 and castle.",
+        "them": "Black will play ...c6 and ...Bd6."
+      }
+    },
+    {
+      "id": "classical",
+      "title": "1...Nf6 2.Nf3 e6 3.Nc3 d5 4.Bg5 (Classical Defense)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Queen's Pawn Game: Veresov Attack, Classical Defense",
+      "intro": "The moves come in another order.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the knight.",
+          "hint": "Develop your bishop to g5."
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: aim at h7.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Ne5 and f4.",
+        "them": "Black will play ...c5 and ...b6."
+      }
+    }
+  ]
+}

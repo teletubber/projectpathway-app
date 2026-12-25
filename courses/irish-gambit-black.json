@@ -1,0 +1,131 @@
+{
+  "id": "irish-gambit-black",
+  "title": "Irish Gambit: 1.e4 e5 2.Nf3 Nc6 3.Nxe5? (as Black)",
+  "opening": "Irish Gambit",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White gives a knight for a pawn with 3.Nxe5. We take it, keep calm and develop. White gets a center, but a whole piece is too much to give.",
+    "suits": "Anyone who wants to punish a joke gambit.",
+    "keyIdeas": [
+      "Take the knight.",
+      "Move our knight out of danger without losing time.",
+      "Develop and castle: we are a piece up."
+    ]
+  },
+  "lines": [
+    {
+      "id": "irish",
+      "title": "3.Nxe5 Nxe5 4.d4 (Irish Gambit, Schulze-Müller)",
+      "kind": "main",
+      "opening": "King's Pawn Game: Schulze-Müller Gambit",
+      "intro": "White sacrifices a knight.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: guard e5.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The Irish Gambit. White gives a knight for a pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the knight.",
+          "hint": "Take the e5 knight."
+        },
+        {
+          "san": "d4",
+          "text": "The Schulze-Müller Gambit. White hits our knight."
+        },
+        {
+          "san": "Ng6",
+          "text": "The idea: step back. We are a piece for a pawn up.",
+          "hint": "Move your knight to g6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb4+, ...Nf6 and ...O-O. Develop and keep the piece.",
+        "them": "White will push pawns to chase our pieces."
+      }
+    },
+    {
+      "id": "irish-bc4",
+      "title": "3.Nxe5 Nxe5 4.Bc4? Nxc4",
+      "kind": "variation",
+      "opening": "Irish Gambit",
+      "intro": "White aims at f7 with 4.Bc4, but forgets our knight can take it.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: guard e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "The Irish Gambit. White gives a knight for a pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the knight.",
+          "hint": "Take the knight on e5."
+        },
+        {
+          "san": "Bc4",
+          "text": "White develops and aims at f7, but the bishop stands where our knight can take it."
+        },
+        {
+          "san": "Nxc4",
+          "text": "The idea: take the bishop too. We are two pieces for a pawn up.",
+          "hint": "Take the bishop on c4.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nb6 or ...Nd6, then ...Nf6, ...Be7 and ...O-O.",
+        "them": "White will play d4 and O-O and hope for an attack."
+      }
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "id": "mid-isolated-pawn",
+  "title": "The Isolated Queen's Pawn",
+  "opening": "",
+  "section": "midgame",
+  "topic": "Making a plan",
+  "order": 6,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "An isolated pawn has no pawns of its own color on the files next to it. The most common one stands on d4 or d5, and it comes from the Queen's Gambit, the Caro-Kann and many other openings. It gives active pieces to its owner and a long-term target to the other side. This course teaches both.",
+    "suits": "Anyone who plays 1.d4 or 1.c4 openings, the Caro-Kann or the French, where this pawn appears all the time.",
+    "keyIdeas": [
+      "With the isolated pawn: keep pieces on the board, attack the king and look for the push d4-d5.",
+      "Against the isolated pawn: trade pieces, put a piece in front of the pawn, then attack it.",
+      "The square in front of the pawn is the key square for both sides.",
+      "Queen on d3 plus bishop on c2 against h7 is the owner's standard attacking set-up."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "The push d4-d5",
+      "kind": "main",
+      "start": "r1bq1rk1/pp2bppp/2n1pn2/8/3P4/P1N2N2/1PB2PPP/R1BQR1K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qd3",
+          "text": "The idea: line up queen and bishop against h7. We threaten to remove the f6 knight and mate there, so Black has to react.",
+          "hint": "Put your queen on the same diagonal as your c2 bishop.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "h7": "red"
+          }
+        },
+        {
+          "san": "b6",
+          "text": "Black wants to develop the bishop to b7. It's natural, but it ignores the danger for one move."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: the thematic break. The \"weak\" pawn runs forward, opens the e-file for our rook and the diagonals for our bishops, and Black isn't ready.",
+          "hint": "Your pieces are ready, and Black's aren't. Push the isolated pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "d5",
+              "color": "green"
+            },
+            {
+              "from": "e1",
+              "to": "e7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes, and now our e1 rook looks straight at the bishop on e7."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: threaten to take the f6 knight, the only piece that guards h7. If it disappears, Qxh7 is mate.",
+          "hint": "Attack the knight that guards h7.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6",
+              "color": "red"
+            },
+            {
+              "from": "d3",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks the diagonal. That's the best defense, but it weakens the dark squares."
+        },
+        {
+          "san": "Rxe7",
+          "text": "The idea: give a rook for the bishop to overload the queen. She has to guard f6 and e7 at the same time, and that's too much.",
+          "hint": "One black piece holds everything together. Take the bishop, even with your rook.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "e7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qxe7",
+          "text": "Black takes the rook."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: attack the queen and the pinned f6 knight at once. It's pinned because the queen stands behind it.",
+          "hint": "Now your knight can attack two pieces with one capture.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e7",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes our knight, but that uncovers the queen."
+        },
+        {
+          "san": "Bxe7",
+          "text": "We win the queen. All of it started with the push d5.",
+          "hint": "The pin is broken, so take what was behind it.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "e7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We have a queen for a rook and a knight. Keep the queen active and attack loose pieces and the weak king.",
+        "them": "Black takes back on e7 and tries to set up a fortress with the pieces close together."
+      },
+      "group": "With the isolated pawn",
+      "intro": "We have the isolated pawn on d4. It may be weak in an endgame, so we want to use our active pieces now. Notice how free they all are."
+    },
+    {
+      "id": "pressure",
+      "title": "Build up, then break",
+      "kind": "variation",
+      "start": "r1bq1rk1/pp2bppp/2n1pn2/8/3P4/P1N2N2/1PB2PPP/R1BQR1K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qd3"
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks the diagonal immediately. Solid, but the dark squares around the king are weak now."
+        },
+        {
+          "san": "Bh6",
+          "text": "The idea: use the holes that ...g6 left behind. The bishop attacks the rook and develops at the same time.",
+          "hint": "The pawn on g6 no longer guards a square near the king. Use it with tempo.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "f8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Re8",
+          "text": "The rook moves out of the attack."
+        },
+        {
+          "san": "Rad1",
+          "text": "The idea: bring the last piece. The rook stands behind the d-pawn and will push it with power later.",
+          "hint": "Your last undeveloped piece belongs behind the isolated pawn.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "b6",
+          "text": "Black develops the bishop to the long diagonal, but it takes time."
+        },
+        {
+          "san": "Bb3",
+          "text": "The idea: h7 is closed, so the bishop changes to a new target. It now supports d5 and looks at e6 and f7.",
+          "hint": "Black closed the c2-h7 diagonal. Find your bishop a new one that supports the push d5.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "e6",
+              "color": "red"
+            },
+            {
+              "from": "d4",
+              "to": "d5",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Bb7",
+          "text": "Black finishes developing, just in time to be hit."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: now everything is ready, so we break. The pawn opens the d-file and e-file for both our rooks.",
+          "hint": "All your pieces stand well. It's time for the thematic push.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "d5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with a piece, opening every line. Black's king has weak squares, and our pieces are all closer to it.",
+          "hint": "Recapture so that both your rooks get open files.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e7",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Our pieces are far more active. Look for tactics on f7, f6 and e7.",
+        "them": "Black must trade pieces quickly before the attack arrives."
+      },
+      "group": "With the isolated pawn",
+      "intro": "Here Black stops the threat on h7 at once. We bring every piece to its best square first, and only then break."
+    },
+    {
+      "id": "against",
+      "title": "Playing against the isolated pawn",
+      "kind": "variation",
+      "start": "r2q1rk1/pp2bppp/2n1bn2/3p4/8/1PN1PN2/PB2BPPP/R2Q1RK1 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Nd4",
+          "text": "The idea: blockade (put a piece right in front of the pawn). A blocked pawn can't run, and it gets in the way of its own pieces.",
+          "hint": "Put a knight on the square directly in front of the isolated pawn.",
+          "highlights": {
+            "d4": "green"
+          }
+        },
+        {
+          "san": "Nxd4",
+          "text": "Black trades knights. That's fine for us: with fewer pieces, Black has fewer attackers and the pawn gets weaker."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: keep the blockade with a new piece. The queen is safe here, because Black has no knight left on c6 to chase her.",
+          "hint": "Take back in a way that keeps the square in front of the pawn blocked.",
+          "highlights": {
+            "d4": "green"
+          }
+        },
+        {
+          "san": "b6",
+          "text": "Black protects a pawn and prepares to use the c-file."
+        },
+        {
+          "san": "Rfd1",
+          "text": "The idea: line up on the d-file. The rook attacks d5 through our own queen.",
+          "hint": "Aim a rook at the weak pawn.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rc8",
+          "text": "Black takes the open c-file, the right idea."
+        },
+        {
+          "san": "Bf3",
+          "text": "The idea: another attacker on d5. Count them: knight, bishop, and queen with a rook behind her.",
+          "hint": "Your e2 bishop can join the attack on d5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d5",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "Black gains a move on our queen."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: step back but stay on the d-file. The pressure on d5 remains.",
+          "hint": "Retreat along the file, so the pressure stays.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Ne2 and bring a piece back to d4 or f4, trade when you can and keep Black's pieces tied to d5.",
+        "them": "Black should look for the push ...d4 to get rid of the weakness, and keep the pieces active."
+      },
+      "group": "Against the isolated pawn",
+      "intro": "Now Black has the isolated pawn on d5. Our plan is slow and clear: block it, trade pieces, attack it."
+    }
+  ]
+}

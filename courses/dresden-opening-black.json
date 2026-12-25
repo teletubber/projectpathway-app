@@ -1,0 +1,145 @@
+{
+  "id": "dresden-opening-black",
+  "title": "Dresden Opening: 1.e4 e5 2.Nf3 Nc6 3.c4 (as Black)",
+  "opening": "Dresden Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White plays c4 early, which leaves a hole on d4. We develop with ...Nf6 and ...Bc5, and if White grabs e5 with the Goblin, we hit back with ...Bb4+ and win the pawn back.",
+    "suits": "Players who want a clear answer to 3.c4.",
+    "keyIdeas": [
+      "The d4 square is weak after c4: aim pieces at it.",
+      "Develop with ...Nf6 and ...Bc5.",
+      "If White takes on e5, take back and check on b4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "dresden-d3",
+      "title": "3.c4 Nf6 4.d3 Bc5",
+      "kind": "main",
+      "opening": "King's Pawn Game: Dresden Opening",
+      "intro": "White plays calmly with 4.d3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: guard e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4. The d4 square gets weak."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: develop the bishop where it aims at f2 and d4.",
+          "hint": "Develop your bishop to c5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...O-O and ...Nd4.",
+        "them": "White will play Nc3, Be2 and O-O."
+      }
+    },
+    {
+      "id": "dresden",
+      "title": "2.Nf3 Nc6 3.c4 Nf6 4.Nxe5? (Dresden, Goblin)",
+      "kind": "variation",
+      "opening": "Dresden Opening: The Goblin",
+      "intro": "White plays 3.c4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: guard e5.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "c4",
+          "text": "The Dresden Opening. White grabs d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The Goblin. White grabs e5, but our knight takes back."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the knight.",
+          "hint": "Take the e5 knight."
+        },
+        {
+          "san": "d4",
+          "text": "White hits our knight with a pawn."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check first. Then the knight can step back.",
+          "hint": "Check with your bishop on b4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ng6 or ...Nc6 next. We are a piece up.",
+        "them": "White will play Nc3 or Bd2."
+      }
+    }
+  ]
+}

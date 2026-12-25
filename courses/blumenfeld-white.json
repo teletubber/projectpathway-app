@@ -1,0 +1,565 @@
+{
+  "id": "blumenfeld-white",
+  "title": "Blumenfeld Countergambit (as White)",
+  "opening": "Blumenfeld Countergambit",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "After 1.d4 Nf6 2.c4 e6 3.Nf3 c5 4.d5 b5 Black offers a pawn to get a big center. We don't have to take it. Our best answer is 5.Bg5: we pin the knight, hold d5 and build our own center with e4.",
+    "suits": "Players who push d5 against ...c5 and want a clear plan against the gambit.",
+    "keyIdeas": [
+      "Don't grab the b-pawn: it gives Black the center.",
+      "Play 5.Bg5 to weaken Black's hold on d5.",
+      "Follow with e4 as soon as you can.",
+      "Hit Black's queen-side pawns with a4.",
+      "If Black swaps queens, our center is still good."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 5.Bg5 exd5 6.cxd5 d6 7.e4 a6 8.a4",
+      "kind": "main",
+      "group": "Best: 5.Bg5",
+      "opening": "Blumenfeld Countergambit: Duz-Khotimirsky Variation",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with a pawn the queen guards.",
+          "hint": "Take the center with a pawn your queen guards."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take more space and control d5.",
+          "hint": "Take more space and control d5.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black prepares ...d5 or ...Bb4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and avoid the pin that comes after Nc3 Bb4.",
+          "hint": "Develop your king's knight."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: gain space instead of swapping.",
+          "hint": "Push past and gain space."
+        },
+        {
+          "san": "b5",
+          "text": "The Blumenfeld. Black attacks c4, which holds d5."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the f6 knight, which attacks d5 and stops e4.",
+          "hint": "Don't take. Pin the knight that fights for d5 and e4.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "Black swaps."
+        },
+        {
+          "san": "cxd5",
+          "text": "We take back and keep a strong pawn on d5.",
+          "hint": "Keep your pawn on d5."
+        },
+        {
+          "san": "d6",
+          "text": "Black blocks our d-pawn and opens the bishop."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: a big center. The f1 bishop now also looks at b5.",
+          "hint": "Build the center you were promised.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "Black guards b5."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: break up the queen-side pawns before they advance together.",
+          "hint": "Attack the pawn chain at its front.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: swap off the knight that attacks e4.",
+          "hint": "Remove the piece that attacks e4."
+        },
+        {
+          "san": "Bxf6",
+          "text": "Black takes back and looks at b2."
+        },
+        {
+          "san": "axb5",
+          "text": "We win a pawn.",
+          "hint": "Now take on the queen side."
+        }
+      ],
+      "plans": {
+        "us": "Give back b2 if needed, and develop with Nbd2 and Bd3.",
+        "them": "Black takes b2 and hopes for play with the bishops."
+      }
+    },
+    {
+      "id": "spielmann",
+      "title": "6.cxd5 h6 7.Bxf6 Qxf6 8.Qc2 (Spielmann Variation)",
+      "kind": "variation",
+      "group": "Best: 5.Bg5",
+      "opening": "Blumenfeld Countergambit: Spielmann Variation",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "b5"
+        },
+        {
+          "san": "Bg5"
+        },
+        {
+          "san": "exd5"
+        },
+        {
+          "san": "cxd5"
+        },
+        {
+          "san": "h6",
+          "text": "Black asks the bishop."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: swap, because time matters more here.",
+          "hint": "Don't lose time with the bishop."
+        },
+        {
+          "san": "Qxf6",
+          "text": "Black's queen looks at b2."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: guard b2 and prepare e4.",
+          "hint": "Guard b2 and support e4.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Take the center."
+        },
+        {
+          "san": "a6",
+          "text": "Black guards b5."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: break the pawns up.",
+          "hint": "Attack the front of the chain.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "b4",
+          "text": "Black pushes past."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: the knight heads for c4, a perfect square now.",
+          "hint": "Black gave you a square on c4. Which knight wants it?",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Put a knight on c4, play Be2 and castle, then push e5.",
+        "them": "Black has good dark squares and wants a bishop on g7."
+      }
+    },
+    {
+      "id": "bxc4",
+      "title": "5.Bg5 bxc4 6.e4 Qa5+ 7.Bd2",
+      "kind": "variation",
+      "group": "Best: 5.Bg5",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "b5"
+        },
+        {
+          "san": "Bg5"
+        },
+        {
+          "san": "bxc4",
+          "text": "Black takes the pawn, but lets us have the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center and threaten e5 against the pinned knight.",
+          "hint": "Use the pin: threaten to push again.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black breaks the pin with check."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block and hit the queen.",
+          "hint": "Block, and attack the queen.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "a5"
+            }
+          ]
+        },
+        {
+          "san": "Qb6",
+          "text": "Black hits b2."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop fast. The b2 pawn doesn't matter.",
+          "hint": "Development is worth more than b2."
+        }
+      ],
+      "plans": {
+        "us": "Push e5 and take on c4. We are far ahead in development.",
+        "them": "Black tries to survive in the center."
+      }
+    },
+    {
+      "id": "b4",
+      "title": "5.Bg5 b4 6.e4 d6 7.Bd3",
+      "kind": "variation",
+      "group": "Best: 5.Bg5",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "b5"
+        },
+        {
+          "san": "Bg5"
+        },
+        {
+          "san": "b4",
+          "text": "Black closes the queen side."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the whole center.",
+          "hint": "Take the whole center."
+        },
+        {
+          "san": "d6",
+          "text": "Black stops e5."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop behind the center and guard e4.",
+          "hint": "Develop your bishop and guard e4."
+        }
+      ],
+      "plans": {
+        "us": "Castle, play Nbd2 and a3. We have a lot more space.",
+        "them": "Black is solid but cramped."
+      }
+    },
+    {
+      "id": "qa5",
+      "title": "5.Bg5 Qa5+ 6.Qd2 Qxd2+ 7.Nbxd2",
+      "kind": "variation",
+      "group": "Best: 5.Bg5",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "b5"
+        },
+        {
+          "san": "Bg5"
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks to break the pin."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: block and offer the queens.",
+          "hint": "Block and offer a swap.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "a5"
+            }
+          ]
+        },
+        {
+          "san": "Qxd2+",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nbxd2",
+          "text": "The idea: develop while taking back.",
+          "hint": "Take back with a developing move."
+        },
+        {
+          "san": "bxc4",
+          "text": "Black takes a pawn."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: damage Black's king-side pawns.",
+          "hint": "Damage Black's pawns."
+        },
+        {
+          "san": "gxf6",
+          "text": "The pawns are doubled."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: hold d5 and open the bishop's line to c4.",
+          "hint": "Support d5 and open a line to c4.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on c4, castle queenside and use the better pawns.",
+        "them": "Black has two bishops."
+      }
+    },
+    {
+      "id": "accepted",
+      "title": "5.dxe6 fxe6 6.cxb5 d5 (what Black wants)",
+      "kind": "variation",
+      "group": "If you take the pawn",
+      "opening": "Blumenfeld Countergambit Accepted",
+      "intro": "It isn't losing, but Black gets a big center and easy play. That is why we prefer 5.Bg5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "b5"
+        },
+        {
+          "san": "dxe6",
+          "text": "This is the greedy choice: open the center and win a pawn.",
+          "hint": "This line shows the greedy choice. Take in the center first."
+        },
+        {
+          "san": "fxe6",
+          "text": "Black opens the f-file."
+        },
+        {
+          "san": "cxb5",
+          "text": "We are a pawn up.",
+          "hint": "Take the second pawn."
+        },
+        {
+          "san": "d5",
+          "text": "Black has the whole center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: stay solid and open the bishop.",
+          "hint": "Open your bishop, and stay solid."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black aims at our king."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop toward the center.",
+          "hint": "Develop toward the center."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: break up Black's center before it rolls.",
+          "hint": "Hit the center before it moves.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Break up the center and castle quickly.",
+        "them": "Black attacks along the f-file."
+      }
+    }
+  ]
+}

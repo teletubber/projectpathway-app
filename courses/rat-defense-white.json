@@ -1,0 +1,598 @@
+{
+  "id": "rat-defense-white",
+  "title": "Rat Defense: 1...d6 (as White)",
+  "opening": "Rat Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...d6 is a flexible, slow move. We take the whole center with e4 and d4 (or d4 and c4) and develop. Black's named tries are mostly gambits or slow set-ups.",
+    "suits": "Players who want one plan against 1...d6.",
+    "keyIdeas": [
+      "Take the whole center with two pawns.",
+      "Develop knights before bishops.",
+      "Against an early ...e5 gambit, take the pawn and guard it."
+    ]
+  },
+  "lines": [
+    {
+      "id": "lisbon",
+      "title": "1...d6 2.c4 e5 3.dxe5 Nc6 (Lisbon Gambit)",
+      "kind": "main",
+      "opening": "Rat Defense: English Rat, Lisbon Gambit",
+      "intro": "Black plays 3...Nc6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays ...d6 first."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The English Rat. Black hits d4."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Lisbon Gambit. Black hits e5."
+        },
+        {
+          "san": "exd6",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d6."
+        },
+        {
+          "san": "Bxd6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Bg2 and castle, then Nc3.",
+        "them": "Black will play ...Be6 and ...Bxc4."
+      }
+    },
+    {
+      "id": "pounds",
+      "title": "3.dxe5 Be6 (Pounds Gambit)",
+      "kind": "variation",
+      "opening": "Rat Defense: English Rat, Pounds Gambit",
+      "intro": "Black plays 3...Be6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays ...d6 first."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The English Rat. Black hits d4."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Be6",
+          "text": "The Pounds Gambit. Black hits c4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Qa4",
+          "text": "The idea: pin the knight and guard c4 at the same time.",
+          "hint": "Move your queen to a4.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Bd7",
+          "text": "Black unpins."
+        },
+        {
+          "san": "exd6",
+          "text": "The idea: take the d-pawn too.",
+          "hint": "Take on d6."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and Bg5. We are a pawn up.",
+        "them": "Black will take back on d6 and develop."
+      }
+    },
+    {
+      "id": "pirc-defense-antal",
+      "title": "2...Nd7 (Antal)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Rat Defense: Antal Defense",
+      "intro": "Black plays ...Nd7.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. Black lets us build a big center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns. Black will try to attack it later.",
+          "hint": "Build a two-pawn center with your d-pawn."
+        },
+        {
+          "san": "Nd7",
+          "text": "The Antal Defense. Black waits with the knight on d7."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "c6",
+          "text": "Black wants ...d5."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4."
+        }
+      ],
+      "plans": {
+        "us": "Play O-O, Re1 and a4.",
+        "them": "Black will play ...e6 and ...d5."
+      }
+    },
+    {
+      "id": "pirc-defense-balogh",
+      "title": "2...f5 (Balogh)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Rat Defense: Balogh Defense",
+      "intro": "Black hits e4 with ...f5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. Black lets us build a big center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns. Black will try to attack it later.",
+          "hint": "Build a two-pawn center with your d-pawn."
+        },
+        {
+          "san": "f5",
+          "text": "The Balogh Defense. Black hits e4 with the f-pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 with a developing move.",
+          "hint": "Develop your knight to c3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4 again."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard e4 once more.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, O-O and Re1. Black's king side is weak.",
+        "them": "Black will play ...fxe4 and ...d5."
+      }
+    },
+    {
+      "id": "modern-defense-gurgenidze",
+      "title": "2...d6 3.Nc3 c6 (Accelerated Gurgenidze)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Rat Defense: Accelerated Gurgenidze",
+      "intro": "Black plays ...d6 and ...c6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black lets us take the center and fianchettoes the bishop."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns. Black allowed it, so we grab it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black waits with ...Bg7."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your knight to c3."
+        },
+        {
+          "san": "c6",
+          "text": "The Accelerated Gurgenidze. Black wants ...b5 or ...d5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop goes to g7."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: stop ...Bg4.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Play O-O and a4. Keep a big center.",
+        "them": "Black will play ...O-O and ...Nbd7."
+      }
+    },
+    {
+      "id": "french-defense-two-d6",
+      "title": "2...d6",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "intro": "Black plays ...d6. We develop and push e5 when Black has castled.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: put a pawn in the center. It controls d5 and f5 and opens lines for our queen and light-squared bishop.",
+          "hint": "Start with a center pawn that also frees your queen and light-squared bishop."
+        },
+        {
+          "san": "e6",
+          "text": "The French Defense. Black prepares ...d5 with a pawn behind it."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns side by side.",
+          "hint": "Put your other center pawn next to the first one."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a quiet set-up."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4.",
+          "hint": "Guard e4 with your knight."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your light-squared bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: push and kick the knight. Black's king loses a defender.",
+          "hint": "Push your e-pawn and kick the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nfd7",
+          "text": "The knight goes back."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: start a kingside attack. Our bishop on d3 aims at h7.",
+          "hint": "Push your h-pawn towards Black's king.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "h5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qe2, Bf4 and Ng5.",
+        "them": "Black will try ...c5 and ...f5."
+      }
+    },
+    {
+      "id": "harmonist",
+      "title": "1.e4 d6 2.f4 (Harmonist)",
+      "kind": "variation",
+      "group": "1.e4 d6: White's other second moves",
+      "opening": "Rat Defense: Harmonist",
+      "intro": "We push f4 on move two.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a flexible move."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: grab space on the kingside, like the Austrian Attack. This is the Harmonist.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4 before we can play it."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c3."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. We get a Grand Prix Attack set-up.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 or Bb5, d3 and O-O, then push f5.",
+        "them": "Black will play ...g6, ...Bg7 and ...e6."
+      }
+    },
+    {
+      "id": "fuller",
+      "title": "2.f4 d5 3.exd5 Nf6 4.d4 Qxd5 5.Nf3 (Fuller Gambit)",
+      "kind": "variation",
+      "group": "1.e4 d6: White's other second moves",
+      "opening": "Rat Defense: Fuller Gambit",
+      "intro": "Black pushes ...d5 after all.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a flexible move."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: grab space.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black pushes again, giving a pawn. This is the Fuller Gambit."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits d5."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black wins the pawn back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Black's ...d6-d5 cost a whole move.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play c4, Nc3 and Be2. We are a move ahead.",
+        "them": "Black will play ...Bf5 and ...e6."
+      }
+    },
+    {
+      "id": "petruccioli",
+      "title": "1.e4 d6 2.h4 (Petruccioli Attack)",
+      "kind": "variation",
+      "group": "1.e4 d6: White's other second moves",
+      "opening": "Rat Defense: Petruccioli Attack",
+      "intro": "We push h4 on move two.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a flexible move."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn to stop ...g6 set-ups. This is the Petruccioli Attack.",
+          "hint": "Push your h-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black plays a Sicilian set-up."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play d4 and an Open Sicilian with h4 thrown in.",
+        "them": "Black will play ...Nc6 and ...e5 or ...g6."
+      }
+    },
+    {
+      "id": "spike",
+      "title": "1.e4 d6 2.g4 (Spike Attack)",
+      "kind": "variation",
+      "group": "1.e4 d6: White's other second moves",
+      "opening": "Rat Defense: Spike Attack",
+      "intro": "We push g4 on move two.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a flexible move."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to grab kingside space. This is the Spike Attack.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 2.g4 well below 2.d4: it weakens our kingside and Black gets a good game with 2...d5. Learn it to know the name."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4. The g4 pawn now looks loose."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: guard g4 with a pawn.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and d3, then Bg2.",
+        "them": "Black will take on e4 and develop fast."
+      }
+    }
+  ]
+}

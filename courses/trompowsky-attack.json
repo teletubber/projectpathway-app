@@ -1,0 +1,823 @@
+{
+  "id": "trompowsky-attack",
+  "title": "Trompowsky Attack",
+  "opening": "Trompowsky Attack",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Trompowsky is 1.d4 Nf6 2.Bg5. We hit the f6 knight at once. If Black lets us, we take it and double Black's pawns. If the knight jumps to e4, we chase it with f3 and build a big center.",
+    "suits": "Players who want to get Black out of the books at move two.",
+    "keyIdeas": [
+      "Hit the knight with 2.Bg5.",
+      "If Black plays ...Ne4, step back to f4 and chase the knight with f3.",
+      "If Black plays ...e6, push e4 and take the whole center.",
+      "Take on f6 when it doubles Black's pawns.",
+      "Watch out for ...c6 and ...Qa5+, which hits the bishop on g5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3...c5 4.f3 Qa5+ 5.c3 Nf6 6.d5",
+      "kind": "main",
+      "group": "Main line: 2...Ne4 3.Bf4",
+      "opening": "Trompowsky Attack",
+      "intro": "This is the main line of the Trompowsky.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black's knight jumps away and hits our bishop."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: step back to f4, where the bishop is safe and active.",
+          "hint": "Move your bishop back to f4."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: chase the knight from e4.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks first."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: block the check with a pawn.",
+          "hint": "Block with your c-pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and gain space. Black's queen on a5 is a bit lost.",
+          "hint": "Push your d-pawn to d5."
+        }
+      ],
+      "plans": {
+        "us": "Play e4, then Qd2 or c4. Our center is big.",
+        "them": "Black will play ...e6 or ...d6 and ...g6."
+      }
+    },
+    {
+      "id": "d5",
+      "title": "3...d5 4.e3 c5 5.Bd3",
+      "kind": "variation",
+      "group": "Main line: 2...Ne4 3.Bf4",
+      "opening": "Trompowsky Attack",
+      "intro": "Black takes the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black's knight jumps away and hits our bishop."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: step back to f4, where the bishop is safe and active.",
+          "hint": "Move your bishop back to f4."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: hit the knight on e4.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on e4 if it helps, then play Nd2, Ne2 and c3.",
+        "them": "Black will play ...Nc6 and ...Qb6."
+      }
+    },
+    {
+      "id": "borg",
+      "title": "3...g5 4.Be3 (Borg Variation)",
+      "kind": "variation",
+      "group": "Main line: 2...Ne4 3.Bf4",
+      "opening": "Trompowsky Attack: Borg Variation",
+      "intro": "Black pushes ...g5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black's knight jumps away and hits our bishop."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: step back to f4, where the bishop is safe and active.",
+          "hint": "Move your bishop back to f4."
+        },
+        {
+          "san": "g5",
+          "text": "The Borg Variation. Black chases our bishop with a pawn."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: step back to e3, where it guards d4.",
+          "hint": "Move your bishop to e3."
+        },
+        {
+          "san": "h6",
+          "text": "Black guards g5."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: chase the knight.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight to c3."
+        }
+      ],
+      "plans": {
+        "us": "Push e4, then Qd2 and castle long. Black's kingside is loose.",
+        "them": "Black will play ...d5 and ...c5."
+      }
+    },
+    {
+      "id": "e6",
+      "title": "2...e6 3.e4 h6 4.Bxf6 Qxf6 5.Nc3 (Big Center)",
+      "kind": "variation",
+      "group": "Black's other 2nd moves",
+      "opening": "Trompowsky Attack: Classical Defense, Big Center Variation",
+      "intro": "Black plays ...e6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "The Classical Defense. Black opens the f8 bishop. If we take on f6, Black takes back with the queen."
+        },
+        {
+          "san": "e4",
+          "text": "The Big Center Variation. The idea: take the center with both pawns.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "h6",
+          "text": "Black asks the bishop."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take. We keep our big center.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "Qxf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your queenside knight to c3."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2, castle long, then push f4 and e5.",
+        "them": "Black will play ...Bb4 and ...d5, or ...d6 and ...g6."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "2...c5 3.d5 Qb6 4.Nc3 (Poisoned Pawn)",
+      "kind": "variation",
+      "group": "Black's other 2nd moves",
+      "opening": "Trompowsky Attack: Poisoned Pawn Variation",
+      "intro": "Black hits b2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and gain space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Qb6",
+          "text": "Black's queen hits b2."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Poisoned Pawn Variation. The idea: give the b2 pawn and develop fast.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "Qxb2",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: step back. Now Rb1 will chase the queen.",
+          "hint": "Move your bishop back to d2."
+        }
+      ],
+      "plans": {
+        "us": "Play Rb1, e4 and f4. Our lead in development makes up for the pawn.",
+        "them": "Black will bring the queen back with ...Qb6."
+      }
+    },
+    {
+      "id": "d5-bxf6",
+      "title": "2...d5 3.Bxf6 exf6 4.e3",
+      "kind": "variation",
+      "group": "Black's other 2nd moves",
+      "opening": "Trompowsky Attack",
+      "intro": "Black takes the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take the knight. Black's pawns get doubled.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "exf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play c4, Nc3 and Bd3. Black's extra f-pawn is not much use.",
+        "them": "Black will play ...Bd6, ...c6 and castle."
+      }
+    },
+    {
+      "id": "g6",
+      "title": "2...g6 3.Bxf6 exf6 4.e3",
+      "kind": "variation",
+      "group": "Black's other 2nd moves",
+      "opening": "Trompowsky Attack",
+      "intro": "Black plays ...g6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black wants ...Bg7."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take before Black can play ...Bg7.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "exf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play c4, Nc3 and Bd3.",
+        "them": "Black will play ...d5 and ...Bd6."
+      }
+    },
+    {
+      "id": "c6-trap",
+      "title": "Trap to avoid: 2...c6 3.e3?? Qa5+",
+      "kind": "trap",
+      "group": "Black's other 2nd moves",
+      "trapFor": "them",
+      "opening": "Trompowsky Attack",
+      "intro": "A trap to avoid. Watch out for ...Qa5+ hitting the bishop on g5.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black makes room for ...Qa5+."
+        },
+        {
+          "san": "e3",
+          "text": "The mistake: now ...Qa5+ hits our king and the bishop on g5 at once.",
+          "mistake": true
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black's queen checks and attacks our bishop on g5. We lose the bishop."
+        }
+      ],
+      "plans": {
+        "us": "After 2...c6, play 3.Nd2 or 3.Nf3 first.",
+        "them": "Black wins a piece."
+      }
+    },
+    {
+      "id": "edge-c6",
+      "title": "3.Bh4 c6 4.Nd2 Qa5 5.c3 (Hergert Gambit)",
+      "kind": "variation",
+      "group": "Another way: 3.Bh4 (Edge Variation)",
+      "opening": "Trompowsky Attack: Edge Variation, Hergert Gambit",
+      "intro": "We keep the bishop on h4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black's knight jumps away and hits our bishop."
+        },
+        {
+          "san": "Bh4",
+          "text": "The Edge Variation. The idea: keep the bishop on the d8-h4 diagonal.",
+          "hint": "Move your bishop to h4."
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...Qa5."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: challenge the e4 knight.",
+          "hint": "Develop your queenside knight to d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qa5",
+          "text": "Black's queen pins our knight."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard the knight and give the queen less room.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nxd2",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Qxd2",
+          "text": "The idea: take back.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The Hergert Gambit. The idea: open lines while Black's queen is off on a5.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play f3 if Black takes on e4, then castle long.",
+        "them": "Black will take on e4 and try ...Qd5."
+      }
+    },
+    {
+      "id": "edge-d5",
+      "title": "3.Bh4 d5 4.f3 Nf6 5.Nc3 Bf5 6.e4",
+      "kind": "variation",
+      "group": "Another way: 3.Bh4 (Edge Variation)",
+      "opening": "Trompowsky Attack: Edge Variation, Hergert Gambit",
+      "intro": "Black takes the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black's knight jumps away and hits our bishop."
+        },
+        {
+          "san": "Bh4",
+          "text": "The Edge Variation. The idea: keep the bishop on the d8-h4 diagonal.",
+          "hint": "Move your bishop to h4."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: chase the knight.",
+          "hint": "Push your f-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and back up e4.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "Bf5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: push e4 anyway. If Black takes, our pieces come out fast.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Qe2 or Qd2 and castle long.",
+        "them": "Black will take on e4."
+      }
+    },
+    {
+      "id": "raptor-hergert",
+      "title": "3.h4 Nxg5 4.hxg5 e5 (Hergert Gambit)",
+      "kind": "variation",
+      "group": "Another way: 3.h4 (Raptor Variation)",
+      "opening": "Trompowsky Attack: Raptor Variation, Hergert Gambit",
+      "intro": "Black takes the bishop and gives a pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black's knight jumps away and hits our bishop."
+        },
+        {
+          "san": "h4",
+          "text": "The Raptor Variation. The idea: if Black takes our bishop, we take back with the h-pawn and open the h-file.",
+          "hint": "Push your h-pawn two squares."
+        },
+        {
+          "san": "Nxg5",
+          "text": "Black takes the bishop."
+        },
+        {
+          "san": "hxg5",
+          "text": "The idea: take back. Our rook on h1 now looks down the open h-file.",
+          "hint": "Take back with the h-pawn.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "h7"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black gives a pawn to open lines."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Qxg5",
+          "text": "Black takes our g5 pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit the queen.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "g5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, e4 and Qd2. We are a pawn up and have the h-file.",
+        "them": "Black will play ...Qe7 and ...d6."
+      }
+    },
+    {
+      "id": "raptor-c5",
+      "title": "3.h4 c5 4.d5",
+      "kind": "variation",
+      "group": "Another way: 3.h4 (Raptor Variation)",
+      "opening": "Trompowsky Attack: Raptor Variation",
+      "intro": "Black hits d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky Attack. The idea: hit the f6 knight at once. If Black isn't careful, we take it and double Black's pawns.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black's knight jumps away and hits our bishop."
+        },
+        {
+          "san": "h4",
+          "text": "The Raptor Variation. The idea: if Black takes our bishop, we take back with the h-pawn and open the h-file.",
+          "hint": "Push your h-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "h6",
+          "text": "Black asks the bishop."
+        },
+        {
+          "san": "Bc1",
+          "text": "The idea: step all the way back. The knight on e4 has no good squares now.",
+          "hint": "Move your bishop back to c1."
+        }
+      ],
+      "plans": {
+        "us": "Play f3 to chase the knight, then e4.",
+        "them": "Black will play ...e6 and ...Nf6."
+      }
+    }
+  ]
+}

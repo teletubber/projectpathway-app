@@ -1,0 +1,114 @@
+{
+  "id": "amar-opening-white",
+  "title": "Amar Opening: 1.Nh3 (as White)",
+  "opening": "Amar Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.Nh3 puts a knight on the edge, on its way to f4. We take the center with d4 next. The Paris Gambit with g3 and f4 is a risky trick.",
+    "suits": "Curious players who want to know the names.",
+    "keyIdeas": [
+      "A quiet first move is fine if we take the center next with d4 or e4.",
+      "Develop knights and bishops before pushing more pawns.",
+      "Castle early.",
+      "A knight on h3 is best on f4, where it hits d5 and e6."
+    ]
+  },
+  "lines": [
+    {
+      "id": "amar",
+      "title": "1.Nh3 d5 2.d4 (Amar Opening)",
+      "kind": "main",
+      "opening": "Amar Opening",
+      "intro": "1.Nh3 puts a knight on the edge.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Nh3",
+          "text": "The idea: develop the knight to the edge. It can come to f4. This is the Amar Opening.",
+          "hint": "Develop your knight to h3.",
+          "engineNote": "The engine rates 1.Nh3 below 1.e4 or 1.d4: a knight on the edge does less."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center too.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf4",
+          "text": "The idea: bring the knight to a good square.",
+          "hint": "Move your knight to f4."
+        }
+      ],
+      "plans": {
+        "us": "Play e3, Bd3 and O-O.",
+        "them": "Black will play ...c5 and ...Nc6."
+      }
+    },
+    {
+      "id": "amar-paris",
+      "title": "1.Nh3 d5 2.g3 e5 3.f4 Bxh3 4.Bxh3 exf4 5.O-O (Paris Gambit)",
+      "kind": "variation",
+      "opening": "Amar Opening: Paris Gambit",
+      "intro": "We gambit with f4. Black gets the better game if they take everything.",
+      "verdict": "bad-for-us",
+      "engineNote": "The engine says Black is better after the Paris Gambit. Learn it to know the name.",
+      "moves": [
+        {
+          "san": "Nh3",
+          "text": "The idea: put the knight on the edge, heading to f4.",
+          "hint": "Develop your knight to h3.",
+          "engineNote": "The engine rates 1.Nh3 below 1.e4 or 1.d4: a knight on the edge does less."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: get ready for Bg2.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes more of the center."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: offer a pawn to open the f-file. This is the Paris Gambit.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "Bxh3",
+          "text": "Black takes the knight."
+        },
+        {
+          "san": "Bxh3",
+          "text": "The idea: take back.",
+          "hint": "Take back on h3 with your bishop."
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle and use the open f-file.",
+          "hint": "Castle kingside."
+        }
+      ],
+      "plans": {
+        "us": "Play Rxf4 or gxf4, then d4 and Nc3.",
+        "them": "Black will play ...fxg3 and ...Nf6 and stay a pawn up."
+      }
+    }
+  ]
+}

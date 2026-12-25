@@ -1,0 +1,372 @@
+{
+  "id": "robatsch-defense-white",
+  "title": "Robatsch Defense: 4...Bg4 (as White)",
+  "opening": "Robatsch Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black plays ...d6, ...g6 and ...Bg4 against our d4, Nf3 and c4. Black wants to swap a bishop for our f3 knight and then attack d4. We keep our big center, and push d5 when the knight comes to c6.",
+    "suits": "1.d4 and 2.Nf3 players who like space.",
+    "keyIdeas": [
+      "Take the whole center with d4, c4 and e4.",
+      "Play Be2 so that we can take back on f3 with the bishop.",
+      "When ...Nc6 comes, push d5 and gain time.",
+      "Two bishops and more space: open the game later.",
+      "Castle before you start anything on the wings."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 5.Be2 Nc6 6.d5 Bxf3 7.Bxf3 Ne5",
+      "kind": "main",
+      "group": "4...Bg4",
+      "opening": "Robatsch Defense: Rossolimo Variation",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with a pawn the queen guards.",
+          "hint": "Take the center with a pawn your queen guards."
+        },
+        {
+          "san": "d6",
+          "text": "Black waits."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and stop ...e5.",
+          "hint": "Develop a knight that stops ...e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black prepares ...Bg7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take more space while Black is slow.",
+          "hint": "Black is slow. Take more space."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black aims at d4."
+        },
+        {
+          "san": "e4",
+          "text": "We have the whole center.",
+          "hint": "Take the whole center."
+        },
+        {
+          "san": "Bg4",
+          "text": "The Robatsch idea: get rid of a guard of d4."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: break the pin and be ready to take back with the bishop.",
+          "hint": "Break the pin with a developing move."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks d4 again."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: don't defend d4. Push it with an attack on the knight.",
+          "hint": "Don't defend d4. Push it with an attack.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black swaps first."
+        },
+        {
+          "san": "Bxf3",
+          "text": "We have two bishops.",
+          "hint": "Take back and keep good pawns."
+        },
+        {
+          "san": "Ne5",
+          "text": "The knight comes to the center."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: keep both bishops.",
+          "hint": "Keep your pair of bishops."
+        },
+        {
+          "san": "c6",
+          "text": "Black hits our center."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle. Our center is firm.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Be3 and f4 to push the knight back.",
+        "them": "Black swaps on d5 and uses the c-file."
+      }
+    },
+    {
+      "id": "bxf3",
+      "title": "5.Be2 Bxf3 6.Bxf3 Nc6 7.d5",
+      "kind": "variation",
+      "group": "4...Bg4",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "Bg4"
+        },
+        {
+          "san": "Be2"
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black swaps at once."
+        },
+        {
+          "san": "Bxf3",
+          "text": "Two bishops for us.",
+          "hint": "Take back with the bishop."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push with an attack.",
+          "hint": "Gain time against the knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "The knight jumps forward."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: keep both bishops.",
+          "hint": "Keep both bishops."
+        }
+      ],
+      "plans": {
+        "us": "Castle, play Nc3, Be3 and f4.",
+        "them": "Black plays ...c6 and ...Nf6."
+      }
+    },
+    {
+      "id": "e5",
+      "title": "5.Be2 Nc6 6.Nbd2 e5 7.d5",
+      "kind": "variation",
+      "group": "4...Bg4",
+      "intro": "A calmer choice if you don't want the knight on e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "Bg4"
+        },
+        {
+          "san": "Be2"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: guard f3 again, so a swap doesn't hurt.",
+          "hint": "Guard your knight a second time.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: close the center with gain of time.",
+          "hint": "Gain time against the knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Nce7",
+          "text": "The knight goes back."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Make the bishop decide.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and push on the queen side with b4 and c5.",
+        "them": "Black prepares ...f5."
+      }
+    },
+    {
+      "id": "nf6",
+      "title": "4...Nf6 5.Nc3 O-O 6.Be2 e5 (a King's Indian)",
+      "kind": "variation",
+      "group": "Black plays a King's Indian",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "Nf6",
+          "text": "Black goes for a King's Indian Defense."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4.",
+          "hint": "Guard e4 with a knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: get ready to castle.",
+          "hint": "Clear the way to castle."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle and keep the tension in the center.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: close the center with gain of time.",
+          "hint": "Gain time against the knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Ne7",
+          "text": "The knight goes to the king side."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: attack where we have more space, the queen side.",
+          "hint": "The center is closed. On which side do you have more space?"
+        }
+      ],
+      "plans": {
+        "us": "Push c5 and open the c-file. See the King's Indian course for White.",
+        "them": "Black attacks with ...f5 and ...g5."
+      }
+    }
+  ]
+}

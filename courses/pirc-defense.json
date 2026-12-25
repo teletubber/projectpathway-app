@@ -1,0 +1,4316 @@
+{
+  "id": "pirc-defense",
+  "title": "Pirc Defense",
+  "opening": "Pirc Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Pirc answers 1.e4 with 1...d6, ...Nf6 and ...g6. We let White build a big center, put our bishop on g7, castle, and then hit the center with ...e5 or ...c5.",
+    "suits": "Players who like a flexible, counter-attacking defense and don't mind giving White some space. Stockfish gives White a small edge in most lines, but the plans are easy to follow.",
+    "keyIdeas": [
+      "Play ...d6, ...Nf6, ...g6, ...Bg7 and castle. Then strike at the center with ...e5 (or ...c5).",
+      "Against the Classical (Nf3, Be2), pin with ...Bg4 and hit d4 with ...Nc6.",
+      "Against the Austrian Attack (f4), castle first, then ...Nc6 and ...e5, or ...c5.",
+      "Against Be3 and Qd2, play ...c6 and ...b5 before ...Bg7.",
+      "Against Bc4, castle first; then the fork trick ...Nxe4 and ...d5 works."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: Classical, 6...Bg4 7.Be3 Nc6",
+      "kind": "main",
+      "opening": "Pirc Defense: Classical Variation, Quiet System, Parma Defense",
+      "intro": "The calm Classical. We castle, pin the f3 knight, put pressure on d4, and strike with ...e5. Stockfish gives White a small edge, as in most Pirc lines, because White has more space.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Classical. White develops calmly."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal. It hits d4 and will guard our king.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops and gets ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe behind the g7 bishop.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the f3 knight. It guards d4, so the pin weakens White's center. Next ...Nc6 hits d4 again.",
+          "hint": "Pin the f3 knight to the queen.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "d1"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White guards d4 with the bishop."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4 a second time. Then ...e5 strikes at the center.",
+          "hint": "Develop your queenside knight to hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White connects the rooks."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: strike at the center. This is the Pirc's key break.",
+          "hint": "Strike at White's center with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and kicks our knight."
+        },
+        {
+          "san": "Ne7",
+          "text": "The idea: the knight heads for the kingside. Later ...Nd7 and ...f5 attack White's center.",
+          "hint": "Move your knight to e7."
+        },
+        {
+          "san": "Rad1",
+          "text": "White puts a rook on the d-file."
+        },
+        {
+          "san": "Bd7",
+          "text": "The idea: keep the bishop. It's useful on d7 to support ...f5 or ...b5.",
+          "hint": "Move your bishop back to d7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nh5 or ...Ne8 and then ...f5, attacking White's center on the kingside.",
+        "them": "White will push on the queenside with b4 and c4."
+      }
+    },
+    {
+      "id": "cl-dxe5",
+      "title": "9.dxe5",
+      "kind": "variation",
+      "group": "Classical 4.Nf3: White's options",
+      "opening": "Pirc Defense: Classical Variation, Quiet System, Parma Defense",
+      "intro": "If White swaps on e5, take back and step the queen off the d-file.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Classical. White develops calmly."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal. It hits d4 and will guard our king.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops and gets ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe behind the g7 bishop.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the f3 knight. It guards d4, so the pin weakens White's center. Next ...Nc6 hits d4 again.",
+          "hint": "Pin the f3 knight to the queen.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "d1"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White guards d4 with the bishop."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4 a second time. Then ...e5 strikes at the center.",
+          "hint": "Develop your queenside knight to hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White connects the rooks."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: strike at the center.",
+          "hint": "Strike at White's center with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White swaps pawns."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take back. The center is now balanced.",
+          "hint": "Take back with your d-pawn."
+        },
+        {
+          "san": "Rad1",
+          "text": "White's rook lines up against our queen."
+        },
+        {
+          "san": "Qc8",
+          "text": "The idea: step the queen off the d-file. Now the position is equal.",
+          "hint": "Move your queen off the d-file."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rd8 and ...Bxf3 when it helps, and use the d-file.",
+        "them": "White has the bishop pair."
+      }
+    },
+    {
+      "id": "cl-d5",
+      "title": "8.d5",
+      "kind": "variation",
+      "group": "Classical 4.Nf3: White's options",
+      "opening": "Pirc Defense: Classical Variation, Quiet System, Parma Defense",
+      "intro": "If White pushes d5 at once, swap on f3 and put the knight on e5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Classical. White develops calmly."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal. It hits d4 and will guard our king.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops and gets ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe behind the g7 bishop.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the f3 knight. It guards d4, so the pin weakens White's center. Next ...Nc6 hits d4 again.",
+          "hint": "Pin the f3 knight to the queen.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "d1"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White guards d4 with the bishop."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4 a second time. Then ...e5 strikes at the center.",
+          "hint": "Develop your queenside knight to hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White kicks our knight at once."
+        },
+        {
+          "san": "Bxf3",
+          "text": "The idea: swap the bishop for the knight. Then our knight gets the e5 square.",
+          "hint": "Take the f3 knight."
+        },
+        {
+          "san": "Bxf3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Ne5",
+          "text": "The idea: put the knight on e5, a strong square in the center.",
+          "hint": "Put your knight on e5."
+        },
+        {
+          "san": "Be2",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hit d5 and open the c-file for our pieces.",
+          "hint": "Hit d5 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qa5 or ...cxd5 and ...Rc8.",
+        "them": "White has the bishop pair."
+      }
+    },
+    {
+      "id": "cl-h3",
+      "title": "7.h3",
+      "kind": "variation",
+      "group": "Classical 4.Nf3: White's options",
+      "opening": "Pirc Defense: Classical Variation, Quiet System, Parma Defense",
+      "intro": "If White kicks the bishop with h3, take on f3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Classical. White develops calmly."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal. It hits d4 and will guard our king.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops and gets ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe behind the g7 bishop.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the f3 knight. It guards d4, so the pin weakens White's center. Next ...Nc6 hits d4 again.",
+          "hint": "Pin the f3 knight to the queen.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "d1"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White kicks the bishop."
+        },
+        {
+          "san": "Bxf3",
+          "text": "The idea: take the knight. It weakens White's control of d4.",
+          "hint": "Take the f3 knight."
+        },
+        {
+          "san": "Bxf3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your queenside knight to hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: strike at the center.",
+          "hint": "Strike at White's center with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "Nd4",
+          "text": "The idea: jump into the hole on d4. White has no pawn to kick it.",
+          "hint": "Jump your knight into d4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 to support the knight, then ...Nd7 and ...f5.",
+        "them": "White has the bishop pair."
+      }
+    },
+    {
+      "id": "schlechter",
+      "title": "5.h3 (Schlechter)",
+      "kind": "variation",
+      "group": "Classical 4.Nf3: White's options",
+      "opening": "Pirc Defense: Classical Variation, Schlechter Variation",
+      "intro": "If White stops ...Bg4 with 5.h3, castle, prepare ...e5, and open the e-file.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Classical. White develops calmly."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal. It hits d4 and will guard our king.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White stops ...Bg4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: our pin is gone, so we go for ...e5 with ...c6 and ...Nbd7.",
+          "hint": "Play a quiet move with your c-pawn."
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: support ...e5.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: strike at the center.",
+          "hint": "Strike at White's center with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: open the e-file and the g7 bishop's diagonal.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the open e-file and hit e4.",
+          "hint": "Put your rook on e8.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qe7 and ...Nc5 to hit e4.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "cl-nc6",
+      "title": "6...Nc6 (Chigorin Line)",
+      "kind": "variation",
+      "group": "Classical 4.Nf3: White's options",
+      "opening": "Pirc Defense: Classical Variation, Quiet System, Chigorin Line",
+      "intro": "Against the Classical Pirc we can develop with 6...Nc6.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Be2"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "Nc6",
+          "text": "The Chigorin Line. The idea: develop and get ready to hit d4 with ...e5.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "d5",
+          "text": "White kicks our knight."
+        },
+        {
+          "san": "Ne5",
+          "text": "The idea: jump to the center.",
+          "hint": "Move your knight to e5."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White swaps."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take back. Our bishop on g7 is now blocked by e5, but we get the d6 square for a knight.",
+          "hint": "Take back with your d-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ne8-d6 and ...f5.",
+        "them": "White will play Bc4 and a4."
+      }
+    },
+    {
+      "id": "cl-c6",
+      "title": "6...c6 (Czech Defense)",
+      "kind": "variation",
+      "group": "Classical 4.Nf3: White's options",
+      "opening": "Pirc Defense: Classical Variation, Quiet System, Czech Defense",
+      "intro": "Against the Classical Pirc we can play the solid 6...c6.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Be2"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "c6",
+          "text": "The Czech Defense. The idea: get ready for ...b5 or ...Qc7 and ...e5.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "a5",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the center.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take back with the knight.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qc7 and ...Be6.",
+        "them": "White will play h3 and Be3."
+      }
+    },
+    {
+      "id": "austrian",
+      "title": "Austrian Attack: 6.Bd3",
+      "kind": "variation",
+      "group": "Austrian Attack 4.f4",
+      "opening": "Pirc Defense: Austrian Attack, Weiss Variation",
+      "intro": "Against the Austrian Attack, castle first, then ...Nc6 and ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "f4",
+          "text": "The Austrian Attack. White builds a huge center and hopes to push e5."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first. Our king is safe before the center opens.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your queenside knight to hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: strike at the center. White's f4 pawn is pinned in place.",
+          "hint": "Strike at White's center with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take back. Now our pawn hits d4.",
+          "hint": "Take back with your d-pawn."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and kicks the knight."
+        },
+        {
+          "san": "Nd4",
+          "text": "The idea: jump into d4. The knight is strong and hard to kick.",
+          "hint": "Jump your knight into d4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c6 or ...Bg4 and use the d4 knight.",
+        "them": "White will try to swap the d4 knight."
+      }
+    },
+    {
+      "id": "austrian-be3",
+      "title": "6.Be3",
+      "kind": "variation",
+      "group": "Austrian Attack 4.f4",
+      "opening": "Pirc Defense: Austrian Attack, Kurajica Variation",
+      "intro": "If White guards d4 with Be3, get ready for ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "f4",
+          "text": "The Austrian Attack. White builds a huge center and hopes to push e5."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first. Our king is safe before the center opens.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready for ...c5 and ...Bb7 to hit White's center.",
+          "hint": "Get ready for ...c5 with a quiet pawn move."
+        },
+        {
+          "san": "e5",
+          "text": "White kicks our knight."
+        },
+        {
+          "san": "Ng4",
+          "text": "The idea: jump to g4 and hit the e3 bishop.",
+          "hint": "Jump your knight to g4 to hit the bishop.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg1",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. White's center is about to crumble.",
+          "hint": "Hit d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4 and ...Nc6, and hit e5.",
+        "them": "White has a big center but slow development."
+      }
+    },
+    {
+      "id": "austrian-be2",
+      "title": "6.Be2",
+      "kind": "variation",
+      "group": "Austrian Attack 4.f4",
+      "opening": "Pirc Defense: Austrian Attack",
+      "intro": "If White develops slowly with Be2, hit d4 with ...c5 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "f4",
+          "text": "The Austrian Attack. White builds a huge center and hopes to push e5."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first. Our king is safe before the center opens.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops quietly."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once. White's king is still in the middle.",
+          "hint": "Hit d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: win the pawn back with the queen.",
+          "hint": "Bring your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Qxc5+",
+          "text": "The idea: take back with check.",
+          "hint": "Take back on c5 with check."
+        },
+        {
+          "san": "Kh1",
+          "text": "White's king steps aside."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop. Our pieces are active and the game is equal.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 and ...Rad8.",
+        "them": "White has a little more space."
+      }
+    },
+    {
+      "id": "unzicker",
+      "title": "6.e5 dxe5 7.fxe5",
+      "kind": "variation",
+      "group": "Austrian Attack 4.f4",
+      "opening": "Pirc Defense: Austrian Attack, Unzicker Attack",
+      "intro": "If White pushes e5 at once, take and jump to d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "f4",
+          "text": "The Austrian Attack. White builds a huge center and hopes to push e5."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first. Our king is safe before the center opens.",
+          "hint": "Castle."
+        },
+        {
+          "san": "e5",
+          "text": "The Unzicker Attack. White kicks our knight at once."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take, and open lines while White's king is in the middle.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: jump to d5. The knight is safe there.",
+          "hint": "Jump your knight to d5."
+        },
+        {
+          "san": "Bc4",
+          "text": "White hits the knight."
+        },
+        {
+          "san": "Be6",
+          "text": "The idea: guard the knight and develop.",
+          "hint": "Guard the knight with your bishop.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bb3",
+          "text": "White pins our knight to the bishop."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once. White's center is under fire.",
+          "hint": "Hit d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Bxd5",
+          "text": "The idea: take back with the bishop.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "Bxd5",
+          "text": "White swaps bishops."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: take back. Our queen is strong in the center and d4 is weak.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Rd8, and win d4.",
+        "them": "White's center is loose."
+      }
+    },
+    {
+      "id": "unzicker-dxe5",
+      "title": "6.e5 dxe5 7.dxe5",
+      "kind": "variation",
+      "group": "Austrian Attack 4.f4",
+      "opening": "Pirc Defense: Austrian Attack, Unzicker Attack",
+      "intro": "If White takes back with the d-pawn, swap queens with check.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "f4",
+          "text": "The Austrian Attack. White builds a huge center and hopes to push e5."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first. Our king is safe before the center opens.",
+          "hint": "Castle."
+        },
+        {
+          "san": "e5",
+          "text": "The Unzicker Attack. White kicks our knight at once."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take, and open lines while White's king is in the middle.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes with the d-pawn."
+        },
+        {
+          "san": "Qxd1+",
+          "text": "The idea: swap queens. White's king loses the right to castle.",
+          "hint": "Swap queens with check."
+        },
+        {
+          "san": "Kxd1",
+          "text": "White takes back."
+        },
+        {
+          "san": "Rd8+",
+          "text": "The idea: check on the open d-file. Our rook is very active.",
+          "hint": "Give a check with your rook."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ng4 or ...Nh5, and hit e5.",
+        "them": "White's king is stuck in the middle."
+      }
+    },
+    {
+      "id": "ljubojevic",
+      "title": "5.Bc4 Nxe4 6.Nxe4?",
+      "kind": "variation",
+      "group": "Austrian Attack 4.f4",
+      "opening": "Pirc Defense: Austrian Attack, Ljubojevic Variation",
+      "intro": "Against 5.Bc4, the fork trick ...Nxe4 works.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "f4",
+          "text": "The Austrian Attack. White builds a huge center and hopes to push e5."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims the bishop at f7."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The fork trick. The idea: take e4. If the knight takes back, ...d5 forks the knight and bishop.",
+          "hint": "Take the e4 pawn with your knight."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The mistake: White takes back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: fork the bishop and the knight. We win the piece back.",
+          "hint": "Fork the bishop and knight with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the knight.",
+          "hint": "Take the e4 knight."
+        },
+        {
+          "san": "Bxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take the d4 pawn too. Our bishop on g7 hits it, so White can't keep it.",
+          "hint": "Take the d4 pawn with your queen."
+        },
+        {
+          "san": "Qxd4",
+          "text": "White swaps queens."
+        },
+        {
+          "san": "Bxd4",
+          "text": "The idea: take back. We are a pawn up.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our bishop."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: go back to the long diagonal. We are a clean pawn up.",
+          "hint": "Move your bishop back to g7."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Nc6 and ...Bf5. Use the extra pawn.",
+        "them": "White has a little activity for the pawn."
+      }
+    },
+    {
+      "id": "ljubojevic-bxf7",
+      "title": "5.Bc4 Nxe4 6.Bxf7+",
+      "kind": "variation",
+      "group": "Austrian Attack 4.f4",
+      "opening": "Pirc Defense: Austrian Attack, Ljubojevic Variation",
+      "intro": "If White sacrifices on f7 first, take and tuck the king away.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "f4",
+          "text": "The Austrian Attack. White builds a huge center and hopes to push e5."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims the bishop at f7."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The fork trick. The idea: take e4. If the knight takes back, ...d5 forks the knight and bishop.",
+          "hint": "Take the e4 pawn with your knight."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White gives the bishop to pull our king out."
+        },
+        {
+          "san": "Kxf7",
+          "text": "The idea: take the bishop.",
+          "hint": "Take the bishop."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes our knight back."
+        },
+        {
+          "san": "Rf8",
+          "text": "The idea: step the rook to f8 so the king can go to g8. We gave back the piece and the game is equal.",
+          "hint": "Move your rook to f8."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Kg8",
+          "text": "The idea: tuck the king away. We have the bishop pair.",
+          "hint": "Tuck your king away on g8."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Bg4 and ...e5.",
+        "them": "White has a nice center."
+      }
+    },
+    {
+      "id": "austrian-c5",
+      "title": "4.f4 Bg7 5.Nf3 c5 (Dragon Formation)",
+      "kind": "variation",
+      "group": "Austrian Attack 4.f4",
+      "opening": "Pirc Defense: Austrian Attack, Dragon Formation",
+      "intro": "Against the Austrian Attack we can hit d4 with ...c5 at once.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c5",
+          "text": "The Dragon Formation. The idea: hit d4 straight away before castling.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: win the pawn back with the queen.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qxc5",
+          "text": "The idea: take back the pawn.",
+          "hint": "Take the c5 pawn with your queen."
+        },
+        {
+          "san": "Qe2",
+          "text": "White gets ready for Be3."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be3",
+          "text": "White hits our queen."
+        },
+        {
+          "san": "Qc7",
+          "text": "The idea: step back to a safe square.",
+          "hint": "Move your queen back to c7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Bg4 and ...Rac8.",
+        "them": "White will castle and play h3."
+      },
+      "engineNote": "Stockfish rates this as a little better for White (about +0.9), but it is a well-known theory line and Black gets active play."
+    },
+    {
+      "id": "austrian-nfd7",
+      "title": "6.e5 Nfd7 7.h4 (Bronstein)",
+      "kind": "variation",
+      "group": "Austrian Attack 4.f4",
+      "opening": "Pirc Defense: Austrian Attack, Unzicker Attack, Bronstein Variation",
+      "intro": "Against 6.e5 we can retreat to d7. After 7.h4 we swap queens.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nfd7",
+          "text": "The idea: step back to d7 instead of swapping on e5.",
+          "hint": "Move your knight back to d7."
+        },
+        {
+          "san": "h4",
+          "text": "The Bronstein Variation. White wants h5 to attack our king."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: hit back in the center right away.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes back with the d-pawn."
+        },
+        {
+          "san": "Nb6",
+          "text": "The idea: free d7 so our queen can swap with White's.",
+          "hint": "Move your knight to b6."
+        },
+        {
+          "san": "h5",
+          "text": "White pushes on."
+        },
+        {
+          "san": "Qxd1+",
+          "text": "The idea: swap queens. That takes the sting out of White's attack.",
+          "hint": "Swap queens with check."
+        },
+        {
+          "san": "Nxd1",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf5 and ...Rad8. Target the e5 pawn.",
+        "them": "White will play h6 and Be3."
+      }
+    },
+    {
+      "id": "150",
+      "title": "150 Attack: 6.Bd3",
+      "kind": "variation",
+      "group": "150 Attack 4.Be3 (and 4.f3)",
+      "opening": "Pirc Defense: 150 Attack",
+      "intro": "Against the 150 Attack, play ...c6 and ...b5 first, then ...e5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Be3",
+          "text": "The 150 Attack. White plans Qd2, Bh6 to swap our g7 bishop, and a kingside attack."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: wait with ...c6 before ...Bg7. Then ...b5 gives us queenside play, and Bh6 has no bishop to swap.",
+          "hint": "Play a quiet move with your c-pawn."
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space on the queenside. ...b4 can kick the c3 knight away from e4.",
+          "hint": "Grab space with your b-pawn.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4 with the bishop."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: strike at the center.",
+          "hint": "Strike at White's center with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on g7. It's ready for when the center opens.",
+          "hint": "Put your bishop on g7."
+        },
+        {
+          "san": "dxe5",
+          "text": "White swaps pawns."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take back. Next we castle.",
+          "hint": "Take back with your d-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play ...Qe7 and ...a6 or ...b4.",
+        "them": "White has a little more space and will try a4."
+      }
+    },
+    {
+      "id": "150-f3",
+      "title": "150 Attack: 6.f3",
+      "kind": "variation",
+      "group": "150 Attack 4.Be3 (and 4.f3)",
+      "opening": "Pirc Defense: 150 Attack",
+      "intro": "If White guards e4 with f3 and castles queenside, attack White's king with ...b4 and ...Qa5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Be3",
+          "text": "The 150 Attack. White plans Qd2, Bh6 to swap our g7 bishop, and a kingside attack."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: wait with ...c6 before ...Bg7. Then ...b5 gives us queenside play, and Bh6 has no bishop to swap.",
+          "hint": "Play a quiet move with your c-pawn."
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space on the queenside. ...b4 can kick the c3 knight away from e4.",
+          "hint": "Grab space with your b-pawn.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn and gets ready for g4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "g4",
+          "text": "White pushes on the kingside."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on g7. It guards the king.",
+          "hint": "Put your bishop on g7."
+        },
+        {
+          "san": "O-O-O",
+          "text": "White castles queenside."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: go after White's king. ...b4 is coming.",
+          "hint": "Bring your queen to a5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "b4"
+            },
+            {
+              "from": "a5",
+              "to": "a2",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push ...b4 and bring the rooks to the b-file.",
+        "them": "White will push h4 and h5."
+      }
+    },
+    {
+      "id": "150-bh6",
+      "title": "Trap: 6.Bh6? b4!",
+      "kind": "trap",
+      "group": "150 Attack 4.Be3 (and 4.f3)",
+      "trapFor": "us",
+      "opening": "Pirc Defense: 150 Attack",
+      "intro": "Bh6 before ...Bg7 leaves the c3 knight loose: ...b4 kicks it away from e4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Be3",
+          "text": "The 150 Attack. White plans Qd2, Bh6 to swap our g7 bishop, and a kingside attack."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: wait with ...c6 before ...Bg7. Then ...b5 gives us queenside play, and Bh6 has no bishop to swap.",
+          "hint": "Play a quiet move with your c-pawn."
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space on the queenside. ...b4 can kick the c3 knight away from e4.",
+          "hint": "Grab space with your b-pawn.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Bh6",
+          "text": "The mistake: White tries to swap bishops too early.",
+          "mistake": true
+        },
+        {
+          "san": "b4",
+          "text": "The idea: kick the c3 knight. It guards e4, so we win a pawn, or more.",
+          "hint": "Kick the c3 knight with your b-pawn.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxf8",
+          "text": "The mistake: White takes our bishop, but now we take the knight.",
+          "mistake": true
+        },
+        {
+          "san": "bxc3",
+          "text": "The idea: take the knight. It also hits White's queen.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "Qxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Kxf8",
+          "text": "The idea: take back. We are a piece for a pawn up.",
+          "hint": "Take back with your king."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxe4 if allowed, and ...Kg7. Use the extra piece.",
+        "them": "White has lost a piece."
+      }
+    },
+    {
+      "id": "150-h3",
+      "title": "150 Attack: 5.h3",
+      "kind": "variation",
+      "group": "150 Attack 4.Be3 (and 4.f3)",
+      "opening": "Pirc Defense: 150 Attack, Sveshnikov-Jansa Attack",
+      "intro": "If White plays h3 and f4, finish developing and castle.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Be3",
+          "text": "The 150 Attack. White plans Qd2, Bh6 to swap our g7 bishop, and a kingside attack."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: wait with ...c6 before ...Bg7. Then ...b5 gives us queenside play, and Bh6 has no bishop to swap.",
+          "hint": "Play a quiet move with your c-pawn."
+        },
+        {
+          "san": "h3",
+          "text": "White stops ...Ng4 and gets ready for f4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "f4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on g7.",
+          "hint": "Put your bishop on g7."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Next we break with ...e5 or ...b5.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b5 and ...Bb7, then ...e5 or ...c5.",
+        "them": "White has a big center."
+      }
+    },
+    {
+      "id": "f3",
+      "title": "4.f3",
+      "kind": "variation",
+      "group": "150 Attack 4.Be3 (and 4.f3)",
+      "opening": "Pirc Defense",
+      "intro": "Against 4.f3, use the same ...c6 and ...b5 plan as against the 150 Attack.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: get ready for ...b5, just like against the 150 Attack.",
+          "hint": "Play a quiet move with your c-pawn."
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space on the queenside.",
+          "hint": "Grab space with your b-pawn."
+        },
+        {
+          "san": "g4",
+          "text": "White pushes on the kingside."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: stop g5 from coming in for free.",
+          "hint": "Push your h-pawn."
+        },
+        {
+          "san": "g5",
+          "text": "White pushes on."
+        },
+        {
+          "san": "Nfd7",
+          "text": "The idea: step the knight back. White's pawns are over-extended.",
+          "hint": "Move your knight back to d7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nb6 and ...b4, and hit White's center.",
+        "them": "White has a lot of space but many weak squares."
+      }
+    },
+    {
+      "id": "byrne",
+      "title": "4.Bg5 (Byrne)",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Pirc Defense: Byrne Variation",
+      "intro": "Against the Byrne, kick the bishop with ...h6 and ...g5, then hit it with ...Nh5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Byrne. White pins nothing yet, but eyes our f6 knight."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "Qd2",
+          "text": "White gets ready for Bh6."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: kick the bishop before it reaches h6.",
+          "hint": "Kick the bishop with your h-pawn.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bh4",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: kick it again.",
+          "hint": "Kick the bishop again with your g-pawn."
+        },
+        {
+          "san": "Bg3",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "Nh5",
+          "text": "The idea: hit the bishop with the knight and win the bishop pair.",
+          "hint": "Hit the g3 bishop with your knight.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "g3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nge2",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. Our pieces get active.",
+          "hint": "Hit d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on g3 when it suits you, and play ...Qa5 and ...cxd4.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "byrne-f4",
+      "title": "4.Bg5 Bg7 5.f4",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Pirc Defense: Byrne Variation",
+      "intro": "If White adds f4, hit d4 with ...c5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Byrne. White pins nothing yet, but eyes our f6 knight."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "f4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: kick the bishop.",
+          "hint": "Kick the bishop with your h-pawn.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bh4",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 while White's king is in the middle.",
+          "hint": "Hit d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: win the pawn back with the queen. It also pins the c3 knight.",
+          "hint": "Bring your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c5"
+            },
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take back on c5 and castle.",
+        "them": "White has a big center."
+      }
+    },
+    {
+      "id": "bayonet",
+      "title": "4.Be2 Bg7 5.h4 (Bayonet Attack)",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Pirc Defense: Bayonet Attack",
+      "intro": "Against the h-pawn push, block it with ...h5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops the bishop first."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "h4",
+          "text": "White pushes the h-pawn to attack."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: stop the h-pawn in its tracks.",
+          "hint": "Stop the h-pawn with your own h-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. With h5 in, White's attack is slowed down.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Ng5",
+          "text": "White's knight jumps forward."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your queenside knight to hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 and ...Bg4.",
+        "them": "White has some space."
+      }
+    },
+    {
+      "id": "chinese",
+      "title": "4.Be2 Bg7 5.g4 (Chinese)",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Pirc Defense: Chinese Variation",
+      "intro": "Against 5.g4, strike in the center with ...d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops the bishop first."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "g4",
+          "text": "White pushes the g-pawn to attack."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike in the center. A flank attack is best met in the middle.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "White kicks our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump to e4. It's safe there.",
+          "hint": "Jump your knight to e4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White swaps."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take back. White's g4 pawn is loose.",
+          "hint": "Take back with your d-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 and ...Nc6, and hit d4 and e5.",
+        "them": "White's g4 push has left weak squares."
+      }
+    },
+    {
+      "id": "kholmov",
+      "title": "4.Bc4 Bg7 5.Qe2",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Pirc Defense: Kholmov System",
+      "intro": "Against Bc4 and Qe2, play ...c6 and jump to d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims the bishop at f7."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal. Don't take e4 yet: Bxf7+ comes first.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "Qe2",
+          "text": "White gets ready for e5."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: make room for the queen and give our knight d5.",
+          "hint": "Play a quiet move with your c-pawn."
+        },
+        {
+          "san": "e5",
+          "text": "White kicks our knight."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: jump to d5. It's safe there.",
+          "hint": "Jump your knight to d5."
+        },
+        {
+          "san": "Bd2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap.",
+          "hint": "Swap your knight for the c3 knight."
+        },
+        {
+          "san": "Bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: kick the bishop and grab space.",
+          "hint": "Kick the bishop with your b-pawn.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb3",
+          "text": "The bishop drops back."
+        },
+        {
+          "san": "a5",
+          "text": "The idea: threaten ...a4 to trap the bishop.",
+          "hint": "Push your a-pawn to threaten ...a4.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "a4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...a4, ...Be6 and ...Nd7.",
+        "them": "White has some space."
+      }
+    },
+    {
+      "id": "kholmov-nf3",
+      "title": "4.Bc4 Bg7 5.Nf3",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Pirc Defense: Kholmov System",
+      "intro": "Once we've castled, the fork trick ...Nxe4 works.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims the bishop at f7."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal. Don't take e4 yet: Bxf7+ comes first.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first. Now Bxf7+ won't come with check.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The fork trick. The idea: take e4. After Nxe4, ...d5 forks the knight and bishop.",
+          "hint": "Take the e4 pawn with your knight."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: fork the bishop and knight.",
+          "hint": "Fork the bishop and knight with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the knight. Material is equal.",
+          "hint": "Take the e4 knight."
+        },
+        {
+          "san": "Bxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop. Our g7 bishop is strong.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and ...c5 to hit d4.",
+        "them": "White has a little more space."
+      }
+    },
+    {
+      "id": "sveshnikov",
+      "title": "4.g3",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Pirc Defense: Sveshnikov System",
+      "intro": "Against 4.g3, castle and break with ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "g3",
+          "text": "White gets ready to put the bishop on g2."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nge2",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: strike at the center.",
+          "hint": "Strike at White's center with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: open the long diagonal for our bishop.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the open e-file and hit e4.",
+          "hint": "Put your rook on e8.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White makes room for the king."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop. Next ...Nc5 hits e4.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc5 and ...c6.",
+        "them": "White has a little more space."
+      }
+    },
+    {
+      "id": "e5-4",
+      "title": "4.e5?!",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Pirc Defense",
+      "intro": "If White pushes e5 too early, swap queens and win the pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "e5",
+          "text": "White kicks our knight at once."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qxd1+",
+          "text": "The idea: swap queens. White's king loses the right to castle.",
+          "hint": "Swap queens with check."
+        },
+        {
+          "san": "Kxd1",
+          "text": "White takes back with the king."
+        },
+        {
+          "san": "Ng4",
+          "text": "The idea: hit the e5 pawn. It has no defenders left.",
+          "hint": "Hit the e5 pawn with your knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke1",
+          "text": "White's king guards f2."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the pawn. We are a pawn up.",
+          "hint": "Take the e5 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7, ...Nbc6 and ...Bf5.",
+        "them": "White is a pawn down."
+      }
+    },
+    {
+      "id": "e5-3",
+      "title": "3.e5?",
+      "kind": "variation",
+      "group": "White's 2nd and 3rd moves",
+      "opening": "Pirc Defense",
+      "intro": "3.e5 just loses a pawn. Swap queens and take it.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "White kicks our knight at once."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take. White's d-pawn is now pinned to the queen.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qxd1+",
+          "text": "The idea: swap queens.",
+          "hint": "Swap queens with check."
+        },
+        {
+          "san": "Kxd1",
+          "text": "White takes back with the king."
+        },
+        {
+          "san": "Ng4",
+          "text": "The idea: hit e5 and f2.",
+          "hint": "Hit e5 and f2 with your knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e5",
+              "color": "red"
+            },
+            {
+              "from": "g4",
+              "to": "f2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke1",
+          "text": "White's king guards f2."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the pawn. We are a clean pawn up.",
+          "hint": "Take the e5 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbc6, ...Bf5 and ...O-O-O.",
+        "them": "White is a pawn down."
+      }
+    },
+    {
+      "id": "trap-e5-nf3",
+      "title": "Trap: 3.e5? ... 6.Nf3? Nxf2+",
+      "kind": "trap",
+      "group": "White's 2nd and 3rd moves",
+      "trapFor": "us",
+      "opening": "Pirc Defense",
+      "intro": "After the queen swap, our knight forks the king and rook if White forgets about f2.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "White kicks our knight at once."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qxd1+",
+          "text": "The idea: swap queens.",
+          "hint": "Swap queens with check."
+        },
+        {
+          "san": "Kxd1",
+          "text": "White takes back with the king."
+        },
+        {
+          "san": "Ng4",
+          "text": "The idea: hit e5 and f2.",
+          "hint": "Hit e5 and f2 with your knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e5",
+              "color": "red"
+            },
+            {
+              "from": "g4",
+              "to": "f2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "The mistake: White guards e5 but forgets f2.",
+          "mistake": true
+        },
+        {
+          "san": "Nxf2+",
+          "text": "The idea: take f2 with check and fork the king and the h1 rook. We win the rook.",
+          "hint": "Take f2 with check.",
+          "arrows": [
+            {
+              "from": "f2",
+              "to": "d1",
+              "color": "red"
+            },
+            {
+              "from": "f2",
+              "to": "h1",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take the h1 rook next move.",
+        "them": "White loses a rook."
+      }
+    },
+    {
+      "id": "roscher",
+      "title": "3.Nf3 (Roscher Gambit)",
+      "kind": "variation",
+      "group": "White's 2nd and 3rd moves",
+      "opening": "Pirc Defense: Roscher Gambit",
+      "intro": "If White develops the knight to f3 before guarding e4, take the pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White leaves e4 unguarded."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the free pawn.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "Bd3",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: go back to f6. We are a pawn up.",
+          "hint": "Move your knight back to f6."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto as usual.",
+          "hint": "Get ready to put your bishop on g7."
+        },
+        {
+          "san": "Re1",
+          "text": "White puts a rook on the e-file."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal. It guards our king.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. We are a pawn up and safe.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your queenside knight to hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 and ...e6, and use the extra pawn.",
+        "them": "White has some activity for the pawn."
+      }
+    },
+    {
+      "id": "bd3",
+      "title": "3.Bd3",
+      "kind": "variation",
+      "group": "White's 2nd and 3rd moves",
+      "opening": "Pirc Defense",
+      "intro": "If White guards e4 with Bd3, play the usual set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4 with the bishop."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto as usual.",
+          "hint": "Get ready to put your bishop on g7."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and get ready for ...e5.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 and ...Nh5 or ...Re8.",
+        "them": "White has a solid center."
+      }
+    },
+    {
+      "id": "nd2",
+      "title": "3.Nd2",
+      "kind": "variation",
+      "group": "White's 2nd and 3rd moves",
+      "opening": "Pirc Defense",
+      "intro": "If White guards e4 with Nd2, play the usual set-up and break with ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd2",
+          "text": "White guards e4 with the other knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto as usual.",
+          "hint": "Get ready to put your bishop on g7."
+        },
+        {
+          "san": "Ngf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: strike at the center.",
+          "hint": "Strike at White's center with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nh5 and ...f5, or ...Re8.",
+        "them": "White has a solid center."
+      }
+    },
+    {
+      "id": "f3-3",
+      "title": "3.f3",
+      "kind": "variation",
+      "group": "White's 2nd and 3rd moves",
+      "opening": "Pirc Defense",
+      "intro": "If White guards e4 with f3, hit d4 with ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4 at once. White's f3 pawn took the knight's best square.",
+          "hint": "Hit d4 with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take back.",
+          "hint": "Take back with your d-pawn."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "White swaps queens."
+        },
+        {
+          "san": "Kxd8",
+          "text": "The idea: take back. Our king is fine in the middle with the queens off.",
+          "hint": "Take back with your king."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Ke8",
+          "text": "The idea: guard f7. The endgame is equal.",
+          "hint": "Guard f7 with your king.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "f7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bc5, ...Nc6 and ...Be6.",
+        "them": "White's f3 pawn blocks the knight."
+      }
+    },
+    {
+      "id": "nc3-2",
+      "title": "2.Nc3",
+      "kind": "variation",
+      "group": "White's 2nd and 3rd moves",
+      "opening": "Pirc Defense: Classical Variation",
+      "intro": "White can play the moves in a different order. Our set-up stays the same.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: control e5 and get ready for ...Nf6 and ...g6.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops before d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto as usual.",
+          "hint": "Get ready to put your bishop on g7."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center. This is the Classical Pirc."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Bg4 and ...Nc6, as in the main line.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "f4-2",
+      "title": "2.f4",
+      "kind": "variation",
+      "group": "White's 2nd and 3rd moves",
+      "opening": "Pirc Defense",
+      "intro": "If White pushes f4 before d4, use ...c5 to control d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: control e5 and get ready for ...Nf6.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "f4",
+          "text": "White pushes the f-pawn early."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: White hasn't played d4, so we grab d4 with ...c5 instead.",
+          "hint": "Control d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and control d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "Bd7",
+          "text": "The idea: break the pin.",
+          "hint": "Break the pin with your bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto and castle. The game is equal.",
+          "hint": "Get ready to put your bishop on g7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7 and castle, then ...a6 and ...b5.",
+        "them": "White will try f5 or e5."
+      }
+    },
+    {
+      "id": "rat-fuller",
+      "title": "2.f4 d5 3.exd5 Nf6 (Fuller Gambit)",
+      "kind": "variation",
+      "group": "White's 2nd and 3rd moves",
+      "opening": "Rat Defense: Fuller Gambit",
+      "intro": "White pushes f4 early.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4 now that f4 has weakened White's king side.",
+          "hint": "Push your d-pawn one more square."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Fuller Gambit. The idea: develop and win d5 back.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center and lets d5 go."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: take back. The queen is safe in the center.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4, ...e6 and ...Nc6.",
+        "them": "White will play Nf3, Be2 and O-O."
+      }
+    },
+    {
+      "id": "rat-petruccioli",
+      "title": "2.h4 (Petruccioli Attack)",
+      "kind": "variation",
+      "group": "White's 2nd and 3rd moves",
+      "opening": "Rat Defense: Petruccioli Attack",
+      "intro": "White plays 2.h4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "h4",
+          "text": "The Petruccioli Attack. White pushes the h-pawn."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: take the d4 square.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Ne2",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...e5 and ...Be6.",
+        "them": "White will play Nbc3 and Ng3."
+      }
+    },
+    {
+      "id": "rat-spike",
+      "title": "2.g4 (Spike Attack)",
+      "kind": "variation",
+      "group": "White's 2nd and 3rd moves",
+      "opening": "Rat Defense: Spike Attack",
+      "intro": "White plays 2.g4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "g4",
+          "text": "The Spike Attack. White pushes the g-pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4 at once. White's g4 pawn needs guarding too.",
+          "hint": "Push your d-pawn one more square."
+        },
+        {
+          "san": "h3",
+          "text": "White guards g4."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take e4. White's g4 and h3 pawns did nothing for the center.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "White hits e4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4's square.",
+          "hint": "Develop your knight to c6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 and ...Be6. We are a pawn up.",
+        "them": "White will play Bg2 to win e4 back."
+      }
+    },
+    {
+      "id": "trap-150-bb7",
+      "title": "Trap to avoid: 150 Attack ... 7...Bb7? 8.e5!",
+      "kind": "trap",
+      "group": "Traps to avoid",
+      "trapFor": "them",
+      "opening": "Pirc Defense: 150 Attack",
+      "intro": "With our knight on d7, White's e5 push is very strong if we haven't played ...e5 ourselves.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. The idea: let White build a big center, then attack it later from the sides. First we control e5 with a pawn.",
+          "hint": "Control e5 with your d-pawn, one square forward."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4. White has to spend a move guarding it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto the bishop to g7, where it aims at White's center along the long diagonal, and castle behind it.",
+          "hint": "Get ready to put your dark-squared bishop on the long diagonal."
+        },
+        {
+          "san": "Be3",
+          "text": "The 150 Attack. White plans Qd2, Bh6 to swap our g7 bishop, and a kingside attack."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: wait with ...c6 before ...Bg7. Then ...b5 gives us queenside play, and Bh6 has no bishop to swap.",
+          "hint": "Play a quiet move with your c-pawn."
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space on the queenside. ...b4 can kick the c3 knight away from e4.",
+          "hint": "Grab space with your b-pawn.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4 with the bishop."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "The mistake: it looks natural, but it lets White push e5 before we do.",
+          "mistake": true
+        },
+        {
+          "san": "e5",
+          "text": "White kicks the f6 knight and hits d6."
+        },
+        {
+          "san": "Nd5",
+          "text": "The mistake: the knight looks fine in the center, but White swaps it off and the b5 pawn falls.",
+          "mistake": true
+        },
+        {
+          "san": "Nxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "cxd5",
+          "text": "We take back. Now the b5 pawn has lost its guard."
+        },
+        {
+          "san": "Bxb5",
+          "text": "White wins a pawn, and our position is full of holes."
+        }
+      ],
+      "plans": {
+        "us": "In the 150 Attack, play ...e5 before ...Bb7. After 8.e5, the best try is 8...b4 9.Ne4, and White is still clearly better.",
+        "them": "White is a pawn up with a big lead."
+      }
+    },
+    {
+      "id": "n-pidd",
+      "title": "150 Attack: 4...c6 5.Qd2 Bg4 (Inner Doll)",
+      "kind": "variation",
+      "group": "150 Attack 4.Be3 (and 4.f3)",
+      "opening": "Pirc Defense: 150 Attack, Inner Doll Defense",
+      "intro": "The bishop goes out early and has no good way back. 5...b5 or 5...Nbd7 is better.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "c6"
+        },
+        {
+          "san": "Qd2"
+        },
+        {
+          "san": "Bg4",
+          "text": "Try to provoke f3.",
+          "hint": "This line shows an odd bishop trip.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e2"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "f3",
+          "text": "White gladly chases it."
+        },
+        {
+          "san": "Be6",
+          "text": "Look at c4 and wait.",
+          "hint": "Step back to the center.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...b5 and ...Nbd7.",
+        "them": "White has a big center and quick attack."
+      }
+    }
+  ]
+}

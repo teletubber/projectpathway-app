@@ -1,0 +1,948 @@
+{
+  "id": "budapest-white",
+  "title": "Budapest Gambit (as White)",
+  "opening": "Indian Defense: Budapest Gambit",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Against the Budapest Gambit (1.d4 Nf6 2.c4 e5), we take the pawn and guard it with Bf4 and Nf3. Black usually wins it back, but we get the two bishops and a safe, comfortable game. Watch out for Black's traps.",
+    "suits": "Players who want a calm, safe answer to a tricky gambit.",
+    "keyIdeas": [
+      "Take the pawn with 3.dxe5.",
+      "Guard e5 with Bf4 and Nf3, and block a check with Nbd2.",
+      "Let Black win the pawn back, then castle and use the two bishops.",
+      "Never take a bishop on b4 while Black's queen pins our e2 pawn. ...Nd3 can be mate.",
+      "Against 3...Ne4, play 4.a3 and chase the knight with Qc2 and b4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 7.e3 Ngxe5 8.Nxe5 Nxe5 9.Be2",
+      "kind": "main",
+      "group": "Main line: 3...Ng4 4.Bf4",
+      "opening": "Indian Defense: Budapest Gambit Accepted, Main Line, Rubinstein Variation",
+      "intro": "This is the safest way to meet the Budapest.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center and open a path for the c1 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Budapest Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black will try to win it back, so we guard it as long as it is useful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Ng4",
+          "text": "Black's knight hits our e5 pawn."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Rubinstein Variation. The idea: guard e5 with the bishop and develop.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black adds a second attacker on e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 a second time.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: block with the knight. Keep the c3 square free and the pawns healthy.",
+          "hint": "Block with your queenside knight on d2."
+        },
+        {
+          "san": "Qe7",
+          "text": "Black's queen adds a third attacker on e5."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open our f1 bishop so we can castle. We let Black win back the pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Ngxe5",
+          "text": "Black wins back the pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: swap knights.",
+          "hint": "Take on e5 with your knight."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards the knight."
+        },
+        {
+          "san": "Nb3",
+          "text": "The idea: the knight heads to d4, and our bishop pair is a long-term plus.",
+          "hint": "Move your knight to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nd4, Qc2 and Rad1. Our two bishops are strong in the long run.",
+        "them": "Black will play ...Nd7, ...a5 and ...Bc5."
+      }
+    },
+    {
+      "id": "kieninger",
+      "title": "Trap to avoid: 7.a3 Ngxe5 8.axb4?? Nd3#",
+      "kind": "trap",
+      "group": "Main line: 3...Ng4 4.Bf4",
+      "trapFor": "them",
+      "opening": "Indian Defense: Budapest Gambit Accepted, Main Line, Rubinstein Variation",
+      "intro": "A famous trap. Don't grab the bishop on b4 while Black's queen is on e7.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center and open a path for the c1 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Budapest Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black will try to win it back, so we guard it as long as it is useful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Ng4",
+          "text": "Black's knight hits our e5 pawn."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Rubinstein Variation. The idea: guard e5 with the bishop and develop.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black adds a second attacker on e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 a second time.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: block with the knight. Keep the c3 square free and the pawns healthy.",
+          "hint": "Block with your queenside knight on d2."
+        },
+        {
+          "san": "Qe7",
+          "text": "Black's queen adds a third attacker on e5."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: hit the bishop.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "Ngxe5",
+          "text": "Black wins back the pawn. Now Black's queen pins our e2 pawn to our king."
+        },
+        {
+          "san": "axb4",
+          "text": "The mistake: taking the bishop looks free, but our e2 pawn is pinned.",
+          "mistake": true
+        },
+        {
+          "san": "Nd3#",
+          "text": "Black jumps to d3. It's checkmate, because the pinned e2 pawn can't take."
+        }
+      ],
+      "plans": {
+        "us": "Don't take on b4 here. After 7.a3 Ngxe5, play 8.Nxe5 Nxe5 9.e3.",
+        "them": "Black wins at once."
+      }
+    },
+    {
+      "id": "g5",
+      "title": "4...g5 5.Bg3",
+      "kind": "variation",
+      "group": "Main line: 3...Ng4 4.Bf4",
+      "opening": "Indian Defense: Budapest Gambit Accepted, Main Line, Rubinstein Variation",
+      "intro": "Black chases our bishop with ...g5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center and open a path for the c1 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Budapest Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black will try to win it back, so we guard it as long as it is useful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Ng4",
+          "text": "Black's knight hits our e5 pawn."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: guard e5 with the bishop.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "g5",
+          "text": "Black chases our bishop with a pawn."
+        },
+        {
+          "san": "Bg3",
+          "text": "The idea: step back, still guarding e5.",
+          "hint": "Move your bishop back to g3."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5 again."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 again.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black hits e5 a third time."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: hit Black's g5 pawn. Black's kingside is full of holes.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "g5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Open the h-file, then play Nc3 and Qc2.",
+        "them": "Black will win back e5, but the kingside stays weak."
+      }
+    },
+    {
+      "id": "alekhine-ng6",
+      "title": "4.e4 Nxe5 5.f4 Ng6",
+      "kind": "variation",
+      "group": "Another way: 4.e4 (Alekhine)",
+      "opening": "Indian Defense: Budapest Gambit Accepted, Main Line, Alekhine Variation",
+      "intro": "We build a big center.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center and open a path for the c1 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Budapest Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black will try to win it back, so we guard it as long as it is useful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Ng4",
+          "text": "Black's knight hits our e5 pawn."
+        },
+        {
+          "san": "e4",
+          "text": "The Alekhine Variation. The idea: give back the pawn to build a big center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black wins back the pawn."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: chase the knight with gain of time.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Ng6",
+          "text": "Black's knight goes to g6."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black aims at our king's diagonal."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: chase the knight again. Black's pieces run out of good squares.",
+          "hint": "Push your f-pawn to f5.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "g6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Bf4 and Qd2. Our center is big.",
+        "them": "Black will play ...Nh4 or ...Ne5."
+      }
+    },
+    {
+      "id": "alekhine-nec6",
+      "title": "4.e4 Nxe5 5.f4 Nec6 (Abonyi)",
+      "kind": "variation",
+      "group": "Another way: 4.e4 (Alekhine)",
+      "opening": "Indian Defense: Budapest Gambit Accepted, Main Line, Alekhine Variation, Abonyi Variation",
+      "intro": "Black puts the knight on c6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center and open a path for the c1 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Budapest Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black will try to win it back, so we guard it as long as it is useful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Ng4",
+          "text": "Black's knight hits our e5 pawn."
+        },
+        {
+          "san": "e4",
+          "text": "The Alekhine Variation. The idea: give back the pawn to build a big center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black wins back the pawn."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: chase the knight.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "Nec6",
+          "text": "The Abonyi Variation. Black's knight goes to c6."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: develop and guard d4.",
+          "hint": "Develop your bishop to e3."
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: block with the knight. On c3 it could be pinned.",
+          "hint": "Block with your knight on d2."
+        },
+        {
+          "san": "d6",
+          "text": "Black frees the bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play a3 and Qc2.",
+        "them": "Black will play ...Re8 and ...f5."
+      }
+    },
+    {
+      "id": "tartakower",
+      "title": "4.e4 d6 (Tartakower Defense)",
+      "kind": "variation",
+      "group": "Another way: 4.e4 (Alekhine)",
+      "opening": "Indian Defense: Budapest Gambit Accepted, Main Line, Alekhine Variation, Tartakower Defense",
+      "intro": "Black offers another pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center and open a path for the c1 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Budapest Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black will try to win it back, so we guard it as long as it is useful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Ng4",
+          "text": "Black's knight hits our e5 pawn."
+        },
+        {
+          "san": "e4",
+          "text": "The Alekhine Variation. The idea: give back the pawn to build a big center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "The Tartakower Defense. Black offers a second pawn."
+        },
+        {
+          "san": "exd6",
+          "text": "The idea: take.",
+          "hint": "Take on d6."
+        },
+        {
+          "san": "Bxd6",
+          "text": "Black takes back and aims at h2."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and stop ...Qh4 tricks from the knight on g4.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Nbd2 and castle. We are a pawn up.",
+        "them": "Black will play ...Bb4+ and ...Nxe4 to win the pawn back."
+      }
+    },
+    {
+      "id": "bonsdorf",
+      "title": "3...Ne4 4.a3 Nc6 5.Nf3 d6 6.Qc2 (Bonsdorf)",
+      "kind": "variation",
+      "group": "Black plays 3...Ne4 (Fajarowicz)",
+      "opening": "Indian Defense: Budapest Gambit Accepted, Fajarowicz Defense, Bonsdorf Variation",
+      "intro": "Black jumps into e4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center and open a path for the c1 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Budapest Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black will try to win it back, so we guard it as long as it is useful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Ne4",
+          "text": "The Fajarowicz Defense. Black's knight jumps to e4."
+        },
+        {
+          "san": "a3",
+          "text": "The Bonsdorf Variation. The idea: stop ...Bb4+. Now the e4 knight has no support.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black offers another pawn."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: hit the knight on e4.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc5",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: chase the knight again.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on d6 and develop with Bb2. We are a pawn up.",
+        "them": "Black will try ...Ne6 and ...Bxd6."
+      }
+    },
+    {
+      "id": "bonsdorf-d6",
+      "title": "3...Ne4 4.a3 d6 5.Qc2",
+      "kind": "variation",
+      "group": "Black plays 3...Ne4 (Fajarowicz)",
+      "opening": "Indian Defense: Budapest Gambit Accepted, Fajarowicz Defense, Bonsdorf Variation",
+      "intro": "Black frees the bishop with ...d6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center and open a path for the c1 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Budapest Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black will try to win it back, so we guard it as long as it is useful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Ne4",
+          "text": "The Fajarowicz Defense. Black's knight jumps to e4."
+        },
+        {
+          "san": "a3",
+          "text": "The Bonsdorf Variation. The idea: stop ...Bb4+.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "d6",
+          "text": "Black offers another pawn to free the bishop."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: hit the knight on e4.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc5",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: chase the knight.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Ne6",
+          "text": "Black's knight steps back again."
+        },
+        {
+          "san": "exd6",
+          "text": "The idea: take a second pawn.",
+          "hint": "Take on d6."
+        },
+        {
+          "san": "Bxd6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b2."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, g3 and Bg2. Keep the extra pawn.",
+        "them": "Black will play ...O-O and ...a5."
+      }
+    },
+    {
+      "id": "steiner",
+      "title": "3...Ne4 4.Qc2 (Steiner Variation)",
+      "kind": "variation",
+      "group": "Black plays 3...Ne4 (Fajarowicz)",
+      "opening": "Indian Defense: Budapest Gambit Accepted, Fajarowicz Defense, Steiner Variation",
+      "intro": "We hit the knight with the queen.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center and open a path for the c1 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Budapest Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black will try to win it back, so we guard it as long as it is useful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Ne4",
+          "text": "The Fajarowicz Defense. Black's knight jumps to e4."
+        },
+        {
+          "san": "Qc2",
+          "text": "The Steiner Variation. The idea: hit the e4 knight at once.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.a3 (the Bonsdorf). 4.Qc2 is the named Steiner Variation and is still fine for White."
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: block, and hit the e4 knight a second time.",
+          "hint": "Block with your knight on d2."
+        },
+        {
+          "san": "d5",
+          "text": "Black guards e4 with a pawn."
+        },
+        {
+          "san": "Ngf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bf5",
+          "text": "Black guards e4 again."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and challenge the e4 knight.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play a3 and b4.",
+        "them": "Black will castle and swap on d2."
+      }
+    },
+    {
+      "id": "z-adler",
+      "title": "4.Nf3 (Adler Variation)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Indian Defense: Budapest Gambit Accepted, Main Line, Adler Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "dxe5"
+        },
+        {
+          "san": "Ng4"
+        },
+        {
+          "san": "Nf3",
+          "text": "Guard e5 and develop.",
+          "hint": "Develop and guard e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "Black hits f2."
+        },
+        {
+          "san": "e3",
+          "text": "Block.",
+          "hint": "Shut the bishop's diagonal.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5 again."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop. We give e5 back and play for d5.",
+          "hint": "Develop and eye d5.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "text": "Get ready to castle.",
+          "hint": "Develop and prepare to castle.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "g1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and land a knight on d5.",
+        "them": "Black takes e5 back and lifts a rook to attack."
+      }
+    }
+  ]
+}

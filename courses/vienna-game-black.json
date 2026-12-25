@@ -1,0 +1,4290 @@
+{
+  "id": "vienna-game-black",
+  "title": "Vienna Game for Black",
+  "opening": "Vienna Game",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "How to play against the Vienna (1.e4 e5 2.Nc3). We answer with 2...Nf6. Against the Vienna Gambit 3.f4 we strike back with 3...d5 and put a knight on e4. Against 3.Bc4 we grab e4 with the fork trick.",
+    "suits": "Players who answer 1.e4 with 1...e5. The ideas are simple: hit back in the center with ...d5 and use the knight on e4. Stockfish rates the main lines as equal.",
+    "keyIdeas": [
+      "Answer 2.Nc3 with 2...Nf6, hitting e4.",
+      "Against 3.f4, strike with 3...d5 and jump to e4 with the knight.",
+      "Prop up the e4 knight with ...f5 when White's bishop hits it.",
+      "Against 3.Bc4, take e4: if Nxe4, ...d5 forks bishop and knight.",
+      "When White's king stays in the middle, check with ...Qh4+."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: Vienna Gambit, 5.Nf3 Be7",
+      "kind": "main",
+      "opening": "Vienna Game: Vienna Gambit, Breyer Variation",
+      "intro": "The main line. We hit back with ...d5 and ...Nxe4, castle, and break with ...f5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: jump into the center. The knight on e4 is strong and hard to kick.",
+          "hint": "Put your knight on the strong e4 square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and guards e5."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle. The bishop also stops Bg5 ideas.",
+          "hint": "Develop your dark-squared bishop so you can castle."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe before the f-file opens.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Bd3",
+          "text": "White hits the e4 knight."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: prop up the knight with a pawn.",
+          "hint": "Guard your e4 knight with your f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf6",
+          "text": "White takes en passant."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take back with the bishop. It now hits d4.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4 again.",
+          "hint": "Develop your queenside knight with pressure on d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxe4",
+          "text": "White swaps."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take back. Our queen now faces White's queen on the d-file.",
+          "hint": "Take back with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "d1"
+            }
+          ]
+        },
+        {
+          "san": "Bxe4",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take d4. Material is level and our pieces are active.",
+          "hint": "Take the d4 pawn with your knight."
+        },
+        {
+          "san": "c3",
+          "text": "White hits the knight."
+        },
+        {
+          "san": "Nxf3+",
+          "text": "The idea: swap with check. The position is equal and easy to play.",
+          "hint": "Swap knights with check."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qxd1 and ...Be6. The endgame is equal.",
+        "them": "White has a bit more activity."
+      }
+    },
+    {
+      "id": "g-bd3",
+      "title": "6.Bd3",
+      "kind": "variation",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "opening": "Vienna Game: Vienna Gambit, Breyer Variation",
+      "intro": "If White hits the knight with Bd3 first, prop it up with ...f5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: jump into the center. The knight on e4 is strong and hard to kick.",
+          "hint": "Put your knight on the strong e4 square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and guards e5."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle. The bishop also stops Bg5 ideas.",
+          "hint": "Develop your dark-squared bishop so you can castle."
+        },
+        {
+          "san": "Bd3",
+          "text": "White hits the e4 knight before playing d4."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: guard the knight with a pawn. Don't swap on c3 here.",
+          "hint": "Guard your e4 knight with your f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf6",
+          "text": "White takes en passant."
+        },
+        {
+          "san": "Nxf6",
+          "text": "The idea: take back with the knight. It goes back to a safe square.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe and our pieces are active.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 and ...Nc6 to hit White's center.",
+        "them": "White will try d4 and Bg5."
+      }
+    },
+    {
+      "id": "g-qe2",
+      "title": "6.Qe2",
+      "kind": "variation",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "opening": "Vienna Game: Vienna Gambit, Breyer Variation",
+      "intro": "If White's queen hits the knight, swap it off.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: jump into the center. The knight on e4 is strong and hard to kick.",
+          "hint": "Put your knight on the strong e4 square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and guards e5."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle. The bishop also stops Bg5 ideas.",
+          "hint": "Develop your dark-squared bishop so you can castle."
+        },
+        {
+          "san": "Qe2",
+          "text": "White hits the e4 knight with the queen."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap. Then White has to recapture and lose time.",
+          "hint": "Swap your knight for the c3 knight."
+        },
+        {
+          "san": "dxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: grab space and keep White's d-pawn away.",
+          "hint": "Grab space with your c-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Be6 and castle.",
+        "them": "White will play Bf4 and O-O-O."
+      }
+    },
+    {
+      "id": "g-d3",
+      "title": "6.d3",
+      "kind": "variation",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "opening": "Vienna Game: Vienna Gambit, Breyer Variation",
+      "intro": "If White kicks the knight with d3, swap it.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: jump into the center. The knight on e4 is strong and hard to kick.",
+          "hint": "Put your knight on the strong e4 square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and guards e5."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle. The bishop also stops Bg5 ideas.",
+          "hint": "Develop your dark-squared bishop so you can castle."
+        },
+        {
+          "san": "d3",
+          "text": "White kicks the knight."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap before retreating.",
+          "hint": "Swap your knight for the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: grab space and hit d4 in advance.",
+          "hint": "Grab space with your c-pawn."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop with pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Bg4 and ...cxd4.",
+        "them": "White will play Be2 and O-O."
+      }
+    },
+    {
+      "id": "g-qf3",
+      "title": "5.Qf3 (Paulsen Attack)",
+      "kind": "variation",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "opening": "Vienna Game: Vienna Gambit, Paulsen Attack",
+      "intro": "If White's queen jumps to f3, swap the knights and the queens.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: jump into the center. The knight on e4 is strong and hard to kick.",
+          "hint": "Put your knight on the strong e4 square."
+        },
+        {
+          "san": "Qf3",
+          "text": "White hits the e4 knight and the f7 square."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit e5. If White takes on e4, ...dxe4 hits the queen.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap the e4 knight before it gets hit.",
+          "hint": "Swap your knight for the c3 knight."
+        },
+        {
+          "san": "dxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qh4+",
+          "text": "The idea: check, and follow with ...Qe4+ to force a queen swap.",
+          "hint": "Give a check with your queen.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qe4+",
+          "text": "The idea: offer a queen swap with check.",
+          "hint": "Check again from e4."
+        },
+        {
+          "san": "Qxe4",
+          "text": "White swaps."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take back. The endgame is equal and our bishops are fine.",
+          "hint": "Take back with your d-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd7, ...O-O-O and ...Bc5.",
+        "them": "White's pawns are doubled on c2 and c3."
+      }
+    },
+    {
+      "id": "g-d3-5",
+      "title": "5.d3",
+      "kind": "variation",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "opening": "Vienna Game: Vienna Gambit, Modern Variation",
+      "intro": "If White kicks the knight with d3, swap and push ...d4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: jump into the center. The knight on e4 is strong and hard to kick.",
+          "hint": "Put your knight on the strong e4 square."
+        },
+        {
+          "san": "d3",
+          "text": "White kicks the knight at once."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap.",
+          "hint": "Swap your knight for the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: push past and hit c3. White's pawns get broken up.",
+          "hint": "Push your d-pawn at the c3 pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: take a pawn. White's queenside is a mess.",
+          "hint": "Take the c3 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bc5, ...O-O and ...Qd4 ideas. Black is a little better.",
+        "them": "White's pawns are weak."
+      }
+    },
+    {
+      "id": "g-nxe4",
+      "title": "5.Nxe4",
+      "kind": "variation",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "opening": "Vienna Game: Vienna Gambit",
+      "intro": "If White swaps on e4, take back and take en passant.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: jump into the center. The knight on e4 is strong and hard to kick.",
+          "hint": "Put your knight on the strong e4 square."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White swaps."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take back. Our e4 pawn cramps White.",
+          "hint": "Take back with your d-pawn."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "exd3",
+          "text": "The idea: take en passant. White's center is gone and our pieces come out fast.",
+          "hint": "Take en passant."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Bf5 and ...Qh4+ ideas. Black is a little better.",
+        "them": "White's king is a bit loose."
+      }
+    },
+    {
+      "id": "g-exd5",
+      "title": "4.exd5",
+      "kind": "variation",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "opening": "Vienna Game: Vienna Gambit, Main Line",
+      "intro": "If White takes on d5, swap knights and check.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes on d5 first."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back. Our knight hits c3 and the f4 pawn is loose.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap knights.",
+          "hint": "Swap knights on c3."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qh4+",
+          "text": "The idea: check. White's king has to move or block with g3, which drops the h1 rook.",
+          "hint": "Give a check with your queen.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke2",
+          "text": "The king steps up."
+        },
+        {
+          "san": "Bg4+",
+          "text": "The idea: check again and develop.",
+          "hint": "Check with your light-squared bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit e5. White's king is stuck in the middle.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle long and bring the rook to the d-file. Black has a strong attack.",
+        "them": "White's king is exposed on e2."
+      }
+    },
+    {
+      "id": "g-exd5-g3",
+      "title": "Trap: 7.g3? Qe4+ 8.Qe2? Qxh1",
+      "kind": "trap",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "trapFor": "us",
+      "opening": "Vienna Game: Vienna Gambit, Main Line",
+      "intro": "When White blocks with g3, the long diagonal opens to h1.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5"
+        },
+        {
+          "san": "Nxd5",
+          "text": "We take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "fxe5"
+        },
+        {
+          "san": "Nxc3",
+          "text": "We swap knights.",
+          "hint": "Swap knights on c3."
+        },
+        {
+          "san": "bxc3"
+        },
+        {
+          "san": "Qh4+",
+          "text": "We check.",
+          "hint": "Give a check with your queen."
+        },
+        {
+          "san": "g3",
+          "text": "The mistake: White blocks with the pawn, which leaves h1 open.",
+          "mistake": true
+        },
+        {
+          "san": "Qe4+",
+          "text": "The idea: check again, and now the queen also hits the h1 rook.",
+          "hint": "Check from e4, hitting the rook too.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "h1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qe2",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qxh1",
+          "text": "The idea: take the rook. We are a whole rook up.",
+          "hint": "Take the rook on h1."
+        }
+      ],
+      "plans": {
+        "us": "Bring the queen home and develop. A rook up wins.",
+        "them": "White has nothing for the rook."
+      }
+    },
+    {
+      "id": "g-d3-4",
+      "title": "4.d3 (Steinitz)",
+      "kind": "variation",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "opening": "Vienna Game: Vienna Gambit, Steinitz Variation",
+      "intro": "If White guards e4 with d3, take on f4 and pin.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White guards e4 instead of taking."
+        },
+        {
+          "san": "exf4",
+          "text": "The idea: take the f4 pawn. White has to spend a move taking back.",
+          "hint": "Take the f4 pawn."
+        },
+        {
+          "san": "Bxf4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the c3 knight. Now e4 is weak.",
+          "hint": "Pin the c3 knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back and hit the f4 bishop and c3.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "f4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White guards c3."
+        },
+        {
+          "san": "Bxc3",
+          "text": "The idea: swap and damage White's pawns.",
+          "hint": "Swap your bishop on c3."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. White's king is still in the middle and the e-file is open.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8+ and ...Nc6. Black is better.",
+        "them": "White's king is stuck in the center."
+      }
+    },
+    {
+      "id": "g-nf3-4",
+      "title": "4.Nf3",
+      "kind": "variation",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "opening": "Vienna Game: Vienna Gambit, Main Line",
+      "intro": "If White develops instead of taking, grab e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White hits e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike back in the center. Open lines suit us, and our knight can jump to e4.",
+          "hint": "Strike back in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and ignores d5."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the e4 pawn. It also hits the f3 knight.",
+          "hint": "Take the e4 pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and hit the e5 knight.",
+          "hint": "Develop your bishop with an attack on e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White guards the knight."
+        },
+        {
+          "san": "exd3",
+          "text": "The idea: take en passant. White's center is gone.",
+          "hint": "Take en passant."
+        },
+        {
+          "san": "Bxd3",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Re8. Equal and easy.",
+        "them": "White's pieces are active."
+      }
+    },
+    {
+      "id": "g-exd5-e4",
+      "title": "4.exd5 e4 5.d3 Bb4 6.Bd2 e3 (Morphy Defense)",
+      "kind": "variation",
+      "group": "Vienna Gambit 3.f4: White's other moves",
+      "opening": "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit, Morphy Defense",
+      "intro": "A sharp alternative to 4...Nxd5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "exd5"
+        },
+        {
+          "san": "e4",
+          "text": "The idea: push past and cramp White, like the Falkbeer.",
+          "hint": "Push your e-pawn to e4."
+        },
+        {
+          "san": "d3",
+          "text": "White hits e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the c3 knight.",
+          "hint": "Develop your bishop to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "e3",
+          "text": "The Morphy Defense. The idea: give a pawn to block White's bishop and pieces.",
+          "hint": "Push your e-pawn to e3."
+        },
+        {
+          "san": "Bxe3",
+          "text": "White takes."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. We have fast development.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8 and ...cxd5.",
+        "them": "White will play Bd2 and Nf3."
+      }
+    },
+    {
+      "id": "bc4",
+      "title": "3.Bc4 Nxe4 4.Qh5 Nd6 5.Bb3 Be7",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Vienna Game: Stanley Variation, Alekhine Variation",
+      "intro": "The sharp 3.Bc4. Grab e4, step back to d6, and develop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims the bishop at f7."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn with a fork trick. If Nxe4, ...d5 forks bishop and knight.",
+          "hint": "Take the e4 pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qh5",
+          "text": "White hits e5 and f7 at once."
+        },
+        {
+          "san": "Nd6",
+          "text": "The idea: block the bishop's line to f7 and hit the c4 bishop.",
+          "hint": "Put your knight on d6 to guard f7.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "c4",
+              "color": "red"
+            },
+            {
+              "from": "d6",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bb3",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and guard against Qxe5+. This is the calm 'Monster Declined'.",
+          "hint": "Develop your dark-squared bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe and the e-file can open for our rook.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nd4",
+          "text": "The idea: hit the b3 bishop and eye c2. We'll swap off White's best attacker.",
+          "hint": "Put your knight in the center, hitting b3.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "b3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White retreats the knight."
+        },
+        {
+          "san": "Nxb3",
+          "text": "The idea: swap off White's strong bishop.",
+          "hint": "Take the b3 bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf5, ...d5 and ...Bf6. We have the two bishops.",
+        "them": "White will try d3 and Re1."
+      }
+    },
+    {
+      "id": "bc4-d3",
+      "title": "6.d3",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Vienna Game: Stanley Variation, Monster Declined",
+      "intro": "If White plays quietly, castle and kick the knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims the bishop at f7."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn with a fork trick. If Nxe4, ...d5 forks bishop and knight.",
+          "hint": "Take the e4 pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qh5",
+          "text": "White hits e5 and f7 at once."
+        },
+        {
+          "san": "Nd6",
+          "text": "The idea: block the bishop's line to f7 and hit the c4 bishop.",
+          "hint": "Put your knight on d6 to guard f7.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "c4",
+              "color": "red"
+            },
+            {
+              "from": "d6",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bb3",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and guard against Qxe5+. This is the calm 'Monster Declined'.",
+          "hint": "Develop your dark-squared bishop."
+        },
+        {
+          "san": "d3",
+          "text": "White plays a quiet move."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Ng5",
+          "text": "White eyes h7."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: stop Qxh7 and ask the knight.",
+          "hint": "Kick the knight with your h-pawn.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nd4 to swap the b3 bishop, then ...Nf5.",
+        "them": "White's attack has no follow-up."
+      }
+    },
+    {
+      "id": "bc4-qxe5",
+      "title": "5.Qxe5+",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Vienna Game: Frankenstein-Dracula Variation",
+      "intro": "If White grabs e5 with check, swap queens.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims the bishop at f7."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn with a fork trick. If Nxe4, ...d5 forks bishop and knight.",
+          "hint": "Take the e4 pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qh5"
+        },
+        {
+          "san": "Nd6",
+          "text": "We guard f7.",
+          "hint": "Put your knight on d6 to guard f7."
+        },
+        {
+          "san": "Qxe5+",
+          "text": "White takes e5 with check."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: block and offer a queen swap.",
+          "hint": "Block the check with your queen."
+        },
+        {
+          "san": "Qxe7+",
+          "text": "White swaps."
+        },
+        {
+          "san": "Bxe7",
+          "text": "The idea: take back. The endgame is equal.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "Bb3",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "Nf5",
+          "text": "The idea: put the knight on a good square, eyeing d4.",
+          "hint": "Move your knight to f5.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c6, ...d5 and castle. Equal.",
+        "them": "White has a small lead in development."
+      }
+    },
+    {
+      "id": "bc4-nxe4",
+      "title": "4.Nxe4 d5",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Vienna Game: Frankenstein-Dracula Variation",
+      "intro": "The fork trick: if White takes on e4, ...d5 wins the piece back.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims the bishop at f7."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn with a fork trick. If Nxe4, ...d5 forks bishop and knight.",
+          "hint": "Take the e4 pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: the fork. Bishop and knight are both hit, and we win the piece back.",
+          "hint": "Fork bishop and knight with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White saves the bishop."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the knight.",
+          "hint": "Take the knight."
+        },
+        {
+          "san": "Bxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: hit the bishop with a pawn and take space.",
+          "hint": "Attack the bishop with your f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bf3",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: kick it again. Our pawns take the center.",
+          "hint": "Kick the bishop again with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "The bishop goes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop. Black is better with a big center.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bc5 or ...Bd6 and castle.",
+        "them": "White is cramped."
+      }
+    },
+    {
+      "id": "bc4-bb5",
+      "title": "4.Nxe4 d5 5.Bb5+",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Vienna Game: Frankenstein-Dracula Variation",
+      "intro": "A check doesn't save White.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims the bishop at f7."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn with a fork trick. If Nxe4, ...d5 forks bishop and knight.",
+          "hint": "Take the e4 pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxe4"
+        },
+        {
+          "san": "d5",
+          "text": "We fork.",
+          "hint": "Fork bishop and knight with your d-pawn."
+        },
+        {
+          "san": "Bb5+",
+          "text": "White checks first."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: block and hit the bishop. Both White pieces are still attacked.",
+          "hint": "Block with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the piece back with ...dxe4 or ...cxb5.",
+        "them": "White can't save both pieces."
+      }
+    },
+    {
+      "id": "bc4-bxf7",
+      "title": "Trap: 4.Bxf7+ Kxf7 5.Nxe4 d5 6.Ng5+? Qxg5",
+      "kind": "trap",
+      "group": "3.Bc4: White's options",
+      "trapFor": "us",
+      "opening": "Vienna Game: Frankenstein-Dracula Variation",
+      "intro": "After Bxf7+, watch the g5 square.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims the bishop at f7."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn with a fork trick. If Nxe4, ...d5 forks bishop and knight.",
+          "hint": "Take the e4 pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White sacrifices the bishop."
+        },
+        {
+          "san": "Kxf7",
+          "text": "The idea: take it.",
+          "hint": "Take the bishop."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes our knight."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and hit the knight.",
+          "hint": "Hit the e4 knight with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ng5+",
+          "text": "The mistake: White checks, but the knight is loose on g5.",
+          "mistake": true
+        },
+        {
+          "san": "Qxg5",
+          "text": "The idea: our queen takes the knight. The d8-g5 diagonal is open.",
+          "hint": "Take the knight with your queen.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "g5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle by hand with ...Kg8 and develop. We're a piece up.",
+        "them": "White has nothing for the piece."
+      }
+    },
+    {
+      "id": "reversed-spanish",
+      "title": "3.Bc4 Bb4 (Reversed Spanish)",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Vienna Game: Stanley Variation, Reversed Spanish",
+      "intro": "A simple answer to 3.Bc4 that avoids the sharp 3...Nxe4 lines.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bb4",
+          "text": "The Reversed Spanish. The idea: pin the c3 knight. That takes pressure off e5.",
+          "hint": "Develop your bishop to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxc3",
+          "text": "The idea: swap and double White's pawns.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "dxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard e5 with a pawn.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Qe2",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and guard e5 again.",
+          "hint": "Develop your knight to d7."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Nc5. White's doubled pawns are a long-term weak spot.",
+        "them": "White has the two bishops and will play Bg5 and Nd2."
+      }
+    },
+    {
+      "id": "spielmann",
+      "title": "3.Bc4 Bc5 4.d3 (Spielmann Attack)",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Bishop's Opening: Vienna Hybrid, Spielmann Attack",
+      "intro": "A calm way to meet 3.Bc4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: develop and aim at f2, just like White.",
+          "hint": "Develop your bishop to c5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "The Spielmann Attack. White guards e4 and plans f4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard e5 and open the c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Na4",
+          "text": "White wants to swap off our c5 bishop."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: step aside with check.",
+          "hint": "Check with your bishop on b4."
+        },
+        {
+          "san": "c3",
+          "text": "White blocks."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit the c4 bishop and the e4 pawn at once.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd6 and ...O-O. Our center is strong.",
+        "them": "White will play exd5 and Bb5+."
+      }
+    },
+    {
+      "id": "eifel",
+      "title": "3.Bc4 Bc5 4.Nge2 b5 (Eifel Gambit)",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Vienna Game: Stanley Variation, Eifel Gambit",
+      "intro": "A sharp pawn offer. It is a surprise weapon, not a main line.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Nge2",
+          "text": "White develops the knight to e2."
+        },
+        {
+          "san": "b5",
+          "text": "The Eifel Gambit. The idea: give a pawn to push the bishop off the a2-g8 line.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4...O-O or 4...d6. After 4...b5 White is better."
+        },
+        {
+          "san": "Bxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: chase the bishop and build a center with ...d5.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "The bishop goes back."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center with a pawn.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ba6 and pressure the White king side bishop.",
+        "them": "White is a pawn up and will play d4 or exd5."
+      }
+    },
+    {
+      "id": "frankenstein",
+      "title": "5...Nc6 6.Nb5 (Frankenstein-Dracula)",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Vienna Game: Stanley Variation, Frankenstein-Dracula Variation",
+      "intro": "The wildest line in the Vienna. Black gives up a rook to trap White's knight.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Nxe4"
+        },
+        {
+          "san": "Qh5"
+        },
+        {
+          "san": "Nd6"
+        },
+        {
+          "san": "Bb3"
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5. This leads to very sharp play.",
+          "hint": "Develop your knight to c6.",
+          "engineNote": "Stockfish prefers 5...Be7, our main line. After 5...Nc6 White can get a big edge with exact play. It is a famous, very risky line."
+        },
+        {
+          "san": "Nb5",
+          "text": "White hits d6 and c7."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: push the queen away from f7.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "h5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qf3",
+          "text": "White hits f7 again."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: block the f-file.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "Qd5",
+          "text": "White threatens mate on f7."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: guard f7.",
+          "hint": "Bring your queen to e7."
+        },
+        {
+          "san": "Nxc7+",
+          "text": "White forks the king and rook."
+        },
+        {
+          "san": "Kd8",
+          "text": "The idea: step aside. White's knight will get trapped in the corner.",
+          "hint": "Move your king to d8."
+        },
+        {
+          "san": "Nxa8",
+          "text": "White grabs the rook."
+        },
+        {
+          "san": "b6",
+          "text": "The Frankenstein-Dracula Variation. The idea: open the c8 bishop and trap the a8 knight.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Qd3",
+          "text": "White's queen goes back."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: develop and shut in the a8 knight.",
+          "hint": "Develop your bishop to b7."
+        }
+      ],
+      "plans": {
+        "us": "Win the a8 knight. Then play ...e4 and ...Nd4.",
+        "them": "White has a rook for a knight for now and will try to free the a8 knight."
+      }
+    },
+    {
+      "id": "adams-gambit",
+      "title": "5...Nc6 6.d4 (Adams' Gambit)",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Vienna Game: Adams' Gambit",
+      "intro": "Against 6.d4 we grab a pawn and swap off White's best bishop.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Nxe4"
+        },
+        {
+          "san": "Qh5"
+        },
+        {
+          "san": "Nd6"
+        },
+        {
+          "san": "Bb3"
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5. This leads to very sharp play.",
+          "hint": "Develop your knight to c6.",
+          "engineNote": "Stockfish prefers 5...Be7, our main line. After 5...Nc6 White can get a big edge with exact play. It is a famous, very risky line."
+        },
+        {
+          "san": "d4",
+          "text": "Adams' Gambit. White offers the d-pawn."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take the pawn and hit b3.",
+          "hint": "Take the d4 pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "b3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nxb3",
+          "text": "The idea: swap off White's bishop. Now White has no attack on f7.",
+          "hint": "Take the b3 bishop."
+        },
+        {
+          "san": "axb3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Re8. We are a pawn up.",
+        "them": "White will play Qxe5 and Nd5."
+      }
+    },
+    {
+      "id": "g3",
+      "title": "3.g3",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Vienna Game: Mieses Variation",
+      "intro": "If White fianchettoes, strike with ...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares Bg2."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike in the center before White is ready.",
+          "hint": "Strike back in the center with your d-pawn."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap knights before White can use the long diagonal.",
+          "hint": "Swap knights on c3."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your bishop to guard e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Re8 and ...f5 later.",
+        "them": "White's bishop on g2 is strong."
+      }
+    },
+    {
+      "id": "d3",
+      "title": "3.d3",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Vienna Game: Falkbeer Variation",
+      "intro": "A quiet move. Strike in the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White plays solidly."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike in the center.",
+          "hint": "Strike back in the center with your d-pawn."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the c3 knight.",
+          "hint": "Pin the c3 knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Nxc3 when it helps.",
+        "them": "White is solid but passive."
+      }
+    },
+    {
+      "id": "a3",
+      "title": "3.a3",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Vienna Game: Mengarini Variation",
+      "intro": "Against 3.a3, develop and strike with ...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White stops ...Bb4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike in the center.",
+          "hint": "Strike back in the center with your d-pawn."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Bb5",
+          "text": "White pins."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap knights.",
+          "hint": "Swap knights on c3."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your bishop to guard e5."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Bd7. Equal.",
+        "them": "White's pawns are a bit loose."
+      }
+    },
+    {
+      "id": "nf3",
+      "title": "3.Nf3 (Four Knights)",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Four Knights Game: Scotch Variation",
+      "intro": "If White plays Nf3, it's a Four Knights Game.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops. This is the Four Knights Game."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d4",
+          "text": "White opens the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the c3 knight and hit e4.",
+          "hint": "Pin the c3 knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nxc6",
+          "text": "White swaps."
+        },
+        {
+          "san": "bxc6",
+          "text": "The idea: take back towards the center.",
+          "hint": "Take back towards the center."
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike in the center. Equal.",
+          "hint": "Strike in the center with your d-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Re8.",
+        "them": "White will try e5 or exd5."
+      }
+    },
+    {
+      "id": "nge2",
+      "title": "3.Nge2",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Vienna Game: Falkbeer Variation",
+      "intro": "A passive knight move. Strike with ...d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center and open lines for the queen and the dark-squared bishop.",
+          "hint": "Meet the center pawn with your own."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. White develops the knight and keeps the f-pawn free for f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 at once. Now White's f4 push can be met by ...d5.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nge2",
+          "text": "White develops the other knight to e2."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike in the center.",
+          "hint": "Strike back in the center with your d-pawn."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: take back with the queen. It's safe in the center.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4, ...O-O-O and ...exd4. Black is active.",
+        "them": "White's pieces are clumsy."
+      }
+    },
+    {
+      "id": "erben",
+      "title": "3.g3 d5 4.exd5 c6 (Erben Gambit)",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Vienna Game: Mieses Variation, Erben Gambit",
+      "intro": "A gambit against 3.g3. A fun choice if you like fast development.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "g3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "exd5"
+        },
+        {
+          "san": "c6",
+          "text": "The Erben Gambit. The idea: give a pawn for quick development.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc6",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: take back. Our knight is well placed and our pieces come out fast.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Bg2",
+          "text": "White fianchettoes."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: aim at f2.",
+          "hint": "Develop your bishop to c5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White opens the c1 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 and ...Qb6. Our lead in development makes up for the pawn.",
+        "them": "White is a pawn up and will play Nge2 and O-O."
+      }
+    },
+    {
+      "id": "pollock",
+      "title": "3.g3 Bc5 4.Bg2 Nc6 5.Nge2 d5 (Pollock Gambit)",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Vienna Game: Paulsen Variation, Pollock Gambit",
+      "intro": "A sharp try against 3.g3. Watch out for the trap on d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "g3"
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: develop and aim at f2.",
+          "hint": "Develop your bishop to c5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White fianchettoes."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "Nge2",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike in the center.",
+          "hint": "Push your d-pawn two squares.",
+          "engineNote": "Stockfish prefers 5...d6. After 5...d5 White is a little better."
+        },
+        {
+          "san": "exd5",
+          "text": "The Pollock Gambit. White takes."
+        },
+        {
+          "san": "Nb4",
+          "text": "The idea: don't take with the f6 knight. That loses a piece to Nxd5 because the g2 bishop sees d5. Bring the other knight first.",
+          "hint": "Jump your c6 knight to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle too. We win the d5 pawn next.",
+          "hint": "Castle."
+        },
+        {
+          "san": "a3",
+          "text": "White hits the knight."
+        },
+        {
+          "san": "Nbxd5",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take the d5 pawn with your b4 knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be6 and keep the center.",
+        "them": "White will play b4 and Bb2."
+      }
+    },
+    {
+      "id": "z-omaha",
+      "title": "2.Nc3 d6 3.f4 (Omaha Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Game: Omaha Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "d6",
+          "text": "A quiet reply.",
+          "hint": "Support e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White offers a pawn."
+        },
+        {
+          "san": "exf4",
+          "text": "Take.",
+          "hint": "Take the f-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White stops the check."
+        },
+        {
+          "san": "g5",
+          "text": "Hold the pawn.",
+          "hint": "Guard f4 with a pawn.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7 and ...h6 and keep the extra pawn.",
+        "them": "White takes the center with d4."
+      }
+    },
+    {
+      "id": "z-mariotti",
+      "title": "2...Nc6 3.g3 Bc5 4.Bg2 h5 5.Nf3 h4 (Mariotti)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Game: Paulsen Variation, Mariotti Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Develop a knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White plans Bg2."
+        },
+        {
+          "san": "Bc5",
+          "text": "Aim at f2.",
+          "hint": "Aim your bishop at f2.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "h5",
+          "text": "Attack g3.",
+          "hint": "Start a pawn attack on the king side.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White stops ...h4, it seems."
+        },
+        {
+          "san": "h4",
+          "text": "Give a pawn or a rook for the attack.",
+          "hint": "Push the h-pawn anyway.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "g3"
+            }
+          ]
+        },
+        {
+          "san": "Nxh4",
+          "text": "White takes."
+        },
+        {
+          "san": "Rxh4",
+          "text": "Give the rook for the king's cover.",
+          "hint": "Give up the rook to open the king.",
+          "arrows": [
+            {
+              "from": "h8",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "gxh4",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxh4",
+          "text": "Hit f2.",
+          "hint": "Aim the queen at f2.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "h4"
+            },
+            {
+              "from": "h4",
+              "to": "f2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Attack f2 and the open king.",
+        "them": "White defends with d4 or Qe2."
+      }
+    },
+    {
+      "id": "z-philv",
+      "title": "2...Nc6 3.d4 f5? (Philidor Countergambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Game: Philidor Countergambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4",
+          "text": "White opens the center."
+        },
+        {
+          "san": "f5",
+          "text": "Strike at e4. Taking on d4 is much better.",
+          "hint": "Strike at e4 with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "exf5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop fast and use the open lines.",
+        "them": "White takes e5 and is clearly better."
+      }
+    },
+    {
+      "id": "z-pierce",
+      "title": "Pierce Gambit: 6.Bc4 gxf3 7.O-O d5 8.exd5 Bg4 9.dxc6",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Game: Pierce Gambit, Rushmere Attack",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4",
+          "text": "White offers a pawn."
+        },
+        {
+          "san": "exf4",
+          "text": "Take.",
+          "hint": "Take the f-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White stops the check."
+        },
+        {
+          "san": "g5",
+          "text": "Hold f4.",
+          "hint": "Guard f4 with a pawn.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White builds."
+        },
+        {
+          "san": "g4",
+          "text": "Hit the knight.",
+          "hint": "Push past and hit the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White gives it."
+        },
+        {
+          "san": "gxf3",
+          "text": "Take.",
+          "hint": "Take the free knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White wants the f-file."
+        },
+        {
+          "san": "d5",
+          "text": "Open our bishop.",
+          "hint": "Open your light-squared bishop.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Bg4",
+          "text": "Guard f3 and develop.",
+          "hint": "Develop and guard f3.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "dxc6",
+          "text": "White takes a knight."
+        },
+        {
+          "san": "f2+",
+          "text": "Uncover an attack on the queen.",
+          "hint": "Push with check and open your bishop.",
+          "arrows": [
+            {
+              "from": "f2",
+              "to": "g1"
+            },
+            {
+              "from": "g4",
+              "to": "d1"
+            }
+          ]
+        },
+        {
+          "san": "Rxf2",
+          "text": "White takes."
+        },
+        {
+          "san": "Bxd1",
+          "text": "Take the queen.",
+          "hint": "Take the queen.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "d1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Keep the queen for two pieces and get the king safe.",
+        "them": "White has a strong attack on f7 and b7."
+      }
+    },
+    {
+      "id": "z-bronv",
+      "title": "3.Bc4 Nf6 4.f4 Nxe4 5.Nf3 (Bronstein Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Game: Stanley Variation, Bronstein Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop and look at e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White attacks e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Take.",
+          "hint": "Take the center pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White gives the pawn for quick play."
+        },
+        {
+          "san": "Nxc3",
+          "text": "Swap.",
+          "hint": "Swap the knights.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "dxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qe7",
+          "text": "Guard f7 and hold e5.",
+          "hint": "Guard f7 and e5 with the queen.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f7"
+            },
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take f4 and develop.",
+        "them": "White castles and attacks f7."
+      }
+    },
+    {
+      "id": "z-meitner",
+      "title": "3.Bc4 Bc5 4.Qg4 Qf6 5.Nd5 (Meitner-Mieses)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Game: Stanley Variation, Meitner-Mieses Gambit",
+      "intro": "4...Kf8 or 4...g6 avoids all of this.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bc5",
+          "text": "Copy White.",
+          "hint": "Aim your bishop at f2.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Qg4",
+          "text": "White hits g7."
+        },
+        {
+          "san": "Qf6",
+          "text": "Counterattack f2.",
+          "hint": "Aim your queen at f2.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "White gives f2."
+        },
+        {
+          "san": "Qxf2+",
+          "text": "Take it.",
+          "hint": "Take f2 with check.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Kd1",
+          "text": "White steps aside."
+        },
+        {
+          "san": "Kf8",
+          "text": "Guard g7.",
+          "hint": "Guard g7 with the king.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nh3",
+          "text": "White hunts the queen."
+        },
+        {
+          "san": "h5",
+          "text": "Hit White's queen.",
+          "hint": "Attack the queen with a pawn.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "g4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Save the queen on d4 and hold on.",
+        "them": "White gains time and takes c7."
+      }
+    },
+    {
+      "id": "z-barde",
+      "title": "Vienna Gambit: 4.fxe5 Nxe4 5.Qf3 f5 (Bardeleben)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Game: Vienna Gambit, Bardeleben Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6",
+          "text": "The best reply.",
+          "hint": "Develop and look at e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White offers a pawn."
+        },
+        {
+          "san": "d5",
+          "text": "Strike in the center.",
+          "hint": "Strike in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Jump in.",
+          "hint": "Put your knight in the center.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qf3",
+          "text": "White hits e4 and f7."
+        },
+        {
+          "san": "f5",
+          "text": "Hold the knight.",
+          "hint": "Support the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White builds."
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4.",
+          "hint": "Strike at d4.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and swap on c3.",
+        "them": "White checks on b5 and develops."
+      }
+    },
+    {
+      "id": "z-kauf",
+      "title": "Vienna Gambit: 5.Nf3 Bg4 6.Qe2 (Kaufmann)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Game: Vienna Gambit, Kaufmann Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "fxe5"
+        },
+        {
+          "san": "Nxe4"
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg4",
+          "text": "Pin the knight.",
+          "hint": "Pin the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Qe2",
+          "text": "White hits e4."
+        },
+        {
+          "san": "Nxc3",
+          "text": "Swap.",
+          "hint": "Swap the knights.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "dxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "Hit e5.",
+          "hint": "Develop and hit e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qd7 and castle long.",
+        "them": "White castles long too and plays h3."
+      }
+    },
+    {
+      "id": "z-wurz",
+      "title": "Vienna Gambit: 5.d3 Qh4+ 6.g3 Nxg3 7.Nf3 Qh5 8.Nxd5 (Wurzburger Trap)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Game: Vienna Gambit, Wurzburger Trap",
+      "intro": "A famous trap for Black. If you don't know the lines, swap on c3 instead of checking.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "fxe5"
+        },
+        {
+          "san": "Nxe4"
+        },
+        {
+          "san": "d3",
+          "text": "White hits the knight."
+        },
+        {
+          "san": "Qh4+",
+          "text": "Check.",
+          "hint": "Give a check.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Nxg3",
+          "text": "Take.",
+          "hint": "Take with the knight.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g3"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits the queen."
+        },
+        {
+          "san": "Qh5",
+          "text": "Keep the rook under attack.",
+          "hint": "Step back and keep your threats.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "f3"
+            },
+            {
+              "from": "g3",
+              "to": "h1"
+            }
+          ]
+        },
+        {
+          "san": "Nxd5",
+          "text": "White lets the rook go."
+        },
+        {
+          "san": "Nxh1",
+          "text": "Take it.",
+          "hint": "Take the rook.",
+          "arrows": [
+            {
+              "from": "g3",
+              "to": "h1"
+            }
+          ]
+        },
+        {
+          "san": "Nxc7+",
+          "text": "White checks."
+        },
+        {
+          "san": "Kd8",
+          "text": "Step up.",
+          "hint": "Step out of the check.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "Nxa8",
+          "text": "White takes a rook too."
+        },
+        {
+          "san": "Bg4",
+          "text": "Pin f3.",
+          "hint": "Develop and pin the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take f3 with a strong attack.",
+        "them": "White develops with Bg2 or d4."
+      }
+    },
+    {
+      "id": "z-zhur",
+      "title": "2.Nc3 Bb4 3.Qg4 Nf6 (Zhuravlev)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Game: Zhuravlev Countergambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4",
+          "text": "Pin the knight.",
+          "hint": "Pin the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qg4",
+          "text": "White hits g7."
+        },
+        {
+          "san": "Nf6",
+          "text": "Let g7 go.",
+          "hint": "Develop and hit the queen.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Qxg7",
+          "text": "White takes."
+        },
+        {
+          "san": "Rg8",
+          "text": "Gain time.",
+          "hint": "Hit the queen with the rook.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Qh6",
+          "text": "White steps aside."
+        },
+        {
+          "san": "Bf8",
+          "text": "Chase it.",
+          "hint": "Chase the queen with the bishop.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "h6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the g-file and take e4.",
+        "them": "White is a pawn up but undeveloped."
+      }
+    },
+    {
+      "id": "n-vigi",
+      "title": "2...Bc5 3.Qg4 (Giraffe Attack)",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Vienna Game: Giraffe Attack",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bc5",
+          "text": "Develop outside the pawns.",
+          "hint": "Bring out the bishop.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Qg4",
+          "text": "White hits g7 early."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit the queen.",
+          "hint": "Ignore g7 and hit the queen.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Qg3",
+          "text": "White hits e5 and g7. Taking g7 runs into ...Rg8 and ...Bxf2+."
+        },
+        {
+          "san": "Nc6",
+          "text": "Guard e5.",
+          "hint": "Develop and guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "d6",
+          "text": "Hold e5.",
+          "hint": "Hold e5 with a pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White opens the bishop."
+        },
+        {
+          "san": "Nb4",
+          "text": "Hit c2. The white queen is too far away to help.",
+          "hint": "Jump at the weak c2 square.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c2"
+            }
+          ]
+        },
+        {
+          "san": "Kd1",
+          "text": "White guards it with the king and gives up castling."
+        },
+        {
+          "san": "Ng4",
+          "text": "Hit f2 as well.",
+          "hint": "Hit the other weak square.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on f2 or c2 when it wins something, and castle.",
+        "them": "White's king is stuck in the center."
+      }
+    },
+    {
+      "id": "n-viha",
+      "title": "2...Bc5 3.Na4 (Hamppe-Meitner)",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Vienna Game: Hamppe-Meitner Variation",
+      "intro": "The famous \"Immortal Draw\" of 1872 began this way. Black gave up a bishop on f2 there. We play it calmly.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Na4",
+          "text": "White chases the bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "Step back. The knight on a4 is badly placed.",
+          "hint": "Keep the bishop and step back.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Hit e4 in return.",
+          "hint": "Counterattack e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White brings the knight home."
+        },
+        {
+          "san": "Nc6",
+          "text": "Guard e5.",
+          "hint": "Develop and guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White opens the center."
+        },
+        {
+          "san": "exd4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hit back with ...d5 or ...Bb4.",
+        "them": "White develops with Be2 and castles."
+      }
+    },
+    {
+      "id": "n-vihr",
+      "title": "2...Nc6 3.Bc4 Nf6 4.d3 Bb4 5.Ne2 (Hromádka)",
+      "kind": "variation",
+      "group": "3.Bc4: White's options",
+      "opening": "Bishop's Opening: Vienna Hybrid, Hromádka Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop the other knight first.",
+          "hint": "Bring out the queen's knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Nf6",
+          "text": "Hit e4.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "Pin the knight.",
+          "hint": "Pin the knight on c3.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Ne2",
+          "text": "White guards the knight."
+        },
+        {
+          "san": "d5",
+          "text": "Strike in the center.",
+          "hint": "Strike in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Take back and hit c3 again.",
+          "hint": "Take with the knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles and breaks the pin."
+        },
+        {
+          "san": "Be6",
+          "text": "Hold the knight.",
+          "hint": "Guard the knight with a bishop.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and keep the extra space.",
+        "them": "White presses with Ne4 or f4."
+      }
+    }
+  ]
+}

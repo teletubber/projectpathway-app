@@ -1,0 +1,463 @@
+{
+  "id": "old-benoni",
+  "title": "Old Benoni (as Black)",
+  "opening": "Benoni Defense: Old Benoni",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Old Benoni answers 1.d4 with 1...c5. We hit the center from the side. If White pushes d5, we close the center with ...e5 and play on the dark squares.",
+    "suits": "Players who want to surprise 1.d4 players and get a closed, plan-based game.",
+    "keyIdeas": [
+      "Hit d4 with ...c5 at once.",
+      "If White pushes d5, close the center with ...e5 and ...d6.",
+      "Swap our dark-squared bishop with ...Be7-g5.",
+      "If White takes on c5, win the pawn back with ...e6 and ...Bxc5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.d5 e5 3.e4 d6",
+      "kind": "main",
+      "opening": "Benoni Defense: Semi-Benoni",
+      "intro": "The Old Benoni. We hit d4 with ...c5 on move one, then close the center with ...e5. The engine likes White, but the closed center is easy to play.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. The idea: hit d4 from the side at once.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: close the center. Now the d5 pawn can't be attacked by our e-pawn, but White's pieces can't use e5 either.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "d6",
+          "text": "The Semi-Benoni. The idea: guard e5 and open the c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle. Later ...Bg5 can swap our bad bishop.",
+          "hint": "Develop your bishop to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 to swap the f3 knight when it comes, ...Bg5 to swap the dark-squared bishops, and ...Nd7, ...a6.",
+        "them": "White will play h3, Bb5+ and push a4 and f4."
+      }
+    },
+    {
+      "id": "accepted",
+      "title": "2.dxc5 (Benoni Gambit Accepted)",
+      "kind": "variation",
+      "opening": "Benoni Defense: Benoni Gambit Accepted",
+      "intro": "White takes our c-pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. The idea: hit d4 from the side at once.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open our bishop so it can take back on c5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxc5",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c5 with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Nf6 and ...d5.",
+        "them": "White will play e4 and Nc3."
+      }
+    },
+    {
+      "id": "zilbermints",
+      "title": "2.b4 (Zilbermints-Benoni Gambit)",
+      "kind": "variation",
+      "opening": "Benoni Defense: Zilbermints-Benoni Gambit",
+      "intro": "White gives the b-pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. The idea: hit d4 from the side at once.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "b4",
+          "text": "The Zilbermints-Benoni Gambit. White gives a pawn."
+        },
+        {
+          "san": "cxb4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the b4 pawn."
+        },
+        {
+          "san": "a3",
+          "text": "White offers another pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center. We don't need to grab more pawns.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 and ...Nc6.",
+        "them": "White will take on b4 and play Bb2."
+      }
+    },
+    {
+      "id": "tamarkin",
+      "title": "2.Nf3 cxd4 3.b4 e5 (Tamarkin Countergambit)",
+      "kind": "variation",
+      "opening": "Benoni Defense: Zilbermints-Benoni Gambit, Tamarkin Countergambit",
+      "intro": "White offers the b-pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. The idea: hit d4 from the side at once.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "b4",
+          "text": "The Zilbermints-Benoni Gambit. White offers a pawn."
+        },
+        {
+          "san": "e5",
+          "text": "The Tamarkin Countergambit. The idea: guard d4 and grab the center.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White guards b4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and back up the center pawns.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 and ...Nf6. We are a pawn up.",
+        "them": "White will try to win the d4 pawn back."
+      }
+    },
+    {
+      "id": "z-benacc",
+      "title": "1.d4 c5 2.dxc5 Na6 (Benoni Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Benoni Defense: Benoni Gambit, Schlenker Defense",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Na6",
+          "text": "Go after c5 with the knight.",
+          "hint": "Bring a knight to win the pawn back.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nxc5",
+          "text": "Take it back.",
+          "hint": "Take the pawn back.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "Cover e5 and free the bishop.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and ...g6, then castle.",
+        "them": "White has a big center."
+      }
+    },
+    {
+      "id": "z-benstau",
+      "title": "1.d4 c5 2.d5 f5 3.e4 (Benoni-Staunton Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Benoni Defense: Benoni-Staunton Gambit",
+      "intro": "We take a pawn but White gets fast pieces and a strong center.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "f5",
+          "text": "Stop e4.",
+          "hint": "Push the f-pawn to control e4.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "e4",
+          "text": "White plays it anyway."
+        },
+        {
+          "san": "fxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White hits e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Hold it.",
+          "hint": "Develop and guard e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nge2",
+          "text": "White brings the knight around."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and give e4 back.",
+        "them": "White wins e4 back and has more space."
+      }
+    },
+    {
+      "id": "z-cormo",
+      "title": "1.d4 c5 2.dxc5 b6 (Cormorant Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Benoni Defense: Cormorant Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "dxc5"
+        },
+        {
+          "san": "b6",
+          "text": "Offer the pawn for open lines.",
+          "hint": "Challenge the c5 pawn.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "c5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "cxb6",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxb6",
+          "text": "Take back and look at b2.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "b6"
+            },
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White plans Bg2."
+        },
+        {
+          "san": "Bb7",
+          "text": "Take the long diagonal first.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "g2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the open b- and c-files.",
+        "them": "White is a clean pawn up."
+      }
+    }
+  ]
+}

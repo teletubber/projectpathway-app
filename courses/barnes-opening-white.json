@@ -1,0 +1,269 @@
+{
+  "id": "barnes-opening-white",
+  "title": "Barnes Opening: 1.f3 (as White)",
+  "opening": "Barnes Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.f3 weakens our king and takes f3 from our knight. It is one of the worst first moves. Learn the names, and above all the Fool's Mate, so you never fall for it.",
+    "suits": "Curious players who want to know the names and the fastest mate in chess.",
+    "keyIdeas": [
+      "Never play f3 and g4 together: ...Qh4 is mate.",
+      "After f3, push e4 and d4 to make up for it.",
+      "Develop the knight to e2 or c3 instead of f3."
+    ]
+  },
+  "lines": [
+    {
+      "id": "barnes",
+      "title": "1.f3 e5 2.Nc3",
+      "kind": "main",
+      "opening": "Barnes Opening",
+      "intro": "1.f3 is a weak move. Here is how to get a normal game anyway.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "f3",
+          "text": "The idea: a small pawn move. This is the Barnes Opening. It weakens our king.",
+          "hint": "Push your f-pawn one square.",
+          "engineNote": "The engine rates 1.f3 as one of the weakest first moves: it takes the best square from our knight and opens our king."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play e4 and Be3.",
+        "them": "Black will play ...exd4 and ...Nc6."
+      }
+    },
+    {
+      "id": "fools-mate",
+      "title": "1...e5 2.g4?? Qh4# (Fool's Mate)",
+      "kind": "variation",
+      "trapFor": "them",
+      "opening": "Barnes Opening: Fool's Mate",
+      "intro": "The fastest checkmate in chess. Learn it so it never happens to you.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "f3",
+          "text": "The idea: a small pawn move. This is the Barnes Opening. It weakens our king.",
+          "hint": "Push your f-pawn one square.",
+          "engineNote": "The engine rates 1.f3 as one of the weakest first moves: it takes the best square from our knight and opens our king."
+        },
+        {
+          "san": "e5",
+          "text": "Black opens the queen's path to h4."
+        },
+        {
+          "san": "g4",
+          "text": "The mistake: push the g-pawn. But now the e1-h4 diagonal is wide open.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "e1"
+            }
+          ],
+          "mistake": true,
+          "engineNote": "2.g4 allows checkmate in one move."
+        },
+        {
+          "san": "Qh4#",
+          "text": "Checkmate! This is the Fool's Mate, the fastest mate in chess."
+        }
+      ],
+      "plans": {
+        "us": "Game over. Never open the e1-h4 diagonal like this.",
+        "them": "Black wins."
+      }
+    },
+    {
+      "id": "gedult-d5",
+      "title": "1...d5 2.e4 g6 3.d4 dxe4 4.c3 (Gedult Gambit)",
+      "kind": "variation",
+      "opening": "Barnes Opening: Gedult Gambit",
+      "intro": "A Blackmar-Diemer-style gambit.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "f3",
+          "text": "The idea: a small pawn move. This is the Barnes Opening. It weakens our king.",
+          "hint": "Push your f-pawn one square.",
+          "engineNote": "The engine rates 1.f3 as one of the weakest first moves: it takes the best square from our knight and opens our king."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: offer a pawn. This is the Gedult Gambit.",
+          "hint": "Push your c-pawn one square.",
+          "engineNote": "The engine prefers 4.fxe4. 4.c3 is the named Gedult Gambit."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to c4."
+        }
+      ],
+      "plans": {
+        "us": "Take on e4 and play Ne2 and O-O.",
+        "them": "Black will play ...Bg7 and ...O-O."
+      }
+    },
+    {
+      "id": "gedult-f5",
+      "title": "1...f5 2.e4 fxe4 3.Nc3 (Gedult Gambit)",
+      "kind": "variation",
+      "opening": "Barnes Opening: Gedult Gambit",
+      "intro": "A Gedult Gambit against the Dutch.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f3",
+          "text": "The idea: a small pawn move. This is the Barnes Opening. It weakens our king.",
+          "hint": "Push your f-pawn one square.",
+          "engineNote": "The engine rates 1.f3 as one of the weakest first moves: it takes the best square from our knight and opens our king."
+        },
+        {
+          "san": "f5",
+          "text": "Black plays a Dutch."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: offer a pawn.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4. This is the Gedult Gambit.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "The engine prefers 3.fxe4 at once. 3.Nc3 is the named Gedult Gambit."
+        },
+        {
+          "san": "d5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take on e4 with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play d4, Bd3 and Nf3.",
+        "them": "Black will play ...Nf6 and ...Nc6."
+      }
+    },
+    {
+      "id": "hammerschlag",
+      "title": "1...e5 2.Kf2? (Hammerschlag)",
+      "kind": "variation",
+      "opening": "Barnes Opening: Hammerschlag",
+      "intro": "A joke line where the king walks out on move two.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "f3",
+          "text": "The idea: a small pawn move. This is the Barnes Opening. It weakens our king.",
+          "hint": "Push your f-pawn one square.",
+          "engineNote": "The engine rates 1.f3 as one of the weakest first moves: it takes the best square from our knight and opens our king."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Kf2",
+          "text": "The idea: a joke move: walk the king forward. This is the Hammerschlag.",
+          "hint": "Move your king to f2.",
+          "engineNote": "The engine rates 2.Kf2 as a very bad move. It's a joke line."
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: make room.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "This is a joke. In a real game, keep your king safe.",
+        "them": "Black will develop fast and attack our king."
+      }
+    }
+  ]
+}

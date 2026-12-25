@@ -1,0 +1,165 @@
+{
+  "id": "formation-white",
+  "title": "Hippopotamus and Shy set-ups: 1.a3 (as White)",
+  "opening": "Formation",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "These are set-ups, not sharp lines: we push small pawns (a3, b3, d3, e3, g3) and keep everything behind them. They are hard to attack but give Black an easy game, so play them only for fun.",
+    "suits": "Curious players who want to know the names.",
+    "keyIdeas": [
+      "Keep pieces behind small pawns, then break with c4 or e4.",
+      "Don't push every pawn: develop knights and bishops too.",
+      "These set-ups are slow; Black gets the center for free."
+    ]
+  },
+  "lines": [
+    {
+      "id": "hippopotamus",
+      "title": "1...e5 2.b3 d5 3.c3 Nf6 4.d3 Nc6 5.e3 Bd6 6.f3 O-O 7.g3 (Hippopotamus)",
+      "kind": "main",
+      "opening": "Formation: Hippopotamus Attack",
+      "intro": "A joke line: push every pawn one square. It shows why development matters.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "a3",
+          "text": "The idea: a waiting move that stops ...Bb4. This is Anderssen's Opening.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: a small pawn move.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: another small pawn move.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: another pawn move.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: another pawn move.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: yet another pawn move.",
+          "hint": "Push your f-pawn one square.",
+          "engineNote": "The engine rates this all-pawns set-up as very bad: Black is far ahead in development."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: one more pawn move. This is the Hippopotamus Attack: every pawn has moved one square.",
+          "hint": "Push your g-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "This is a joke set-up. In a real game, develop your pieces instead.",
+        "them": "Black will push ...e4 and attack."
+      }
+    },
+    {
+      "id": "shy-attack",
+      "title": "1...e5 2.g3 d5 3.Bg2 Nf6 4.d3 Nc6 5.Nd2 Bd6 6.e3 O-O 7.h3 (Shy Attack)",
+      "kind": "variation",
+      "opening": "Formation: Shy Attack",
+      "intro": "A slow, shy set-up.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "a3",
+          "text": "The idea: a waiting move that stops ...Bb4. This is Anderssen's Opening.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: get ready for Bg2.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g2."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: guard e4.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to d2."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop's other diagonal.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: a slow move. This is the Shy Attack.",
+          "hint": "Push your h-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Ne2, b3 and Bb2, then castle.",
+        "them": "Black will play ...Be6 and ...Ne7, with lots of space."
+      }
+    }
+  ]
+}

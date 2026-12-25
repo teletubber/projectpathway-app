@@ -1,0 +1,1634 @@
+{
+  "id": "neo-grunfeld-defense",
+  "title": "Neo-Grünfeld Defense (as Black)",
+  "opening": "Neo-Grünfeld Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Grünfeld against White's g3 and Nf3 set-ups: ...g6, ...Bg7 and ...d5. We often add ...c6 to keep d5 solid, so White's g2 bishop bites on granite. It is a calm, sound defense.",
+    "suits": "Grünfeld and King's Indian players who want a solid answer to the fianchetto.",
+    "keyIdeas": [
+      "Put the bishop on g7 and castle quickly.",
+      "Take the center with ...d5, and guard it with ...c6.",
+      "After cxd5 cxd5, use the c-file and jump to e4.",
+      "If White's knight sits on e5, challenge it with ...Nc6 or ...Ng4.",
+      "Hit d4 with ...c5 and ...Nc6 when the center opens."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "1.d4 Nf6 2.c4 g6 3.g3 d5 4.Bg2 Bg7 5.Nf3 O-O 6.O-O c6",
+      "kind": "main",
+      "group": "3.g3: the Neo-Grünfeld",
+      "opening": "Neo-Grünfeld Defense: with g3",
+      "intro": "The main idea: ...g6, ...Bg7 and ...d5, with ...c6 to hold d5. We get a rock-solid Grünfeld against White's g3 set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: guard d5 with a pawn, so our center is solid.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf5, ...Ne4 or ...dxc4, and ...Nbd7.",
+        "them": "White will play cxd5, Nc3 and Ne5, or b3 and Bb2."
+      }
+    },
+    {
+      "id": "exchange-e4",
+      "title": "3.g3 d5 4.Bg2 Bg7 5.cxd5 Nxd5 6.e4 Nb6 7.Ne2 c5",
+      "kind": "variation",
+      "group": "3.g3: the Neo-Grünfeld",
+      "opening": "Neo-Grünfeld Defense: with g3",
+      "intro": "White swaps on d5 and chases our knight with e4. We hit d4 with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with the knight. Later we hit d4 with ...c5 and ...Nc6.",
+          "hint": "Take back on d5 with your knight."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the whole center."
+        },
+        {
+          "san": "Nb6",
+          "text": "The idea: hit d4 at once, while White's knight is on e2 and not guarding it.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Ne2",
+          "text": "White develops the knight to e2."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...Nc6 and ...cxd4. Hit d4 hard.",
+        "them": "White will play d5 or O-O."
+      }
+    },
+    {
+      "id": "exchange-nf3",
+      "title": "3.g3 Bg7 4.Bg2 d5 5.cxd5 Nxd5 6.Nf3 Nb6 7.Nc3 Nc6",
+      "kind": "variation",
+      "group": "3.g3: the Neo-Grünfeld",
+      "opening": "Neo-Grünfeld Defense: Exchange Variation",
+      "intro": "White swaps on d5 and develops. We pile up on d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with the knight. Later we hit d4 with ...c5 and ...Nc6.",
+          "hint": "Take back on d5 with your knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nb6",
+          "text": "The idea: move the knight back to b6, where it hits c4 and is safe.",
+          "hint": "Move your knight back to b6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and hits d5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...Bg4 or ...Be6, and hit d4.",
+        "them": "White will play e3 or d5, and O-O."
+      }
+    },
+    {
+      "id": "ude-ne5-e6",
+      "title": "...c6 7.cxd5 cxd5 8.Ne5 e6 9.Nc3 Nc6",
+      "kind": "variation",
+      "group": "The Ultra-Delayed Exchange: ...c6 and cxd5 cxd5",
+      "opening": "Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
+      "intro": "White swaps on d5 and puts a knight on e5. We guard with ...e6 and challenge it with ...Nc6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: guard d5 with a pawn, so our center is solid.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: take back with the pawn and keep a pawn in the center.",
+          "hint": "Take back on d5 with your c-pawn."
+        },
+        {
+          "san": "Ne5",
+          "text": "White's knight jumps to e5."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 and f5, and stop White's knight from going to f5.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and hits d5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nd7 or ...Bd7, and ...Qe7. Our center is solid.",
+        "them": "White will play Nxc6 and Bf4."
+      }
+    },
+    {
+      "id": "ude-ne5-bf5",
+      "title": "8.Ne5 Bf5 9.Nc3 Ne4",
+      "kind": "variation",
+      "group": "The Ultra-Delayed Exchange: ...c6 and cxd5 cxd5",
+      "opening": "Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
+      "intro": "We develop the bishop to f5 and jump into e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: guard d5 with a pawn, so our center is solid.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: take back with the pawn and keep a pawn in the center.",
+          "hint": "Take back on d5 with your c-pawn."
+        },
+        {
+          "san": "Ne5",
+          "text": "White's knight jumps to e5."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: develop the bishop outside the pawn chain, where it hits b1 and c2.",
+          "hint": "Develop your bishop to f5."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and hits d5."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump into e4. Our knight is strong there.",
+          "hint": "Move your knight to e4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxc3 and ...Nc6, or keep the knight on e4.",
+        "them": "White will play g4 or Bf4."
+      }
+    },
+    {
+      "id": "ude-ne5-ng4",
+      "title": "8.Ne5 Ng4 9.Nf3 Nc6",
+      "kind": "variation",
+      "group": "The Ultra-Delayed Exchange: ...c6 and cxd5 cxd5",
+      "opening": "Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
+      "intro": "We chase White's knight from e5 with ...Ng4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: guard d5 with a pawn, so our center is solid.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: take back with the pawn and keep a pawn in the center.",
+          "hint": "Take back on d5 with your c-pawn."
+        },
+        {
+          "san": "Ne5",
+          "text": "White's knight jumps to e5."
+        },
+        {
+          "san": "Ng4",
+          "text": "The idea: hit the e5 knight, so White has to move it or swap.",
+          "hint": "Move your knight to g4.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 back, ...Bf5 and ...Rc8.",
+        "them": "White will play Nc3 and Bf4."
+      }
+    },
+    {
+      "id": "ude-nc3-nc6",
+      "title": "1.d4 Nf6 2.c4 g6 3.Nf3 Bg7 4.g3 O-O 5.Bg2 c6 6.O-O d5 7.cxd5 cxd5 8.Nc3 Nc6 9.Ne5 Bf5",
+      "kind": "variation",
+      "group": "The Ultra-Delayed Exchange: ...c6 and cxd5 cxd5",
+      "opening": "Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
+      "intro": "We play ...c6 before ...d5. White swaps and develops.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: guard d5 with a pawn, so our center is solid.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: take back with the pawn and keep a pawn in the center.",
+          "hint": "Take back on d5 with your c-pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and hits d5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "White's knight jumps to e5."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: develop the bishop outside the pawn chain, where it hits b1 and c2.",
+          "hint": "Develop your bishop to f5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rc8 and ...Nxe5 or ...e6.",
+        "them": "White will play Be3 or Bf4 and Qb3."
+      }
+    },
+    {
+      "id": "ude-bf4",
+      "title": "8.Nc3 Nc6 9.Bf4 Ne4",
+      "kind": "variation",
+      "group": "The Ultra-Delayed Exchange: ...c6 and cxd5 cxd5",
+      "opening": "Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
+      "intro": "White develops the bishop to f4. Our knight jumps to e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: guard d5 with a pawn, so our center is solid.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: take back with the pawn and keep a pawn in the center.",
+          "hint": "Take back on d5 with your c-pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and hits d5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump into e4. Our knight is strong there.",
+          "hint": "Move your knight to e4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxc3 and ...Bf5.",
+        "them": "White will play Ne5 and Rc1."
+      }
+    },
+    {
+      "id": "ude-nc3-ne4",
+      "title": "8.Nc3 Ne4 9.Ne5 Bf5",
+      "kind": "variation",
+      "group": "The Ultra-Delayed Exchange: ...c6 and cxd5 cxd5",
+      "opening": "Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
+      "intro": "We jump into e4 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: guard d5 with a pawn, so our center is solid.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: take back with the pawn and keep a pawn in the center.",
+          "hint": "Take back on d5 with your c-pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and hits d5."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump into e4. Our knight is strong there.",
+          "hint": "Move your knight to e4."
+        },
+        {
+          "san": "Ne5",
+          "text": "White's knight jumps to e5."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: develop the bishop outside the pawn chain, where it hits b1 and c2.",
+          "hint": "Develop your bishop to f5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Nxc3.",
+        "them": "White will play g4 or Be3."
+      }
+    },
+    {
+      "id": "classical",
+      "title": "1.d4 Nf6 2.Nf3 g6 3.g3 Bg7 4.Bg2 O-O 5.O-O d5 6.c4 c6",
+      "kind": "variation",
+      "group": "2.Nf3 first: the Classical",
+      "opening": "Neo-Grünfeld Defense: Classical Variation, Original Defense",
+      "intro": "White plays Nf3 and g3 before c4. We set up with ...d5 and ...c6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: guard d5 with a pawn, so our center is solid.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf5, ...Ne4 or ...dxc4.",
+        "them": "White will play b3 and Bb2, or Nc3."
+      }
+    },
+    {
+      "id": "classical-modern",
+      "title": "6.c4 dxc4 7.Na3 Na6",
+      "kind": "variation",
+      "group": "2.Nf3 first: the Classical",
+      "opening": "Neo-Grünfeld Defense: Classical Variation, Modern Defense",
+      "intro": "We take on c4 and make White spend time getting it back.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the c4 pawn. White has to spend time getting it back.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Na3",
+          "text": "White develops the knight to win back c4."
+        },
+        {
+          "san": "Na6",
+          "text": "The idea: develop towards c5, where the knight hits the c4 pawn or knight.",
+          "hint": "Develop your knight to a6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 and ...Be6. Use the c5 square.",
+        "them": "White will play Nxc4 and b3."
+      }
+    },
+    {
+      "id": "classical-polgar",
+      "title": "6.c4 Nc6 7.cxd5 Nxd5",
+      "kind": "variation",
+      "group": "2.Nf3 first: the Classical",
+      "opening": "Neo-Grünfeld Defense: Classical Variation, Polgar Variation",
+      "intro": "We develop the knight to c6 and pile up on d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with the knight. Later we hit d4 with ...c5 and ...Nc6.",
+          "hint": "Take back on d5 with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nb6, ...Bg4 and hit d4.",
+        "them": "White will play e4 and d5 to chase our knights."
+      }
+    },
+    {
+      "id": "delayed-exchange",
+      "title": "1.d4 Nf6 2.c4 g6 3.Nf3 Bg7 4.g3 O-O 5.Bg2 d5 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6",
+      "kind": "variation",
+      "group": "2.Nf3 first: the Classical",
+      "opening": "Neo-Grünfeld Defense: Delayed Exchange Variation",
+      "intro": "White swaps on d5 after castling. We pile up on d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with the knight. Later we hit d4 with ...c5 and ...Nc6.",
+          "hint": "Take back on d5 with your knight."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nb6",
+          "text": "The idea: move the knight back to b6, where it hits c4 and is safe.",
+          "hint": "Move your knight back to b6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and hits d5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 or ...e5, and hit d4.",
+        "them": "White will play d5 or e3."
+      }
+    },
+    {
+      "id": "delayed-exchange-c5",
+      "title": "7.O-O c5 8.dxc5 Na6",
+      "kind": "variation",
+      "group": "2.Nf3 first: the Classical",
+      "opening": "Neo-Grünfeld Defense: Delayed Exchange Variation",
+      "intro": "We hit d4 with ...c5. White takes, and we win the pawn back.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with the knight. Later we hit d4 with ...c5 and ...Nc6.",
+          "hint": "Take back on d5 with your knight."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Na6",
+          "text": "The idea: develop towards c5, where the knight hits the c4 pawn or knight.",
+          "hint": "Develop your knight to a6."
+        }
+      ],
+      "plans": {
+        "us": "Win the c5 pawn back with ...Nxc5 and play ...Be6.",
+        "them": "White will play Ng5 or Nd4."
+      }
+    },
+    {
+      "id": "delayed-nc3",
+      "title": "1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.Nf3 O-O 5.g3 d5 6.cxd5 Nxd5 7.Bg2 c5 8.O-O Nc6",
+      "kind": "variation",
+      "group": "2.Nf3 first: the Classical",
+      "opening": "Neo-Grünfeld Defense: Delayed Exchange Variation",
+      "intro": "White develops Nc3 first. We hit d4 with ...c5 and ...Nc6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and hits d5."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and b2.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with the knight. Later we hit d4 with ...c5 and ...Nc6.",
+          "hint": "Take back on d5 with your knight."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxc3 and ...cxd4, or ...Nb4.",
+        "them": "White will play Nxd5 and Be3."
+      }
+    },
+    {
+      "id": "with-nf3",
+      "title": "1.d4 Nf6 2.c4 g6 3.Nf3 d5 4.cxd5 Nxd5",
+      "kind": "variation",
+      "group": "Other set-ups",
+      "opening": "Neo-Grünfeld Defense: with Nf3",
+      "intro": "We play ...d5 before ...Bg7.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with the knight. Later we hit d4 with ...c5 and ...Nc6.",
+          "hint": "Take back on d5 with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7, ...O-O and ...c5.",
+        "them": "White will play e4 and Nb6, or g3."
+      }
+    },
+    {
+      "id": "goglidze",
+      "title": "3.f3 d5 4.cxd5 Nxd5 5.e4 Nb6",
+      "kind": "variation",
+      "group": "Other set-ups",
+      "opening": "Neo-Grünfeld Defense: Goglidze Attack",
+      "intro": "White prepares e4 with f3. We still hit the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7, on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "f3",
+          "text": "White prepares e4 with f3."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and fight for e4. This is the Grünfeld idea: let White have the center, then hit it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with the knight. Later we hit d4 with ...c5 and ...Nc6.",
+          "hint": "Take back on d5 with your knight."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the whole center."
+        },
+        {
+          "san": "Nb6",
+          "text": "The idea: move the knight back to b6, where it hits c4 and is safe.",
+          "hint": "Move your knight back to b6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7, ...O-O, ...Nc6 and ...e5 or ...c5.",
+        "them": "White will play Nc3, Be3 and Qd2."
+      }
+    }
+  ]
+}

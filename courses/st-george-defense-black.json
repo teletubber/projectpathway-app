@@ -1,0 +1,576 @@
+{
+  "id": "st-george-defense-black",
+  "title": "St. George Defense: 1...a6 (as Black)",
+  "opening": "St. George Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1.e4 a6, then ...b5, ...Bb7, ...e6 and ...c5. It looks odd, but Tony Miles beat world champion Anatoly Karpov with it in 1980. Honest warning: White stands better in theory because we give up the center. Its strength is surprise.",
+    "suits": "Players who want a surprise weapon and a simple set-up.",
+    "keyIdeas": [
+      "Same set-up almost every time: ...a6, ...b5, ...Bb7, ...e6, ...c5.",
+      "The b7 bishop aims at e4. Make White guard it.",
+      "Hit d4 with ...c5 as soon as you can.",
+      "Don't fall far behind in development. Castle in time.",
+      "Don't try ...e5 on move two: it just loses a pawn."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3.Nf3 Bb7 4.Bd3 e6 5.O-O c5 6.c3 Nf6",
+      "kind": "main",
+      "group": "The normal set-up",
+      "opening": "St. George Defense: Polish Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: prepare ...b5 and a bishop on b7 that attacks e4.",
+          "hint": "A little side move that prepares ...b5.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5"
+            }
+          ],
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the full center."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: gain space and make room for the bishop.",
+          "hint": "Carry on with your plan on the queen side.",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: attack e4 from far away.",
+          "hint": "Now attack White's e-pawn from far away.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the other bishop and control d5.",
+          "hint": "Open a path for your other bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. This is how we fight for the center.",
+          "hint": "You gave up the center. Now attack it from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: attack e4 a second time.",
+          "hint": "Attack e4 a second time.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "White pushes and hits our knight."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: use the great square that White's push gave us in the center.",
+          "hint": "Your knight is attacked, but look how strong the center square is."
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4, ...Be7 and castle. The d5 knight is our pride.",
+        "them": "White has space and will attack on the king side."
+      }
+    },
+    {
+      "id": "re1",
+      "title": "7.Re1 cxd4 8.cxd4 Be7",
+      "kind": "variation",
+      "group": "The normal set-up",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "a6",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "b5",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bb7"
+        },
+        {
+          "san": "Bd3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Re1",
+          "text": "White guards e4 with the rook."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap to open the c-file.",
+          "hint": "Open a file for your rook."
+        },
+        {
+          "san": "cxd4",
+          "text": "White has a big center."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: get ready to castle.",
+          "hint": "Your king is still in the middle. Fix that."
+        }
+      ],
+      "plans": {
+        "us": "Castle, play ...d6 or ...d5, and use the c-file.",
+        "them": "White plays Nc3 and may push d5."
+      }
+    },
+    {
+      "id": "nc3",
+      "title": "4.Nc3 b4",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "a6",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "b5",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bb7"
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: chase the guard away and win e4.",
+          "hint": "Chase away the piece that guards e4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "White jumps into the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: ask the knight to leave.",
+          "hint": "Attack the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take e4 when it is safe, and develop quickly.",
+        "them": "White is ahead in development and will try to use it fast."
+      }
+    },
+    {
+      "id": "a4",
+      "title": "3.a4 Bb7 4.axb5 axb5 5.Rxa8 Bxa8",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "a6",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "b5",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "a4",
+          "text": "White attacks b5 at once."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: don't push. Attack e4 instead.",
+          "hint": "Answer an attack with an attack.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "axb5",
+          "text": "White swaps."
+        },
+        {
+          "san": "axb5",
+          "text": "Take back. The a-file opens.",
+          "hint": "Take back."
+        },
+        {
+          "san": "Rxa8",
+          "text": "White swaps rooks."
+        },
+        {
+          "san": "Bxa8",
+          "text": "Our bishop still attacks e4.",
+          "hint": "Take back and keep your eye on e4.",
+          "arrows": [
+            {
+              "from": "a8",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 and hits b5."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: chase the knight that guards e4.",
+          "hint": "Gain time against the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "The knight jumps in."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: attack it, and then take on e4.",
+          "hint": "Attack it again.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the e4 pawn. White's early attack has only helped us.",
+        "them": "White tries to make something of the lead in development."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "3.c4 e6 4.cxb5 axb5 5.Bxb5 Bb7",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "a6",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "b5",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "c4",
+          "text": "White hits b5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: let the b-pawn go for quick development.",
+          "hint": "Develop. The b-pawn isn't worth your time."
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes."
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: open the a-file for our rook.",
+          "hint": "Take back and open the rook's file."
+        },
+        {
+          "san": "Bxb5",
+          "text": "White takes a pawn."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: attack e4, which White's bishop no longer guards.",
+          "hint": "Attack the pawn that White's bishop stopped guarding.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the guard.",
+          "hint": "Pin the piece that guards e4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Attack e4 with ...Nf6 or ...Qh4+, and use both long diagonals.",
+        "them": "White holds with f3 and stays a pawn up."
+      }
+    },
+    {
+      "id": "zilbermints",
+      "title": "Gambit to avoid: 2...e5 just loses a pawn",
+      "kind": "trap",
+      "trapFor": "them",
+      "opening": "St. George Defense: Zilbermints Gambit",
+      "intro": "The Zilbermints Gambit. Know why we don't play it.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "a6",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5",
+          "text": "It opens lines, but ...a6 does nothing here, so White just wins a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nc6",
+          "text": "We attack e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards it. We have no real play for the pawn."
+        }
+      ],
+      "plans": {
+        "us": "Stick to 2...b5 or 2...e6.",
+        "them": "White develops and keeps the extra pawn."
+      }
+    },
+    {
+      "id": "n-stsj",
+      "title": "3.Nf3 Bb7 4.Bd3 d6 5.O-O g6 6.c3 Bg7 (San Jorge)",
+      "kind": "variation",
+      "group": "The normal set-up",
+      "opening": "St. George Defense: San Jorge Variation",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "a6",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "b5",
+          "engineNote": "The St. George gives White the center on purpose. The course says it is worse for us in theory."
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bb7"
+        },
+        {
+          "san": "Bd3"
+        },
+        {
+          "san": "d6",
+          "text": "Cover e5 and keep the wall low.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "g6",
+          "text": "Plan a second fianchetto.",
+          "hint": "Get ready to fianchetto.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "c3",
+          "text": "White holds d4."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White hits b5."
+        },
+        {
+          "san": "Nd7",
+          "text": "Develop. The b5 pawn is held for now.",
+          "hint": "Bring out a knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Re1",
+          "text": "White holds e4."
+        },
+        {
+          "san": "Ngf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and strike with ...c5.",
+        "them": "White has much more space."
+      }
+    }
+  ]
+}

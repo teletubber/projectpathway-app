@@ -1,0 +1,330 @@
+{
+  "id": "end-queen-vs-piece",
+  "title": "Queen Against Knight or Bishop",
+  "opening": "",
+  "section": "endgame",
+  "topic": "Queen endings",
+  "order": 11,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "A queen beats a lone knight or bishop, but not by herself. This course shows how the queen and king work together, how to avoid a knight fork, and how to walk past a bishop on the squares it can't reach.",
+    "suits": "Everyone who wins a queen for a piece and then can't finish the game.",
+    "keyIdeas": [
+      "Bring your king. The queen alone can't win against a careful defender.",
+      "Against a knight: check until king and knight stand on squares your queen can attack at the same time.",
+      "Against a bishop: walk with your king on the squares of the other color. The bishop can never check you there.",
+      "Before every move, look for a knight fork. It's the defender's only trick."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Queen against knight: hunting the knight",
+      "kind": "main",
+      "start": "8/5k2/3Q2n1/8/4K3/8/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qd7+",
+          "text": "The idea: a check from close by. Black's king has few squares and has to keep protecting the knight.",
+          "hint": "Check along the row the king stands on.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kf6",
+          "text": "The king stays next to its knight."
+        },
+        {
+          "san": "Qf5+",
+          "text": "The idea: check from right in front, protected by our king. The king has to go back.",
+          "hint": "Check from right in front of the king. Your own king protects you.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f5",
+              "color": "green"
+            },
+            {
+              "from": "f5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kg7",
+          "text": "Back toward the corner."
+        },
+        {
+          "san": "Qe6",
+          "text": "The idea: a quiet move. It takes f7 and f6 away, and the knight has no good squares left.",
+          "hint": "No check this time. Take away the squares the king wants to use.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "f6",
+              "color": "green"
+            },
+            {
+              "from": "e6",
+              "to": "f7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Nh4",
+          "text": "The knight runs away, but it leaves its king."
+        },
+        {
+          "san": "Qe7+",
+          "text": "The idea: the fork. The queen checks the king and attacks the knight on h4 at the same time.",
+          "hint": "King and knight are apart. Attack both with one move.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g7",
+              "color": "red"
+            },
+            {
+              "from": "e7",
+              "to": "h4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kh8",
+          "text": "The king has to get out of check."
+        },
+        {
+          "san": "Qxh4+",
+          "text": "The knight is gone, and the rest is the basic checkmate.",
+          "hint": "Collect the knight.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "h4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Mate with king and queen. Watch out for stalemate, because Black's king is in the corner.",
+        "them": "Black should keep king and knight next to each other as long as possible."
+      },
+      "intro": "Black's king and knight stay close together. We use checks to pull them apart, and then attack both at once (a fork)."
+    },
+    {
+      "id": "bishop",
+      "title": "Queen against bishop: use the other color",
+      "kind": "variation",
+      "start": "8/8/3kb3/8/3K4/8/2Q5/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qc5+",
+          "text": "The idea: check and push the king back. The queen also covers d5.",
+          "hint": "Push the king back with a check, protected by your king.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kd7",
+          "text": "The king stays next to the bishop."
+        },
+        {
+          "san": "Ke5",
+          "text": "The idea: a dark square, so the bishop can't check us. Our king comes closer and attacks the bishop.",
+          "hint": "Bring your king forward on a square the bishop can't attack.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "e6",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "e5": "green"
+          }
+        },
+        {
+          "san": "Bh3",
+          "text": "The bishop has to leave."
+        },
+        {
+          "san": "Qd6+",
+          "text": "The idea: push the king to the back row.",
+          "hint": "Your king protects d6.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d6",
+              "color": "green"
+            },
+            {
+              "from": "d6",
+              "to": "d7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kc8",
+          "text": "The king is on the edge."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: take b7, b8, c7 and d8 away. The king can hardly move.",
+          "hint": "A quiet move that leaves the king almost no squares.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "d8",
+              "color": "green"
+            },
+            {
+              "from": "b6",
+              "to": "b7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd7",
+          "text": "The only square."
+        },
+        {
+          "san": "Qb7+",
+          "text": "The idea: check from the side. The king has to go along the back row.",
+          "hint": "Check along the row.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "d7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "Back to the edge."
+        },
+        {
+          "san": "Qg7",
+          "text": "The idea: lock the seventh row and take f8 away. Now only our king is missing.",
+          "hint": "Lock the king on the back row, from the other side.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "f8",
+              "color": "green"
+            },
+            {
+              "from": "g7",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "The king's only square."
+        },
+        {
+          "san": "Kd6",
+          "text": "The idea: another dark square. Our king stands opposite Black's, and the mate can't be stopped.",
+          "hint": "Another dark square, face to face with Black's king.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "d7",
+              "color": "green"
+            }
+          ],
+          "highlights": {
+            "d6": "green"
+          }
+        },
+        {
+          "san": "Ke8",
+          "text": "The king's only square."
+        },
+        {
+          "san": "Qe7#",
+          "text": "Checkmate, protected by our king. The bishop never had a chance to help.",
+          "hint": "The queen goes right in front of the king.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e7",
+              "color": "green"
+            },
+            {
+              "from": "e7",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "King on the other color, king of the opponent on the edge, then mate.",
+        "them": "The bishop can only watch."
+      },
+      "intro": "Black's bishop moves on light squares. So our king walks on dark squares, d4, e5 and d6, where the bishop can never bother it."
+    },
+    {
+      "id": "knight-fork",
+      "title": "The knight fork",
+      "kind": "trap",
+      "start": "8/8/8/4k3/2n5/8/4K3/3Q4 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Kd3",
+          "text": "It attacks the knight, but the king and the queen now stand on two squares that a knight can attack at once.",
+          "mistake": true
+        },
+        {
+          "san": "Nb2+",
+          "text": "The fork: check to the king, and the queen on d1 is attacked too."
+        },
+        {
+          "san": "Kc3",
+          "text": "We have to move the king. We attack the knight, but it's too late."
+        },
+        {
+          "san": "Nxd1+",
+          "text": "The queen is gone. A lone knight can't checkmate, so it's a draw instead of a win.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Before you move your king or queen, check every knight jump. Here Kf3 was a safe way forward.",
+        "them": "The fork is the only thing a lone knight can hope for."
+      },
+      "trapFor": "them",
+      "intro": "We're winning easily. We want to chase the knight away with our king. Look carefully at what the knight can do first."
+    }
+  ]
+}

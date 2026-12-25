@@ -1,0 +1,952 @@
+{
+  "id": "end-basic-mates",
+  "title": "Basic Checkmates",
+  "opening": "",
+  "section": "endgame",
+  "topic": "Start here",
+  "order": 1,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The endings you must be able to win without thinking: two rooks, a queen, or a single rook against a lone king. They come at the end of almost every won game. Learn the method once and you'll never have to worry about the 50-move rule or a stalemate again.",
+    "suits": "Everyone. If you only study one endgame course, take this one first.",
+    "keyIdeas": [
+      "A king can only be mated at the edge of the board, so first push it there.",
+      "Take squares away instead of giving checks. A check often lets the king escape.",
+      "With a queen or one rook, your own king has to help.",
+      "Before every quiet move, ask: does the enemy king still have a legal move? If not, it's stalemate and only a draw."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Two rooks: the ladder",
+      "kind": "main",
+      "start": "8/8/8/3k4/8/8/8/RR4K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Ra4",
+          "text": "The idea: build a wall. The rook controls the whole fourth rank, so the king can't come down the board anymore.",
+          "hint": "Don't check. Use one rook to cut the board in two, just below the king.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "h4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc5",
+          "text": "The king walks toward our rooks to attack them."
+        },
+        {
+          "san": "Rh4",
+          "text": "The idea: keep the wall but move far away from the king, so it can't attack the rook.",
+          "hint": "The king comes close to your rook. Keep the same rank, but go far away.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "a4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd5",
+          "text": "The king has to stay above the wall."
+        },
+        {
+          "san": "Rb5+",
+          "text": "The idea: the first step of the ladder. The other rook checks on the fifth rank, and the wall on the fourth keeps the king from coming down.",
+          "hint": "One rook holds the wall. Use the other to check on the next rank.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "h5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kc6",
+          "text": "The king goes up a row and attacks the rook on b5."
+        },
+        {
+          "san": "Rg5",
+          "text": "The idea: again far away, but on the same rank. Now the rooks stand next to each other on the far side.",
+          "hint": "Your rook is attacked. Keep the rank and move far away.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "a5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd6",
+          "text": "The king waits."
+        },
+        {
+          "san": "Rh6+",
+          "text": "The idea: the next step. The lower rook jumps over the other one and checks.",
+          "hint": "The rook on the lower rank climbs over the other one.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "a6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke7",
+          "text": "Pushed back again."
+        },
+        {
+          "san": "Rg7+",
+          "text": "The idea: same again. The rook on h6 is the wall now, and the rook on g5 climbs.",
+          "hint": "Repeat the pattern with the other rook.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "a7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kf8",
+          "text": "The king reaches the edge and attacks our rook."
+        },
+        {
+          "san": "Ra7",
+          "text": "The idea: move away along the seventh rank, so the wall stays. The mate comes next move.",
+          "hint": "Save the rook but keep the seventh rank.",
+          "arrows": [
+            {
+              "from": "a7",
+              "to": "h7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "The king is stuck on the last row."
+        },
+        {
+          "san": "Rh8#",
+          "text": "Checkmate. One rook covers the seventh rank, the other the eighth.",
+          "hint": "The last step of the ladder.",
+          "arrows": [
+            {
+              "from": "h8",
+              "to": "a8",
+              "color": "red"
+            },
+            {
+              "from": "a7",
+              "to": "h7",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Wall, check, wall, check. When the king attacks a rook, slide it to the other side on the same rank.",
+        "them": "The lone king can only try to attack the rooks."
+      },
+      "intro": "Two rooks can do it alone. One rook builds a wall, the other gives check, and the king is pushed back one row at a time, like climbing a ladder."
+    },
+    {
+      "id": "queen",
+      "title": "King and queen",
+      "kind": "variation",
+      "start": "8/8/5k2/8/2Q5/6K1/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qd5",
+          "text": "The idea: a knight's move away from the king (two squares one way, one the other). From there the queen takes the most squares without giving check.",
+          "hint": "No check. Put the queen a knight's move away from the king.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "f6",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Kg6",
+          "text": "The king gets a smaller box to live in."
+        },
+        {
+          "san": "Qe5",
+          "text": "The idea: copy the king. It moved one to the right, so we move one to the right, and we are a knight's move away again.",
+          "hint": "The king went one square to the right. Do the same with the queen."
+        },
+        {
+          "san": "Kf7",
+          "text": "The king goes up and to the left."
+        },
+        {
+          "san": "Qd6",
+          "text": "The idea: same step again, up and to the left. The box shrinks.",
+          "hint": "Copy the king's step."
+        },
+        {
+          "san": "Kg7",
+          "text": "It moves along the second-to-last row."
+        },
+        {
+          "san": "Qe6",
+          "text": "Same again: one to the right.",
+          "hint": "Copy again."
+        },
+        {
+          "san": "Kh7",
+          "text": "The king reaches the edge."
+        },
+        {
+          "san": "Qf6",
+          "text": "Same again. The king can only go back and forth in the corner now.",
+          "hint": "One more copy."
+        },
+        {
+          "san": "Kg8",
+          "text": "The king is on the last row."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: stop copying and lock the door. The queen holds the seventh rank, so the king can only shuffle between g8 and h8.",
+          "hint": "The king is on the back row. Lock it there with the queen on the row in front.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "h7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh8",
+          "text": "Careful: if we copied the king now with Qf7, it would have no move and no check. That's stalemate, a draw."
+        },
+        {
+          "san": "Kg4",
+          "text": "The idea: the queen has done her job, so bring the king. The enemy king always has g8 and h8, so there's no stalemate.",
+          "hint": "The queen stays. Who hasn't helped yet?"
+        },
+        {
+          "san": "Kg8",
+          "text": "The king shuffles."
+        },
+        {
+          "san": "Kg5",
+          "text": "Closer.",
+          "hint": "Keep walking."
+        },
+        {
+          "san": "Kh8",
+          "text": "And back."
+        },
+        {
+          "san": "Kg6",
+          "text": "Our king now protects the squares next to theirs.",
+          "hint": "One more step, so your king supports the queen.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "Its last move."
+        },
+        {
+          "san": "Qg7#",
+          "text": "Checkmate, with the queen protected by our king.",
+          "hint": "Put the queen right in front of the king, protected by yours.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g8",
+              "color": "red"
+            },
+            {
+              "from": "g6",
+              "to": "g7",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Knight's move, copy, lock the edge row, bring the king, mate. Stop copying when the king is in the corner.",
+        "them": "The lone king hopes for a stalemate."
+      },
+      "group": "Queen and rook",
+      "intro": "The simplest method: put the queen a knight's move away from the king and copy what the king does. It has to go to the edge by itself. Then bring your own king."
+    },
+    {
+      "id": "rook-box",
+      "title": "King and rook: push the king back",
+      "kind": "variation",
+      "start": "8/8/8/3k4/R7/3K4/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Ra5+",
+          "text": "The idea: the kings face each other, so our king covers c4, d4 and e4. The check on the fifth rank forces the king up one row.",
+          "hint": "The kings stand face to face. That's the moment for a check.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "h5",
+              "color": "red"
+            },
+            {
+              "from": "d3",
+              "to": "d4",
+              "color": "green"
+            }
+          ],
+          "engineNote": "King and rook against king is always won, so the difference is only in the number of moves. This is the standard method and the easiest one to remember."
+        },
+        {
+          "san": "Kd6",
+          "text": "It has to go up."
+        },
+        {
+          "san": "Kd4",
+          "text": "The idea: follow with the king, so we can repeat the trick one row higher.",
+          "hint": "Follow with your king.",
+          "engineNote": "King and rook against king is always won, so the difference is only in the number of moves. This is the standard method and the easiest one to remember."
+        },
+        {
+          "san": "Kc6",
+          "text": "The king avoids facing ours."
+        },
+        {
+          "san": "Rh5",
+          "text": "The idea: a waiting move that keeps the wall and brings the rook far from the king. Now Black must move.",
+          "hint": "Keep the rook on the same rank, but far away from the king.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "a5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kb6",
+          "text": "The king still doesn't want to face ours."
+        },
+        {
+          "san": "Kc4",
+          "text": "The idea: get closer, but not face to face yet, so that Black has to step in front of us.",
+          "hint": "Move your king next to the enemy king's file, not onto it."
+        },
+        {
+          "san": "Kc6",
+          "text": "Now the kings are face to face, and it's our move."
+        },
+        {
+          "san": "Rh6+",
+          "text": "The idea: the same check, one row higher. The king loses another row.",
+          "hint": "Face to face again. You know what to do.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "a6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kd7",
+          "text": "Pushed back again."
+        },
+        {
+          "san": "Kd5",
+          "text": "We follow.",
+          "hint": "Follow again."
+        },
+        {
+          "san": "Kc7",
+          "text": "The box is down to two rows. Two more steps like this, and the king is on the edge."
+        }
+      ],
+      "plans": {
+        "us": "Repeat: wall, wait until the kings face each other, check. If the rook is attacked, slide it to the other side.",
+        "them": "The king attacks the rook and avoids facing our king for as long as it can."
+      },
+      "group": "Queen and rook",
+      "intro": "With one rook, our king must work too. Kings standing face to face with one square between them are \"in opposition\". When that happens and the king is stuck against our rook, a check pushes it back a row."
+    },
+    {
+      "id": "rook-finish",
+      "title": "King and rook: the finish",
+      "kind": "variation",
+      "start": "3k4/7R/4K3/8/8/8/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kd6",
+          "text": "The idea: face the king. If it's Black's move, it has to step aside, and we'll chase it into the corner.",
+          "hint": "Put your king face to face with theirs.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "It steps aside."
+        },
+        {
+          "san": "Ra7",
+          "text": "The idea: a waiting move. The rook stays on the seventh rank, far from the king, and Black has to move again.",
+          "hint": "You'd like Black to be on the move. Lose a move with your rook on the same rank.",
+          "arrows": [
+            {
+              "from": "a7",
+              "to": "h7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf8",
+          "text": "The king runs toward the corner."
+        },
+        {
+          "san": "Ke6",
+          "text": "The idea: follow, always one file behind the king.",
+          "hint": "Follow, but stay one file behind."
+        },
+        {
+          "san": "Kg8",
+          "text": "It keeps running."
+        },
+        {
+          "san": "Kf6",
+          "text": "Follow.",
+          "hint": "Follow."
+        },
+        {
+          "san": "Kh8",
+          "text": "The corner. There's nowhere left to run."
+        },
+        {
+          "san": "Kg6",
+          "text": "The idea: cover g7 and h7. Black's only move is back to g8, right in front of our king.",
+          "hint": "Take the last squares away, so Black has only one move left.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7",
+              "color": "green"
+            },
+            {
+              "from": "g6",
+              "to": "h7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "Forced: face to face."
+        },
+        {
+          "san": "Ra8#",
+          "text": "Checkmate. Our king covers f7, g7 and h7, and the rook covers the last row.",
+          "hint": "The kings are face to face on the edge.",
+          "arrows": [
+            {
+              "from": "a8",
+              "to": "g8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "At the edge: follow one file behind, wait with the rook, and mate when the king steps in front of yours.",
+        "them": "None. The game is over."
+      },
+      "group": "Queen and rook",
+      "intro": "The king is on the last row and our rook holds the seventh rank. Now we need the kings face to face with Black having just stepped there. A waiting move does the trick."
+    },
+    {
+      "id": "queen-full",
+      "title": "King and queen from start to finish",
+      "kind": "variation",
+      "start": "8/8/8/4k3/8/8/8/3QK3 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qg4",
+          "text": "The idea: a knight's move away from the king. The queen takes the whole fourth row, so the king can't come down.",
+          "hint": "No check. Put the queen a knight's move away from the king.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "a4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd5",
+          "text": "The king stays near the center."
+        },
+        {
+          "san": "Qf4",
+          "text": "The idea: copy the king. It went one step to the left, so our queen does too.",
+          "hint": "Copy the king's step."
+        },
+        {
+          "san": "Kc5",
+          "text": "Another step to the left."
+        },
+        {
+          "san": "Qe4",
+          "text": "The idea: copy again.",
+          "hint": "Copy again."
+        },
+        {
+          "san": "Kd6",
+          "text": "Up and to the right."
+        },
+        {
+          "san": "Qf5",
+          "text": "The idea: up and to the right, too. The box is now three rows high.",
+          "hint": "Copy the king's step again.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "a5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc6",
+          "text": "To the left."
+        },
+        {
+          "san": "Qe5",
+          "text": "Copy.",
+          "hint": "Copy."
+        },
+        {
+          "san": "Kd7",
+          "text": "Up and to the right."
+        },
+        {
+          "san": "Qf6",
+          "text": "Copy. The king has only two rows left.",
+          "hint": "Copy.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "a6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc7",
+          "text": "To the left."
+        },
+        {
+          "san": "Qe6",
+          "text": "Copy.",
+          "hint": "Copy."
+        },
+        {
+          "san": "Kb7",
+          "text": "To the left."
+        },
+        {
+          "san": "Qd6",
+          "text": "Copy.",
+          "hint": "Copy."
+        },
+        {
+          "san": "Kc8",
+          "text": "The king steps onto the last row."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: stop copying and lock the seventh row. The king can only move between a8, b8, c8 and never leaves the edge again.",
+          "hint": "The king is on the back row. Lock it there.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "a7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "It walks back and forth."
+        },
+        {
+          "san": "Kd2",
+          "text": "The idea: now our king comes. The queen doesn't have to move anymore.",
+          "hint": "The queen has done her job. Who comes now?"
+        },
+        {
+          "san": "Kc8",
+          "text": "Back and forth."
+        },
+        {
+          "san": "Kd3",
+          "text": "Closer.",
+          "hint": "Keep walking."
+        },
+        {
+          "san": "Kb8",
+          "text": "Black can only wait."
+        },
+        {
+          "san": "Kd4",
+          "text": "Closer.",
+          "hint": "Keep walking."
+        },
+        {
+          "san": "Kc8",
+          "text": "Waiting."
+        },
+        {
+          "san": "Kd5",
+          "text": "Closer.",
+          "hint": "Keep walking."
+        },
+        {
+          "san": "Kb8",
+          "text": "Waiting."
+        },
+        {
+          "san": "Kc6",
+          "text": "The idea: our king is close enough to protect the queen on b7. The king on b8 still has a8 and c8, so it's not stalemate.",
+          "hint": "One more step, so you can support the queen.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ka8",
+          "text": "Into the corner."
+        },
+        {
+          "san": "Qb7#",
+          "text": "Checkmate, protected by our king.",
+          "hint": "Put the queen right next to the king, protected by yours.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b7",
+              "color": "green"
+            },
+            {
+              "from": "b7",
+              "to": "a8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Copy the king to the edge, lock the row, bring the king, mate.",
+        "them": "The lone king can only hope for a stalemate."
+      },
+      "group": "From start to finish",
+      "intro": "The whole checkmate, from the middle of the board to the end. First the queen pushes the king to the edge alone, then our king walks up. You'll see the same few ideas again and again."
+    },
+    {
+      "id": "rook-full",
+      "title": "King and rook from start to finish",
+      "kind": "variation",
+      "start": "8/8/8/4k3/8/8/8/4K2R w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kd2",
+          "text": "The idea: the king first. The rook can't do anything alone.",
+          "hint": "Bring your king toward the center."
+        },
+        {
+          "san": "Kf6",
+          "text": "Black steps back."
+        },
+        {
+          "san": "Kd3",
+          "text": "Closer to the center.",
+          "hint": "Keep walking.",
+          "engineNote": "King and rook against king is always won, so the difference is only in the number of moves."
+        },
+        {
+          "san": "Kf5",
+          "text": "Black waits."
+        },
+        {
+          "san": "Kd4",
+          "text": "The idea: a strong square in the center. Black's king has to go to the side.",
+          "hint": "Take a central square.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "green"
+            },
+            {
+              "from": "d4",
+              "to": "e4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf6",
+          "text": "Back again."
+        },
+        {
+          "san": "Kd5",
+          "text": "The idea: take e6 and e5 away.",
+          "hint": "Go further up.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e5",
+              "color": "green"
+            },
+            {
+              "from": "d5",
+              "to": "e6",
+              "color": "green"
+            }
+          ],
+          "engineNote": "King and rook against king is always won, so the difference is only in the number of moves."
+        },
+        {
+          "san": "Kg5",
+          "text": "Black tries to get close to our rook."
+        },
+        {
+          "san": "Ke5",
+          "text": "The idea: follow the king and take the f-file away.",
+          "hint": "Follow the king.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f5",
+              "color": "green"
+            },
+            {
+              "from": "e5",
+              "to": "f4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kg4",
+          "text": "Black goes down the board."
+        },
+        {
+          "san": "Rf1",
+          "text": "The idea: the rook builds a wall on the f-file. The king is locked in on two files.",
+          "hint": "Now the rook. Lock the king in on the g and h-files.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "f8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kg3",
+          "text": "The king comes near the rook."
+        },
+        {
+          "san": "Ke4",
+          "text": "The idea: stay close, so the king can cover the rook's wall.",
+          "hint": "Follow with your king."
+        },
+        {
+          "san": "Kg4",
+          "text": "The kings stand face to face now, with one square between them."
+        },
+        {
+          "san": "Rg1+",
+          "text": "The idea: the kings are face to face, so a check pushes Black's king to the edge.",
+          "hint": "Face to face: that's the moment for a check.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "g4",
+              "color": "red"
+            },
+            {
+              "from": "e4",
+              "to": "f4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh4",
+          "text": "The king is on the edge."
+        },
+        {
+          "san": "Ke3",
+          "text": "The idea: go around to cover the way out. The rook on g1 keeps the king on the h-file.",
+          "hint": "Bring your king closer without letting the king out.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "g8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh5",
+          "text": "Black goes the other way."
+        },
+        {
+          "san": "Kf4",
+          "text": "Follow.",
+          "hint": "Follow the king up the board."
+        },
+        {
+          "san": "Kh6",
+          "text": "Up again."
+        },
+        {
+          "san": "Kf5",
+          "text": "Follow.",
+          "hint": "Follow."
+        },
+        {
+          "san": "Kh7",
+          "text": "Up again."
+        },
+        {
+          "san": "Kf6",
+          "text": "Follow.",
+          "hint": "Follow."
+        },
+        {
+          "san": "Kh8",
+          "text": "The corner."
+        },
+        {
+          "san": "Kf7",
+          "text": "The idea: cover g8 and g7. Black has only one move.",
+          "hint": "Take the last squares around the corner.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "g8",
+              "color": "green"
+            },
+            {
+              "from": "f7",
+              "to": "g7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh7",
+          "text": "The only move, and the kings are face to face again."
+        },
+        {
+          "san": "Rh1#",
+          "text": "Checkmate. Our king covers g6, g7 and g8, and the rook covers the h-file.",
+          "hint": "Face to face on the edge.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "King to the center, wall with the rook, check when the kings are face to face.",
+        "them": "The lone king stays in the middle for as long as it can."
+      },
+      "group": "From start to finish",
+      "intro": "The whole checkmate with a rook. Our king does most of the work here. The rook builds a wall and steps in at the right moments."
+    },
+    {
+      "id": "stalemate",
+      "title": "The stalemate trap",
+      "kind": "trap",
+      "start": "8/7k/8/5K2/8/4Q3/8/8 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Qe7+",
+          "text": "A good check. The king has to go to the edge."
+        },
+        {
+          "san": "Kh8",
+          "text": "The king goes into the corner. We could now play Kg6 or Kf6 and mate next move."
+        },
+        {
+          "san": "Qf7",
+          "text": "It looks like the net is closing. But look: the king isn't in check, and g8, g7 and h7 are all covered. Black has no legal move. It's stalemate, and the game is a draw.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "g8",
+              "color": "red"
+            },
+            {
+              "from": "f7",
+              "to": "g7",
+              "color": "red"
+            },
+            {
+              "from": "f7",
+              "to": "h7",
+              "color": "red"
+            }
+          ],
+          "mistake": true
+        }
+      ],
+      "plans": {
+        "us": "When the enemy king is in the corner, always leave it a square or give check. Kg6 would have won at once.",
+        "them": "With nothing left, stalemate is the defender's only hope."
+      },
+      "trapFor": "them",
+      "intro": "The most painful way to lose a full point: we have a queen, the enemy has nothing, and we make one careless move."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "amazon-attack-black",
+  "title": "Amazon Attack: 1.d4 d5 2.Qd3 (as Black)",
+  "opening": "Amazon Attack",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White brings the queen out on move two. We develop with ...Nf6 and ...Bf5 or ...Nc6, hitting the queen with tempo.",
+    "suits": "Players who want a simple answer to an early queen.",
+    "keyIdeas": [
+      "Hit the queen with developing moves.",
+      "Take the center with ...d5 and ...Nf6.",
+      "Castle before opening lines."
+    ]
+  },
+  "lines": [
+    {
+      "id": "amazon",
+      "title": "2.Qd3 c5 3.e3 Nc6 (Amazon Attack)",
+      "kind": "main",
+      "opening": "Amazon Attack",
+      "intro": "White plays 2.Qd3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Qd3",
+          "text": "The Amazon Attack. White's queen comes out early."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4 again.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop. Later ...Nb4 or ...Bf5 can hit White's queen.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf5 or ...c4 to chase the queen, then ...e6 and castle.",
+        "them": "White will play Be2 and castle."
+      }
+    },
+    {
+      "id": "siberian",
+      "title": "2.Nc3 d5 3.Qd3 c5 (Siberian Attack)",
+      "kind": "variation",
+      "opening": "Amazon Attack: Siberian Attack",
+      "intro": "White plays 3.Qd3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Qd3",
+          "text": "The Siberian Attack. White wants e4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop. We will win c5 back.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center with pawns.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Take back on c5 with the bishop, then castle.",
+        "them": "White will play Bg5 and O-O-O."
+      }
+    }
+  ]
+}

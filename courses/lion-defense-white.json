@@ -1,0 +1,452 @@
+{
+  "id": "lion-defense-white",
+  "title": "Lion Defense: 1...d6 2.d4 Nf6 3.Nc3 Nbd7 (as White)",
+  "opening": "Lion Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black sets up for ...e5 with the knight on d7, like a Philidor. We grab space with f4 and develop with Nf3, so Black's ...e5 push lets us open lines.",
+    "suits": "Players who face 1...d6 and want an active plan.",
+    "keyIdeas": [
+      "Take the center with e4 and d4, then play Nc3.",
+      "f4 stops ...e5 from being comfortable.",
+      "If Black opens the center, develop fast and castle.",
+      "The g4 push (Bayonet) is a fun, sharp try."
+    ]
+  },
+  "lines": [
+    {
+      "id": "nbd7-3",
+      "title": "3...Nbd7",
+      "kind": "main",
+      "opening": "Pirc Defense",
+      "intro": "If Black plays ...Nbd7 early, grab space with f4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. Black lets us build a big center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns. Black will try to attack it later.",
+          "hint": "Build a two-pawn center with your d-pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our e4 pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Guard e4 with your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black gets ready for ...e5."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: grab space and fight for e5.",
+          "hint": "Push your f-pawn.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5 again.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back. Our queen is strong in the center.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "c6",
+          "text": "Black stops Nb5 and Nd5."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: develop. Next we castle queenside.",
+          "hint": "Develop your dark-squared bishop."
+        }
+      ],
+      "plans": {
+        "us": "Castle queenside and push e5 or f5.",
+        "them": "Black is cramped."
+      }
+    },
+    {
+      "id": "nbd7-be7",
+      "title": "Trap: 3...Nbd7 4.f4 e5 5.Nf3 Be7? 6.fxe5",
+      "kind": "trap",
+      "trapFor": "us",
+      "opening": "Pirc Defense",
+      "intro": "If Black develops instead of taking on d4, take on e5 and keep the extra pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. Black lets us build a big center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns. Black will try to attack it later.",
+          "hint": "Build a two-pawn center with your d-pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our e4 pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Guard e4 with your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black gets ready for ...e5."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: grab space and fight for e5.",
+          "hint": "Push your f-pawn.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5 again.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "The mistake: Black develops but lets us take on e5.",
+          "mistake": true
+        },
+        {
+          "san": "fxe5",
+          "text": "The idea: take. Black can't take back well: after ...dxe5 dxe5 the knight is kicked again.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take again. The f6 knight is attacked.",
+          "hint": "Take back with your d-pawn."
+        },
+        {
+          "san": "Ng4",
+          "text": "The knight jumps to g4."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: guard e5. We are a pawn up.",
+          "hint": "Guard e5 with your bishop.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4, Qe2 and castle queenside.",
+        "them": "Black is a pawn down."
+      }
+    },
+    {
+      "id": "lion-bayonet",
+      "title": "3...Nbd7 4.g4 (Lion, Bayonet Attack)",
+      "kind": "variation",
+      "opening": "Lion Defense: Bayonet Attack",
+      "intro": "Black plays the Lion set-up with ...Nbd7.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. Black lets us build a big center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns. Black will try to attack it later.",
+          "hint": "Build a two-pawn center with your d-pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our e4 pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Guard e4 with your queenside knight."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black gets ready for ...e5."
+        },
+        {
+          "san": "g4",
+          "text": "The Bayonet Attack. The idea: chase the f6 knight away.",
+          "hint": "Push your g-pawn two squares."
+        },
+        {
+          "san": "h6",
+          "text": "Black stops g5."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: back up g5.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play h3, Bg2 and g5. Grab space on the king side.",
+        "them": "Black will play ...exd4 or ...Nxg4."
+      }
+    },
+    {
+      "id": "lion-claw",
+      "title": "4.f4 e5 5.Nf3 exd4 6.Qxd4 c6 7.Bc4 d5 (Lion Claw Gambit)",
+      "kind": "variation",
+      "opening": "Lion Defense: Anti-Philidor, Lion's Cave, Lion Claw Gambit",
+      "intro": "Black plays the Lion set-up with ...Nbd7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. Black lets us build a big center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns. Black will try to attack it later.",
+          "hint": "Build a two-pawn center with your d-pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our e4 pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Guard e4 with your queenside knight."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black gets ready for ...e5."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: grab space.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "c6",
+          "text": "Black wants ...d5."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4.",
+          "engineNote": "Stockfish prefers 7.Be3. 7.Bc4 is the named Lion Claw Gambit."
+        },
+        {
+          "san": "d5",
+          "text": "The Lion Claw Gambit. Black gives a pawn to open lines."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black hits our queen."
+        },
+        {
+          "san": "Qd3",
+          "text": "The idea: step back and keep an eye on d5.",
+          "hint": "Move your queen to d3."
+        }
+      ],
+      "plans": {
+        "us": "Swap queens if Black checks on e7, then play Bb3 and Be3. The game is about equal.",
+        "them": "Black will play ...Bc5 and ...O-O with active pieces."
+      }
+    },
+    {
+      "id": "lions-jaw",
+      "title": "1...d6 2.d4 Nf6 3.f3 e5 4.dxe5 dxe5 5.Qxd8+ Kxd8 6.Bc4",
+      "kind": "variation",
+      "opening": "Lion Defense: Lion's Jaw",
+      "intro": "We guard e4 with f3 before playing Nc3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a flexible move."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: guard e4 with a pawn. This is the Lion's Jaw.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "The idea: swap queens. Black's king has to take and can't castle.",
+          "hint": "Take Black's queen on d8."
+        },
+        {
+          "san": "Kxd8",
+          "text": "Black's king takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and hit f7.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Be3, Ne2 and Nbc3. We have an easy endgame.",
+        "them": "Black will play ...Ke8 and ...Bc5."
+      }
+    }
+  ]
+}

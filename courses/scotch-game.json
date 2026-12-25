@@ -1,0 +1,5877 @@
+{
+  "id": "scotch-game",
+  "title": "Scotch Game",
+  "opening": "Scotch Game",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Scotch Game starts 1.e4 e5 2.Nf3 Nc6 3.d4. Instead of slow pressure, White opens the center on move three. After 3...exd4 4.Nxd4 our knight sits in the middle and all our pieces have open lines. The course answers every Black reply on moves 3 and 4, and adds the Göring Gambit (4.c3) as an optional sharper choice.",
+    "suits": "Players who like open positions with free piece play and few long theory lines to learn. The plans are simple: develop fast, castle, use the center pawn on e4.",
+    "keyIdeas": [
+      "Open the center early with d4 so all our pieces can move freely.",
+      "The d4 knight is our pride: defend it with Be3 and c3 when Black attacks it.",
+      "If Black attacks e4, develop with tempo (Nc3, e5) rather than defending passively.",
+      "Swap knights on c6 when it splits Black's pawns.",
+      "Don't jump around with the knights before finishing development."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4...Bc5",
+      "kind": "main",
+      "opening": "Scotch Game: Classical Variation",
+      "intro": "The most common reply at club level. Black's bishop attacks d4, so we defend it with natural moves.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We put a pawn in the center. It controls d5 and f5 and opens lines for our queen and light-squared bishop.",
+          "hint": "Start with a center pawn that also frees your queen and light-squared bishop.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop a knight and attack e5 at the same time.",
+          "hint": "Bring out a knight towards the center and make it attack something.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops a knight and defends e5."
+        },
+        {
+          "san": "d4",
+          "text": "The Scotch move. The idea: open the center at once. We attack e5 a second time and challenge Black to decide straight away, so the game becomes open and active.",
+          "hint": "Strike in the center with a pawn that attacks e5 again.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes. Keeping the pawn with ...d6 would leave Black cramped."
+        },
+        {
+          "san": "Nxd4",
+          "text": "We take back with the knight. Now we have a pawn on e4 against none in Black's center, and free lines for all our pieces.",
+          "hint": "Take back with a piece, so it lands in the center.",
+          "highlights": {
+            "d4": "green"
+          }
+        },
+        {
+          "san": "Bc5",
+          "text": "Black develops the bishop with a threat: it attacks our d4 knight."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: defend the knight by developing a new piece. The bishop guards d4 and also blocks the c5 bishop's diagonal.",
+          "hint": "Your d4 knight is attacked. Defend it by developing a new piece.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qf6",
+          "text": "Black adds the queen to the attack on d4. Now d4 is attacked three times (bishop, queen, knight)."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: support d4 with a pawn. Pawns are the best defenders because they're worth the least. It also gives the queen a path to b3 later.",
+          "hint": "d4 is attacked three times. Support it with a pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops the last knight, aiming at g6 or f5."
+        },
+        {
+          "san": "Bc4",
+          "text": "We develop the light-squared bishop to its best diagonal, aiming at f7.",
+          "hint": "Develop your light-squared bishop where it aims at Black's king.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle too. All our minor pieces are out and our king is safe.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Bring the b1 knight to d2, keep the d4 knight strong, and push f4 later to gain space on the kingside.",
+        "them": "Black will play ...Bb6 and ...d6, and look for ...Ne5 to hit our bishop."
+      }
+    },
+    {
+      "id": "cl-ne5",
+      "title": "Classical: 7...Ne5",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Classical Variation",
+      "intro": "Black's knight chases our bishop. We keep it on e2, castle and guard e4 with f3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Nge7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Ne5",
+          "text": "Black's knight attacks our c4 bishop."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: keep the bishop. From e2 it guards g4 and f3, so Black's pieces can't jump in there.",
+          "hint": "Your bishop is attacked. Step back to a square that guards your kingside.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Qg6",
+          "text": "Black's queen moves to g6 and hits e4 and g2."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle, so the g2 pawn is safe. Next we guard e4 with f3.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "d6",
+          "text": "Black supports the e5 knight."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: guard e4 with a pawn and take g4 and e4 away from Black's pieces. Black's queen bites on granite.",
+          "hint": "Guard e4 with a pawn, which also blunts Black's queen.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: develop the last minor piece. It guards e4 and f3 and can come to b3 to kick the c5 bishop.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Kh1 and f4 to chase the e5 knight, or Nb3 to kick the c5 bishop.",
+        "them": "Black will try ...f5 or ...Bb6 and ...c5."
+      }
+    },
+    {
+      "id": "cl-b6",
+      "title": "Classical: 7...b6",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Classical Variation",
+      "intro": "Black prepares ...Bb7. We castle and gain kingside space with f4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Nge7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "b6",
+          "text": "Black plans ...Bb7 to aim at e4 and our kingside."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black's bishop comes to the long diagonal."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: grab space on the kingside and support e5. Our pawns push Black's pieces back.",
+          "hint": "Push your f-pawn to gain space.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "O-O-O",
+          "text": "Black castles on the queenside."
+        }
+      ],
+      "plans": {
+        "us": "Push f5 or e5, and bring the knight to d2 and the queen to e2.",
+        "them": "Black will try ...d5 or ...Na5 to trade our bishop."
+      }
+    },
+    {
+      "id": "cl-bb6",
+      "title": "Classical: 7...Bb6 and 8...d6",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Classical Variation",
+      "intro": "If Black plays ...Bb6 and ...d6, the c7 pawn becomes a target for our knight.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Nge7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bb6",
+          "text": "Black retreats the bishop before we can play Nb3."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "d6",
+          "text": "Black supports e5 and opens the c8 bishop. But c7 is now weak."
+        },
+        {
+          "san": "Nb5",
+          "text": "The idea: jump at the weak c7 square. We threaten Bxb6 and Nxc7+, forking the king and rook.",
+          "hint": "Black's c7 pawn has lost a defender. Attack it with a knight.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the bishop pair with Bxb6, and keep pressing on c7 and d6.",
+        "them": "Black will defend with ...Bxe3 or ...Kd8, and look for ...a6."
+      }
+    },
+    {
+      "id": "millennium",
+      "title": "Classical: 6...Qg6",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Classical Variation, Millennium Variation",
+      "intro": "Black's queen goes to g6. We guard e4 calmly.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Qg6",
+          "text": "Black's queen moves to g6 and hits e4 and g2."
+        },
+        {
+          "san": "Qd3",
+          "text": "The idea: guard e4 with the queen, without blocking any pieces.",
+          "hint": "Guard e4 with your queen.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops the knight."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: develop and guard e4 a second time.",
+          "hint": "Develop your queenside knight so it also guards e4.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play g3 and Bg2, or O-O-O, and push the kingside pawns.",
+        "them": "Black will castle and try ...d5."
+      }
+    },
+    {
+      "id": "cl-5bb6",
+      "title": "Classical: 5...Bb6",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Classical Variation",
+      "intro": "If Black's bishop goes back to b6 too soon, our knight jumps into f5 and wins a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Bb6",
+          "text": "Black retreats the bishop at once. It doesn't put enough pressure on d4."
+        },
+        {
+          "san": "Nf5",
+          "text": "The idea: the knight jumps to f5, aiming at g7 and d6. Black's kingside is in danger.",
+          "hint": "Jump into Black's position with your knight.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "g7",
+              "color": "red"
+            },
+            {
+              "from": "f5",
+              "to": "d6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black counter-attacks in the center."
+        },
+        {
+          "san": "Nxg7+",
+          "text": "The idea: take the pawn with check. Black's king has to move and can't castle any more.",
+          "hint": "Take the g7 pawn with check.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "g7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kf8",
+          "text": "Black's king steps aside and attacks our knight."
+        },
+        {
+          "san": "Nh5",
+          "text": "The idea: save the knight. We're a pawn up and Black's king is stuck.",
+          "hint": "Your knight is attacked. Bring it to safety."
+        }
+      ],
+      "plans": {
+        "us": "Develop with Nc3 and Qd2, and keep the extra pawn.",
+        "them": "Black will try ...dxe4 and ...Qh4 for an attack."
+      }
+    },
+    {
+      "id": "cl-bxd4",
+      "title": "Classical: 5...Bxd4",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Classical Variation",
+      "intro": "Black trades bishops and knights. We take back with the queen, then trade queens into a nice endgame.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Bxd4",
+          "text": "Black trades bishops for our knight."
+        },
+        {
+          "san": "Bxd4",
+          "text": "The idea: take back with the bishop. It's well placed in the center.",
+          "hint": "Take back."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Black trades again."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It's strong in the center, and Black has no pieces to chase it.",
+          "hint": "Take back with your queen.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "g7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qf6",
+          "text": "Black offers a queen trade."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: kick the queen with a pawn and gain space.",
+          "hint": "Kick Black's queen with a pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qb6",
+          "text": "Black still offers the trade."
+        },
+        {
+          "san": "Qxb6",
+          "text": "The idea: trade queens. We've got more space and an easier endgame.",
+          "hint": "Trade queens."
+        },
+        {
+          "san": "axb6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. Black's doubled b-pawns are a long-term weakness.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Nb5, Bd3 and f4, and aim at Black's weak pawns.",
+        "them": "Black will develop with ...Ne7 and ...d6."
+      }
+    },
+    {
+      "id": "cl-nf6",
+      "title": "Classical: 5...Nf6?",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Classical Variation",
+      "intro": "If Black develops with ...Nf6 before ...Qf6, the c5 bishop drops.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Nf6",
+          "text": "A natural move, but it's a blunder: Black's c5 bishop is only defended by... nothing, once our d4 knight moves."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: move the knight with a threat. It attacks the d8 queen, and our e3 bishop now attacks the c5 bishop.",
+          "hint": "Your d4 knight blocks your bishop's attack on c5. Move it with a threat.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d8",
+              "color": "red"
+            },
+            {
+              "from": "e3",
+              "to": "c5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes the knight."
+        },
+        {
+          "san": "Bxc5",
+          "text": "The idea: take the bishop. We've won a piece.",
+          "hint": "Take the c5 bishop.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "c5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Keep the extra piece, castle and trade pieces.",
+        "them": "Black will try ...Nxe4 to win a pawn back."
+      }
+    },
+    {
+      "id": "schmidt",
+      "title": "Black plays 4...Nf6",
+      "kind": "variation",
+      "group": "Black plays 4...Nf6 (Schmidt)",
+      "opening": "Scotch Game: Schmidt Variation",
+      "intro": "Black attacks e4 instead of the knight. We trade and push e5 with gain of time.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We put a pawn in the center. It controls d5 and f5 and opens lines for our queen and light-squared bishop.",
+          "hint": "Start with a center pawn that also frees your queen and light-squared bishop.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop a knight and attack e5 at the same time.",
+          "hint": "Bring out a knight towards the center and make it attack something.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops a knight and defends e5."
+        },
+        {
+          "san": "d4",
+          "text": "The Scotch move. The idea: open the center at once. We attack e5 a second time and challenge Black to decide straight away, so the game becomes open and active.",
+          "hint": "Strike in the center with a pawn that attacks e5 again.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes. Keeping the pawn with ...d6 would leave Black cramped."
+        },
+        {
+          "san": "Nxd4",
+          "text": "We take back with the knight. Now we have a pawn on e4 against none in Black's center, and free lines for all our pieces.",
+          "hint": "Take back with a piece, so it lands in the center.",
+          "highlights": {
+            "d4": "green"
+          }
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops the knight and attacks e4."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: swap first. After the trade Black's pawns are split (c6, c7, a7) and the knight on f6 will be chased.",
+          "hint": "Trade knights before Black gets in ...Nxe4."
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back towards the center."
+        },
+        {
+          "san": "e5",
+          "text": "We gain space with tempo. The f6 knight is attacked and has to move.",
+          "hint": "Push a pawn and attack the f6 knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "Black pins our e5 pawn: if it moves, our king is exposed on the e-file."
+        },
+        {
+          "san": "Qe2",
+          "text": "We break the pin by putting our queen in front of the king. Now e5 is defended too.",
+          "hint": "Defend e5 and break the pin on the e-file.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "Black's knight jumps to the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: chase the knight away from its best square. Our pawns gain space and the knight has to retreat.",
+          "hint": "Kick the knight off d5 with a pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nb6",
+          "text": "Black's knight retreats to b6."
+        },
+        {
+          "san": "Nc3",
+          "text": "We develop our last knight. We are ahead in space and Black's pawns are weak.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Develop with Bd2 and O-O-O, or b3 and Bb2, and keep the e5 pawn strong.",
+        "them": "Black will try ...a5 and ...Ba6 to attack our c4 pawn."
+      }
+    },
+    {
+      "id": "sch-ba6",
+      "title": "Schmidt: 8...Ba6",
+      "kind": "variation",
+      "group": "Black plays 4...Nf6 (Schmidt)",
+      "opening": "Scotch Game: Mieses Variation",
+      "intro": "Black pins our c4 pawn with ...Ba6. We guard it with b3 and fianchetto.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nxc6"
+        },
+        {
+          "san": "bxc6"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Qe7"
+        },
+        {
+          "san": "Qe2"
+        },
+        {
+          "san": "Nd5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Ba6",
+          "text": "Black pins our c4 pawn against the queen."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: guard c4 with a pawn, so the pin doesn't hurt.",
+          "hint": "Guard the c4 pawn with another pawn.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black plans ...Bg7 to hit our e5 pawn."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: fianchetto our own bishop to g2, where it points at d5 and the queenside.",
+          "hint": "Prepare to put your bishop on g2.",
+          "arrows": [
+            {
+              "from": "g3",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop hits e5."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: guard e5 with the bishop.",
+          "hint": "Guard e5 with your dark-squared bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop the last bishop and get ready to castle. Our e5 pawn is well guarded.",
+          "hint": "Develop your light-squared bishop.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, play Nd2 and Rfe1, and keep the e5 pawn.",
+        "them": "Black will try ...f6 or ...d6 to break up our e5 pawn."
+      }
+    },
+    {
+      "id": "sch-ne4",
+      "title": "Schmidt: 6...Ne4",
+      "kind": "variation",
+      "group": "Black plays 4...Nf6 (Schmidt)",
+      "opening": "Scotch Game: Mieses Variation",
+      "intro": "Black's knight jumps to e4. We trade it off and keep a nice space advantage.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nxc6"
+        },
+        {
+          "san": "bxc6"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Ne4",
+          "text": "Black's knight jumps forward instead of going back. It's unstable there."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: challenge the knight at once. If it trades, we're ahead in development.",
+          "hint": "Challenge the e4 knight with a knight of your own.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxd2",
+          "text": "Black trades."
+        },
+        {
+          "san": "Bxd2",
+          "text": "The idea: take back and develop. Our e5 pawn cramps Black.",
+          "hint": "Take back with the bishop."
+        }
+      ],
+      "plans": {
+        "us": "Castle queenside or kingside, play Bd3 and Qe2, and keep the e5 pawn.",
+        "them": "Black will try ...d6 to break up e5."
+      }
+    },
+    {
+      "id": "sch-nd5",
+      "title": "Schmidt: 6...Nd5",
+      "kind": "variation",
+      "group": "Black plays 4...Nf6 (Schmidt)",
+      "opening": "Scotch Game: Mieses Variation",
+      "intro": "Black's knight jumps to d5 without ...Qe7 first. We kick it and develop.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nxc6"
+        },
+        {
+          "san": "bxc6"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nd5",
+          "text": "Black's knight jumps to the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: kick the knight away from its best square.",
+          "hint": "Kick the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nb6",
+          "text": "The knight retreats."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. We have more space.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, O-O and f4, and keep the e5 pawn strong.",
+        "them": "Black will try ...d6 to break up our center."
+      }
+    },
+    {
+      "id": "sch-dxc6",
+      "title": "Schmidt: 5...dxc6",
+      "kind": "variation",
+      "group": "Black plays 4...Nf6 (Schmidt)",
+      "opening": "Scotch Game: Schmidt Variation",
+      "intro": "Black takes back with the d-pawn. We trade queens and develop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nxc6"
+        },
+        {
+          "san": "dxc6",
+          "text": "Black takes back with the d-pawn, opening the d-file for the queen."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "The idea: trade queens with check. Black's king can't castle any more.",
+          "hint": "Trade queens with check.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kxd8",
+          "text": "Black's king takes."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop a knight that guards e4.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Be6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop and hit c7.",
+          "hint": "Develop your dark-squared bishop with a threat.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "c7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle queenside, and use our healthy kingside pawns.",
+        "them": "Black will put the king on c8 and use the bishop pair."
+      }
+    },
+    {
+      "id": "sch-e5",
+      "title": "5.e5 (Alekhine Gambit)",
+      "kind": "variation",
+      "group": "Black plays 4...Nf6 (Schmidt)",
+      "opening": "Scotch Game: Alekhine Gambit",
+      "intro": "A named gambit that Stockfish doesn't trust. 5.Nxc6 is better.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "e5",
+          "text": "The Alekhine Gambit. The idea: push and kick the f6 knight. But Black can just take the pawn.",
+          "hint": "Push your e-pawn, hitting the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 5.Nxc6. After 5.e5 Nxe5 Black is a pawn up."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black's other knight takes the pawn."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: pin the e5 knight on the e-file.",
+          "hint": "Move your queen to e2."
+        },
+        {
+          "san": "Qe7",
+          "text": "Black guards the knight."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: attack the e5 knight again.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black guards the knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready to castle long.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle long and play Nb5 or Ndb5 against c7.",
+        "them": "Black will play ...Nc6 and ...Bd7."
+      }
+    },
+    {
+      "id": "sch-nd2",
+      "title": "5.Nxc6 bxc6 6.Nd2 (Tartakower)",
+      "kind": "variation",
+      "group": "Black plays 4...Nf6 (Schmidt)",
+      "opening": "Scotch Game: Tartakower Variation",
+      "intro": "Instead of 6.e5 we can play the quiet 6.Nd2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nxc6"
+        },
+        {
+          "san": "bxc6"
+        },
+        {
+          "san": "Nd2",
+          "text": "The Tartakower Variation. The idea: guard e4 with the knight, keeping things calm.",
+          "hint": "Develop your knight to d2."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "d5",
+          "text": "Black strikes in the center."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        }
+      ],
+      "plans": {
+        "us": "Play c4 and Qc2 to pressure d5.",
+        "them": "Black will play ...Re8 and ...Qd6."
+      }
+    },
+    {
+      "id": "steinitz",
+      "title": "Black plays 4...Qh4",
+      "kind": "variation",
+      "group": "Black plays 4...Qh4 (Steinitz)",
+      "opening": "Scotch Game: Modern Defense",
+      "intro": "An early queen attack. We develop fast and offer a pawn to get a big lead in development.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We put a pawn in the center. It controls d5 and f5 and opens lines for our queen and light-squared bishop.",
+          "hint": "Start with a center pawn that also frees your queen and light-squared bishop.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop a knight and attack e5 at the same time.",
+          "hint": "Bring out a knight towards the center and make it attack something.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops a knight and defends e5."
+        },
+        {
+          "san": "d4",
+          "text": "The Scotch move. The idea: open the center at once. We attack e5 a second time and challenge Black to decide straight away, so the game becomes open and active.",
+          "hint": "Strike in the center with a pawn that attacks e5 again.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes. Keeping the pawn with ...d6 would leave Black cramped."
+        },
+        {
+          "san": "Nxd4",
+          "text": "We take back with the knight. Now we have a pawn on e4 against none in Black's center, and free lines for all our pieces.",
+          "hint": "Take back with a piece, so it lands in the center.",
+          "highlights": {
+            "d4": "green"
+          }
+        },
+        {
+          "san": "Qh4",
+          "text": "Black's queen comes out early and attacks e4. It looks scary, but bringing the queen out so soon usually costs time."
+        },
+        {
+          "san": "Nc3",
+          "text": "We develop and defend e4 at the same time.",
+          "hint": "Develop a piece that also defends e4.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our c3 knight to the king, so it can't really defend e4 any more."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and offer the e4 pawn. If Black takes it, the queen gets chased and our pieces jump in with threats.",
+          "hint": "Develop your light-squared bishop and get ready to castle. Don't worry about e4."
+        },
+        {
+          "san": "Qxe4",
+          "text": "Black grabs the pawn. Now the queen is in the center, where our pieces can attack it."
+        },
+        {
+          "san": "Nb5",
+          "text": "The idea: threaten Nxc7+, forking the king and rook. Black has to deal with it, and loses more time.",
+          "hint": "Jump a knight towards c7, where it would fork Black's king and rook.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "c7": "red"
+          }
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Black gives up the bishop to break up our pawns."
+        },
+        {
+          "san": "bxc3",
+          "text": "We take back. Our pawns are doubled, but we get open lines for our rook and bishop.",
+          "hint": "Take back with a pawn."
+        },
+        {
+          "san": "Kd8",
+          "text": "Black's king steps out of the knight's fork. Now it can't castle."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle and bring the rook to the e-file, where Black's king and queen are. We are a pawn down but far ahead in development.",
+          "hint": "Get your king safe and your rook towards the open center."
+        }
+      ],
+      "plans": {
+        "us": "Put a rook on e1 against Black's queen and king, then bring the c1 bishop into the attack.",
+        "them": "Black is a pawn up but has to untangle with ...Nf6 and ...Re8 under pressure."
+      }
+    },
+    {
+      "id": "qh4-nf6",
+      "title": "Steinitz: 6...Nf6",
+      "kind": "variation",
+      "group": "Black plays 4...Qh4 (Steinitz)",
+      "opening": "Scotch Game: Modern Defense",
+      "intro": "If Black develops with ...Nf6, an in-between knight move to f5 gives us a big attack.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Qh4"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Be2"
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops instead of taking e4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle and keep offering e4. Our development races ahead.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Bxc3",
+          "text": "Black gives up the bishop to break our pawns."
+        },
+        {
+          "san": "Nf5",
+          "text": "The idea: an in-between move. The knight attacks Black's queen first, before we take back on c3.",
+          "hint": "Before taking back, attack Black's queen with a knight.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "h4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qxe4",
+          "text": "Black's queen grabs e4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: hit the queen again with tempo. Black's queen keeps running while we develop, and our pieces swarm around Black's king.",
+          "hint": "Attack the queen again while developing.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take back on c3, then attack with Re1 and Nxg7+ ideas.",
+        "them": "Black's queen and king are both in danger."
+      }
+    },
+    {
+      "id": "qh4-kd8",
+      "title": "Steinitz: 8...Kd8",
+      "kind": "variation",
+      "group": "Black plays 4...Qh4 (Steinitz)",
+      "opening": "Scotch Game: Modern Defense",
+      "intro": "If Black's king moves instead of taking on c3, we castle and get a big lead in development.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Qh4"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Be2"
+        },
+        {
+          "san": "Qxe4"
+        },
+        {
+          "san": "Nb5"
+        },
+        {
+          "san": "Kd8",
+          "text": "Black's king steps out of the fork without giving up the bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle and bring the rook to the e-file, where Black's queen and king are.",
+          "hint": "Get your king safe and bring a rook to the center."
+        }
+      ],
+      "plans": {
+        "us": "Play Re1, Bf3 and Nxc3, and attack Black's king in the center.",
+        "them": "Black will try ...Bxc3 and ...Nf6."
+      }
+    },
+    {
+      "id": "horwitz-qxd2",
+      "title": "5.Nb5 Bb4+ 6.Bd2 Qxe4+ (Horwitz, Blackburne)",
+      "kind": "variation",
+      "group": "Black plays 4...Qh4 (Steinitz)",
+      "opening": "Scotch Game: Horwitz Attack, Blackburne Variation",
+      "intro": "Against 4...Qh4 we can attack with 5.Nb5 and give up the e4 pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Qh4"
+        },
+        {
+          "san": "Nb5",
+          "text": "The Horwitz Attack. The idea: threaten Nxc7+, forking the king and the a8 rook.",
+          "hint": "Jump your knight to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop and offer the e4 pawn.",
+          "hint": "Block the check with your bishop."
+        },
+        {
+          "san": "Qxe4+",
+          "text": "Black takes e4 with check."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: block the check and get ready to castle.",
+          "hint": "Block with your light-squared bishop."
+        },
+        {
+          "san": "Kd8",
+          "text": "Black's king steps out of the way of Nxc7+."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Black's king is stuck in the middle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bxd2",
+          "text": "Black swaps bishops."
+        },
+        {
+          "san": "Qxd2",
+          "text": "The Blackburne Variation. The idea: take back with the queen and keep the knight on b5.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "a6",
+          "text": "Black kicks the b5 knight."
+        },
+        {
+          "san": "N1c3",
+          "text": "The idea: develop with a hit on Black's queen.",
+          "hint": "Develop your other knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Rfe1 and Bf3. We have a pawn's worth of development.",
+        "them": "Black will play ...Qe5 and ...Nf6."
+      }
+    },
+    {
+      "id": "horwitz-nxd2",
+      "title": "9.Nxd2 Qg6 (Rosenthal)",
+      "kind": "variation",
+      "group": "Black plays 4...Qh4 (Steinitz)",
+      "opening": "Scotch Game: Rosenthal Variation",
+      "intro": "In the Horwitz Attack we can also take back on d2 with the knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Qh4"
+        },
+        {
+          "san": "Nb5"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Bd2"
+        },
+        {
+          "san": "Qxe4+"
+        },
+        {
+          "san": "Be2"
+        },
+        {
+          "san": "Kd8"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "Bxd2"
+        },
+        {
+          "san": "Nxd2",
+          "text": "The idea: take back with the knight so it can come to f3 or c4.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Qg6",
+          "text": "The Rosenthal Variation. Black's queen steps away from the knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: hit the queen and aim at h7.",
+          "hint": "Move your bishop to d3, hitting the queen.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "g6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qh6",
+          "text": "Black's queen steps away."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space and keep the b5 knight secure.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Re1 and Be4. Black's king is stuck on d8.",
+        "them": "Black will play ...Nge7 and ...d6."
+      }
+    },
+    {
+      "id": "qh4-be3",
+      "title": "5.Be3 (Braune)",
+      "kind": "variation",
+      "group": "Black plays 4...Qh4 (Steinitz)",
+      "opening": "Scotch Game: Braune Variation",
+      "intro": "Against 4...Qh4 we can offer the e4 pawn with 5.Be3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Qh4"
+        },
+        {
+          "san": "Be3",
+          "text": "The Braune Variation. The idea: develop and offer the e4 pawn for fast development.",
+          "hint": "Develop your dark-squared bishop to e3."
+        },
+        {
+          "san": "Qxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop with a hit on the queen.",
+          "hint": "Develop your knight to c3, hitting the queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Nb5",
+          "text": "The idea: threaten Nxc7+. The d4 knight jumps out of the way.",
+          "hint": "Jump your d4 knight to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Black takes on c3 with check."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take back with the knight, hitting the queen again.",
+          "hint": "Take back with your b5 knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qe5",
+          "text": "Black's queen steps back."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Re1. Black's queen keeps getting chased.",
+        "them": "Black will play ...d6 and ...Nf6."
+      }
+    },
+    {
+      "id": "qh4-nf3",
+      "title": "5.Nf3 (Fraser)",
+      "kind": "variation",
+      "group": "Black plays 4...Qh4 (Steinitz)",
+      "opening": "Scotch Game: Fraser Variation",
+      "intro": "Against 4...Qh4 we can retreat with 5.Nf3 and give a pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Qh4"
+        },
+        {
+          "san": "Nf3",
+          "text": "The Fraser Variation. The idea: hit the queen and give the e4 pawn for development.",
+          "hint": "Move your knight back to f3, hitting the queen.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "h4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qxe4+",
+          "text": "Black takes e4 with check."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: block the check and get ready to castle.",
+          "hint": "Block with your bishop."
+        },
+        {
+          "san": "Qe7",
+          "text": "Black's queen steps back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Re1 and Nd5 to chase the queen.",
+        "them": "Black will play ...d6 and ...Nf6."
+      }
+    },
+    {
+      "id": "qh4-nf5",
+      "title": "5.Nf5 (Paulsen)",
+      "kind": "variation",
+      "group": "Black plays 4...Qh4 (Steinitz)",
+      "opening": "Scotch Game: Paulsen Variation",
+      "intro": "A named sideline. 5.Nc3 is stronger.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Qh4"
+        },
+        {
+          "san": "Nf5",
+          "text": "The Paulsen Variation. The idea: hit the queen and g7.",
+          "hint": "Jump your knight to f5.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "h4",
+              "color": "red"
+            },
+            {
+              "from": "f5",
+              "to": "g7",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 5.Nc3. After 5.Nf5 Qxe4+ Black is a little better."
+        },
+        {
+          "san": "Qxe4+",
+          "text": "Black takes e4 with check."
+        },
+        {
+          "san": "Ne3",
+          "text": "The idea: block the check with the knight.",
+          "hint": "Block the check with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop with a hit on the queen.",
+          "hint": "Develop your knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qe5",
+          "text": "Black's queen steps back."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: get ready to castle.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Ned5 or Nc4 to chase the queen.",
+        "them": "Black will play ...Bc5 and ...O-O."
+      }
+    },
+    {
+      "id": "check",
+      "title": "Black plays 4...Bb4+",
+      "kind": "variation",
+      "group": "Black's other 4th moves",
+      "opening": "Scotch Game: Malaniuk Variation",
+      "intro": "The check costs Black time: our c3 pawn kicks the bishop again.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We put a pawn in the center. It controls d5 and f5 and opens lines for our queen and light-squared bishop.",
+          "hint": "Start with a center pawn that also frees your queen and light-squared bishop.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop a knight and attack e5 at the same time.",
+          "hint": "Bring out a knight towards the center and make it attack something.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops a knight and defends e5."
+        },
+        {
+          "san": "d4",
+          "text": "The Scotch move. The idea: open the center at once. We attack e5 a second time and challenge Black to decide straight away, so the game becomes open and active.",
+          "hint": "Strike in the center with a pawn that attacks e5 again.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes. Keeping the pawn with ...d6 would leave Black cramped."
+        },
+        {
+          "san": "Nxd4",
+          "text": "We take back with the knight. Now we have a pawn on e4 against none in Black's center, and free lines for all our pieces.",
+          "hint": "Take back with a piece, so it lands in the center.",
+          "highlights": {
+            "d4": "green"
+          }
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "c3",
+          "text": "We block with a pawn and gain time: the bishop is attacked and must move again.",
+          "hint": "Block the check with a move that also attacks the bishop.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "The bishop goes to c5, now attacking our d4 knight."
+        },
+        {
+          "san": "Nxc6",
+          "text": "We swap off the knight so the c5 bishop no longer hits anything, and Black's pawns get split.",
+          "hint": "Trade knights instead of defending d4."
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back towards the center."
+        },
+        {
+          "san": "Bd3",
+          "text": "We develop the bishop to defend e4 and prepare to castle.",
+          "hint": "Develop your light-squared bishop where it also guards e4.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, develop the b1 knight to d2, and use our center pawn on e4.",
+        "them": "Black will develop with ...Nf6, ...d6 and castle."
+      }
+    },
+    {
+      "id": "check-be7",
+      "title": "Black plays 4...Bb4+ and 5...Be7",
+      "kind": "variation",
+      "group": "Black's other 4th moves",
+      "opening": "Scotch Game: Malaniuk Variation",
+      "intro": "Black checks and then retreats to e7. We trade knights and have gained time.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Be7",
+          "text": "Black's bishop retreats to e7."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: swap knights so Black's pawns get split.",
+          "hint": "Trade knights on c6.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your bishop so it guards e4.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black supports the center."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. We have more space and Black has lost time.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play f4 and Nd2, and push e5 or f5.",
+        "them": "Black will develop with ...Nf6 and ...O-O."
+      }
+    },
+    {
+      "id": "nxd4-qf6",
+      "title": "Black plays 4...Nxd4",
+      "kind": "variation",
+      "group": "Black's other 4th moves",
+      "opening": "Scotch Game",
+      "intro": "Black swaps knights. Our queen comes to the center, and if Black offers a trade, we gain space first.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nxd4",
+          "text": "Black trades knights at once. It helps our queen come to the center."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It's strong in the middle, and Black has no knight on c6 to kick it.",
+          "hint": "Take back with your queen.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "g7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qf6",
+          "text": "Black offers a queen trade."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: kick the queen with a pawn and gain space.",
+          "hint": "Kick Black's queen with a pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qb6",
+          "text": "Black still offers the trade."
+        },
+        {
+          "san": "Qxb6",
+          "text": "The idea: trade queens. Black's pawns get doubled.",
+          "hint": "Trade queens."
+        },
+        {
+          "san": "axb6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. We have more space and Black's b-pawns are weak.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Nb5, Bf4 and O-O-O, and attack Black's c7 pawn.",
+        "them": "Black will develop with ...Ne7 and ...Nc6."
+      }
+    },
+    {
+      "id": "nxd4-d6",
+      "title": "Black plays 4...Nxd4 and 5...d6",
+      "kind": "variation",
+      "group": "Black's other 4th moves",
+      "opening": "Scotch Game",
+      "intro": "Black swaps knights and plays ...d6. We develop fast and castle queenside.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Qxd4"
+        },
+        {
+          "san": "d6",
+          "text": "Black opens a path for the c8 bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the f6 knight against the queen.",
+          "hint": "Pin the f6 knight.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle queenside, so our rook joins the d-file against the weak d6 pawn.",
+          "hint": "Castle on the side that puts a rook on the d-file.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push f4 and e5 to break open Black's position.",
+        "them": "Black will castle and try ...c5 to kick our queen."
+      }
+    },
+    {
+      "id": "four-d6",
+      "title": "Black plays 4...d6",
+      "kind": "variation",
+      "group": "Black's other 4th moves",
+      "opening": "Scotch Game",
+      "intro": "Black plays a quiet ...d6. We develop and castle queenside.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "d6",
+          "text": "Black opens a path for the bishop but doesn't challenge our knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop a knight that guards e4.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop and press on the d6 pawn.",
+          "hint": "Develop your dark-squared bishop.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "d6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: connect our pieces and prepare to castle queenside.",
+          "hint": "Prepare to castle queenside.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "c1"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle queenside. Our rook lands on the d-file, and we can push the kingside pawns at Black's king.",
+          "hint": "Castle queenside.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push f3, g4 and h4 to attack Black's king.",
+        "them": "Black will try ...Nxd4 and ...Be6."
+      }
+    },
+    {
+      "id": "four-g6",
+      "title": "Black plays 4...g6",
+      "kind": "variation",
+      "group": "Black's other 4th moves",
+      "opening": "Scotch Game",
+      "intro": "Black fianchettoes. We trade on c6 and push e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "g6",
+          "text": "Black plans ...Bg7. It's slow."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop hits our d4 knight."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: guard the knight with a developing move.",
+          "hint": "Guard your d4 knight.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: trade first, so that e5 comes with tempo.",
+          "hint": "Trade knights on c6.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: kick the f6 knight. It has to go back home.",
+          "hint": "Kick the f6 knight with a pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ng8",
+          "text": "The knight retreats."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: support e5 with another pawn. Black is cramped.",
+          "hint": "Support e5 with a pawn.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with Bd3 and Qd2, and castle queenside.",
+        "them": "Black will try ...d6 or ...f6 to break our pawns."
+      }
+    },
+    {
+      "id": "four-qf6",
+      "title": "Black plays 4...Qf6",
+      "kind": "variation",
+      "group": "Black's other 4th moves",
+      "opening": "Scotch Game",
+      "intro": "Black's queen comes out early. We threaten c7, guard f2, and Black's king loses the right to castle.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Qf6",
+          "text": "Black's queen attacks the d4 knight."
+        },
+        {
+          "san": "Nb5",
+          "text": "The idea: move the knight with a threat. It attacks c7.",
+          "hint": "Move your knight and threaten c7.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "Black ignores c7 and counter-attacks: the queen and bishop both aim at f2, threatening ...Qxf2+."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: guard f2, while keeping the threat on c7.",
+          "hint": "Black threatens to take on f2 with check. Guard f2.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "Black's king guards c7."
+        },
+        {
+          "san": "N5c3",
+          "text": "The idea: bring the knight back to a safe square. Black's king has lost the right to castle.",
+          "hint": "Bring the knight back to safety."
+        }
+      ],
+      "plans": {
+        "us": "Develop with Be3 and Nd2, and castle queenside.",
+        "them": "Black will develop with ...Nge7."
+      }
+    },
+    {
+      "id": "four-nge7",
+      "title": "Black plays 4...Nge7",
+      "kind": "variation",
+      "group": "Black's other 4th moves",
+      "opening": "Scotch Game",
+      "intro": "Black's ...Nge7 and ...g6 run into a pin.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops the knight to e7. It blocks the f8 bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "g6",
+          "text": "Black plans ...Bg7. It's a mistake: the e7 knight is pinned soon."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the e7 knight to the queen.",
+          "hint": "Pin the e7 knight.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: attack the pinned knight a second time. Black can't defend it enough.",
+          "hint": "Attack the pinned knight again.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the e7 knight.",
+        "them": "Black will lose material."
+      }
+    },
+    {
+      "id": "four-d5",
+      "title": "Black plays 4...d5",
+      "kind": "variation",
+      "group": "Black's other 4th moves",
+      "opening": "Scotch Game",
+      "intro": "Black hits back with ...d5. We trade, check, and develop with tempo.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "d5",
+          "text": "Black strikes in the center."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: trade first, so Black's pawns get split.",
+          "hint": "Trade knights on c6.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the pawn."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Qe2+",
+          "text": "The idea: check, so Black can't castle easily.",
+          "hint": "Give a check.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop with tempo, attacking the queen.",
+          "hint": "Develop while attacking Black's queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bd2 and O-O-O, and attack Black's weak pawns.",
+        "them": "Black will try ...Qe6 and ...Nf6."
+      }
+    },
+    {
+      "id": "nxd4-bd3",
+      "title": "4...Nxd4 5.Qxd4 d6 6.Bd3 (Ghulam-Kassim)",
+      "kind": "variation",
+      "group": "Black's other 4th moves",
+      "opening": "Scotch Game: Ghulam-Kassim Variation",
+      "intro": "After 4...Nxd4 5.Qxd4 d6, 6.Bd3 is a simple setup.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Qxd4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Bd3",
+          "text": "The Ghulam-Kassim Variation. The idea: the bishop guards e4 so the queen can stay proudly on d4, and White castles next. Simple and solid.",
+          "hint": "Develop your bishop to d3.",
+          "engineNote": "Stockfish prefers 6.Nc3 (about +1.3), but 6.Bd3 is the named theory move and White is still better (about +0.5)."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Bg5 or f4. Our queen is strong on d4.",
+        "them": "Black will play ...Be7 and ...O-O."
+      }
+    },
+    {
+      "id": "three-d6",
+      "title": "Black plays 3...d6",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Scotch Game",
+      "intro": "Black keeps e5 with ...d6. We trade queens and Black's king can't castle.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6",
+          "text": "Black keeps the pawn on e5, like a Philidor."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take, so Black has to trade queens or lose a pawn.",
+          "hint": "Take on e5.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "The idea: trade queens with check. Black's king can't castle.",
+          "hint": "Trade queens with check.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kxd8",
+          "text": "Black's king takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Aim your bishop at f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f6",
+          "text": "Black guards e5 with the f-pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. Black's king is stuck in the middle.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Be3, O-O-O and Nd5.",
+        "them": "Black will develop with ...Bd6 and ...Nge7."
+      }
+    },
+    {
+      "id": "three-nf6",
+      "title": "Black plays 3...Nf6",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Scotch Game",
+      "intro": "If Black develops with ...Nf6 instead of taking on d4, we push d5 and win a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops instead of defending e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push with tempo. The c6 knight is attacked.",
+          "hint": "Attack the c6 knight with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nb8",
+          "text": "The knight goes back home."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the free pawn.",
+          "hint": "e5 has no defender. Take it.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black kicks our knight."
+        },
+        {
+          "san": "Bb5+",
+          "text": "The idea: check first. Black has to block, and our knight can stay.",
+          "hint": "Give a check before moving your knight.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black blocks with a pawn. A mistake."
+        },
+        {
+          "san": "dxc6",
+          "text": "The idea: take, attacking b7. Black's position falls apart.",
+          "hint": "Take the c6 pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win more material on b7 or with Nxf7.",
+        "them": "Black is losing material."
+      }
+    },
+    {
+      "id": "napoleon",
+      "title": "3...Nxd4 4.Nxd4 exd4 5.Bc4 (Napoleon Gambit)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Scotch Game: Napoleon Gambit",
+      "intro": "When Black swaps on d4, we can develop the bishop before taking back the pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nxd4",
+          "text": "Black swaps knights."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The Napoleon Gambit. The idea: develop first and win back the d4 pawn later.",
+          "hint": "Develop your light-squared bishop to c4."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits the bishop with a pawn."
+        },
+        {
+          "san": "Bxd5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: win back the d4 pawn and guard the bishop.",
+          "hint": "Take the d4 pawn with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Nc3. We have a strong center.",
+        "them": "Black will play ...Be7 and ...O-O."
+      }
+    },
+    {
+      "id": "goring-bb4",
+      "title": "Göring: 5...Bb4",
+      "kind": "variation",
+      "group": "Sharper choice: the Göring Gambit (4.c3)",
+      "opening": "Scotch Game: Göring Gambit, Main Line",
+      "intro": "The Göring Gambit: we give a pawn for fast development. If Black pins with ...Bb4, we castle and attack.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3",
+          "text": "A sharper choice: the Göring Gambit. The idea: offer a pawn (or two) for a big lead in development and open lines against Black's king.",
+          "hint": "Offer a pawn to speed up your development.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes the gambit pawn."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take back and develop. Our knight and bishops come out fast while Black's pieces are still at home.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our c3 knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim the bishop at f7, Black's weakest point.",
+          "hint": "Aim your bishop at f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black supports the center."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle and break the pin. Our lead in development is our compensation for the pawn.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Bxc3",
+          "text": "Black takes the knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "The idea: take back towards the center. The b-file opens for our rook.",
+          "hint": "Take back."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: kick the knight and open lines towards Black's king.",
+          "hint": "Kick the f6 knight with a pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Open the e-file with exd6 or Re1, and attack Black's king.",
+        "them": "Black will try ...dxe5 and ...O-O, keeping the extra pawn."
+      }
+    },
+    {
+      "id": "goring-d6",
+      "title": "Göring: 5...d6",
+      "kind": "variation",
+      "group": "Sharper choice: the Göring Gambit (4.c3)",
+      "opening": "Scotch Game: Göring Gambit",
+      "intro": "Black plays ...d6. We aim queen and bishop at f7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3",
+          "text": "A sharper choice: the Göring Gambit. The idea: offer a pawn (or two) for a big lead in development and open lines against Black's king.",
+          "hint": "Offer a pawn to speed up your development.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes the gambit pawn."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take back and develop. Our knight and bishops come out fast while Black's pieces are still at home.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "d6",
+          "text": "Black opens a path for the c8 bishop."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim the bishop at f7.",
+          "hint": "Aim your bishop at f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: line up queen and bishop against f7. Black has to be careful.",
+          "hint": "Line up your queen behind the bishop, aiming at f7.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, bring the rook to e1, and keep the pressure on f7.",
+        "them": "Black will defend with ...Qd7 or ...Qe7."
+      }
+    },
+    {
+      "id": "goring-d5",
+      "title": "Göring: 4...d5",
+      "kind": "variation",
+      "group": "Sharper choice: the Göring Gambit (4.c3)",
+      "opening": "Scotch Game: Scotch Gambit, Göring Gambit Declined",
+      "intro": "Black declines the gambit with ...d5. We win back the pawn and the game is level.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3",
+          "text": "A sharper choice: the Göring Gambit. The idea: offer a pawn (or two) for a big lead in development and open lines against Black's king.",
+          "hint": "Offer a pawn to speed up your development.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black declines the gambit and hits back in the center."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take, opening lines.",
+          "hint": "Take the pawn."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black's queen takes back."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: win back our pawn. Now material is level.",
+          "hint": "Win back the pawn."
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our f3 knight."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: break the pin and develop.",
+          "hint": "Break the pin by developing your bishop.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block and develop at the same time.",
+          "hint": "Block the check with a developing move."
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black trades."
+        },
+        {
+          "san": "Bxf3",
+          "text": "The idea: take back with the bishop, which now hits the c6 knight.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qc4",
+          "text": "Black's queen stops us from castling."
+        },
+        {
+          "san": "Bxc6+",
+          "text": "The idea: trade off the knight with check. The game is level.",
+          "hint": "Trade bishop for knight with check.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qe2 or Be3 and castle as soon as possible.",
+        "them": "Black will play ...bxc6 and ...Ne7."
+      }
+    },
+    {
+      "id": "goring-nf6",
+      "title": "Göring: 4...Nf6",
+      "kind": "variation",
+      "group": "Sharper choice: the Göring Gambit (4.c3)",
+      "opening": "Scotch Game: Göring Gambit",
+      "intro": "Black develops with ...Nf6. We kick it and take back the pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3",
+          "text": "A sharper choice: the Göring Gambit. The idea: offer a pawn (or two) for a big lead in development and open lines against Black's king.",
+          "hint": "Offer a pawn to speed up your development.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: kick the knight.",
+          "hint": "Kick the f6 knight with a pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "The knight jumps to d5."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: win back the pawn. We have a nice center.",
+          "hint": "Win back the pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Black hits our e5 pawn."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the c6 knight. It's the piece that helps attack e5.",
+          "hint": "Pin the c6 knight.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, play Nc3, and keep the center.",
+        "them": "Black will try ...dxe5 and ...Be7."
+      }
+    },
+    {
+      "id": "goring-d3",
+      "title": "Göring: 4...d3",
+      "kind": "variation",
+      "group": "Sharper choice: the Göring Gambit (4.c3)",
+      "opening": "Scotch Game: Göring Gambit",
+      "intro": "Black pushes ...d3. We take it and enjoy a nice center.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3",
+          "text": "A sharper choice: the Göring Gambit. The idea: offer a pawn (or two) for a big lead in development and open lines against Black's king.",
+          "hint": "Offer a pawn to speed up your development.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "Black pushes the pawn past instead of taking."
+        },
+        {
+          "san": "Bxd3",
+          "text": "The idea: take it and develop.",
+          "hint": "Take the pawn with your bishop."
+        },
+        {
+          "san": "d6",
+          "text": "Black supports the center."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space. We have a big center and an easy game.",
+          "hint": "Grab space with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, h3 and Be3. We have more space.",
+        "them": "Black will develop with ...Be7 and ...O-O."
+      }
+    },
+    {
+      "id": "goring-bc4",
+      "title": "4.c3 dxc3 5.Bc4 Nf6 6.Nxc3 Bb4 (Bardeleben)",
+      "kind": "variation",
+      "group": "Sharper choice: the Göring Gambit (4.c3)",
+      "opening": "Scotch Game: Göring Gambit, Bardeleben Variation",
+      "intro": "In the Göring we can play 5.Bc4 first. A sharp line ends in an even endgame.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3",
+          "text": "The Göring Gambit. The idea: offer a pawn to get fast development and open lines.",
+          "hint": "Push your c-pawn one square to offer a pawn."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Bc4",
+          "text": "The Double Pawn Sacrifice. The idea: develop first and offer the b2 pawn too.",
+          "hint": "Develop your light-squared bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops instead of taking again."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take back with the knight.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Bardeleben Variation. Black pins our knight."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: kick the f6 knight.",
+          "hint": "Push your e-pawn, hitting the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "exf6",
+          "text": "The idea: take the knight.",
+          "hint": "Take the f6 knight."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Black takes with check."
+        },
+        {
+          "san": "bxc3",
+          "text": "The idea: take back.",
+          "hint": "Take back with your b-pawn."
+        },
+        {
+          "san": "dxc4",
+          "text": "Black takes our bishop."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "The idea: swap queens with check.",
+          "hint": "Swap queens with check."
+        },
+        {
+          "san": "Nxd8",
+          "text": "Black takes back."
+        },
+        {
+          "san": "fxg7",
+          "text": "The idea: take g7 and hit the h8 rook.",
+          "hint": "Take the g7 pawn.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rg8",
+          "text": "Black's rook steps away."
+        }
+      ],
+      "plans": {
+        "us": "Play Bh6 and O-O-O or Nd4. The g7 pawn ties Black down.",
+        "them": "Black will play ...Be6 and ...Rxg7."
+      }
+    },
+    {
+      "id": "goring-bc4-cxb2",
+      "title": "5.Bc4 cxb2 6.Bxb2 (Double Pawn Sacrifice)",
+      "kind": "variation",
+      "group": "Sharper choice: the Göring Gambit (4.c3)",
+      "opening": "Scotch Game: Göring Gambit, Double Pawn Sacrifice",
+      "intro": "If Black takes a second pawn, we get two strong bishops for it.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "dxc3"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes a second pawn."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back with the bishop. Now both our bishops aim at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7",
+              "color": "red"
+            },
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block with a piece and develop.",
+          "hint": "Block the check with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our pieces are far ahead in development.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bxc3",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Bxc3",
+          "text": "The idea: take back. The c3 bishop is strong.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        }
+      ],
+      "plans": {
+        "us": "Play e5 and Ng5 or Qd3. Our bishops point at Black's king.",
+        "them": "Black will play ...d6 and ...Re8 to defend."
+      }
+    },
+    {
+      "id": "trap-lolli",
+      "title": "Trap: the knight on f6 gets chased",
+      "kind": "trap",
+      "trapFor": "us",
+      "opening": "Scotch Game: Lolli Variation",
+      "intro": "When Black swaps knights early, our queen is strong in the center and Black's knight can be chased.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nxd4",
+          "text": "Black swaps knights in the center straight away."
+        },
+        {
+          "san": "Nxd4",
+          "text": "We take back with the knight.",
+          "hint": "Take back."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Our queen takes and stands in the center. Black can't easily kick it because there's no knight on c6 any more.",
+          "hint": "Take back with your queen.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "The mistake: it looks natural, but the knight will be chased."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: attack the knight with a pawn. It has no good squares: d5 is covered by our queen and g4 too.",
+          "hint": "Attack the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ng8",
+          "text": "The knight has to go back home. Black has lost a lot of time."
+        },
+        {
+          "san": "Nc3",
+          "text": "We develop with a threat: the knight is heading for d5.",
+          "hint": "Develop a knight towards d5.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "Black tries to attack e5, but the queen walks into trouble."
+        },
+        {
+          "san": "Nd5",
+          "text": "The point: the knight attacks Black's queen and the c7 pawn, with a fork on c7 coming next.",
+          "hint": "Jump into d5 with an attack on the queen.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e7",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "c7",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish slightly prefers Be3 first, but Nd5 is simple and keeps a winning advantage (about +2.5)."
+        }
+      ],
+      "plans": {
+        "us": "Win material with Nxc7+ or keep attacking. Black's pieces are all still at home.",
+        "them": "Black is far behind in development and will lose material."
+      }
+    },
+    {
+      "id": "trap-nb5",
+      "title": "Trap to avoid: the greedy knight jump",
+      "kind": "trap",
+      "trapFor": "them",
+      "opening": "Scotch Game: Classical Variation",
+      "intro": "A tempting knight jump loses a pawn. The calm c3 is better.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "Nb5",
+          "text": "The mistake: the knight jumps forward to attack c7, but this leaves our e3 bishop and the e4 pawn with less protection.",
+          "mistake": true
+        },
+        {
+          "san": "Bxe3",
+          "text": "Black swaps bishops."
+        },
+        {
+          "san": "fxe3",
+          "text": "We take back, but now our king is weaker on the e1-h4 diagonal."
+        },
+        {
+          "san": "Qh4+",
+          "text": "The point: a queen check that also attacks e4."
+        },
+        {
+          "san": "g3",
+          "text": "We block the check."
+        },
+        {
+          "san": "Qxe4",
+          "text": "Black wins the e4 pawn and attacks our h1 rook too."
+        }
+      ],
+      "plans": {
+        "us": "Defend d4 calmly with c3 instead of going for an early attack.",
+        "them": "Black is a pawn up and our pawns are weak."
+      }
+    },
+    {
+      "id": "trap-sea-cadet",
+      "title": "The Sea-Cadet mate",
+      "kind": "trap",
+      "trapFor": "us",
+      "opening": "Scotch Game: Sea-Cadet Mate",
+      "intro": "A famous trap in the Göring: like the Légal trap, we give up our queen and mate with the minor pieces.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3",
+          "text": "A sharper choice: the Göring Gambit. The idea: offer a pawn (or two) for a big lead in development and open lines against Black's king.",
+          "hint": "Offer a pawn to speed up your development.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes the gambit pawn."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take back and develop. Our knight and bishops come out fast while Black's pieces are still at home.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our f3 knight to the queen."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle, and set a trap. The f3 knight isn't really pinned: if Black attacks it, we can give up our queen.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Ne5",
+          "text": "Black attacks our c4 bishop and adds pressure on f3."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: ignore the pin. If Black takes our queen, we checkmate.",
+          "hint": "Your knight is pinned only to the queen. Take on e5 anyway.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxd1",
+          "text": "Black grabs the queen."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "The idea: check with the bishop. The king has only one square.",
+          "hint": "Give check on f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke7",
+          "text": "The king steps up."
+        },
+        {
+          "san": "Nd5#",
+          "text": "Checkmate! Our knights and bishop cover every square around Black's king.",
+          "hint": "Find the checkmate with your other knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "If Black doesn't take the queen, we've still won a pawn on f7 or more.",
+        "them": "Black should have played ...dxe5."
+      }
+    },
+    {
+      "id": "italian-game-hungarian-exd4",
+      "title": "Hungarian: 4...exd4",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Italian Game: Hungarian Defense, Tartakower Variation",
+      "intro": "In the Hungarian, if Black takes on d4, we gambit a pawn and push e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We put a pawn in the center. It controls the squares d5 and f5, and it opens lines for our queen and our light-squared bishop.",
+          "hint": "Start by putting a pawn in the center that also frees your queen and light-squared bishop."
+        },
+        {
+          "san": "e5",
+          "text": "Black copies us and takes their share of the center. Now the e5 pawn is a target we can attack."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop a knight (bring it into play) and attack the e5 pawn at the same time. Knights are best near the center, where they reach the most squares.",
+          "hint": "Bring out a knight towards the center, and make it attack something while you're at it."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops a knight too and defends the e5 pawn. This is the most natural reply."
+        },
+        {
+          "san": "Bc4",
+          "text": "The Italian move. The bishop comes out to an active square and aims at f7, the weakest point in Black's camp because only the king guards it.",
+          "hint": "Develop your light-squared bishop to an active square where it aims at Black's weakest point, f7."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops modestly. The bishop on e7 guards the king but doesn't put any pressure on us."
+        },
+        {
+          "san": "d4",
+          "text": "Because Black is not attacking anything, we take the center at once. Now the e5 pawn is attacked twice.",
+          "hint": "Black is playing passively. Grab more of the center with a pawn that also attacks e5."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes in the center."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: a gambit. We offer the pawn so our pieces come out fast and we get a big center.",
+          "hint": "Offer a pawn: challenge d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and attacks e4."
+        },
+        {
+          "san": "e5",
+          "text": "We kick the knight with tempo.",
+          "hint": "Push your e-pawn and attack the f6 knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "The knight jumps to e4."
+        },
+        {
+          "san": "Bd5",
+          "text": "The idea: hit the e4 knight with the bishop. It has few safe squares, and we'll win back our pawn.",
+          "hint": "Attack the e4 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take back on d4, castle, and use the space from the e5 pawn.",
+        "them": "Black will try ...f5 and ...d6 to hold the knight on e4."
+      }
+    },
+    {
+      "id": "sg-relfsson",
+      "title": "Relfsson Gambit: 4.Bb5",
+      "kind": "variation",
+      "group": "Sharper choice: the Scotch Gambit (4.Bc4)",
+      "opening": "Scotch Game: Relfsson Gambit",
+      "intro": "A Ruy Lopez idea in the Scotch.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the guard of d4 and castle.",
+          "hint": "Pin the knight that guards d4.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "Black holds d4."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Castle before taking back."
+        },
+        {
+          "san": "a6",
+          "text": "Black asks the bishop."
+        },
+        {
+          "san": "Ba4",
+          "text": "Keep the pin.",
+          "hint": "Keep the bishop on the diagonal.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play c3 to open the center.",
+        "them": "Black plays ...Nge7 and castles."
+      }
+    },
+    {
+      "id": "sg-adv",
+      "title": "Scotch Gambit: 4.Bc4 Nf6 5.e5 d5 6.Bb5 Ne4",
+      "kind": "variation",
+      "group": "Sharper choice: the Scotch Gambit (4.Bc4)",
+      "opening": "Scotch Game: Scotch Gambit, Advance Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and aim at f7 before taking back.",
+          "hint": "Develop your bishop toward f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "Hit the knight.",
+          "hint": "Push and hit the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Bb5",
+          "text": "Keep it and pin c6.",
+          "hint": "Move the bishop and pin a knight.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black jumps in."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Take back and hit c6 twice.",
+          "hint": "Take back and add pressure on c6.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on c6, castle and play f3.",
+        "them": "Black plays ...Bd7 and ...Bc5."
+      }
+    },
+    {
+      "id": "sg-king",
+      "title": "Scotch Gambit: 5.e5 Ng4 6.O-O",
+      "kind": "variation",
+      "group": "Sharper choice: the Scotch Gambit (4.Bc4)",
+      "opening": "Scotch Game: Scotch Gambit, Kingside Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Ng4",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle and guard f2.",
+          "hint": "Castle. It also guards f2.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black gets ready to castle."
+        },
+        {
+          "san": "Re1",
+          "text": "Guard e5.",
+          "hint": "Support your far pawn.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black breaks."
+        },
+        {
+          "san": "exd6",
+          "text": "Take.",
+          "hint": "Take the pawn that attacks you.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on d4 and play h3.",
+        "them": "Black takes back on d6 and castles."
+      }
+    },
+    {
+      "id": "sg-cochrane",
+      "title": "Scotch Gambit: 4...Bc5 5.O-O d6 6.c3 Bg4",
+      "kind": "variation",
+      "group": "Sharper choice: the Scotch Gambit (4.Bc4)",
+      "opening": "Scotch Game: Scotch Gambit, Cochrane-Anderssen Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bc5",
+          "text": "Black holds d4."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "d6",
+          "text": "Black stops e5."
+        },
+        {
+          "san": "c3",
+          "text": "Offer a pawn to open lines.",
+          "hint": "Hit d4 again.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins the knight."
+        },
+        {
+          "san": "Qb3",
+          "text": "Hit f7 and b7.",
+          "hint": "One queen move, two targets.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "f7"
+            },
+            {
+              "from": "b3",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "Take f7 first, with check.",
+          "hint": "Take with check before you take back.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Kf8",
+          "text": "Black steps aside."
+        },
+        {
+          "san": "gxf3",
+          "text": "Take the bishop.",
+          "hint": "Take back the piece.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play f4 and attack the king on f8.",
+        "them": "Black develops with ...Nf6 and uses our open king."
+      }
+    },
+    {
+      "id": "sg-london",
+      "title": "Scotch Gambit: 4...Bb4+ 5.c3 dxc3 6.O-O",
+      "kind": "variation",
+      "group": "Sharper choice: the Scotch Gambit (4.Bc4)",
+      "opening": "Scotch Game: Scotch Gambit, London Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "c3",
+          "text": "Block and offer a pawn.",
+          "hint": "Block with a pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: speed. Don't take back yet.",
+          "hint": "Castle and let the pawns hang.",
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e5",
+          "text": "Hit the knight.",
+          "hint": "Push and hit the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qb3 and Ng5 against f7.",
+        "them": "Black plays ...d5 and gives material back."
+      }
+    },
+    {
+      "id": "sg-sarratt",
+      "title": "Scotch Gambit: 4...Bc5 5.Ng5 (Sarratt)",
+      "kind": "variation",
+      "group": "Sharper choice: the Scotch Gambit (4.Bc4)",
+      "opening": "Scotch Game: Scotch Gambit, Sarratt Variation",
+      "intro": "A direct attack on f7. Black can defend.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Ng5",
+          "text": "Hit f7 twice.",
+          "hint": "Add an attacker to f7.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nh6",
+          "text": "Black guards f7."
+        },
+        {
+          "san": "Nxf7",
+          "text": "Start the trades.",
+          "hint": "Start the trades on f7.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nxf7",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "Take with check.",
+          "hint": "Take back with check.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Kxf7",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qh5+",
+          "text": "The idea: check and hit the c5 bishop.",
+          "hint": "One queen move, two targets.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "f7"
+            },
+            {
+              "from": "h5",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Qxc5",
+          "text": "We win the piece back.",
+          "hint": "Take the bishop.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play f4.",
+        "them": "Black plays ...d5 or ...d6 with quick development."
+      }
+    },
+    {
+      "id": "n-swin",
+      "title": "4...Bc5 5.Nxc6 Qf6 (Intermezzo)",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Classical Variation, Intermezzo Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Nxc6",
+          "text": "Trade at once.",
+          "hint": "Trade knights.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Qf6",
+          "text": "Black threatens mate on f2 before taking back."
+        },
+        {
+          "san": "Qf3",
+          "text": "Guard f2 and offer a queen trade.",
+          "hint": "Guard f2 with the queen.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop.",
+          "hint": "Bring out the knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Trade queens or castle long with Be3.",
+        "them": "Black has open lines and a solid center."
+      }
+    },
+    {
+      "id": "n-swco",
+      "title": "Scotch Gambit: 4...Bb4+ 5.c3 dxc3 6.bxc3 Ba5 7.e5 (Cochrane)",
+      "kind": "variation",
+      "group": "Sharper choice: the Scotch Gambit (4.Bc4)",
+      "opening": "Scotch Game: Cochrane Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "c3",
+          "text": "Offer a pawn for speed.",
+          "hint": "Block with a pawn offer.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "bxc3",
+          "text": "Take back and hit the bishop.",
+          "hint": "Take back with the pawn.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Ba5",
+          "text": "Black steps back."
+        },
+        {
+          "san": "e5",
+          "text": "Stop ...Nf6. ...7.O-O is a calmer choice.",
+          "hint": "Push the e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "d5",
+          "text": "Black strikes back."
+        },
+        {
+          "san": "exd6",
+          "text": "Take in passing.",
+          "hint": "Take in passing.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "Qxd6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle and play for speed.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "h1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the open lines for the pawn.",
+        "them": "Black is a pawn up and develops."
+      }
+    },
+    {
+      "id": "n-swcs",
+      "title": "Scotch Gambit: 4...Bc5 5.Ng5 Nh6 6.Nxf7 ... 9.Qxc5 d5 (Cochrane-Shumov)",
+      "kind": "variation",
+      "group": "Sharper choice: the Scotch Gambit (4.Bc4)",
+      "opening": "Scotch Game: Cochrane-Shumov Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Ng5",
+          "text": "Go for f7 at once.",
+          "hint": "Jump forward to hit f7.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nh6",
+          "text": "Black guards f7."
+        },
+        {
+          "san": "Nxf7",
+          "text": "Take anyway.",
+          "hint": "Take on f7 with the knight.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nxf7",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "Take back with check.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Kxf7",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qh5+",
+          "text": "Check and hit c5.",
+          "hint": "Give a check that also hits the bishop.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "f7"
+            },
+            {
+              "from": "h5",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Qxc5",
+          "text": "Win the piece back.",
+          "hint": "Take the bishop.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black opens lines."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle and stay safe.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "h1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play c3 and Bf4 and use the open king.",
+        "them": "Black has a strong center and quick play."
+      }
+    },
+    {
+      "id": "n-swgo",
+      "title": "4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Qd2 d5 8.Nb5 ... 12.exd5 Nb4 (Gottschall)",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Gottschall Variation",
+      "intro": "White grabs a pawn here and gets hit back. 8.Nxc6 is a better 8th move.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Nge7"
+        },
+        {
+          "san": "Qd2",
+          "text": "Support d4 and e3. The Blackburne Attack.",
+          "hint": "Bring the queen up one step.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black strikes."
+        },
+        {
+          "san": "Nb5",
+          "text": "Hit c7. It is too greedy.",
+          "hint": "This line shows a tempting knight jump.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Bxe3",
+          "text": "Black trades."
+        },
+        {
+          "san": "Qxe3",
+          "text": "Take back.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e3"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles and lets c7 go."
+        },
+        {
+          "san": "Nxc7",
+          "text": "Take the pawn.",
+          "hint": "Take on c7.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Rb8",
+          "text": "Black saves the rook."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Take another.",
+          "hint": "Take on d5.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes."
+        },
+        {
+          "san": "exd5",
+          "text": "Take back.",
+          "hint": "Take back with the pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nb4",
+          "text": "Black hits c2 and opens the e-file next."
+        },
+        {
+          "san": "cxb4",
+          "text": "Take it and see.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Qxb2",
+          "text": "Black hits the rook in the corner."
+        },
+        {
+          "san": "Bd3",
+          "text": "Develop and guard c2. The rook is lost anyway.",
+          "hint": "Develop so the king can castle.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Remember to develop before grabbing pawns.",
+        "them": "Black attacks on the e-file and wins back everything."
+      }
+    },
+    {
+      "id": "n-swha",
+      "title": "Scotch Gambit: 5.c3 dxc3 6.O-O cxb2 7.Bxb2 Nf6 8.Ng5 O-O 9.e5 Nxe5 (Hanneken)",
+      "kind": "variation",
+      "group": "Sharper choice: the Scotch Gambit (4.Bc4)",
+      "opening": "Scotch Game: Hanneken Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "dxc3"
+        },
+        {
+          "san": "O-O",
+          "text": "Castle and give more.",
+          "hint": "Get your king safe instead of taking back.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "h1"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "Two strong bishops for two pawns.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Ng5",
+          "text": "Hit f7.",
+          "hint": "Jump forward to hit f7.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "e5",
+          "text": "Chase the guard.",
+          "hint": "Push at the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black gives the knight back."
+        },
+        {
+          "san": "Bxe5",
+          "text": "Take it.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black hits our other bishop."
+        }
+      ],
+      "plans": {
+        "us": "Hold the extra piece and attack.",
+        "them": "Black has three pawns for it."
+      }
+    },
+    {
+      "id": "n-swme",
+      "title": "4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Nc2 (Meitner)",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Meitner Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Nge7"
+        },
+        {
+          "san": "Nc2",
+          "text": "Trade bishops on our terms.",
+          "hint": "Retreat the knight to support e3.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e3"
+            }
+          ]
+        },
+        {
+          "san": "Bxe3",
+          "text": "Black trades."
+        },
+        {
+          "san": "Nxe3",
+          "text": "Take back and look at d5 and f5.",
+          "hint": "Take back with the knight.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e3"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "text": "Get ready to castle.",
+          "hint": "Develop your bishop quietly.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "g1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and use d5.",
+        "them": "Black breaks with ...d5 or ...f5."
+      }
+    },
+    {
+      "id": "n-swgu",
+      "title": "4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bb5 Nd8 (Gunsberg)",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Paulsen, Gunsberg Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Be3"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Nge7"
+        },
+        {
+          "san": "Bb5",
+          "text": "Pin the knight that hits d4. The Paulsen Attack.",
+          "hint": "Pin the knight on c6.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Nd8",
+          "text": "Black steps back to break the pressure."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "h1"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nd2",
+          "text": "Develop.",
+          "hint": "Bring out the last knight.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play f4 with space.",
+        "them": "Black untangles with ...c6 and ...d5."
+      }
+    },
+    {
+      "id": "n-swro",
+      "title": "4...Bc5 5.Nb3 Bb4+ (Romanishin)",
+      "kind": "variation",
+      "group": "Black plays 4...Bc5: other tries",
+      "opening": "Scotch Game: Romanishin Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Nb3",
+          "text": "Hit the bishop. The Potter Variation.",
+          "hint": "Retreat the knight and hit the bishop.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks so our pawn goes to c3."
+        },
+        {
+          "san": "c3",
+          "text": "Block and hit the bishop.",
+          "hint": "Block with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black steps back."
+        },
+        {
+          "san": "f4",
+          "text": "Take space.",
+          "hint": "Push the f-pawn.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black holds e5."
+        },
+        {
+          "san": "Bd3",
+          "text": "Guard e4.",
+          "hint": "Develop and guard e4.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Qf3.",
+        "them": "Black plays ...Nf6 and ...O-O."
+      }
+    },
+    {
+      "id": "n-swvi",
+      "title": "Scotch Gambit: 4...Bc5 5.Ng5 Nh6 6.Qh5 (Vitzthum)",
+      "kind": "variation",
+      "group": "Sharper choice: the Scotch Gambit (4.Bc4)",
+      "opening": "Scotch Game: Vitzthum Attack",
+      "intro": "Very aggressive, but a calm opponent is better here.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bc5"
+        },
+        {
+          "san": "Ng5"
+        },
+        {
+          "san": "Nh6"
+        },
+        {
+          "san": "Qh5",
+          "text": "Add the queen.",
+          "hint": "Bring the queen out to hit f7.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Qe7",
+          "text": "Black guards f7."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle before going further.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "h1"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "h3",
+          "text": "Stop ...Bg4.",
+          "hint": "Take away g4 from the bishop.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play f4 and keep attacking.",
+        "them": "Black is a pawn up and develops with ...Bd7."
+      }
+    }
+  ]
+}

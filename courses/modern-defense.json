@@ -1,0 +1,5359 @@
+{
+  "id": "modern-defense",
+  "title": "Modern Defense",
+  "opening": "Modern Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Modern answers 1.e4 with 1...g6 and 2...Bg7. We keep our knights flexible, play ...d6 and often ...a6 and ...b5, and attack White's center later with ...c5 or ...e5.",
+    "suits": "Players who want one flexible set-up against almost anything. Stockfish gives White a small edge, but the plans are simple.",
+    "keyIdeas": [
+      "Play ...g6, ...Bg7 and ...d6.",
+      "Against most set-ups, grab queenside space with ...a6 and ...b5, then ...Bb7.",
+      "Hit the center later with ...c5 or ...e5.",
+      "Against h4, answer ...h5. Against Bc4 and Qf3, block f7 with ...e6.",
+      "If a knight lands on d5, take it."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: the Tiger, 4.Be3 a6",
+      "kind": "main",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "The Tiger's Modern: ...a6 and ...b5 before anything else.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space. Next ...Bb7 hits e4 and ...c5 hits d4.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 and gets ready for g4 and h4."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop the knight to d7, where it supports ...c5 and doesn't block the g7 bishop.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Nh3",
+          "text": "White's knight heads for f2."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: our second bishop goes to the long diagonal too. It presses on e4.",
+          "hint": "Put your light-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf2",
+          "text": "The knight guards e4 and g4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 with a pawn. Both our bishops aim at White's center.",
+          "hint": "Strike at d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rc8, ...Ngf6 and ...cxd4. Castle when it is safe.",
+        "them": "White will play a4 to break up our queenside pawns."
+      }
+    },
+    {
+      "id": "h4-7",
+      "title": "7.h4",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 6th and 7th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White pushes the h-pawn. We stop it with ...h5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space. Next ...Bb7 hits e4 and ...c5 hits d4.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 and gets ready for g4 and h4."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop the knight to d7, where it supports ...c5 and doesn't block the g7 bishop.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "h4",
+          "text": "White wants h5 to open lines against our king."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: stop h4-h5. Our king can stay in the middle for now.",
+          "hint": "Push your h-pawn two squares to stop h5.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "Nh3",
+          "text": "White's knight heads for g5."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal against e4.",
+          "hint": "Put your light-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 or ...e5 and ...Ngf6. Castle when it is safe.",
+        "them": "White will play Ng5 and a4."
+      }
+    },
+    {
+      "id": "a4-7",
+      "title": "7.a4",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 6th and 7th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White hits b5 with a4. We push past.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space. Next ...Bb7 hits e4 and ...c5 hits d4.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 and gets ready for g4 and h4."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop the knight to d7, where it supports ...c5 and doesn't block the g7 bishop.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White hits our b5 pawn."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: push past and hit the c3 knight.",
+          "hint": "Push your b-pawn to hit the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "White's knight jumps into the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once. If White takes on c5 we take back with the knight.",
+          "hint": "Strike at d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and ...e6 to kick the d5 knight, or take it with the bishop.",
+        "them": "White's knight on d5 looks strong, but it can be kicked."
+      }
+    },
+    {
+      "id": "g4-7",
+      "title": "7.g4",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 6th and 7th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White pushes g4. We hit it with ...h5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space. Next ...Bb7 hits e4 and ...c5 hits d4.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 and gets ready for g4 and h4."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop the knight to d7, where it supports ...c5 and doesn't block the g7 bishop.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "g4",
+          "text": "White grabs space on the kingside."
+        },
+        {
+          "san": "Nb6",
+          "text": "The idea: the knight goes to b6, eyeing c4 and a4.",
+          "hint": "Move your knight to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White keeps our knight out of c4."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: hit White's g4 pawn and open the h-file.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "g4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and ...Nf6. Open the h-file for our rook.",
+        "them": "White will castle long."
+      }
+    },
+    {
+      "id": "ooo-6",
+      "title": "6.O-O-O",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 6th and 7th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White castles long. Our pawns are already moving towards White's king.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space. Next ...Bb7 hits e4 and ...c5 hits d4.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "O-O-O",
+          "text": "White castles long."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop. Our b-pawn is already near White's king.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "h4",
+          "text": "White pushes the h-pawn."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: stop h4-h5.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7, ...c5 and ...b4. Attack White's king.",
+        "them": "White will push e5 or g4."
+      }
+    },
+    {
+      "id": "bd3-6",
+      "title": "6.Bd3",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 6th and 7th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White develops with Bd3. We hit d4 with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space. Next ...Bb7 hits e4 and ...c5 hits d4.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop and support ...c5.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Strike at d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your light-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rc8 and ...Ngf6. Swap on d4 when it helps.",
+        "them": "White will push d5 to block our bishops."
+      }
+    },
+    {
+      "id": "a4-6",
+      "title": "6.a4",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 6th and 7th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White hits b5 with a4. We push past and guard the pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space. Next ...Bb7 hits e4 and ...c5 hits d4.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "a4",
+          "text": "White hits b5 at once."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: push past and hit the c3 knight.",
+          "hint": "Push your b-pawn to hit the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "White's knight jumps to d5."
+        },
+        {
+          "san": "a5",
+          "text": "The idea: guard b4 so the pawn stays.",
+          "hint": "Push your a-pawn to a5 to guard b4.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6 to kick the d5 knight, then ...Bb7 and ...Ne7.",
+        "them": "White's knight on d5 is strong for now."
+      }
+    },
+    {
+      "id": "h4-6",
+      "title": "6.h4",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 6th and 7th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White pushes h4. We develop and stop h5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space. Next ...Bb7 hits e4 and ...c5 hits d4.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "h4",
+          "text": "White pushes the h-pawn at once."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop. The knight guards h5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: stop h4-h5.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7, ...Nbd7 and ...c5.",
+        "them": "White will castle long."
+      }
+    },
+    {
+      "id": "nf3-6",
+      "title": "6.Nf3",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 6th and 7th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White develops with Nf3. We put the bishop on b7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up the queen and bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space. Next ...Bb7 hits e4 and ...c5 hits d4.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your light-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop and support ...c5.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "h4",
+          "text": "White pushes the h-pawn."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: stop h4-h5.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 and ...Ngf6.",
+        "them": "White will play a4."
+      }
+    },
+    {
+      "id": "a4-5",
+      "title": "5.a4",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 5th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White stops ...b5 with a4. We develop like a Pirc.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: now that ...b5 is gone, develop normally like a Pirc.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 or ...b6 and ...e5. The a4 push left b4 weak.",
+        "them": "White has a solid center."
+      }
+    },
+    {
+      "id": "f4-5",
+      "title": "5.f4",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 5th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White pushes f4. We stick to the plan: ...b5 and ...Bb7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White grabs space with f4."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space on the queenside.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: hit e4.",
+          "hint": "Put your light-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop and support ...c5.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 to hit d4.",
+        "them": "White will castle and push e5."
+      }
+    },
+    {
+      "id": "nf3-5",
+      "title": "5.Nf3",
+      "kind": "variation",
+      "group": "Tiger 4.Be3: White's 5th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White develops with Nf3. We play ...b5 and ...Bb7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White plans Qd2 and Bh6 to swap our g7 bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The Tiger's Modern. The idea: get ready for ...b5 and grab space on the queenside before White attacks.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: hit e4.",
+          "hint": "Put your light-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop and support ...c5.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 and ...Ngf6.",
+        "them": "White will play a4 or e5."
+      }
+    },
+    {
+      "id": "nf3",
+      "title": "4.Nf3",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Two Knights Variation",
+      "intro": "White develops normally. We play on the queenside and take a knight that lands on d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5 again.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: hit e4.",
+          "hint": "Put your light-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Re1",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "a4",
+          "text": "White hits b5."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: push past and hit the c3 knight.",
+          "hint": "Push your b-pawn to hit the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "White's knight jumps into the center."
+        },
+        {
+          "san": "Bxd5",
+          "text": "The idea: take it at once. Never let a knight sit on d5.",
+          "hint": "Take the knight on d5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6 and ...Ne7 and castle short.",
+        "them": "White will play c3 to open the queenside."
+      }
+    },
+    {
+      "id": "nf3-a4",
+      "title": "4.Nf3 a6 5.a4",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Two Knights Variation",
+      "intro": "White stops ...b5. We develop like a Pirc and hit d4 with ...Nc6 and ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5 again.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop normally.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qd2",
+          "text": "White lines up for Bh6."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4. Next comes ...e5. The a4 push left the b4 square for our knight too.",
+          "hint": "Develop your queenside knight and hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            },
+            {
+              "from": "c6",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5. If White pushes d5, our knight goes to e7 or b4.",
+        "them": "White will play h3 and d5."
+      }
+    },
+    {
+      "id": "nf3-bd3",
+      "title": "4.Nf3 a6 5.Bd3",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Two Knights Variation",
+      "intro": "White develops the bishop. We pin the knight and hit d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5 again.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the knight that guards d4.",
+          "hint": "Pin the f3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "d1"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit d4 again.",
+          "hint": "Develop your knight and hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5. If White pushes d5, our knight goes to d4.",
+        "them": "White will play h3 or d5."
+      }
+    },
+    {
+      "id": "austrian",
+      "title": "4.f4",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Pseudo-Austrian Attack",
+      "intro": "White builds a huge center with f4. We play on the queenside and hit it later.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White grabs a big center with three pawns."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5. White's big center needs time to support.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: hit e4.",
+          "hint": "Put your light-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop and get ready for ...c5 or ...e5.",
+          "hint": "Develop your queenside knight to d7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 to hit d4, then ...Ngf6 and castle.",
+        "them": "White will push e5 or f5 to attack."
+      }
+    },
+    {
+      "id": "bg5-4",
+      "title": "4.Bg5",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White develops the bishop to g5. We develop and hit d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White develops and eyes e7."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop normally.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "h3",
+          "text": "White stops ...Ng4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Strike at d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qb6 or ...b5 to open the queenside.",
+        "them": "White has space in the center."
+      }
+    },
+    {
+      "id": "bc4-4",
+      "title": "4.Bc4",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White aims at f7. We develop and castle.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. f7 is guarded now.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qe2",
+          "text": "White guards e4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: get ready for ...b5 or ...d5.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bb3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the knight.",
+          "hint": "Pin the f3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7 and ...e5.",
+        "them": "White will play h3 and Be3."
+      }
+    },
+    {
+      "id": "be2-4",
+      "title": "4.Be2",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White plays a quiet system with Be2. We develop like a Pirc.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins nothing yet, but eyes our knight."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: give our queen b6 and a5.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the knight that guards d4.",
+          "hint": "Pin the f3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "d1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, then ...Nbd7 and ...e5.",
+        "them": "White will castle."
+      }
+    },
+    {
+      "id": "h4-4",
+      "title": "4.h4",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White pushes h4. We stop it with ...h5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "h4",
+          "text": "White pushes the h-pawn at once."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop. The knight guards h5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: stop h4-h5.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c6, ...Nbd7 and ...e5.",
+        "them": "White will play Nf3 and Ng5."
+      }
+    },
+    {
+      "id": "g3-4",
+      "title": "4.g3",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Standard Defense",
+      "intro": "White fianchettoes. We develop and hit d4 with ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5. We still keep the g8 knight at home, so ...e5 or ...c5 stay possible.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White fianchettoes too."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White stops ...Bg4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop guards e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4.",
+          "hint": "Strike at d4 with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...exd4 and ...Re8, or ...Nc6.",
+        "them": "White will play Nge2 and O-O."
+      }
+    },
+    {
+      "id": "tal-gambit",
+      "title": "4.Nf3 c6 5.Bg5 Qb6 6.Qd2 Qxb2 (Tal Gambit)",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Two Knights Variation, Suttles Variation, Tal Gambit",
+      "intro": "Against 4.Nf3 we can grab the b2 pawn. It's sharp.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c6",
+          "text": "The idea: get ready for ...Qb6 or ...b5.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Bg5",
+          "text": "White develops."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: hit b2.",
+          "hint": "Move your queen to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White offers the b2 pawn. This is the Tal Gambit."
+        },
+        {
+          "san": "Qxb2",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the b2 pawn."
+        },
+        {
+          "san": "Rb1",
+          "text": "White hits our queen."
+        },
+        {
+          "san": "Qa3",
+          "text": "The idea: step away.",
+          "hint": "Move your queen to a3."
+        }
+      ],
+      "plans": {
+        "us": "Play ...h6, ...Nd7 and ...Nb6. Keep the extra pawn.",
+        "them": "White will play Bc4 and O-O for an attack."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "3.c4",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Averbakh System",
+      "intro": "White plays c4 too. We hit d4 with ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space with c4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4 at once, like a King's Indian.",
+          "hint": "Strike at d4 with your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nge2",
+          "text": "White guards d4."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap to open the long diagonal for our g7 bishop.",
+          "hint": "Swap pawns on d4.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit the d4 knight.",
+          "hint": "Develop your knight with an attack on d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White guards the knight."
+        },
+        {
+          "san": "Nge7",
+          "text": "The idea: develop the other knight behind the f-pawn, so it doesn't block our g7 bishop.",
+          "hint": "Develop your kingside knight to e7."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...f5 or ...Re8 to hit e4.",
+        "them": "White will castle and play Qd2."
+      }
+    },
+    {
+      "id": "bc4",
+      "title": "3.Bc4",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Bishop Attack",
+      "intro": "White aims at f7 with bishop and queen. Block with ...e6 and play on.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qf3",
+          "text": "White threatens Qxf7 mate!"
+        },
+        {
+          "san": "e6",
+          "text": "The idea: block the bishop's line to f7. Always check for this threat.",
+          "hint": "Block the attack on f7.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Ne2",
+          "text": "White develops."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "Nbc3",
+          "text": "White develops."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5 to kick the c4 bishop.",
+          "hint": "Prepare to kick White's bishop with your b-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...b5, ...Bb7 and ...Ne7. Our position is solid.",
+        "them": "White will castle and play Bb3."
+      }
+    },
+    {
+      "id": "nf3-3",
+      "title": "3.Nf3",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Geller's System",
+      "intro": "A calm system. We develop like a Pirc and hit the center with ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and get ready for ...e5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 to hit d4, then ...Re8.",
+        "them": "White will play Re1 and Nbd2."
+      }
+    },
+    {
+      "id": "f4-3",
+      "title": "3.f4",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Three Pawns Attack",
+      "intro": "White pushes f4 early. We hit d4 with ...c5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White pushes the f-pawn too (the Three Pawns Attack)."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once. White's f4 left the dark squares weak.",
+          "hint": "Strike at d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop e5 and keep the center closed.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6 to open the center, or ...b5.",
+        "them": "White's pawns look big but leave holes."
+      }
+    },
+    {
+      "id": "bd3-3",
+      "title": "3.Bd3?",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Wind Gambit",
+      "intro": "White forgets about d4. We take it.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4 with the bishop but leaves d4 unguarded."
+        },
+        {
+          "san": "Bxd4",
+          "text": "The idea: take the free pawn. Our bishop was already hitting it.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "f4",
+          "text": "White grabs space for the pawn."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: bring the bishop home.",
+          "hint": "Move your bishop back to g7."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: get ready for ...d5.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "Nh6",
+          "text": "The idea: develop the knight towards f5.",
+          "hint": "Develop your knight to h6, heading for f5.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "f5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf5, ...c5 and castle. We are a pawn up.",
+        "them": "White has space for the pawn."
+      }
+    },
+    {
+      "id": "c3-3",
+      "title": "3.c3",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Geller's System",
+      "intro": "White guards d4 with c3. We play like against 3.Nf3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops. This is the same as 3.Nf3 d6 4.c3."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Nbd7 and ...e5.",
+        "them": "White will play Bd3 and O-O."
+      }
+    },
+    {
+      "id": "be3-3",
+      "title": "3.Be3",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense",
+      "intro": "White plays Be3 first. It's the main line by another move order.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4",
+          "text": "White builds a two-pawn center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, where it already presses on d4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White develops the bishop first."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5.",
+          "hint": "Control e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops. This is the main line by another order."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: the Tiger plan: ...b5 next.",
+          "hint": "Prepare ...b5 with your a-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...b5, ...Bb7 and ...Nd7.",
+        "them": "White will play Qd2."
+      }
+    },
+    {
+      "id": "bucker",
+      "title": "3.Bc4 b5 (Bücker Gambit)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Bishop Attack, Bücker Gambit",
+      "intro": "A gambit against 3.Bc4. White stays a bit better.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "b5",
+          "text": "The Bücker Gambit. The idea: give a pawn to pull the bishop away and get ...c5 in.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "Stockfish prefers 3...d6. 3...b5 is a named gambit and gives White an edge."
+        },
+        {
+          "san": "Bxb5",
+          "text": "White takes."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "Bxc6",
+          "text": "White swaps."
+        },
+        {
+          "san": "dxc6",
+          "text": "The idea: take back and open the d-file.",
+          "hint": "Take back with your d-pawn."
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check and win the c5 pawn back.",
+          "hint": "Check with your queen on a5."
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qxc5",
+          "text": "The idea: take back. Our bishops are active.",
+          "hint": "Take the c5 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...O-O and ...Rb8.",
+        "them": "White will play Nc3 and O-O."
+      }
+    },
+    {
+      "id": "dunworthy",
+      "title": "3.c4 d5 4.exd5 c6 5.dxc6 Bxd4 (Dunworthy)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Dunworthy Variation",
+      "intro": "A gambit against 3.c4. Our bishops get very active.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit the center at once.",
+          "hint": "Push your d-pawn two squares.",
+          "engineNote": "Stockfish prefers 3...d6. 3...d5 is the named Dunworthy Variation; it gives White a bit more of an edge."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: offer a pawn to open lines.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "dxc6",
+          "text": "White takes."
+        },
+        {
+          "san": "Bxd4",
+          "text": "The Dunworthy Variation. The idea: take the d4 pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "cxb7",
+          "text": "White takes on b7."
+        },
+        {
+          "san": "Bxb7",
+          "text": "The idea: take back. Our bishops are very active.",
+          "hint": "Take back with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qb6, ...Nf6 and ...O-O.",
+        "them": "White will play Qb3 and Nf3."
+      }
+    },
+    {
+      "id": "mongredien",
+      "title": "3.Nf3 b6 (Mongredien)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Mongredien Defense, with Nf3",
+      "intro": "A double fianchetto against 3.Nf3. White keeps more space.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "b6",
+          "text": "The Mongredien Defense. The idea: put both bishops on long diagonals.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "h4",
+          "text": "White attacks on the kingside."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: stop h5.",
+          "hint": "Push your h-pawn two squares."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Bg5",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7, ...Nbd7 and ...c5.",
+        "them": "White will play Qd2 and O-O-O."
+      }
+    },
+    {
+      "id": "ptero-declined",
+      "title": "3.c4 c5 4.Nf3 d6 5.Be2 Qa5+ (Pterodactyl Declined)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Semi-Averbakh Variation, Pterodactyl Variation Declined",
+      "intro": "Against 3.c4 we can hit d4 with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: keep the center solid.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check and pin the queenside.",
+          "hint": "Check with your queen on a5."
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: develop and hit the f3 knight, which guards d4.",
+          "hint": "Develop your bishop to g4.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Bxf3 to win d4.",
+        "them": "White will play d5 or O-O."
+      }
+    },
+    {
+      "id": "westermann",
+      "title": "3.Bd2 (Westermann Gambit)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Modern Defense: Westermann Gambit",
+      "intro": "Against 3.Bd2 we take the d4 pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Bd2",
+          "text": "The Westermann Gambit. White offers the d4 pawn."
+        },
+        {
+          "san": "Bxd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "Bc3",
+          "text": "White offers a bishop swap."
+        },
+        {
+          "san": "Bf6",
+          "text": "The idea: keep the bishop.",
+          "hint": "Move your bishop back to f6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop e5.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Bg7 and ...Nf6. We're a pawn up.",
+        "them": "White will play e5 to open lines."
+      }
+    },
+    {
+      "id": "nc3-2",
+      "title": "2.Nc3",
+      "kind": "variation",
+      "group": "White's 2nd moves",
+      "opening": "Modern Defense",
+      "intro": "White plays Nc3 and f4 without d4. We take d4 with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops first."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White pushes f4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: take control of d4, like a Sicilian.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and control d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...e6 and ...Nge7.",
+        "them": "White will play Bc4 or Bb5."
+      }
+    },
+    {
+      "id": "f4-2",
+      "title": "2.f4",
+      "kind": "variation",
+      "group": "White's 2nd moves",
+      "opening": "Modern Defense",
+      "intro": "White pushes f4 at once. We hit e4 with ...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "f4",
+          "text": "White pushes f4 without d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4 at once. White's f4 left e4 without pawn support.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit the base of White's pawns from the side.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and control d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7, ...Nh6 and ...Bg4.",
+        "them": "White's pawns on e5 and f4 cramp us a little."
+      }
+    },
+    {
+      "id": "bc4-2",
+      "title": "2.Bc4",
+      "kind": "variation",
+      "group": "White's 2nd moves",
+      "opening": "Modern Defense",
+      "intro": "White aims at f7 with Bc4 and Qf3. Block with ...e6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. The idea: fianchetto the bishop to g7 straight away and keep every other piece flexible. We let White take the center and attack it later.",
+          "hint": "Prepare to put your dark-squared bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Qf3",
+          "text": "White threatens Qxf7 mate!"
+        },
+        {
+          "san": "e6",
+          "text": "The idea: block the bishop's line to f7.",
+          "hint": "Block the attack on f7.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Ne2",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: take space in the center.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Nge7 and ...d5.",
+        "them": "White's queen came out early."
+      }
+    },
+    {
+      "id": "monkey",
+      "title": "2.Bc4 Bg7 3.Qf3 e6 4.d4 Bxd4 (Monkey's Bum)",
+      "kind": "variation",
+      "group": "White's 2nd moves",
+      "opening": "Modern Defense: Bishop Attack, Monkey's Bum",
+      "intro": "When White plays an early queen and d4, we take the pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Qf3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "d4",
+          "text": "White offers the d4 pawn."
+        },
+        {
+          "san": "Bxd4",
+          "text": "The idea: take the free pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: get ready for ...Nc6 and ...Bf6.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Qg3",
+          "text": "White's queen eyes g6."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf6 and ...Nge7. We're a pawn up.",
+        "them": "White will play Nge2 and h4."
+      }
+    },
+    {
+      "id": "masur",
+      "title": "2...Nh6? (Masur Gambit)",
+      "kind": "variation",
+      "group": "White's 2nd moves",
+      "opening": "Modern Defense: Masur Gambit",
+      "intro": "A named gambit to avoid.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nh6",
+          "text": "The mistake: the knight goes to the edge, where it can be swapped off.",
+          "hint": "Develop your knight to h6.",
+          "mistake": true
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: hit e4.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "Bxh6",
+          "text": "White takes the knight."
+        },
+        {
+          "san": "Bxh6",
+          "text": "The idea: take back.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "exf5",
+          "text": "White takes."
+        },
+        {
+          "san": "O-O",
+          "text": "The mistake: castling into an open f-file and weak g6. 7...d5 was better.",
+          "hint": "Castle.",
+          "mistake": true
+        }
+      ],
+      "plans": {
+        "us": "Don't play 2...Nh6. Play 2...Bg7 instead.",
+        "them": "White will play Bd3 and fxg6 against our king."
+      }
+    },
+    {
+      "id": "pt-austrian",
+      "title": "3.f4 c5 4.Nf3 Qa5+ (Austriadactylus)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Austrian, Austriadactylus Western",
+      "intro": "Against 3.f4, hit d4 with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: the Pterodactyl queen. It pins or checks and eyes the dark squares with the g7 bishop.",
+          "hint": "Check with your queen on a5.",
+          "engineNote": "Stockfish prefers 4...cxd4. 4...Qa5+ is the named Pterodactyl move; White gets a small edge."
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks with the knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Bd2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take the center pawn.",
+          "hint": "Take on d4 with your c-pawn."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: hit the d4 knight and b2.",
+          "hint": "Move your queen to b6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...d6 and ...Nc6. Hit White's loose center.",
+        "them": "White will play Nb3 and Bd3."
+      }
+    },
+    {
+      "id": "pt-pteranodon",
+      "title": "3.f4 c5 4.c3 Qa5 (Pteranodon)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Austrian, Pteranodon",
+      "intro": "White guards d4 with c3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4 with a pawn."
+        },
+        {
+          "san": "Qa5",
+          "text": "The Pteranodon. The idea: pin the c3 pawn so d4 is weak.",
+          "hint": "Move your queen to a5."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: block the d5 pawn and open the c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...O-O and ...e6. Hit White's pawn chain.",
+        "them": "White will play Na3 and Nf3."
+      }
+    },
+    {
+      "id": "pt-grand-prix",
+      "title": "2.Nc3 Bg7 3.f4 c5 4.Nf3 Qa5 (Grand Prix Pterodactyl)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Austrian, Grand Prix Pterodactyl",
+      "intro": "White plays a Grand Prix set-up.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: the Pterodactyl queen. It pins or checks and eyes the dark squares with the g7 bishop.",
+          "hint": "Move your queen to a5.",
+          "engineNote": "Stockfish prefers 4...Nc6. 4...Qa5 is the named Pterodactyl move; White gets a small edge."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: open the c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nh6 or ...Nf6, then ...O-O.",
+        "them": "White will play d3 and Ng5 or Qe1."
+      }
+    },
+    {
+      "id": "pt-central",
+      "title": "3.c4 c5 4.Nc3 d6 5.Be3 Qa5 (Central, Anhanguera)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Central, Anhanguera",
+      "intro": "White builds a big center with c4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and open the c8 bishop.",
+          "hint": "Push your d-pawn one square.",
+          "engineNote": "Stockfish prefers 4...cxd4. 4...d6 is the named Anhanguera move order."
+        },
+        {
+          "san": "Be3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: the Pterodactyl queen. It pins or checks and eyes the dark squares with the g7 bishop.",
+          "hint": "Move your queen to a5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Nf6. Pressure d4 and c3.",
+        "them": "White will play Nge2 or d5."
+      }
+    },
+    {
+      "id": "pt-central-benoni",
+      "title": "4.d5 d6 5.Nc3 Qa5 (Benoni Quetzalcoatlus)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Central, Benoni Quetzalcoatlus",
+      "intro": "White pushes d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5",
+          "text": "White grabs space."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: hold the dark squares.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: the Pterodactyl queen. It pins or checks and eyes the dark squares with the g7 bishop.",
+          "hint": "Move your queen to a5.",
+          "engineNote": "Stockfish prefers 5...Bxc3+. 5...Qa5 is the named Quetzalcoatlus move."
+        },
+        {
+          "san": "Bd2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...Nbd7 and ...e5 or ...b5.",
+        "them": "White will play Bd3 and Nf3."
+      }
+    },
+    {
+      "id": "pt-central-gambit",
+      "title": "4.Nc3 d6 5.dxc5 Qa5 (Quetzalcoatlus Gambit)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Central, Quetzalcoatlus Gambit",
+      "intro": "White takes on c5.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and open the c8 bishop.",
+          "hint": "Push your d-pawn one square.",
+          "engineNote": "Stockfish prefers 4...cxd4. 4...d6 is the named Anhanguera move order."
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Qa5",
+          "text": "The Quetzalcoatlus Gambit. The idea: pin the c3 knight and win it back.",
+          "hint": "Move your queen to a5.",
+          "engineNote": "Stockfish prefers 5...Bxc3+. 5...Qa5 is the named Quetzalcoatlus Gambit, but it is risky."
+        },
+        {
+          "san": "cxd6",
+          "text": "White takes again."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: take the knight with check.",
+          "hint": "Take the c3 knight with check."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qxc3+",
+          "text": "The idea: take a pawn with check.",
+          "hint": "Take the c3 pawn with check."
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qe5",
+          "text": "The idea: hit e4 and d6.",
+          "hint": "Move your queen to e5."
+        }
+      ],
+      "plans": {
+        "us": "Take on d6 next. Our king side is weak without the g7 bishop.",
+        "them": "White will play Nf3 and Bc3 to hunt our king. This is hard for Black."
+      }
+    },
+    {
+      "id": "pt-king",
+      "title": "3.g3 c5 4.Nf3 Qa5+ (King Pterodactyl)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Fianchetto, King Pterodactyl",
+      "intro": "White fianchettoes.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "g3",
+          "text": "White fianchettoes too."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: the Pterodactyl queen. It pins or checks and eyes the dark squares with the g7 bishop.",
+          "hint": "Check with your queen on a5."
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: hit d4 and b2.",
+          "hint": "Move your queen to b6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4 and ...Nc6.",
+        "them": "White will play Bc3 and Bg2."
+      }
+    },
+    {
+      "id": "pt-rhamph",
+      "title": "3.g3 c5 4.dxc5 Qa5+ (Rhamphorhynchus)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Fianchetto, Rhamphorhynchus",
+      "intro": "White takes on c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "g3",
+          "text": "White fianchettoes too."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check and win the c5 pawn back.",
+          "hint": "Check with your queen on a5."
+        },
+        {
+          "san": "c3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qxc5",
+          "text": "The idea: take the pawn back.",
+          "hint": "Take the c5 pawn with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...d6 and ...O-O.",
+        "them": "White will play Ne2 and Bg2."
+      }
+    },
+    {
+      "id": "pt-western",
+      "title": "3.Nf3 c5 4.Be3 Qa5+ (Western, Anhanguera)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Western, Anhanguera",
+      "intro": "White develops with Nf3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Be3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: the Pterodactyl queen. It pins or checks and eyes the dark squares with the g7 bishop.",
+          "hint": "Check with your queen on a5.",
+          "engineNote": "Stockfish prefers 4...Nf6. 4...Qa5+ is the named Pterodactyl move; White gets a small edge."
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4, ...Nc6 and ...d6.",
+        "them": "White will play Qd2 and castle long."
+      }
+    },
+    {
+      "id": "pt-western-sirocco",
+      "title": "2.Nf3 Bg7 3.d4 c5 4.Bc4 cxd4 5.Nxd4 Qa5+ (Western, Siroccopteryx)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Western, Siroccopteryx",
+      "intro": "White plays Bc4 early.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: fianchetto the bishop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check. The queen hits the c4 bishop too.",
+          "hint": "Check with your queen on a5."
+        },
+        {
+          "san": "c3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...O-O.",
+        "them": "White will play Qe2 and O-O."
+      }
+    },
+    {
+      "id": "pt-sirocco",
+      "title": "3.Nc3 c5 4.Nf3 Qa5 5.Bc4 (Sicilian, Siroccopteryx)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Pterodactyl Defense: Sicilian, Siroccopteryx",
+      "intro": "White plays Bc4 and leaves d4 weak.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: the Pterodactyl queen. It pins or checks and eyes the dark squares with the g7 bishop.",
+          "hint": "Move your queen to a5.",
+          "engineNote": "Stockfish prefers 4...cxd4. 4...Qa5 is the named Pterodactyl move."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7 and leaves d4 weak."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take d4. Now the c3 knight is attacked twice.",
+          "hint": "Take on d4 with your c-pawn."
+        },
+        {
+          "san": "Ng5",
+          "text": "White goes for f7."
+        },
+        {
+          "san": "Nh6",
+          "text": "The idea: guard f7 first. The c3 knight is still attacked, so we win a piece next.",
+          "hint": "Develop your knight to h6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White's knight steps back."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: take the knight. We are a piece up.",
+          "hint": "Take the c3 knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...O-O. Keep the extra piece.",
+        "them": "White will play b4 to chase our queen and attack."
+      }
+    },
+    {
+      "id": "pterodactyl-defense-nf3-order",
+      "title": "1.Nf3 c5 2.c4 g6 3.d4 Bg7 4.e4 Qa5+ 5.Nc3 d6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense",
+      "intro": "We reach the Pterodactyl after 1.Nf3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side, like a Symmetrical English.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check from a5. White must block, and our queen joins the fight for c3 and d2. This queen move is the Pterodactyl.",
+          "hint": "Give check with your queen on a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bxc3+ or ...Nf6 and ...O-O.",
+        "them": "White will play d5 and Bd2."
+      },
+      "group": "Reached from other openings"
+    },
+    {
+      "id": "z-fian",
+      "title": "2.d4 f5 (Fianchetto Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Modern Defense: Fianchetto Gambit",
+      "intro": "This breaks open our own king. Avoid it in real games.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "f5",
+          "text": "Hit e4. It opens our own king.",
+          "hint": "Attack e4 with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "exf5",
+          "text": "White takes."
+        },
+        {
+          "san": "d5",
+          "text": "Block the center and open the bishop.",
+          "hint": "Put a pawn in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "fxg6",
+          "text": "White takes again."
+        },
+        {
+          "san": "hxg6",
+          "text": "Open the h-file.",
+          "hint": "Take back toward the center.",
+          "arrows": [
+            {
+              "from": "h7",
+              "to": "g6"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Hit d4.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the h-file and ...Bg4.",
+        "them": "White is a pawn up with a safe king."
+      }
+    },
+    {
+      "id": "z-mitten",
+      "title": "2.d4 Bg7 3.Nc3 d5 (Mittenberger Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Modern Defense: Lizard Defense, Mittenberger Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "d5",
+          "text": "A Scandinavian with the bishop on g7.",
+          "hint": "Hit e4 with the queen's pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nf6",
+          "text": "Go after d5 with pieces.",
+          "hint": "Develop and hit d5.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White holds it."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle first.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Head for b6.",
+          "hint": "Bring the knight around to hit d5.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "b6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nb6 and win d5 back.",
+        "them": "White gets a bit more space."
+      }
+    },
+    {
+      "id": "z-norw",
+      "title": "2.d4 Nf6 3.e5 Nh5 4.Be2 d6 (Norwegian Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Modern Defense: Norwegian Defense, Norwegian Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6",
+          "text": "Invite the pawn forward.",
+          "hint": "Develop and hit e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "e5",
+          "text": "White pushes."
+        },
+        {
+          "san": "Nh5",
+          "text": "Go to the edge.",
+          "hint": "Move the knight to the edge.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White hits it."
+        },
+        {
+          "san": "d6",
+          "text": "Leave it there. If White takes, the g-file opens.",
+          "hint": "Hit e5 instead of moving.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "f4",
+          "text": "White builds the center."
+        },
+        {
+          "san": "Ng7",
+          "text": "Step back to safety.",
+          "hint": "Retreat the knight.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg4",
+          "text": "Get the bishop out.",
+          "hint": "Develop your bishop to pin the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hit the center with ...dxe5 and ...c5.",
+        "them": "White has much more space."
+      }
+    },
+    {
+      "id": "n-mdba",
+      "title": "3.Nc3 c6 4.Bc4 d6 5.Qe2 (Anti-Modern)",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Anti-Modern",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "c6",
+          "text": "Plan ...b5 and ...d5.",
+          "hint": "Make a small pawn move.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Qe2",
+          "text": "White supports e5. This is the Anti-Modern."
+        },
+        {
+          "san": "b5",
+          "text": "Hit the bishop.",
+          "hint": "Gain time on the bishop.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bb3",
+          "text": "White steps back."
+        },
+        {
+          "san": "a5",
+          "text": "Threaten ...a4 to trap the bishop.",
+          "hint": "Push the a-pawn at the bishop.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "a4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White makes room."
+        },
+        {
+          "san": "Bxd4",
+          "text": "Take the loose pawn. The white queen left d4.",
+          "hint": "A center pawn has no guard.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White hits our wing."
+        },
+        {
+          "san": "b4",
+          "text": "Hit the knight.",
+          "hint": "Push past and hit the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We are a pawn up. Finish development safely.",
+        "them": "White has quick play against f7."
+      }
+    },
+    {
+      "id": "n-mdbn",
+      "title": "3.Nc3 b6 4.h4 (Mongredien)",
+      "kind": "variation",
+      "group": "3.Nc3 d6: White's 4th moves",
+      "opening": "Modern Defense: Mongredien Defense, with Nc3",
+      "intro": "A double fianchetto. White has more space, so 3...d6 is easier.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "b6",
+          "text": "Plan a second fianchetto.",
+          "hint": "This line shows a double fianchetto.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "Hit e4.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White holds e4."
+        },
+        {
+          "san": "d6",
+          "text": "Stop e5.",
+          "hint": "Cover e5 with a pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nd7",
+          "text": "Plan ...c5 or ...e5.",
+          "hint": "Bring out a knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Strike with ...c5 or ...e5 before White pushes.",
+        "them": "White has a big center."
+      }
+    },
+    {
+      "id": "n-mdbs",
+      "title": "3.c4 c5 with Nf3 Qb6 (Semi-Averbakh, Polish)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Modern Defense: Semi-Averbakh Variation, Polish Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Qb6",
+          "text": "Hit b2 and d4. The Polish Variation.",
+          "hint": "Bring the queen out toward b2.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxc5",
+          "text": "Take back.",
+          "hint": "Take with the queen.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "d6",
+          "text": "Open a path for the bishop.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bg4",
+          "text": "Pin the knight that guards d4.",
+          "hint": "Pin the knight on f3.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxc3",
+          "text": "Damage the pawns.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit e4.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hit c4 and e4.",
+        "them": "White has two bishops and more space."
+      }
+    },
+    {
+      "id": "n-mdbq",
+      "title": "3.c4 d6 4.Nf3 c5 5.dxc5 Qa5+ (Pterodactyl Accepted)",
+      "kind": "variation",
+      "group": "Another plan: the Pterodactyl (...c5 and ...Qa5)",
+      "opening": "Modern Defense: Semi-Averbakh Variation, Pterodactyl Variation Accepted",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.4; the Modern is a sound, flexible choice all the same."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4.",
+          "hint": "Hit the center from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qa5+",
+          "text": "Check and win the pawn back.",
+          "hint": "Check with the queen.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks and hits the queen."
+        },
+        {
+          "san": "Qxc5",
+          "text": "Take the pawn back.",
+          "hint": "Take with the queen.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Bg4 to use d4.",
+        "them": "White gains time on our queen with b4 or Be3."
+      }
+    }
+  ]
+}

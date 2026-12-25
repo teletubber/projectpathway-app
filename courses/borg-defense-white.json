@@ -1,0 +1,251 @@
+{
+  "id": "borg-defense-white",
+  "title": "Borg Defense: 1...g5 (as White)",
+  "opening": "Borg Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...g5 weakens Black's kingside. We take the center and attack the g5 pawn with our c1 bishop. Black often has to give up a pawn.",
+    "suits": "Anyone who wants to punish 1...g5.",
+    "keyIdeas": [
+      "Take the center with d4.",
+      "Hit g5 with Bxg5 or h4.",
+      "Develop fast and castle; Black's kingside is loose.",
+      "Against the ...e5 gambit, take the pawn."
+    ]
+  },
+  "lines": [
+    {
+      "id": "borg",
+      "title": "1...g5 2.d4 h6 3.h4 g4 (Borg, Troon Gambit)",
+      "kind": "main",
+      "opening": "Borg Defense: Troon Gambit",
+      "intro": "Black pushes the g-pawn two squares.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "g5",
+          "text": "The Borg Defense. Black's g-pawn leaves the king weak."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "h6",
+          "text": "Black guards g5."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: hit g5 at once.",
+          "hint": "Push your h-pawn two squares."
+        },
+        {
+          "san": "g4",
+          "text": "The Troon Gambit. Black pushes past."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c3."
+        },
+        {
+          "san": "d6",
+          "text": "Black makes a small center."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4."
+        }
+      ],
+      "plans": {
+        "us": "Play Nge2, Ng3 and Qd3. Black's king side is full of holes.",
+        "them": "Black will play ...c6 and ...Nd7."
+      }
+    },
+    {
+      "id": "borg-bg7",
+      "title": "2...Bg7 (Borg Gambit)",
+      "kind": "variation",
+      "opening": "Borg Defense: Borg Gambit",
+      "intro": "Black fianchettoes and gives g5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "g5",
+          "text": "The Borg Defense. Black's g-pawn leaves the king weak."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "The Borg Gambit. Black hits d4 and leaves g5."
+        },
+        {
+          "san": "Bxg5",
+          "text": "The idea: take the free pawn.",
+          "hint": "Take the g5 pawn with your bishop."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Nbd2 and Bd3. We are a pawn up.",
+        "them": "Black will play ...Qb6 and ...cxd4."
+      }
+    },
+    {
+      "id": "borg-zilbermints",
+      "title": "2...e5 (Borg, Zilbermints Gambit)",
+      "kind": "variation",
+      "opening": "Borg Defense: Zilbermints Gambit",
+      "intro": "Black gives a pawn with ...e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "g5",
+          "text": "The Borg Defense. Black's g-pawn leaves the king weak."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Zilbermints Gambit. Black hits d4."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: hit the g5 pawn.",
+          "hint": "Push your h-pawn two squares."
+        },
+        {
+          "san": "g4",
+          "text": "Black pushes past."
+        },
+        {
+          "san": "Qxg4",
+          "text": "The idea: take the pawn. We are two pawns up.",
+          "hint": "Take the g4 pawn with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Develop with Nc3 and Bb5. Black's king side is wide open.",
+        "them": "Black will play ...h6 and ...Bg7."
+      }
+    },
+    {
+      "id": "borg-d4",
+      "title": "1...g5 2.Bxg5 Bg7 (Borg Gambit)",
+      "kind": "variation",
+      "opening": "Borg Defense: Borg Gambit",
+      "intro": "Black plays 1...g5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g5",
+          "text": "The Borg Gambit. Black offers the g-pawn."
+        },
+        {
+          "san": "Bxg5",
+          "text": "The idea: take the free pawn.",
+          "hint": "Take on g5 with your bishop."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop hits d4."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 with a pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: develop and get ready for c3.",
+          "hint": "Develop your knight to d2."
+        }
+      ],
+      "plans": {
+        "us": "Play c3, Ngf3 and Bd3. We are a pawn up.",
+        "them": "Black will play ...c5 and ...Qb6."
+      }
+    }
+  ]
+}

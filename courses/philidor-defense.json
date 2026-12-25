@@ -1,0 +1,5354 @@
+{
+  "id": "philidor-defense",
+  "title": "Philidor Defense",
+  "opening": "Philidor Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "Philidor's Defense answers 1.e4 e5 2.Nf3 with 2...d6. We guard e5 with a pawn and build a solid position. Our main plan swaps on d4 and develops: ...Nf6, ...Be7, castle and ...Re8.",
+    "suits": "Players who like solid, simple positions and don't want to learn the Ruy Lopez or Italian. Stockfish gives White a small edge, as in most quiet defenses.",
+    "keyIdeas": [
+      "Guard e5 with ...d6.",
+      "The simplest plan: ...exd4, ...Nf6, ...Be7, castle and ...Re8.",
+      "If White plays slowly (f3, Be3), hit back with ...d5.",
+      "Against Bc4 without d4, develop ...Be7 before ...Nf6.",
+      "Watch f7: after ...Nd7 and Bc4, never play ...Be7."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: the Exchange, 3...exd4",
+      "kind": "main",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "The simplest way to play the Philidor: swap on d4, develop, castle and put a rook on e8. Stockfish gives White a small edge, as in most quiet defenses.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the open e-file, where it presses on White's e4 pawn.",
+          "hint": "Put a rook on the open e-file.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White develops."
+        },
+        {
+          "san": "Bf8",
+          "text": "The idea: step the bishop back so the rook sees all the way to e4.",
+          "hint": "Move your bishop back to f8."
+        },
+        {
+          "san": "Qd2",
+          "text": "White connects the rooks."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: control d5 and get ready for ...d5 or ...Qb6.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7, ...Qb6 or ...d5 to free our game.",
+        "them": "White will play Rad1 and Bf3 to hold e4."
+      }
+    },
+    {
+      "id": "x-f4",
+      "title": "8.f4",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: White's 6th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White pushes f4. We keep the same set-up.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the open e-file.",
+          "hint": "Put a rook on the open e-file."
+        },
+        {
+          "san": "f4",
+          "text": "White guards e4 with the f-pawn's help and eyes e5."
+        },
+        {
+          "san": "Bf8",
+          "text": "The idea: step the bishop back so the rook sees e4.",
+          "hint": "Move your bishop back to f8."
+        },
+        {
+          "san": "Bf3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: control d5 and b5.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7, ...Qb6 or ...c5 to hit d4.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "x-be3",
+      "title": "7.Be3 Re8 8.f3",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: White's 6th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "If White is slow, we hit the center with ...d5 at once.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the open e-file.",
+          "hint": "Put a rook on the open e-file."
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn, but it's slow."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike in the center at once. The e8 rook backs it up.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...dxe4 and ...Bb4. Our pieces are very active.",
+        "them": "White's king is still in the middle."
+      }
+    },
+    {
+      "id": "x-bf4",
+      "title": "6.Bf4",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: White's 6th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White plans to castle long. We swap knights and get our pawns moving towards White's king.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Bf4",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qd2",
+          "text": "White gets ready to castle long."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and swap off the strong d4 knight.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O-O",
+          "text": "White castles long."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: swap knights.",
+          "hint": "Take the d4 knight."
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5, attacking White's king.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b5, ...Bb7 and ...c5. Attack on the queenside.",
+        "them": "White will attack on the kingside with g4."
+      }
+    },
+    {
+      "id": "x-bc4",
+      "title": "6.Bc4",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: White's 6th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White aims at f7. We castle, then hit the bishop with ...c6 and ...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: get ready for ...d5, hitting the c4 bishop.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit the center and the bishop.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: take back.",
+          "hint": "Take back with your c-pawn."
+        },
+        {
+          "san": "Bb3",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 or ...Bc5. Our pieces are free.",
+        "them": "White will attack our d5 pawn."
+      }
+    },
+    {
+      "id": "x-g3",
+      "title": "6.g3",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: White's 6th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White fianchettoes. Same plan: castle, ...Re8 and ...Bf8.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "g3",
+          "text": "White fianchettoes."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop guards e4."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the e-file.",
+          "hint": "Put a rook on the open e-file."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bf8",
+          "text": "The idea: step back so the rook sees e4.",
+          "hint": "Move your bishop back to f8."
+        },
+        {
+          "san": "h3",
+          "text": "White stops ...Bg4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: control d5.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7 and ...Qb6.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "x-qf3",
+      "title": "6.Qf3",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: White's 6th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White's queen comes out. We castle and hit the e3 bishop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Qf3",
+          "text": "White's queen comes out early."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "Ng4",
+          "text": "The idea: jump at the e3 bishop. The bishop pair would be ours.",
+          "hint": "Jump your knight to g4.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e3",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on e3 and play ...Bf6 and ...Nc6.",
+        "them": "White's queen is exposed on f3."
+      }
+    },
+    {
+      "id": "x-be3-6",
+      "title": "6.Be3",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: White's 6th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White castles long. We attack with our queenside pawns.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qd2",
+          "text": "White gets ready to castle long."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: control d5 and b5. Our pawns get ready to attack.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "O-O-O",
+          "text": "White castles long."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: attack White's king with our pawns.",
+          "hint": "Push your b-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b4, ...Qa5 and ...Bb7.",
+        "them": "White will attack with g4 and g5."
+      }
+    },
+    {
+      "id": "x-bg5",
+      "title": "6.Bg5?",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: White's 6th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White's Bg5 doesn't pin anything: our bishop on e7 guards the queen.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight, but it isn't a real pin."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn. If White takes on e7, we take back.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "Bxe7",
+          "text": "White swaps bishops."
+        },
+        {
+          "san": "Qxe7",
+          "text": "The idea: take back. We are a pawn up.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Castle and keep the extra pawn.",
+        "them": "White has nothing for the pawn."
+      }
+    },
+    {
+      "id": "x-c5",
+      "title": "7...c5 8.Nf3 Nc6 9.Bg5 Be6 10.Re1 (Berger)",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: White's 6th moves",
+      "opening": "Philidor Defense: Berger Variation",
+      "intro": "In the Exchange line we can kick the d4 knight with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Be7"
+        },
+        {
+          "san": "Be2"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "c5",
+          "text": "The idea: kick the d4 knight and take space.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White's knight steps back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our f6 knight."
+        },
+        {
+          "san": "Be6",
+          "text": "The idea: develop the last minor piece.",
+          "hint": "Develop your bishop to e6."
+        },
+        {
+          "san": "Re1",
+          "text": "The Berger Variation. White guards e4."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxf6",
+          "text": "White swaps."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take back. Our bishops are strong.",
+          "hint": "Take back with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8 and ...Nd4.",
+        "them": "White will play Nd5 to swap pieces."
+      }
+    },
+    {
+      "id": "x-bd3",
+      "title": "5.Bd3",
+      "kind": "variation",
+      "group": "White's 4th and 5th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White guards e4 with the bishop. We castle and hit d4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4 with the bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the e-file.",
+          "hint": "Put a rook on the open e-file."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxd4 and ...Nd7 or ...Bf8.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "x-f3",
+      "title": "5.f3",
+      "kind": "variation",
+      "group": "White's 4th and 5th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White's f3 is slow. We hit back with ...d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike at e4 before White develops.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "c4",
+          "text": "White kicks our knight."
+        },
+        {
+          "san": "Nb4",
+          "text": "The idea: jump to b4. It hits c2 and d3.",
+          "hint": "Jump your knight to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c2",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bc5 and ...Qe7+. White's king is stuck.",
+        "them": "White is behind in development."
+      }
+    },
+    {
+      "id": "x-bc4-5",
+      "title": "5.Bc4",
+      "kind": "variation",
+      "group": "White's 4th and 5th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White leaves e4. We take it and block with ...d5 and ...c6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn so we don't get squeezed, and develop freely.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with an attack on e4.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White develops the bishop and leaves e4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the free pawn.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "Qe2",
+          "text": "White hits our knight with the queen."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: guard the knight and hit the bishop.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb5+",
+          "text": "White checks."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: block and hit the bishop. Careful: don't play ...Bd7, which loses a pawn.",
+          "hint": "Block the check with your c-pawn."
+        }
+      ],
+      "plans": {
+        "us": "After Nxc6, take with the b-pawn and then take Bxc6+ with the knight. Keep the extra pawn.",
+        "them": "White is a pawn down."
+      }
+    },
+    {
+      "id": "boden",
+      "title": "4.Qxd4",
+      "kind": "variation",
+      "group": "White's 4th and 5th moves",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "White takes back with the queen. We kick it with ...Nc6.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit the queen.",
+          "hint": "Develop your queenside knight with an attack on the queen.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "Bd7",
+          "text": "The idea: break the pin.",
+          "hint": "Develop your bishop to d7."
+        },
+        {
+          "san": "Bxc6",
+          "text": "White swaps."
+        },
+        {
+          "san": "Bxc6",
+          "text": "The idea: take back. We have the bishop pair.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: break the pin and get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O-O",
+          "text": "White castles long."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8, ...Nd7 and ...Bf6.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "bird",
+      "title": "Bird Gambit: 4.c3",
+      "kind": "variation",
+      "group": "White's 4th and 5th moves",
+      "opening": "Philidor Defense: Bird Gambit",
+      "intro": "White offers a pawn. We take it and block the c4 bishop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "c3",
+          "text": "White offers a pawn."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: take it.",
+          "hint": "Take the c3 pawn."
+        },
+        {
+          "san": "Nxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Be6",
+          "text": "The idea: block the bishop.",
+          "hint": "Develop your bishop to e6."
+        },
+        {
+          "san": "Bxe6",
+          "text": "White swaps."
+        },
+        {
+          "san": "fxe6",
+          "text": "The idea: take back. The f-file opens.",
+          "hint": "Take back with your f-pawn."
+        },
+        {
+          "san": "Qb3",
+          "text": "White hits e6 and b7."
+        },
+        {
+          "san": "Qd7",
+          "text": "The idea: guard both.",
+          "hint": "Guard e6 and b7 with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...Be7 and castle. We are a pawn up.",
+        "them": "White has some activity for the pawn."
+      }
+    },
+    {
+      "id": "morphy",
+      "title": "Morphy Gambit: 4.Bc4",
+      "kind": "variation",
+      "group": "White's 4th and 5th moves",
+      "opening": "Philidor Defense: Morphy Gambit",
+      "intro": "White develops the bishop first. We guard d4 and develop.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Bc4",
+          "text": "White develops instead of taking back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard d4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxd4, ...Re8 and ...Bf8.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "boden-bd7",
+      "title": "4.Qxd4 Bd7 (Boden)",
+      "kind": "variation",
+      "group": "White's 4th and 5th moves",
+      "opening": "Philidor Defense: Boden Variation",
+      "intro": "Against 4.Qxd4 we can develop with ...Bd7 first.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Qxd4"
+        },
+        {
+          "san": "Bd7",
+          "text": "The Boden Variation. The idea: develop and get ready for ...Nc6 with tempo.",
+          "hint": "Develop your bishop to d7."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "h3",
+          "text": "White stops ...Ng4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 to hit the queen, then ...Re8.",
+        "them": "White will castle long and push g4."
+      }
+    },
+    {
+      "id": "bc4",
+      "title": "3.Bc4",
+      "kind": "variation",
+      "group": "White avoids 3.d4",
+      "opening": "Philidor Defense",
+      "intro": "White plays Bc4 first. We develop the bishop before the knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7 instead of pushing d4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and guard against Ng5 tricks. Don't play ...Nf6 yet: Ng5 would hit f7.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the e-file.",
+          "hint": "Put a rook on the open e-file."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf8 and ...c6, like the main line.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "steinitz",
+      "title": "Steinitz Variation: 4.c3",
+      "kind": "variation",
+      "group": "White avoids 3.d4",
+      "opening": "Philidor Defense: Steinitz Variation",
+      "intro": "White plays slowly with c3 and d3. We castle and get ready for ...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7 instead of pushing d4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and guard against Ng5 tricks. Don't play ...Nf6 yet: Ng5 would hit f7.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "c3",
+          "text": "White gets ready for d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "d3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: get ready for ...d5.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Bb3",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8, ...Bf8 and ...d5.",
+        "them": "White will play Re1 and Nbd2."
+      }
+    },
+    {
+      "id": "steinitz-d4",
+      "title": "Steinitz: 5.d4",
+      "kind": "variation",
+      "group": "White avoids 3.d4",
+      "opening": "Philidor Defense: Steinitz Variation",
+      "intro": "White pushes d4. We swap and take e4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7 instead of pushing d4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and guard against Ng5 tricks. Don't play ...Nf6 yet: Ng5 would hit f7.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "c3",
+          "text": "White gets ready for d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "d4",
+          "text": "White pushes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. We are a pawn up.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and ...d5.",
+        "them": "White has some activity for the pawn."
+      }
+    },
+    {
+      "id": "bc4-oo",
+      "title": "3.Bc4 Be7 4.O-O",
+      "kind": "variation",
+      "group": "White avoids 3.d4",
+      "opening": "Philidor Defense",
+      "intro": "White castles. We set up the same way.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7 instead of pushing d4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and guard against Ng5 tricks. Don't play ...Nf6 yet: Ng5 would hit f7.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "d3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Re1",
+          "text": "White guards e4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: get ready for ...d5.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8, ...Bf8 and ...d5.",
+        "them": "White has a quiet set-up."
+      }
+    },
+    {
+      "id": "nc3",
+      "title": "3.Nc3",
+      "kind": "variation",
+      "group": "White avoids 3.d4",
+      "opening": "Philidor Defense",
+      "intro": "White plays Nc3 first. We swap on d4 and reach our usual set-up.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap the pawn.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Bf4",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Re8, like the main line.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "c3",
+      "title": "3.c3",
+      "kind": "variation",
+      "group": "White avoids 3.d4",
+      "opening": "Philidor Defense",
+      "intro": "White plays c3 and d4. We take e4 and guard the knight with ...d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White gets ready for d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "d4",
+          "text": "White pushes."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes on e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: guard the knight with a pawn.",
+          "hint": "Guard your knight with your d-pawn."
+        },
+        {
+          "san": "Nbd2",
+          "text": "White hits the knight."
+        },
+        {
+          "san": "Nxd2",
+          "text": "The idea: swap knights.",
+          "hint": "Swap knights."
+        },
+        {
+          "san": "Bxd2",
+          "text": "White takes back."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop so you can castle."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...c5 and ...Nc6.",
+        "them": "White has the e5 pawn."
+      }
+    },
+    {
+      "id": "bb5",
+      "title": "3.Bb5+",
+      "kind": "variation",
+      "group": "White avoids 3.d4",
+      "opening": "Philidor Defense",
+      "intro": "White checks. We block with ...c6 and develop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bb5+",
+          "text": "White checks."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: block and kick the bishop.",
+          "hint": "Block the check with your c-pawn."
+        },
+        {
+          "san": "Ba4",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "d3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b5 to kick the bishop, then ...Nbd7.",
+        "them": "White's bishop is out of play on a4."
+      }
+    },
+    {
+      "id": "lopez-cg",
+      "title": "3.Bc4 f5? (Lopez Countergambit)",
+      "kind": "variation",
+      "group": "White avoids 3.d4",
+      "opening": "Philidor Defense: Lopez Countergambit",
+      "intro": "A named line to avoid. With the bishop on c4, ...f5 is too risky.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "f5",
+          "text": "The mistake: ...f5 opens our king while White's bishop already aims at it.",
+          "hint": "Push your f-pawn two squares.",
+          "mistake": true
+        },
+        {
+          "san": "d4",
+          "text": "White hits the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: guard e5.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and keeps the pressure."
+        }
+      ],
+      "plans": {
+        "us": "Don't play 3...f5 here. Play 3...Be7 instead.",
+        "them": "White will play exf5 and Ng5 against our weak king."
+      }
+    },
+    {
+      "id": "lion",
+      "title": "The Lion: 3...Nf6 4.Nc3 Nbd7",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Lion Variation",
+      "intro": "The Lion set-up: we keep the pawn on e5 and build a solid wall.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The Lion set-up. The idea: guard e5 with a knight, so we keep a strong pawn there.",
+          "hint": "Guard e5 with your queenside knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: control d5 and b5 and give our queen the c7 square.",
+          "hint": "Control d5 and make room for your queen.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Re1",
+          "text": "White guards e4."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: stop Ng5, which would hit f7.",
+          "hint": "Stop White's knight from coming to g5.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8, ...Bf8 and ...Qc7. Keep the e5 pawn.",
+        "them": "White will try Ba2, h3 and Be3."
+      }
+    },
+    {
+      "id": "lion-bxf7",
+      "title": "Lion: 6.Bxf7+?",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Lion Variation, Bishop Sacrifice",
+      "intro": "White sacrifices on f7. We take and defend calmly.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The Lion set-up. The idea: guard e5 with a knight, so we keep a strong pawn there.",
+          "hint": "Guard e5 with your queenside knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White gives the bishop."
+        },
+        {
+          "san": "Kxf7",
+          "text": "The idea: take it.",
+          "hint": "Take the bishop with your king."
+        },
+        {
+          "san": "Ng5+",
+          "text": "White checks."
+        },
+        {
+          "san": "Kg8",
+          "text": "The idea: tuck the king away.",
+          "hint": "Move your king to g8."
+        },
+        {
+          "san": "Ne6",
+          "text": "White's knight hits our queen."
+        },
+        {
+          "san": "Qe8",
+          "text": "The idea: step the queen away.",
+          "hint": "Move your queen to e8."
+        },
+        {
+          "san": "Nxc7",
+          "text": "White forks queen and rook."
+        },
+        {
+          "san": "Qg6",
+          "text": "The idea: step away and hit g2. White's knight on c7 is in trouble.",
+          "hint": "Move your queen to g6.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g2",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on g2 or trap the c7 knight. We are a piece up.",
+        "them": "White has two pawns for the piece."
+      }
+    },
+    {
+      "id": "lion-ng5",
+      "title": "Lion: 6.Ng5",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Lion Variation, Forcing Line",
+      "intro": "White's forcing line. We take and trap the knight on a8.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The Lion set-up. The idea: guard e5 with a knight, so we keep a strong pawn there.",
+          "hint": "Guard e5 with your queenside knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Ng5",
+          "text": "White's knight eyes f7."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. The rook guards f7.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White sacrifices."
+        },
+        {
+          "san": "Rxf7",
+          "text": "The idea: take back.",
+          "hint": "Take back with your rook."
+        },
+        {
+          "san": "Ne6",
+          "text": "White's knight hits our queen."
+        },
+        {
+          "san": "Qe8",
+          "text": "The idea: step away.",
+          "hint": "Move your queen to e8."
+        },
+        {
+          "san": "Nxc7",
+          "text": "White forks queen and rook."
+        },
+        {
+          "san": "Qd8",
+          "text": "The idea: step away and trap the knight later.",
+          "hint": "Move your queen back to d8."
+        },
+        {
+          "san": "Nxa8",
+          "text": "White takes the rook."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: shut the a8 knight in. It can't get out.",
+          "hint": "Push your b-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and win the a8 knight.",
+        "them": "White has a rook and two pawns for two pieces."
+      }
+    },
+    {
+      "id": "dxe5",
+      "title": "Lion: 4.dxe5",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Nimzowitsch Variation, Rellstab Variation",
+      "intro": "If White swaps on e5, we take back on e4 and guard f7.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take e4 back.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "Qd5",
+          "text": "White hits our knight and f7."
+        },
+        {
+          "san": "Nc5",
+          "text": "The idea: the knight steps back and guards e6.",
+          "hint": "Move your knight back to c5."
+        },
+        {
+          "san": "Bg5",
+          "text": "White hits our queen."
+        },
+        {
+          "san": "Qd7",
+          "text": "The idea: step the queen up and offer a swap.",
+          "hint": "Move your queen to d7."
+        },
+        {
+          "san": "exd6",
+          "text": "White takes on d6."
+        },
+        {
+          "san": "Bxd6",
+          "text": "The idea: take back. Our bishop is active.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Qe6+ or ...Re8.",
+        "them": "White has a small lead in development."
+      }
+    },
+    {
+      "id": "lion-g4",
+      "title": "Lion: Shirov Gambit 5.g4",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Lion Variation, Shirov Gambit",
+      "intro": "White throws in g4 to scare our knight. We just take the pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: guard e5 with a knight, so we keep a strong pawn there.",
+          "hint": "Guard e5 with your queenside knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "g4",
+          "text": "The Shirov Gambit. White gives a pawn to chase our knight and attack on the kingside."
+        },
+        {
+          "san": "Nxg4",
+          "text": "The idea: take the free pawn. White's attack is not strong enough to make us scared of it.",
+          "hint": "Take the g4 pawn with your knight."
+        },
+        {
+          "san": "Rg1",
+          "text": "White's rook hits our knight on the open g-file."
+        },
+        {
+          "san": "Ngf6",
+          "text": "The idea: the knight goes back to its good square. We are a pawn up.",
+          "hint": "Move your knight back to f6."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap so White's center is gone and our pieces get the e5 square.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: make room for our queen on b6 or a5, and stop Nd5 and Nb5.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            },
+            {
+              "from": "c6",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White develops."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: offer a queen swap. With the queens gone, White has no attack and we keep the extra pawn.",
+          "hint": "Move your queen to b6 to offer a swap.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Swap queens if White allows it, then play ...Be7 and ...Ne5.",
+        "them": "White has open lines for the rook and bishops in return for the pawn."
+      }
+    },
+    {
+      "id": "lion-be2",
+      "title": "Lion's Claw: 5.Be2",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Lion Variation, Lion's Claw, with Be2 and c6",
+      "intro": "White plays quietly with Be2. We build the Lion's Claw with ...c6.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: guard e5 with a knight, so we keep a strong pawn there.",
+          "hint": "Guard e5 with your queenside knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops calmly."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: control d5 and b5, and give our queen the c7 square.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            },
+            {
+              "from": "c6",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: now that a4 has left a hole on b4 and c5 is free, we swap and bring our knight to c5.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Next our knight goes to c5 and our rook to e8, hitting e4.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc5, ...Re8 and ...Bf8, hitting e4.",
+        "them": "White has more space but e4 needs care."
+      }
+    },
+    {
+      "id": "lion-sozin",
+      "title": "Lion: 7.Qe2",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Lion Variation, Sozin Variation",
+      "intro": "White puts the queen on e2. We swap on d4 and use the e-file.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The Lion set-up. The idea: guard e5 with a knight, so we keep a strong pawn there.",
+          "hint": "Guard e5 with your queenside knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qe2",
+          "text": "White's queen guards e4 and gets ready for Rd1."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: control d5 and b5.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            },
+            {
+              "from": "c6",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap now. With White's queen on e2, the rook on e8 will hit both e4 and the queen behind it.",
+          "hint": "Swap pawns on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: the rook lines up on the e-file against e4 and the queen.",
+          "hint": "Put your rook on e8.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e2",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf8, ...Nc5 and ...Qc7. Keep pressing on e4.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "lion-sac2",
+      "title": "Lion: 6.dxe5 and 7.Bxf7+?",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Lion Variation, Delayed Bishop Sacrifice",
+      "intro": "White swaps on e5 and gives up a bishop on f7. We take and walk our king to safety.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The Lion set-up. The idea: guard e5 with a knight, so we keep a strong pawn there.",
+          "hint": "Guard e5 with your queenside knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "dxe5",
+          "text": "White swaps on e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take back and keep our pawn on e5.",
+          "hint": "Take back on e5 with your d-pawn."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White sacrifices the bishop on f7. It looks scary, but it does not work."
+        },
+        {
+          "san": "Kxf7",
+          "text": "The idea: take the bishop. We are a piece up.",
+          "hint": "Take the bishop with your king."
+        },
+        {
+          "san": "Ng5+",
+          "text": "White checks. If our king goes back to g8, White's knight jumps to e6 and forks our queen."
+        },
+        {
+          "san": "Kg6",
+          "text": "The idea: step the king up to g6. It looks brave, but White has only a knight and queen to attack with, and our king stays away from the Ne6 jump that wins back material after ...Kg8.",
+          "hint": "Move your king to g6."
+        },
+        {
+          "san": "h4",
+          "text": "White wants h5 with check, chasing our king."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: block the h-pawn. Careful: ...h6? would lose to h5 with check and a mating attack.",
+          "hint": "Push your h-pawn two squares to stop h4-h5.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "Qf3",
+          "text": "White brings the queen towards our king."
+        },
+        {
+          "san": "Nc5",
+          "text": "The idea: bring a knight back to defend (it can go to e6) and free the bishop on c8.",
+          "hint": "Move your d7 knight to c5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "e6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qd6 or ...Qd7, ...Kh7 and tuck the king away. We are a piece up.",
+        "them": "White has a pawn and some checks for the bishop."
+      }
+    },
+    {
+      "id": "locock",
+      "title": "Nimzowitsch: 4.Ng5?",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Nimzowitsch, Locock Variation",
+      "intro": "White attacks f7 too soon. We take on d4 and block with ...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ng5",
+          "text": "White jumps at f7 too early."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: grab the d4 pawn. White's knight on g5 does nothing yet.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7 again."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: block the bishop's view of f7 by giving back a pawn. This stops all of White's tricks.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: develop with check. White has to block.",
+          "hint": "Check with your bishop from b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qe7+",
+          "text": "The idea: check again on the e-file, so White can't castle easily.",
+          "hint": "Check with your queen on e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White blocks."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: take the pawn. We are a pawn up and White's king is stuck in the middle.",
+          "hint": "Take on c3."
+        }
+      ],
+      "plans": {
+        "us": "Castle and put a rook on e8. White's king is in the center.",
+        "them": "White is a pawn down and behind in development."
+      }
+    },
+    {
+      "id": "klein",
+      "title": "Nimzowitsch: 4.Bc4",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Nimzowitsch Variation, Klein Variation",
+      "intro": "White develops the bishop first. We swap on d4 and hit the queen.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White develops and aims at f7."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap. This also stops tricks with dxe5 and Ng5.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop with an attack on White's queen.",
+          "hint": "Develop your knight and hit the queen.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qe3",
+          "text": "White's queen steps away."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our pieces are all ready.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8, ...Bf8 and ...Ne5 or ...Ng4. Hit White's queen when you can.",
+        "them": "White has a little more space."
+      }
+    },
+    {
+      "id": "sokolsky",
+      "title": "Nimzowitsch: 5.Nbd2",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Nimzowitsch Variation, Sokolsky Variation",
+      "intro": "White swaps on e5 and hits our knight with Nbd2.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. We keep the e5 pawn for now.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White swaps on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take e4 back.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "Nbd2",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "Nc5",
+          "text": "The idea: the knight steps back to a safe square.",
+          "hint": "Move your knight back to c5."
+        },
+        {
+          "san": "Nc4",
+          "text": "White's knight heads for e3 or d6."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop so you can castle."
+        },
+        {
+          "san": "exd6",
+          "text": "White takes on d6."
+        },
+        {
+          "san": "cxd6",
+          "text": "The idea: take back with the c-pawn. Our pawn on d6 guards e5 and c5.",
+          "hint": "Take back with your c-pawn."
+        },
+        {
+          "san": "Ne3",
+          "text": "White's knight eyes d5 and f5."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Re8 and ...Bf6.",
+        "them": "White has a small lead in development."
+      }
+    },
+    {
+      "id": "lion-h6",
+      "title": "6.O-O h6 (Lion's Claw)",
+      "kind": "variation",
+      "group": "Another set-up: the Lion (3...Nf6)",
+      "opening": "Philidor Defense: Lion Variation, Lion's Claw, with Bc4 and h6",
+      "intro": "A Lion set-up with an early ...h6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Be7"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "h6",
+          "text": "The Lion's Claw with ...h6. The idea: keep White's pieces off g5.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White does the same."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "a4",
+          "text": "White takes space."
+        },
+        {
+          "san": "a5",
+          "text": "The idea: stop a5 and give our knight b4 or c5 later.",
+          "hint": "Push your a-pawn two squares."
+        },
+        {
+          "san": "Re1",
+          "text": "White guards e4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: get ready for ...Qc7 and ...Re8.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8, ...Bf8 and ...Qc7.",
+        "them": "White will play Be3 and d5."
+      }
+    },
+    {
+      "id": "trap-legal",
+      "title": "Trap to avoid: Legal's Mate",
+      "kind": "trap",
+      "group": "Traps to avoid",
+      "trapFor": "them",
+      "opening": "Philidor Defense",
+      "intro": "A famous trap. The f3 knight isn't really pinned: if it moves, White gives up the queen and mates.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Bg4",
+          "text": "We pin the f3 knight.",
+          "engineNote": "Stockfish dislikes 3...Bg4 a little; it is here only to show Legal's Mate."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The mistake: it's too slow. White can take e5.",
+          "mistake": true
+        },
+        {
+          "san": "Nxe5",
+          "text": "White gives the queen."
+        },
+        {
+          "san": "Bxd1",
+          "text": "The mistake: we take the queen, but it's mate.",
+          "mistake": true
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White checks."
+        },
+        {
+          "san": "Ke7",
+          "text": "Our only move."
+        },
+        {
+          "san": "Nd5#",
+          "text": "Mate!"
+        }
+      ],
+      "plans": {
+        "us": "After 4.Nc3, play 4...Nf6 or 4...c6. And never take a queen without checking for mate.",
+        "them": "White has mated us."
+      }
+    },
+    {
+      "id": "trap-qd5",
+      "title": "Trap to avoid: 3...Nd7 4.Bc4 Be7?",
+      "kind": "trap",
+      "group": "Traps to avoid",
+      "trapFor": "them",
+      "opening": "Philidor Defense: Hanham Variation",
+      "intro": "With ...Nd7 and ...Be7, the f7 square is weak.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits our e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. The idea: guard e5 with a pawn, so our knights can come out later. It is solid but a bit passive.",
+          "hint": "Guard e5 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 again."
+        },
+        {
+          "san": "Nd7",
+          "text": "We guard e5 with the knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Be7",
+          "text": "The mistake: it looks normal, but f7 is weak.",
+          "mistake": true
+        },
+        {
+          "san": "dxe5",
+          "text": "White swaps."
+        },
+        {
+          "san": "dxe5",
+          "text": "The mistake: now Qd5 hits f7 twice.",
+          "mistake": true
+        },
+        {
+          "san": "Qd5",
+          "text": "White threatens Qxf7 mate."
+        },
+        {
+          "san": "Nh6",
+          "text": "We guard f7."
+        },
+        {
+          "san": "Bxh6",
+          "text": "White takes the knight. Our king is open."
+        }
+      ],
+      "plans": {
+        "us": "In the Philidor, swap with 3...exd4 instead of 3...Nd7.",
+        "them": "White is a piece up."
+      }
+    },
+    {
+      "id": "z-albinb",
+      "title": "3.d4 Bg4 4.dxe5 Nd7 (Albin-Blackburne)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Philidor Defense: Albin-Blackburne Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg4",
+          "text": "Pin the knight. 3...exd4 is better.",
+          "hint": "Pin the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nd7",
+          "text": "Give a pawn instead of the bishop pair and queens.",
+          "hint": "Develop and hit e5.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White asks."
+        },
+        {
+          "san": "Bxf3",
+          "text": "Swap.",
+          "hint": "Swap the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Qxf3",
+          "text": "White takes back."
+        },
+        {
+          "san": "dxe5",
+          "text": "Take the pawn back.",
+          "hint": "Take the pawn back.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Ngf6 and ...Bc5.",
+        "them": "White has the two bishops."
+      }
+    },
+    {
+      "id": "z-jaen",
+      "title": "3.d4 f5 4.Bc4 exd4 5.Ng5 Nh6 6.Nxh7 (Jaenisch)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Philidor Defense: Lopez Countergambit, Jaenisch Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "f5",
+          "text": "The Philidor Countergambit.",
+          "hint": "Strike at e4 with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "exd4",
+          "text": "Take.",
+          "hint": "Take in the center.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Ng5",
+          "text": "White hits f7."
+        },
+        {
+          "san": "Nh6",
+          "text": "Guard it.",
+          "hint": "Guard f7 with your knight.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nxh7",
+          "text": "White takes a pawn. Rxh7 allows a queen check."
+        },
+        {
+          "san": "Ng4",
+          "text": "Jump forward and hit h7 again.",
+          "hint": "Open the rook's path to the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f2"
+            },
+            {
+              "from": "h8",
+              "to": "h7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the h7 knight or attack f2.",
+        "them": "White checks and gets back out."
+      }
+    },
+    {
+      "id": "z-berger",
+      "title": "3.d4 f5 4.dxe5 fxe4 5.Ng5 d5 6.e6 Bc5 7.Nc3 (Berger)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Philidor Defense: Philidor Countergambit, Berger Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "f5",
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "fxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Ng5",
+          "text": "White hits e4."
+        },
+        {
+          "san": "d5",
+          "text": "Hold it.",
+          "hint": "Support e4.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "White threatens Nf7."
+        },
+        {
+          "san": "Bc5",
+          "text": "Counterattack f2.",
+          "hint": "Aim at f2.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White hits d5 and e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Guard both.",
+          "hint": "Develop and guard the center.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            },
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf7",
+          "text": "White forks."
+        },
+        {
+          "san": "Qe7",
+          "text": "Move the queen and hit e6.",
+          "hint": "Move the queen and hit e6.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take e6 and attack while the knight is on h8.",
+        "them": "White takes the rook."
+      }
+    },
+    {
+      "id": "z-zuk",
+      "title": "3.d4 f5 4.Nc3 (Zukertort)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Philidor Defense: Philidor Countergambit, Zukertort Variation",
+      "intro": "White's best answer. This is why 3...f5 is risky.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "f5",
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nc3",
+          "text": "White just develops."
+        },
+        {
+          "san": "fxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "Hit the knight.",
+          "hint": "Develop and hit the knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Swap knights and take d4.",
+        "them": "White checks on b5 and opens the center."
+      }
+    },
+    {
+      "id": "z-phg",
+      "title": "3.d4 Bd7 4.dxe5 Nc6 (Philidor Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Philidor Defense: Philidor Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bd7",
+          "text": "Give a pawn for quick play.",
+          "hint": "Develop and let e5 hang.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c6"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Develop and hit e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd6",
+          "text": "White takes."
+        },
+        {
+          "san": "Bxd6",
+          "text": "Take back.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "d6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle long and attack.",
+        "them": "White holds the extra pawn."
+      }
+    },
+    {
+      "id": "n-phde",
+      "title": "Hanham: 4.Bc4 c6 5.c3 (Delmar)",
+      "kind": "variation",
+      "group": "Another set-up: the Hanham (3...Nd7)",
+      "opening": "Philidor Defense: Hanham Variation, Delmar Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nd7",
+          "text": "Hold e5 with a knight. The Hanham.",
+          "hint": "Support e5 with the queen's knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "c6",
+          "text": "Take b5 and d5, and open c7 for the queen.",
+          "hint": "Make a small pawn move.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4 quietly."
+        },
+        {
+          "san": "Ngf6",
+          "text": "Hit e4.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Take the other pawn instead. Taking back on e5 loses to a shot on f7.",
+          "hint": "Take in the center with the other knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "Hit the bishop.",
+          "hint": "Hit the bishop with the d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bb3",
+          "text": "White steps back."
+        },
+        {
+          "san": "Be7",
+          "text": "Get ready to castle.",
+          "hint": "Develop your bishop quietly.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "g8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and hold e4 with ...Ndc5.",
+        "them": "White hits e4 and has space."
+      }
+    },
+    {
+      "id": "n-phsc",
+      "title": "Hanham: 4.Bc4 c6 5.Nc3 (Schlechter)",
+      "kind": "variation",
+      "group": "Another set-up: the Hanham (3...Nd7)",
+      "opening": "Philidor Defense: Hanham Variation, Schlechter Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "c6"
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Be7",
+          "text": "Get ready for ...Ngf6.",
+          "hint": "Develop your bishop quietly.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White opens the center."
+        },
+        {
+          "san": "dxe5",
+          "text": "Take back.",
+          "hint": "Take back with the pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Ngf6",
+          "text": "Develop.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Qc7.",
+        "them": "White plays a4 and hits f7."
+      }
+    },
+    {
+      "id": "n-phsh",
+      "title": "Hanham: 4.Bc4 Nb6 (Sharp)",
+      "kind": "variation",
+      "group": "Another set-up: the Hanham (3...Nd7)",
+      "opening": "Philidor Defense: Hanham Variation, Sharp Variation",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Nb6",
+          "text": "Chase the bishop at once.",
+          "hint": "Hit the bishop with the knight.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bb3",
+          "text": "White steps back."
+        },
+        {
+          "san": "exd4",
+          "text": "Trade so e5 is no target.",
+          "hint": "Take on d4.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "Hit e4.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7 and castle.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "n-phst",
+      "title": "Hanham: 4.Bc4 c6 5.O-O Be7 6.dxe5 (Steiner)",
+      "kind": "variation",
+      "group": "Another set-up: the Hanham (3...Nd7)",
+      "opening": "Philidor Defense: Hanham Variation, Steiner Variation",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "c6"
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Be7",
+          "text": "Get ready for ...Ngf6.",
+          "hint": "Develop your bishop quietly.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White opens the center and threatens Ng5."
+        },
+        {
+          "san": "dxe5",
+          "text": "Take back.",
+          "hint": "Take back with the pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Ng5",
+          "text": "White goes for f7."
+        },
+        {
+          "san": "Bxg5",
+          "text": "Trade the attacker. Don't let it reach f7.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Qh5",
+          "text": "White hits g5 and f7 at once."
+        },
+        {
+          "san": "Qf6",
+          "text": "Guard both.",
+          "hint": "Guard two things with the queen.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "f7"
+            },
+            {
+              "from": "f6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bxg5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qg6",
+          "text": "Offer a queen trade.",
+          "hint": "Offer a queen trade.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "h5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Trade queens and develop.",
+        "them": "White has two bishops and more space."
+      }
+    },
+    {
+      "id": "n-phkm",
+      "title": "Hanham: 4.Bc4 c6 5.Ng5 (Kmoch)",
+      "kind": "variation",
+      "group": "Another set-up: the Hanham (3...Nd7)",
+      "opening": "Philidor Defense: Hanham, Kmoch Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "c6"
+        },
+        {
+          "san": "Ng5",
+          "text": "White goes for f7 at once."
+        },
+        {
+          "san": "Nh6",
+          "text": "Guard f7.",
+          "hint": "Guard f7 with the knight.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Be7",
+          "text": "Hit the knight.",
+          "hint": "Develop your bishop to hit g5.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and chase the knight.",
+        "them": "White has more space and hits f7."
+      }
+    },
+    {
+      "id": "n-phla",
+      "title": "3...exd4 4.Nxd4 g6 (Larsen)",
+      "kind": "variation",
+      "group": "Our other choices against 3.d4",
+      "opening": "Philidor Defense: Larsen Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4",
+          "text": "Trade in the center.",
+          "hint": "Take in the center.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White holds d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White plans to castle long."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8 and ...d5 or ...Nc6.",
+        "them": "White castles long and attacks with f3 and g4."
+      }
+    },
+    {
+      "id": "n-phpa",
+      "title": "3...exd4 4.Nxd4 d5 5.exd5 (Paulsen)",
+      "kind": "variation",
+      "group": "Our other choices against 3.d4",
+      "opening": "Philidor Defense: Paulsen Attack",
+      "intro": "We open the center fast, but White is quicker. 4...Nf6 is better.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "d5",
+          "text": "Open the center.",
+          "hint": "This line shows an early center strike.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Take back.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Qe2+",
+          "text": "White checks."
+        },
+        {
+          "san": "Be7",
+          "text": "Block.",
+          "hint": "Block with the bishop.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e2"
+            }
+          ]
+        },
+        {
+          "san": "Nb5",
+          "text": "White hits c7."
+        },
+        {
+          "san": "Na6",
+          "text": "Guard it.",
+          "hint": "Guard c7 from the side.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "N1c3",
+          "text": "White gains time on the queen."
+        },
+        {
+          "san": "Qd8",
+          "text": "Go home and guard c7.",
+          "hint": "Take the queen home.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "c7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and castle.",
+        "them": "White is ahead in development."
+      }
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "lemming-defense-white",
+  "title": "Lemming Defense: 1...Na6 (as White)",
+  "opening": "Lemming Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...Na6 puts a knight on the edge, where it controls few squares. We build a big center and develop. Black's knight takes many moves to get back into play.",
+    "suits": "Anyone who wants a simple, strong answer to a joke opening.",
+    "keyIdeas": [
+      "Take the center with e4 and d4.",
+      "Push d5 if Black hits d4 with ...c5: it gains space.",
+      "Develop fast; Black's a6 knight is slow."
+    ]
+  },
+  "lines": [
+    {
+      "id": "lemming",
+      "title": "1...Na6 (Lemming)",
+      "kind": "main",
+      "opening": "Lemming Defense",
+      "intro": "Black plays 1...Na6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "Na6",
+          "text": "The Lemming Defense. The knight goes to the edge."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: grab space.",
+          "hint": "Push your d-pawn one more square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Nf3 and Be2. Black's a6 knight is poor.",
+        "them": "Black will play ...Nc7 and ...d6."
+      }
+    },
+    {
+      "id": "lemming-d5",
+      "title": "1...Na6 2.d4 d5 3.exd5 Qxd5 4.Nc3",
+      "kind": "variation",
+      "opening": "Lemming Defense",
+      "intro": "Black hits the center with ...d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Na6",
+          "text": "The Lemming Defense."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4 a move late."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn. Black must spend a queen move to win it back.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop with a threat to the queen. This is why an early queen move is bad.",
+          "hint": "Develop your knight to c3 and hit the queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qa5",
+          "text": "The queen steps aside to a5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop the other knight. We are two moves ahead in development.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 or Bd3, O-O and Re1. We are ahead in development.",
+        "them": "Black will play ...Nf6 and ...Bf5."
+      }
+    },
+    {
+      "id": "lemming-e6",
+      "title": "1...Na6 2.d4 e6 3.Nf3 d5 4.e5",
+      "kind": "variation",
+      "opening": "Lemming Defense",
+      "intro": "Black plays ...e6 and ...d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Na6",
+          "text": "The Lemming Defense."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black plays like a French."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: push past and take space. Black's knights have few squares.",
+          "hint": "Push your e-pawn to e5."
+        }
+      ],
+      "plans": {
+        "us": "Play c3, Bd3 and O-O.",
+        "them": "Black will play ...c5 and ...Nc7."
+      }
+    }
+  ]
+}

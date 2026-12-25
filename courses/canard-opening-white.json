@@ -1,0 +1,308 @@
+{
+  "id": "canard-opening-white",
+  "title": "Canard Opening: 1.d4 Nf6 2.f4 (as White)",
+  "opening": "Canard Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "A Stonewall set-up with d4 and f4. The pawns control e5, and a knight jumps in there. It gives away the e4 square, so the game is only about equal.",
+    "suits": "Players who like the Stonewall Attack and simple king-side plans.",
+    "keyIdeas": [
+      "Put pawns on d4, e3 and f4.",
+      "Put a knight on e5.",
+      "Aim a bishop from d3 at the king side.",
+      "The hole on e4 is our weak spot."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2...d5 3.Nf3 Bf5 4.e3 e6 5.Bd3",
+      "kind": "main",
+      "opening": "Canard Opening",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "Take the center.",
+          "hint": "Take the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black stops e4."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: control e5.",
+          "hint": "Control e5 with a pawn from the side.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and eyes e4."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop toward e5.",
+          "hint": "Develop toward e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "Black gets the bishop out."
+        },
+        {
+          "san": "e3",
+          "text": "Build the wall.",
+          "hint": "Support d4 and open your bishop."
+        },
+        {
+          "san": "e6",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Bd3",
+          "text": "Swap Black's active bishop.",
+          "hint": "Challenge the bishop.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "Bxd3",
+          "text": "Black swaps."
+        },
+        {
+          "san": "cxd3",
+          "text": "The idea: take with the pawn to guard e4.",
+          "hint": "Which way of taking back guards e4?",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, play Nc3 and Bd2 and use the c-file.",
+        "them": "Black plays ...c5 and hits d4."
+      }
+    },
+    {
+      "id": "g6",
+      "title": "2...g6 3.Nf3 Bg7 4.e3 O-O 5.Bd3 d6 6.O-O",
+      "kind": "variation",
+      "group": "Black's other set-ups",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f4",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "g6",
+          "text": "Black prepares ...Bg7."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop looks at d4."
+        },
+        {
+          "san": "e3",
+          "text": "Support d4.",
+          "hint": "Support d4."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bd3",
+          "text": "Develop.",
+          "hint": "Develop your bishop toward the king side."
+        },
+        {
+          "san": "d6",
+          "text": "Black prepares ...e5 or ...c5."
+        },
+        {
+          "san": "O-O",
+          "text": "King to safety.",
+          "hint": "Castle."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "Hold it.",
+          "hint": "Support d4 with a pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qe1 to h4 and f5.",
+        "them": "Black takes on d4 and plays ...Nc6."
+      }
+    },
+    {
+      "id": "e6",
+      "title": "2...e6 3.Nf3 c5 4.e3 Be7 5.Bd3 O-O 6.O-O",
+      "kind": "variation",
+      "group": "Black's other set-ups",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f4",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "e6",
+          "text": "Black prepares to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "e3",
+          "text": "Support it.",
+          "hint": "Support d4."
+        },
+        {
+          "san": "Be7",
+          "text": "Black gets ready to castle."
+        },
+        {
+          "san": "Bd3",
+          "text": "Aim at h7.",
+          "hint": "Point your bishop at the king side.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "So do we.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play c3, Ne5 and Rf3-h3.",
+        "them": "Black plays ...b6 and ...Ba6 to swap our good bishop."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "2...c5 3.d5 d6 4.Nc3 g6 5.e4",
+      "kind": "variation",
+      "group": "Black's other set-ups",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f4",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4 at once."
+        },
+        {
+          "san": "d5",
+          "text": "Gain space.",
+          "hint": "Push past and gain space."
+        },
+        {
+          "san": "d6",
+          "text": "Black stops e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop and prepare e4.",
+          "hint": "Develop and prepare a big center.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black prepares ...Bg7."
+        },
+        {
+          "san": "e4",
+          "text": "A big center.",
+          "hint": "Build your center."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and castle, then e5.",
+        "them": "Black plays ...e6 to break the center."
+      }
+    }
+  ]
+}

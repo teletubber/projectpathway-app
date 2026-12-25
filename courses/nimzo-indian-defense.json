@@ -1,0 +1,5142 @@
+{
+  "id": "nimzo-indian-defense",
+  "title": "Nimzo-Indian Defense (as Black)",
+  "opening": "Nimzo-Indian Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Nimzo-Indian starts 1.d4 Nf6 2.c4 e6 3.Nc3 Bb4. We pin the c3 knight so White can't push e4, and we are happy to give the bishop for the knight if it leaves White with doubled pawns.",
+    "suits": "Players who want a flexible, respected defense against 1.d4 with real winning chances.",
+    "keyIdeas": [
+      "Pin the c3 knight with ...Bb4 to stop e4.",
+      "Give the bishop for the knight when it doubles White's pawns.",
+      "Castle early and wait to see White's set-up.",
+      "Hit d4 with ...c5 and the center with ...d5.",
+      "If White gets a lone pawn on d4, attack it."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.e3 O-O 5.Bd3 d5 6.Nf3 c5 (Gligoric System)",
+      "kind": "main",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Normal Variation, Gligoric System, Exchange Variation",
+      "intro": "The main line. We castle, take on c4 and leave White with a lone pawn on d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "The Rubinstein System. White plays solidly and opens the f1 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first and wait to see White's set-up.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The Gligoric System. The idea: hit d4 as well.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take on c4. White's bishop has to move a second time.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap on d4. White gets a lone pawn on d4 that we can attack.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "exd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready for ...Bb7. The bishop will aim at White's king.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "Re1",
+          "text": "White puts the rook on the e-file."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support f6.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "Rc1",
+          "text": "White puts the rook on the c-file."
+        },
+        {
+          "san": "Rc8",
+          "text": "The idea: put our rook on the c-file too.",
+          "hint": "Move your rook to c8."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bxc3 and ...h6, then attack the d4 pawn with ...Nd5 and ...Qd6.",
+        "them": "White will use the lone d4 pawn for d5 or Ne5 ideas."
+      }
+    },
+    {
+      "id": "e3-botvinnik",
+      "title": "6.a3 (Botvinnik System)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Normal Variation, Bernstein Defense",
+      "intro": "White plays a3 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "The Rubinstein System. White plays solidly and opens the f1 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first and wait to see White's set-up.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "a3",
+          "text": "The Botvinnik System. White asks our bishop what it wants."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: take the knight. White gets doubled c-pawns.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take on c4.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Qc7",
+          "text": "The idea: get ready for ...e5.",
+          "hint": "Move your queen to c7."
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen also guards e4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 to hit the center, then ...Bg4.",
+        "them": "White will push e4."
+      }
+    },
+    {
+      "id": "e3-ne2",
+      "title": "5.Ne2 d5 6.a3 Bd6 (Simagin Variation)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Simagin Variation",
+      "intro": "White plays Ne2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "The Rubinstein System. White plays solidly and opens the f1 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first and wait to see White's set-up.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Ne2",
+          "text": "The Reshevsky Variation. White's knight goes to e2, so it can take back on c3."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "a3",
+          "text": "White asks our bishop what it wants."
+        },
+        {
+          "san": "Bd6",
+          "text": "The Simagin Variation. The idea: step back to d6. The bishop aims at White's kingside.",
+          "hint": "Move your bishop back to d6.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "h2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c6, ...Nbd7 and ...e5.",
+        "them": "White will play c5 and b4."
+      }
+    },
+    {
+      "id": "e3-nf3-bd2",
+      "title": "5.Nf3 d5 6.Bd2 (Ragozin Variation)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Normal Variation, Ragozin Variation",
+      "intro": "White plays Nf3 and Bd2.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "The Rubinstein System. White plays solidly and opens the f1 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first and wait to see White's set-up.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops the knight to f3."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bd2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "a3",
+          "text": "White asks our bishop what it wants."
+        },
+        {
+          "san": "Bxc3",
+          "text": "The idea: swap the bishop for the knight.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "Bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready for ...Bb7, then ...Ne4 to hit the c3 bishop.",
+          "hint": "Push your b-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7, ...Ne4 and ...Na5.",
+        "them": "White will play b3, Qc2 and Bd3. White has the two bishops."
+      }
+    },
+    {
+      "id": "e3-nf3-a3",
+      "title": "5.Nf3 d5 6.a3 (Sämisch Deferred)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Normal Variation, Sämisch Deferred",
+      "intro": "White plays a3 after Nf3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "The Rubinstein System. White plays solidly and opens the f1 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first and wait to see White's set-up.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops the knight to f3."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "a3",
+          "text": "White asks our bishop what it wants."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: take the knight. White gets doubled pawns.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...b6.",
+        "them": "White will play cxd5 and Bd3."
+      }
+    },
+    {
+      "id": "e3-a3",
+      "title": "5.a3 Bxc3+ 6.bxc3",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Sämisch Variation",
+      "intro": "White plays a3 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "The Rubinstein System. White plays solidly and opens the f1 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first and wait to see White's set-up.",
+          "hint": "Castle."
+        },
+        {
+          "san": "a3",
+          "text": "White asks our bishop what it wants."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: take the knight. White gets doubled pawns.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 and fix the doubled pawns.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...b6. Attack the c4 pawn.",
+        "them": "White will play cxd5 and Ne2."
+      }
+    },
+    {
+      "id": "qc2-a3",
+      "title": "4.Qc2 O-O 5.a3 Bxc3+ 6.Qxc3 b6 (Keres Defense)",
+      "kind": "variation",
+      "group": "White plays 4.Qc2: the Classical Variation",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Keres Defense",
+      "intro": "White's queen comes to c2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qc2",
+          "text": "The Classical Variation. White's queen guards c3, so White can take back on c3 without doubled pawns."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first and wait.",
+          "hint": "Castle."
+        },
+        {
+          "san": "a3",
+          "text": "White asks our bishop what it wants."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: take the knight.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "Qxc3",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "b6",
+          "text": "The Keres Defense. The idea: put the bishop on b7, aimed at e4 and g2.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 and ...c5 to open the center.",
+        "them": "White will play e3 and Bd3."
+      }
+    },
+    {
+      "id": "qc2-e3",
+      "title": "4.Qc2 O-O 5.e3 d5 6.Nf3 c5 (Berlin Variation)",
+      "kind": "variation",
+      "group": "White plays 4.Qc2: the Classical Variation",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Berlin Variation",
+      "intro": "White plays e3 and Nf3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qc2",
+          "text": "The Classical Variation. White's queen guards c3, so White can take back on c3 without doubled pawns."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first and wait.",
+          "hint": "Castle."
+        },
+        {
+          "san": "e3",
+          "text": "White opens the f1 bishop."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and win the c5 pawn back with the knight.",
+          "hint": "Develop your knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxc5 and ...b6.",
+        "them": "White will play cxd5 and a3."
+      }
+    },
+    {
+      "id": "qc2-nf3",
+      "title": "4.Qc2 O-O 5.Nf3 d5",
+      "kind": "variation",
+      "group": "White plays 4.Qc2: the Classical Variation",
+      "opening": "Nimzo-Indian Defense: Classical Variation",
+      "intro": "White plays Nf3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qc2",
+          "text": "The Classical Variation. White's queen guards c3, so White can take back on c3 without doubled pawns."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle first and wait.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "a3",
+          "text": "White asks our bishop what it wants."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: take the knight.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "Qxc3",
+          "text": "White takes back."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7, ...b6 and ...c5.",
+        "them": "White will play Bg5 and e3."
+      }
+    },
+    {
+      "id": "samisch",
+      "title": "4.a3 Bxc3+ 5.bxc3 c5 6.e3 b6 (O'Kelly Variation)",
+      "kind": "variation",
+      "group": "White plays 4.a3 or 4.f3: the Sämisch and Kmoch",
+      "opening": "Nimzo-Indian Defense: Sämisch Variation, O'Kelly Variation",
+      "intro": "White plays a3 on move 4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "The Sämisch Variation. White makes us decide about the bishop at once."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: take the knight. White gets doubled c-pawns.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back. White has the two bishops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 and fix the doubled pawns.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "b6",
+          "text": "The O'Kelly Variation. The idea: get ready for ...Bb7 or ...Ba6 to hit c4.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "f3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Na5 to hit c4, and ...Ba6.",
+        "them": "White will push e4 and attack on the kingside."
+      }
+    },
+    {
+      "id": "samisch-oo",
+      "title": "4.a3 Bxc3+ 5.bxc3 O-O",
+      "kind": "variation",
+      "group": "White plays 4.a3 or 4.f3: the Sämisch and Kmoch",
+      "opening": "Nimzo-Indian Defense: Sämisch Variation",
+      "intro": "We castle first against the Sämisch.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "The Sämisch Variation. White makes us decide about the bishop at once."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: take the knight. White gets doubled c-pawns.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back. White has the two bishops."
+        },
+        {
+          "san": "O-O",
+          "text": "Another way. The idea: castle first.",
+          "hint": "Castle."
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready for ...Ba6 to hit c4.",
+          "hint": "Push your b-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ba6, ...d5 and ...c5.",
+        "them": "White will play Bd3 and Ne2."
+      }
+    },
+    {
+      "id": "kmoch",
+      "title": "4.f3 d5 5.a3 Bxc3+ 6.bxc3 c5 7.cxd5 (Keres, Romanovsky)",
+      "kind": "variation",
+      "group": "White plays 4.a3 or 4.f3: the Sämisch and Kmoch",
+      "opening": "Nimzo-Indian Defense: Sämisch Variation, Romanovsky Variation",
+      "intro": "White plays f3 to push e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "The Kmoch Variation. White gets ready to push e4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: stop e4 with a pawn.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks our bishop what it wants."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: take the knight.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with the knight. It hits c3.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "The Keres Variation. White takes on c5."
+        },
+        {
+          "san": "f5",
+          "text": "The Romanovsky Variation. The idea: stop e4 for good.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nh3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: hit the c3 and c5 pawns.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "a5",
+              "to": "c5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win back a pawn and play ...Nc6 and ...O-O.",
+        "them": "White will play Qd2 and e4."
+      }
+    },
+    {
+      "id": "kmoch-e3",
+      "title": "7.e3 O-O 8.cxd5 Nxd5 (Botvinnik Variation)",
+      "kind": "variation",
+      "group": "White plays 4.a3 or 4.f3: the Sämisch and Kmoch",
+      "opening": "Nimzo-Indian Defense: Sämisch Variation, Botvinnik Variation",
+      "intro": "White guards d4 with e3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "The Kmoch Variation. White gets ready to push e4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: stop e4 with a pawn.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks our bishop what it wants."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: take the knight.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The Botvinnik Variation. The idea: take back with the knight. It hits c3 and e3.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b6, ...Ba6 and ...Nc6.",
+        "them": "White will play Ne2 and e4."
+      }
+    },
+    {
+      "id": "3k-d5",
+      "title": "4.Nf3 c5 5.d5 Ne4 (Euwe Variation)",
+      "kind": "variation",
+      "group": "White plays 4.Nf3: the Three Knights",
+      "opening": "Nimzo-Indian Defense: Three Knights Variation, Euwe Variation",
+      "intro": "White plays Nf3 and then d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "The Three Knights Variation. White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "The Korchnoi Variation. White pushes past."
+        },
+        {
+          "san": "Ne4",
+          "text": "The Euwe Variation. The idea: jump to e4 and add pressure on c3.",
+          "hint": "Move your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qd3",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: guard the e4 knight with a pawn.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...Bxc3 and ...d6.",
+        "them": "White will play g4 to break our f5 pawn."
+      }
+    },
+    {
+      "id": "3k-g3",
+      "title": "4.Nf3 c5 5.g3 O-O 6.Bg2 (Romanishin Variation)",
+      "kind": "variation",
+      "group": "White plays 4.Nf3: the Three Knights",
+      "opening": "Nimzo-Indian Defense: Romanishin Variation",
+      "intro": "White fianchettoes.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "The Three Knights Variation. White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "g3",
+          "text": "The Romanishin Variation. White fianchettoes."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap on d4.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...dxc4 and ...Na6 or ...e5.",
+        "them": "White will play O-O and Qa4."
+      }
+    },
+    {
+      "id": "3k-hybrid",
+      "title": "5.g3 cxd4 (Romanishin, English Hybrid)",
+      "kind": "variation",
+      "group": "White plays 4.Nf3: the Three Knights",
+      "opening": "Nimzo-Indian Defense: Romanishin Variation, English Hybrid",
+      "intro": "We swap on d4 first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "The Three Knights Variation. White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "g3",
+          "text": "White fianchettoes."
+        },
+        {
+          "san": "cxd4",
+          "text": "Another order. The idea: swap on d4 at once.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with the knight.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Qa5.",
+        "them": "White will play Qd2 or Qb3."
+      }
+    },
+    {
+      "id": "3k-bxc3",
+      "title": "4.Nf3 Bxc3+ 5.bxc3 b6 (St. Petersburg)",
+      "kind": "variation",
+      "group": "White plays 4.Nf3: the Three Knights",
+      "opening": "Nimzo-Indian Defense: St. Petersburg Variation",
+      "intro": "We take on c3 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "The Three Knights Variation. White develops."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Another way. The idea: take the knight at once and double White's pawns.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready for ...Bb7.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "e3",
+          "text": "White opens the f1 bishop."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...c5 and ...Nc6.",
+        "them": "White will play Nd2 and f3, then e4."
+      }
+    },
+    {
+      "id": "3k-b6",
+      "title": "4.Nf3 b6 5.e3 Ne4 (St. Petersburg)",
+      "kind": "variation",
+      "group": "White plays 4.Nf3: the Three Knights",
+      "opening": "Nimzo-Indian Defense: St. Petersburg Variation",
+      "intro": "We play ...b6 and ...Ne4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "The Three Knights Variation. White develops."
+        },
+        {
+          "san": "b6",
+          "text": "Another way. The idea: get ready for ...Bb7.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "e3",
+          "text": "White opens the f1 bishop."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump to e4 and hit c3.",
+          "hint": "Move your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qc2",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: guard the knight.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White hits our knight again."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: swap on c3 first.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: guard the knight with a pawn.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...d6 and ...Nd7.",
+        "them": "White will play Nd2 to swap our knight."
+      }
+    },
+    {
+      "id": "shocron",
+      "title": "3.Nf3 Bb4+ 4.Nc3 c5 5.d5 b5 (Shocron Gambit)",
+      "kind": "variation",
+      "group": "White plays 4.Nf3: the Three Knights",
+      "opening": "Nimzo-Indian Defense: Three Knights Variation, Shocron Gambit",
+      "intro": "A gambit against the Three Knights.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check and develop.",
+          "hint": "Check with your bishop on b4."
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Shocron Gambit. The idea: hit c4 and open lines.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on c4 and play ...O-O and ...Bb7.",
+        "them": "White will play dxe6 and cxb5."
+      }
+    },
+    {
+      "id": "leningrad",
+      "title": "4.Bg5 h6 5.Bh4 c5 6.d5 d6 (Leningrad Variation)",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Nimzo-Indian Defense: Leningrad Variation, Benoni Defense",
+      "intro": "White pins with Bg5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "The Leningrad Variation. White pins our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bh4",
+          "text": "White keeps the pin."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "d6",
+          "text": "The Benoni Defense. The idea: hold the center.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap on d5.",
+          "hint": "Take on d5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7, ...Qa5 and ...Bxc3.",
+        "them": "White will play cxd5 and Bd3."
+      }
+    },
+    {
+      "id": "averbakh",
+      "title": "6...b5 (Averbakh Gambit)",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Nimzo-Indian Defense: Leningrad Variation, Averbakh Gambit",
+      "intro": "A gambit against the Leningrad.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bh4",
+          "text": "White keeps the pin."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Averbakh Gambit, another way. The idea: hit c4 and open lines.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...d6 and ...Bb7.",
+        "them": "White will play e3 and Nf3."
+      }
+    },
+    {
+      "id": "spielmann",
+      "title": "4.Qb3 c5 5.dxc5 Nc6 (Carlsbad Variation)",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Nimzo-Indian Defense: Spielmann Variation, Carlsbad Variation",
+      "intro": "White's queen hits our bishop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qb3",
+          "text": "The Spielmann Variation. White's queen hits our bishop."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: guard the bishop and hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Romanovsky Gambit. The idea: develop fast.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump to e4 and hit c3.",
+          "hint": "Move your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White guards c3."
+        },
+        {
+          "san": "Nxd2",
+          "text": "The Carlsbad Variation. The idea: swap the knight for White's bishop.",
+          "hint": "Take the d2 bishop."
+        },
+        {
+          "san": "Nxd2",
+          "text": "White takes back."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bxc5 and ...O-O.",
+        "them": "White will play g3 and Bg2."
+      }
+    },
+    {
+      "id": "spielmann-stahlberg",
+      "title": "7...Nxc5 (Stahlberg Variation)",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Nimzo-Indian Defense: Spielmann Variation, Stahlberg Variation",
+      "intro": "We take back on c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qb3",
+          "text": "The Spielmann Variation. White's queen hits our bishop."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: guard the bishop and hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Romanovsky Gambit. The idea: develop fast.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump to e4 and hit c3.",
+          "hint": "Move your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White guards c3."
+        },
+        {
+          "san": "Nxc5",
+          "text": "The Stahlberg Variation, another way. The idea: take the c5 pawn back and hit the queen.",
+          "hint": "Take the c5 pawn with your knight.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "b3",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 7...Nxd2. 7...Nxc5 is the named Stahlberg Variation; White gets a small edge."
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen steps back."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: stop e4.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "g3",
+          "text": "White fianchettoes."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...b6 and ...Bb7.",
+        "them": "White will play Bg2 and O-O."
+      }
+    },
+    {
+      "id": "romanishin-g3",
+      "title": "4.g3 (Romanishin Variation)",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Nimzo-Indian Defense: Romanishin Variation",
+      "intro": "White fianchettoes on move 4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White fianchettoes."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...dxc4 and ...c5.",
+        "them": "White will play Nf3 and O-O."
+      }
+    },
+    {
+      "id": "mikenas",
+      "title": "4.Qd3 (Mikenas Attack)",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Nimzo-Indian Defense: Mikenas Attack",
+      "intro": "White's queen goes to d3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qd3",
+          "text": "The Mikenas Attack. White's queen guards c3 and e4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...O-O.",
+        "them": "White will play Nf3 and a3."
+      }
+    },
+    {
+      "id": "dilworth",
+      "title": "4.e4 (Dilworth Gambit)",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "opening": "Nimzo-Indian Defense: Dilworth Gambit",
+      "intro": "White pushes e4 anyway.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gets ready to push e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Nimzo-Indian. The idea: pin the c3 knight, so White can't push e4 easily. We are ready to give the bishop for the knight and leave White with doubled pawns.",
+          "hint": "Pin the c3 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "The Dilworth Gambit. White pushes e4 anyway."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "Qg4",
+          "text": "White hits our knight and g7."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take the knight. Our bishop guards g7 next.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "a3",
+          "text": "White hits our bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: step back and guard g7.",
+          "hint": "Move your bishop back to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. We are a pawn up.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...f5 and ...d6.",
+        "them": "White will play Bd3 and attack our king."
+      }
+    },
+    {
+      "id": "z-belyav",
+      "title": "4.Qc2 d5 5.cxd5 Qxd5 6.Nf3 Qf5 7.Qd1 e5 (Belyavsky Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Belyavsky Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Qc2",
+          "text": "White avoids doubled pawns."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Put a pawn in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White trades."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Take back with the queen. The pin on c3 protects her.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qf5",
+          "text": "Offer a queen trade.",
+          "hint": "Face White's queen.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "c2"
+            }
+          ]
+        },
+        {
+          "san": "Qd1",
+          "text": "White says no."
+        },
+        {
+          "san": "e5",
+          "text": "Give a pawn for fast pieces.",
+          "hint": "Break in the center with a gambit.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Ne4",
+          "text": "Pile up on c3.",
+          "hint": "Add an attacker to the pinned knight.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White unpins."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and hit e5.",
+          "hint": "Develop and hit e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win e5 back with active pieces.",
+        "them": "White trades on e4 to reach a level game."
+      }
+    },
+    {
+      "id": "z-romg",
+      "title": "4.Qc2 d5 5.a3 Bxc3+ 6.Qxc3 c5 (Romanishin Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Romanishin Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Qc2"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Trade.",
+          "hint": "Trade the bishop for the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "c5",
+          "text": "Hit the center and offer a pawn.",
+          "hint": "Attack the d-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle first. We use the time.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Ne4",
+          "text": "Hit the queen and c5.",
+          "hint": "Jump forward and hit the queen.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3"
+            },
+            {
+              "from": "e4",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win c5 back with ...Qe7 or ...a5.",
+        "them": "White has two bishops."
+      }
+    },
+    {
+      "id": "z-vitol",
+      "title": "4.Qc2 O-O 5.a3 Bxc3+ 6.Qxc3 b5 (Vitolins-Adorjan Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Vitolins-Adorjan Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Qc2"
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Trade.",
+          "hint": "Trade the bishop for the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "Give a pawn for light-square control.",
+          "hint": "Hit c4 with the b-pawn.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes."
+        },
+        {
+          "san": "c6",
+          "text": "Offer more to open lines.",
+          "hint": "Challenge the b5 pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White wants e4."
+        },
+        {
+          "san": "cxb5",
+          "text": "Take back.",
+          "hint": "Take the pawn back.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and hold the light squares.",
+        "them": "White builds a big center with e4."
+      }
+    },
+    {
+      "id": "n-nmb",
+      "title": "4.Qc2 Nc6 (Milner-Barry, Zurich)",
+      "kind": "variation",
+      "group": "White plays 4.Qc2: the Classical Variation",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Milner-Barry Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Qc2"
+        },
+        {
+          "san": "Nc6",
+          "text": "Hit d4 and plan ...e5.",
+          "hint": "Bring out a knight to hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "d6",
+          "text": "Prepare ...e5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "e5",
+          "text": "Strike.",
+          "hint": "Strike at d4.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bxc3",
+          "text": "Trade.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qe7",
+          "text": "Hold e5 and get ready to castle.",
+          "hint": "Bring the queen up one step.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and keep the pawns on dark squares.",
+        "them": "White has two bishops and more space."
+      }
+    },
+    {
+      "id": "n-nste",
+      "title": "4.Qc2 c5 5.dxc5 Bxc3+ (Steiner)",
+      "kind": "variation",
+      "group": "White plays 4.Qc2: the Classical Variation",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Berlin Variation, Steiner Variation",
+      "intro": "We trade first and gambit a pawn for open lines. 5...O-O is calmer.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Qc2"
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4 from the side.",
+          "hint": "Strike at d4 with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Trade at once.",
+          "hint": "Take the knight with check.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Qxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Ne4",
+          "text": "Hit the queen.",
+          "hint": "Move the knight to hit the queen.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win c5 back with ...Qa5 or ...Qh4 ideas and quick play.",
+        "them": "White has two bishops and an extra pawn for now."
+      }
+    },
+    {
+      "id": "n-nmac",
+      "title": "4.Qc2 c5 5.dxc5 O-O 6.a3 Bxc5 7.Nf3 b6 (Macieja)",
+      "kind": "variation",
+      "group": "White plays 4.Qc2: the Classical Variation",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Berlin Variation, Macieja System",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Qc2"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "dxc5"
+        },
+        {
+          "san": "O-O",
+          "text": "Castle first. The c5 pawn will come back.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bxc5",
+          "text": "Take the pawn back.",
+          "hint": "Take back on c5.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "b6",
+          "text": "Plan ...Bb7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "Head for d4.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use d4 and play ...Bb7.",
+        "them": "White gains space with b4 and Bb2."
+      }
+    },
+    {
+      "id": "n-nbot",
+      "title": "4.Qc2 d5 5.a3 Bxc3+ 6.Qxc3 Nc6 (Botvinnik)",
+      "kind": "variation",
+      "group": "White plays 4.Qc2: the Classical Variation",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Noa Variation, Botvinnik Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Qc2"
+        },
+        {
+          "san": "d5",
+          "text": "Take our share of the center.",
+          "hint": "Strike with the d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Trade.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "Hit d4 and plan ...e5.",
+          "hint": "Develop and hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins the knight."
+        },
+        {
+          "san": "h6",
+          "text": "Ask the bishop.",
+          "hint": "Chase the bishop with a pawn.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bxf6",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxf6",
+          "text": "Take back.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "f6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...dxc4 and ...e5 to free the game.",
+        "them": "White has a bit more space."
+      }
+    },
+    {
+      "id": "n-nsan",
+      "title": "4.Qc2 d5 5.a3 Bxc3+ 6.Qxc3 Ne4 7.Qc2 Nc6 8.e3 e5 (San Remo)",
+      "kind": "variation",
+      "group": "White plays 4.Qc2: the Classical Variation",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Noa Variation, San Remo Variation",
+      "intro": "Sharp play. We are ahead in development.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Qc2"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "a3"
+        },
+        {
+          "san": "Bxc3+"
+        },
+        {
+          "san": "Qxc3"
+        },
+        {
+          "san": "Ne4",
+          "text": "Hit the queen.",
+          "hint": "Move the knight to hit the queen.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qc2",
+          "text": "White steps back."
+        },
+        {
+          "san": "Nc6",
+          "text": "Hit d4.",
+          "hint": "Develop and hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "e5",
+          "text": "Open the center while White is behind.",
+          "hint": "Strike at d4.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Take back with gain of space.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White hits the queen."
+        },
+        {
+          "san": "Qa5+",
+          "text": "Check to gain time.",
+          "hint": "Give a check from the side.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Keep the initiative with ...exd4 and ...Bf5.",
+        "them": "White has two bishops if things calm down."
+      }
+    },
+    {
+      "id": "n-nmod",
+      "title": "4.Qc2 d5 5.a3 Bxc3+ 6.Qxc3 Ne4 7.Qc2 c5 (Modern)",
+      "kind": "variation",
+      "group": "White plays 4.Qc2: the Classical Variation",
+      "opening": "Nimzo-Indian Defense: Classical Variation, Modern Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "Qc2"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "a3"
+        },
+        {
+          "san": "Bxc3+"
+        },
+        {
+          "san": "Qxc3"
+        },
+        {
+          "san": "Ne4"
+        },
+        {
+          "san": "Qc2"
+        },
+        {
+          "san": "c5",
+          "text": "Open the center.",
+          "hint": "Strike at d4 from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop first.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5+",
+          "text": "Check and hit c5.",
+          "hint": "Give a check that also hits c5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qxc5",
+          "text": "Take the pawn back.",
+          "hint": "Take back on c5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and use the lead in development.",
+        "them": "White keeps two bishops with e3 and Rc1."
+      }
+    },
+    {
+      "id": "n-ntai",
+      "title": "4.e3 Nc6 (Taimanov)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Rubinstein System, Taimanov Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "Nc6",
+          "text": "Plan ...e5.",
+          "hint": "Bring out a knight to hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "Strike at once.",
+          "hint": "Strike at d4.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Ne2",
+          "text": "White holds d4."
+        },
+        {
+          "san": "d5",
+          "text": "Open the center.",
+          "hint": "Strike with the other center pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Open lines and castle.",
+        "them": "White keeps a small edge in space."
+      }
+    },
+    {
+      "id": "n-nrag",
+      "title": "4.e3 O-O 5.Bd3 d5 6.Nf3 Nc6 7.O-O dxc4 (Ragozin)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Ragozin Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "Bd3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6",
+          "text": "Plan ...dxc4 and ...e5.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "dxc4",
+          "text": "Take now.",
+          "hint": "Take the c-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bd6",
+          "text": "Step back to support ...e5.",
+          "hint": "Retreat the bishop to help ...e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "Strike back.",
+          "hint": "Strike at d4.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White gains space."
+        },
+        {
+          "san": "Ne7",
+          "text": "Bring the knight to the kingside.",
+          "hint": "Retreat the knight.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ng6 and ...a6.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "n-nsch",
+      "title": "4.e3 O-O 5.Bd3 d5 6.Nf3 b6 (Schlechter)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Normal Variation, Schlechter Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "Bd3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "b6",
+          "text": "Bring the bishop to b7 or a6.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bb7",
+          "text": "Take the long diagonal.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White trades."
+        },
+        {
+          "san": "exd5",
+          "text": "Keep a pawn in the center.",
+          "hint": "Take back with the pawn.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "White takes a strong square."
+        },
+        {
+          "san": "Bd6",
+          "text": "Hit the knight.",
+          "hint": "Retreat the bishop to hit e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 and ...Ne4.",
+        "them": "White supports the knight with f4."
+      }
+    },
+    {
+      "id": "n-nber",
+      "title": "4.e3 O-O 5.Bd3 d5 6.Nf3 c5 7.O-O Nc6 8.a3 Bxc3 9.bxc3 (Exchange line)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Normal Variation, Bernstein Defense, Exchange Line",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "Bd3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4 from the side.",
+          "hint": "Strike at d4 with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nc6",
+          "text": "Add pressure on d4.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bxc3",
+          "text": "Trade.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qc7",
+          "text": "Support ...e5 and look down the c-file.",
+          "hint": "Put the queen on the c-file.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White prevents ...Bg4."
+        },
+        {
+          "san": "Na5",
+          "text": "Hit c4.",
+          "hint": "Move the knight to hit c4.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Put pressure on c4 and trade light pieces.",
+        "them": "White opens the game for two bishops."
+      }
+    },
+    {
+      "id": "n-nker",
+      "title": "4.e3 O-O 5.Bd3 d5 6.Nf3 c5 7.O-O b6 (Keres)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Normal Variation, Gligoric System, Keres Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "Bd3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "b6",
+          "text": "Bring the last bishop out.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White trades."
+        },
+        {
+          "san": "exd5",
+          "text": "Keep a pawn in the center.",
+          "hint": "Take back with the pawn.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "White takes a strong square."
+        },
+        {
+          "san": "Bxc3",
+          "text": "Trade off a knight.",
+          "hint": "Take the knight on c3.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Ba6",
+          "text": "Trade White's best bishop.",
+          "hint": "Offer a bishop trade.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "d3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Trade bishops and play ...Nc6.",
+        "them": "White attacks with f3 and e4."
+      }
+    },
+    {
+      "id": "n-nsmy",
+      "title": "4.e3 O-O 5.Bd3 d5 6.Nf3 c5 7.O-O dxc4 8.Bxc4 Qe7 (Smyslov)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Normal Variation, Gligoric System, Smyslov Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "Bd3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "dxc4",
+          "text": "Take now that the bishop has moved.",
+          "hint": "Take the c-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qe7",
+          "text": "Clear d8 for a rook.",
+          "hint": "Bring the queen up one step.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Qc2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bd7",
+          "text": "Develop and plan ...Bc6.",
+          "hint": "Develop the bishop one step.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Ba5",
+          "text": "Keep the pin.",
+          "hint": "Retreat but keep looking at c3.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rc8 and ...Bc6.",
+        "them": "White takes on c5 and pushes e4."
+      }
+    },
+    {
+      "id": "n-npne",
+      "title": "4.e3 b6 5.Bd3 Bb7 6.Nf3 Ne4",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: St. Petersburg Variation, with Ne4",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "b6",
+          "text": "Fight for e4 with the bishop.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White takes e4 back."
+        },
+        {
+          "san": "Bb7",
+          "text": "Take the long diagonal.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Ne4",
+          "text": "Jump in.",
+          "hint": "Move the knight to the center.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White offers a pawn."
+        },
+        {
+          "san": "f5",
+          "text": "Hold e4.",
+          "hint": "Support the knight with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold e4 and attack like in a Dutch Defense.",
+        "them": "White can offer c3 for quick play with d5."
+      }
+    },
+    {
+      "id": "n-npfi",
+      "title": "4.e3 b6 5.Ne2 Ba6 (Fischer)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: St. Petersburg Variation, Fischer Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "b6"
+        },
+        {
+          "san": "Ne2",
+          "text": "White guards c3."
+        },
+        {
+          "san": "Ba6",
+          "text": "Hit c4, now that the bishop on f1 is shut in.",
+          "hint": "Aim a bishop at c4.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the other bishop."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Trade.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "d5",
+          "text": "Add pressure on c4.",
+          "hint": "Hit c4 again with the d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and trade on c4.",
+        "them": "White has two bishops."
+      }
+    },
+    {
+      "id": "n-npam",
+      "title": "4.e3 b6 5.Ne2 Ne4 (American)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: St. Petersburg Variation, American Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "b6"
+        },
+        {
+          "san": "Ne2"
+        },
+        {
+          "san": "Ne4",
+          "text": "Add pressure on c3.",
+          "hint": "Move the knight to the center.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "Nxd2",
+          "text": "Take the bishop.",
+          "hint": "Take the bishop.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d2"
+            }
+          ]
+        },
+        {
+          "san": "Qxd2",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "Keep both bishops.",
+          "hint": "Retreat the bishop.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and ...d6. We have two bishops.",
+        "them": "White takes the center."
+      }
+    },
+    {
+      "id": "n-nprp",
+      "title": "4.e3 b6 5.Ne2 c5 6.a3 Ba5 (Romanishin-Psakhis)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: St. Petersburg Variation, Romanishin-Psakhis Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "b6"
+        },
+        {
+          "san": "Ne2"
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4.",
+          "hint": "Strike at d4 with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Ba5",
+          "text": "Keep the pin.",
+          "hint": "Retreat but keep looking at c3.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Rb1",
+          "text": "White plans b4."
+        },
+        {
+          "san": "Na6",
+          "text": "Stop b4.",
+          "hint": "Bring the knight to the side to cover b4.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and castle.",
+        "them": "White builds a center with f3 and e4."
+      }
+    },
+    {
+      "id": "n-nhue",
+      "title": "4.e3 c5 5.Bd3 Nc6 6.Nf3 Bxc3+ 7.bxc3 d6 (Hübner)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Rubinstein System, Hübner Variation",
+      "intro": "We lock the center so White's two bishops have nothing to do.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4.",
+          "hint": "Strike at d4 with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "Add pressure on d4.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Trade without waiting for a3.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back with doubled pawns."
+        },
+        {
+          "san": "d6",
+          "text": "Plan ...e5 to close the center.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes space."
+        },
+        {
+          "san": "e5",
+          "text": "Close it.",
+          "hint": "Block the center with the e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White prevents ...Bg4."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Keep it closed and play against c4.",
+        "them": "White tries f4 to open lines."
+      }
+    },
+    {
+      "id": "n-ncap",
+      "title": "4.e3 c5 5.Bd3 Nc6 6.a3 Bxc3+ 7.bxc3 O-O 8.Ne2 b6 9.e4 Ne8 (Capablanca)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Sämisch Variation, Capablanca Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "Bd3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Trade and double the pawns.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Ne2",
+          "text": "White prepares e4."
+        },
+        {
+          "san": "b6",
+          "text": "Plan ...Ba6 against c4.",
+          "hint": "Prepare to develop the bishop to the side.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "a6"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center and plans Bg5."
+        },
+        {
+          "san": "Ne8",
+          "text": "Avoid the pin and prepare ...f5.",
+          "hint": "Step the knight back before it gets pinned.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Ba6",
+          "text": "Hit c4.",
+          "hint": "Aim a bishop at c4.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Attack c4 with ...Na5.",
+        "them": "White attacks on the kingside with f4."
+      }
+    },
+    {
+      "id": "n-nrub",
+      "title": "4.e3 c5 5.Ne2 cxd4 6.exd4 O-O 7.a3 (Rubinstein)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Rubinstein System, Rubinstein Variation, Main Line",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "Ne2",
+          "text": "White avoids doubled pawns."
+        },
+        {
+          "san": "cxd4",
+          "text": "Trade.",
+          "hint": "Take on d4.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "Keep the bishop.",
+          "hint": "Retreat the bishop.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White gains space."
+        },
+        {
+          "san": "exd5",
+          "text": "Trade.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Re8",
+          "text": "Use the e-file.",
+          "hint": "Bring a rook to the e-file.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf8 or ...d6 and hit d5.",
+        "them": "White has the passed d-pawn and space."
+      }
+    },
+    {
+      "id": "n-nshe",
+      "title": "4.e3 c5 5.Ne2 cxd4 6.exd4 O-O 7.c5 (Sherbakov)",
+      "kind": "variation",
+      "group": "White plays 4.e3: the Rubinstein System",
+      "opening": "Nimzo-Indian Defense: Rubinstein System, Rubinstein Variation, Sherbakov Attack",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "Ne2"
+        },
+        {
+          "san": "cxd4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "c5",
+          "text": "White clamps the d-pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Break the clamp.",
+          "hint": "Hit c5 with the d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Trade.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "dxc5",
+          "text": "Open the center.",
+          "hint": "Take on c5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qxd1+",
+          "text": "Trade queens.",
+          "hint": "Trade queens with check.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "d1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win or block c5 in an equal endgame.",
+        "them": "White has two bishops and the c5 pawn."
+      }
+    }
+  ]
+}

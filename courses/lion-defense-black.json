@@ -1,0 +1,763 @@
+{
+  "id": "lion-defense-black",
+  "title": "Lion Defense: 3...Nbd7 (as Black)",
+  "opening": "Lion Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1.e4 d6 2.d4 Nf6 3.Nc3 Nbd7. We prepare ...e5 with a knight, so White can't swap queens and stop our castling. After ...e5, ...Be7 and ...c6 we have a tough, compact position, just like a Philidor Defense.",
+    "suits": "Patient players who like a solid shell and a slow counter-attack.",
+    "keyIdeas": [
+      "Play ...Nbd7 before ...e5, so White's dxe5 is never a problem.",
+      "Then ...Be7, castle and ...c6.",
+      "Expand on the queen side with ...b6 or ...b5.",
+      "Watch f7 when White has a bishop on c4: castle early.",
+      "Against f4, swap on d4 and break with ...d5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.Nf3 e5 5.Bc4 Be7 6.O-O O-O 7.Re1 c6 8.a4 b6",
+      "kind": "main",
+      "group": "Main line: 4.Nf3 e5",
+      "opening": "Lion Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5 and open the c8 bishop.",
+          "hint": "A small move that prepares ...e5."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the full center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and attack e4.",
+          "hint": "Develop with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The Lion. The idea: support ...e5 with a piece, so a swap on e5 doesn't cost us castling.",
+          "hint": "Which knight move supports ...e5?",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the center now that it is supported.",
+          "hint": "Everything is ready. Hit d4.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and hurry to castle, because f7 is a target.",
+          "hint": "White looks at f7. Get ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The king is safe, and the rook guards f7.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Re1",
+          "text": "White supports e4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: control d5 and give the queen a home on c7.",
+          "hint": "Take d5 away from White's pieces."
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: develop the last bishop to b7, where it hits e4.",
+          "hint": "Find a diagonal for your last bishop.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7, ...a6 and then ...b5. Keep the e5 pawn where it is.",
+        "them": "White has more space and waits with h3 and Ba2."
+      }
+    },
+    {
+      "id": "dxe5",
+      "title": "5.dxe5 dxe5 6.Bc4 Be7 7.O-O O-O 8.Qe2 c6",
+      "kind": "variation",
+      "group": "Main line: 4.Nf3 e5",
+      "opening": "Lion Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "dxe5",
+          "text": "White opens the center."
+        },
+        {
+          "san": "dxe5",
+          "text": "Take back. The d7 knight blocks the d-file, so no queen swap bothers us.",
+          "hint": "Take back with the pawn."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: get ready to castle.",
+          "hint": "Get ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "Our king is safe.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Qe2",
+          "text": "White guards e4 and makes room for a rook."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: control d5 and b5.",
+          "hint": "Take squares away from White's knight."
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Qc7",
+          "text": "The idea: guard e5 and leave d8 to the rook.",
+          "hint": "Give your queen a useful square that guards e5.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc5, ...h6 and put rooks on d8 and e8.",
+        "them": "White plays Rd1 and looks for Nh4 and Nf5."
+      }
+    },
+    {
+      "id": "ng5",
+      "title": "5.Bc4 Be7 6.Ng5 O-O 7.Bxf7+ Rxf7 8.Ne6 Qe8",
+      "kind": "variation",
+      "group": "White attacks f7",
+      "intro": "A scary-looking attack that beginners love. Stay calm and it is fine for us.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Be7"
+        },
+        {
+          "san": "Ng5",
+          "text": "White attacks f7 twice."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: guard f7 with the rook.",
+          "hint": "f7 is attacked twice. How can you guard it and get safe?",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White gives the bishop."
+        },
+        {
+          "san": "Rxf7",
+          "text": "Take.",
+          "hint": "Take back with the rook."
+        },
+        {
+          "san": "Ne6",
+          "text": "White attacks our queen."
+        },
+        {
+          "san": "Qe8",
+          "text": "The idea: step away and hit the knight.",
+          "hint": "Move the queen, and keep an eye on the knight.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e6"
+            }
+          ]
+        },
+        {
+          "san": "Nxc7",
+          "text": "White goes for the rook in the corner."
+        },
+        {
+          "san": "Qd8",
+          "text": "The idea: attack the knight.",
+          "hint": "Attack the knight that went too far.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "Nxa8",
+          "text": "White takes the rook."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: the knight in the corner is trapped, so open the way for ...Bb7 to attack it.",
+          "hint": "That knight can't get out. Open a path for your bishop to reach it."
+        }
+      ],
+      "plans": {
+        "us": "Win the a8 knight. We get two pieces for a rook, with good activity.",
+        "them": "White takes b5 and has a rook and pawns for two pieces."
+      }
+    },
+    {
+      "id": "bxf7",
+      "title": "5.Bc4 Be7 6.Bxf7+ Kxf7 7.Ng5+ Kg8",
+      "kind": "variation",
+      "group": "White attacks f7",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Be7"
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White gives the bishop before we castle."
+        },
+        {
+          "san": "Kxf7",
+          "text": "Take.",
+          "hint": "Take the bishop."
+        },
+        {
+          "san": "Ng5+",
+          "text": "White checks and wants Ne6."
+        },
+        {
+          "san": "Kg8",
+          "text": "The idea: step back to safety.",
+          "hint": "Tuck the king away."
+        },
+        {
+          "san": "Ne6",
+          "text": "White attacks our queen."
+        },
+        {
+          "san": "Qe8",
+          "text": "The idea: save the queen on a square where it can still go to g6.",
+          "hint": "Save the queen, and keep an eye on g6."
+        },
+        {
+          "san": "Nxc7",
+          "text": "White attacks the queen and the rook."
+        },
+        {
+          "san": "Qg6",
+          "text": "The idea: forget the rook and attack g2 and e4.",
+          "hint": "Don't defend the rook. Where can the queen attack?",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g2"
+            },
+            {
+              "from": "g6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on g2, then on e4. Our pieces attack while White's knight sits in the corner.",
+        "them": "White takes the rook and hopes to survive."
+      }
+    },
+    {
+      "id": "f4",
+      "title": "4.f4 e5 5.Nf3 exd4 6.Qxd4 c6 7.Be3 d5 (Lion's Cave)",
+      "kind": "variation",
+      "group": "White's sharper tries",
+      "opening": "Lion Defense: Anti-Philidor, Lion's Cave",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "f4",
+          "text": "White wants to roll us over with e5."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: strike first.",
+          "hint": "Stop White's e5 push by going there yourself.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: open the game before White is ready.",
+          "hint": "Swap in the center."
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: prepare ...d5, a break that opens lines for us.",
+          "hint": "Prepare a break in the center."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4 while White's king is in the center.",
+          "hint": "Now break.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: attack the queen instead of taking back. Every move counts while White's king is in the center.",
+          "hint": "Attack the queen instead of taking back.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qe7 to hit e3, and castle.",
+        "them": "White moves the queen and tries to castle queenside."
+      }
+    },
+    {
+      "id": "bayonet",
+      "title": "4.g4 h6 5.h3 e5 6.Be3 c6 (Bayonet Attack)",
+      "kind": "variation",
+      "group": "White's sharper tries",
+      "opening": "Lion Defense: Bayonet Attack",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "g4",
+          "text": "White wants to chase our knight with g5."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: slow that down.",
+          "hint": "Stop the pawn from chasing your knight.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White guards g4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: answer a wing attack in the center.",
+          "hint": "White attacks on the side. Where do you answer?",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: control d5 and prepare ...b5.",
+          "hint": "Prepare to expand on the queen side."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b5 and ...Bb7. Keep the king in the center for a while.",
+        "them": "White plays Nge2-g3 and castles queenside."
+      }
+    },
+    {
+      "id": "lions-jaw",
+      "title": "3.f3 e5 4.dxe5 dxe5 5.Qxd8+ Kxd8 (Lion's Jaw)",
+      "kind": "variation",
+      "group": "White's sharper tries",
+      "opening": "Lion Defense: Lion's Jaw",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the center at once.",
+          "hint": "Hit d4.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White opens the d-file."
+        },
+        {
+          "san": "dxe5",
+          "text": "Take back.",
+          "hint": "Take back."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "White swaps queens."
+        },
+        {
+          "san": "Kxd8",
+          "text": "Our king is fine without queens on the board.",
+          "hint": "Take back."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Ke8",
+          "text": "The idea: guard f7 with the king.",
+          "hint": "Which quiet king move guards f7?",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: take d5 and b5 away from White.",
+          "hint": "Take squares from White's knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nfd7 and ...Bc5 to swap the dark-squared bishops.",
+        "them": "White has a little more space, nothing else."
+      }
+    },
+    {
+      "id": "z-lclaw",
+      "title": "4.f4 e5 5.Nf3 exd4 6.Qxd4 c6 7.Bc4 d5 (Lion Claw Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Lion Defense: Anti-Philidor, Lion's Cave, Lion Claw Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Qxd4"
+        },
+        {
+          "san": "c6"
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "d5",
+          "text": "Give a pawn to open the center.",
+          "hint": "Strike in the center at once.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            },
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Bc5",
+          "text": "Hit the queen.",
+          "hint": "Develop and hit the queen.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qd3",
+          "text": "White steps back."
+        },
+        {
+          "san": "Qe7+",
+          "text": "Check before White castles.",
+          "hint": "Give a check on the open file.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and use the open e-file.",
+        "them": "White is a pawn up but the king is in the center."
+      }
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "id": "goldsmith-defense-black",
+  "title": "Goldsmith Defense: 1...h5 (as Black)",
+  "opening": "Goldsmith Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1...h5 has one real point: after ...d5 our light-squared bishop can sit on g4 or f5, and White can't chase it with g4. We lose time for it, so White is better.",
+    "suits": "Players who like Caro-Kann or Scandinavian positions with a twist.",
+    "keyIdeas": [
+      "Follow with ...d5 at once.",
+      "Bring the c8 bishop out to g4 or f5. The h5 pawn protects it from g4.",
+      "Then ...e6 and quick development.",
+      "Castle queen side, because the king side is loose."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.d4 d5 3.exd5 Qxd5 4.Nf3 Bg4",
+      "kind": "main",
+      "opening": "Goldsmith Defense",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: take the g4 square from White. It costs time.",
+          "hint": "Push a pawn at the edge by two.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the full center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4 and open the c8 bishop.",
+          "hint": "Hit the center now.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Take back.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the knight. The h5 pawn supports us.",
+          "hint": "Pin the knight that guards d4.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "Nc6",
+          "text": "Attack d4 and get ready to castle long.",
+          "hint": "Attack d4 again.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle queen side and press on d4.",
+        "them": "White plays h3 and Nc3 and gains time on our queen."
+      }
+    },
+    {
+      "id": "adv",
+      "title": "3.e5 Bf5 4.Bd3 Bxd3 5.Qxd3 e6",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "h5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e5",
+          "text": "White gains space."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: get the bishop out. White has no g4 now.",
+          "hint": "Bring the bishop outside the pawns.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "c2"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White offers a swap."
+        },
+        {
+          "san": "Bxd3",
+          "text": "Swap off a problem piece.",
+          "hint": "Swap the bishops."
+        },
+        {
+          "san": "Qxd3",
+          "text": "White takes back."
+        },
+        {
+          "san": "e6",
+          "text": "Build a strong pawn wall.",
+          "hint": "Support d5.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4.",
+          "hint": "Attack the bottom of the chain.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Ne7 and ...Nf5.",
+        "them": "White has more space but no light-squared bishop."
+      }
+    },
+    {
+      "id": "c6",
+      "title": "2.d4 c6 3.Nc3 d5: a Caro-Kann set-up",
+      "kind": "variation",
+      "group": "Another way",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "h5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c6",
+          "text": "The idea: support ...d5 so we can take back with a pawn.",
+          "hint": "Support the d5 push with a pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "Hit e4.",
+          "hint": "Hit the center."
+        },
+        {
+          "san": "exd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "cxd5",
+          "text": "We keep a pawn in the center.",
+          "hint": "Take back toward the center."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "Attack d4.",
+          "hint": "Develop and hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4, ...e6 and ...Nf6.",
+        "them": "White develops quickly with h3 and Nf3."
+      }
+    },
+    {
+      "id": "n-gopi",
+      "title": "2.d4 Nf6 (Picklepuss)",
+      "kind": "variation",
+      "group": "Another way",
+      "opening": "Goldsmith Defense: Picklepuss Defense",
+      "intro": "A joke name for a poor line. White pushes e5 and is clearly better.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "h5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6",
+          "text": "Hit e4 and invite the push.",
+          "hint": "This line hits e4 with a knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "e5",
+          "text": "White hits the knight."
+        },
+        {
+          "san": "Nd5",
+          "text": "Jump to the center.",
+          "hint": "Move the knight to the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "Hit e5.",
+          "hint": "Hit the advanced pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White chases the knight."
+        },
+        {
+          "san": "Nb6",
+          "text": "Step back.",
+          "hint": "Retreat the knight.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "This is an Alekhine Defense with ...h5 added. Hit the center.",
+        "them": "White has a big center."
+      }
+    }
+  ]
+}

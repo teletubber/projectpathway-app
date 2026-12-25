@@ -1,0 +1,340 @@
+{
+  "id": "mid-rooks",
+  "title": "Rooks: Open Files and the Seventh Rank",
+  "opening": "",
+  "section": "midgame",
+  "topic": "Making a plan",
+  "order": 4,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Rooks are often the last pieces to join the game, and many players never find a use for them. This course teaches the simple plan that always works: put a rook on an open file, go to the seventh rank, and use a weak back rank.",
+    "suits": "Everyone. When you don't know what to do in a quiet position, \"put my rook on the open file\" is very often the right answer.",
+    "keyIdeas": [
+      "An open file (no pawns on it) is a road for rooks. Take it before your opponent does.",
+      "The seventh rank is the goal: there your rook attacks pawns from the side and traps the king.",
+      "Two rooks working together on a file or rank are worth much more than two rooks apart.",
+      "Always check the back rank, yours and theirs, before you move a rook away."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Take the open file",
+      "kind": "main",
+      "start": "1r3rk1/p4ppp/1p2pn2/8/8/1P2PN2/P4PPP/R4RK1 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Rac1",
+          "text": "The idea: take the open file first. A rook on an open file controls every square up to the other end of the board.",
+          "hint": "Put a rook on the file that has no pawns.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "c7",
+              "color": "green"
+            }
+          ],
+          "highlights": {
+            "c7": "green"
+          }
+        },
+        {
+          "san": "h6",
+          "text": "Black makes an escape square for the king. Useful, but it gives us time."
+        },
+        {
+          "san": "Rc7",
+          "text": "The idea: go in. On the seventh rank the rook attacks the a7 pawn and keeps an eye on f7.",
+          "hint": "Your rook controls the whole file. Use it to enter Black's position.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "a7",
+              "color": "red"
+            },
+            {
+              "from": "c7",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "a5",
+          "text": "Black moves the pawn out of danger."
+        },
+        {
+          "san": "Rfc1",
+          "text": "The idea: double rooks (put both on the same file). The second rook protects the first, so it can't be chased off by a trade that loses the file.",
+          "hint": "Bring the second rook to support the first.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "c7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Rfd8",
+          "text": "Black takes the other open file. Now both sides have something, so we should check our own back rank."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: safety first. We make a square for our king on g2, so there's never a mate on d1. Quiet moves like this let you play freely afterward.",
+          "hint": "Before going further, make sure you can't be mated on your own back rank."
+        }
+      ],
+      "plans": {
+        "us": "Keep the rook on the seventh rank, bring the king to g2 and the knight to d4 or e5, and look for a chance to put both rooks on the seventh.",
+        "them": "Black trades rooks when possible and tries ...Nd5 to push our rook away."
+      },
+      "intro": "A quiet, even position. No attack, no targets. What now? Look at the c-file: it has no pawns at all, and nobody is on it."
+    },
+    {
+      "id": "enter-seventh",
+      "title": "Remove the guard, then invade",
+      "kind": "variation",
+      "start": "r1r3k1/pb3ppp/1p2pn2/8/8/1P2PN2/PB3PPP/R2R2K1 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Bxf6",
+          "text": "The idea: take the piece that guards d7. It also breaks Black's pawns, because the g-pawn has to take back.",
+          "hint": "One black piece protects the square your rook wants. Remove it.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "f6",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "d7": "green"
+          }
+        },
+        {
+          "san": "gxf6",
+          "text": "Black's kingside pawns are now split, which gives us targets for later."
+        },
+        {
+          "san": "Rd7",
+          "text": "The idea: the seventh rank. The rook attacks the bishop on b7, and the f7 and a7 pawns are in its sights too.",
+          "hint": "The road is clear. Go to the seventh rank.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "b7",
+              "color": "red"
+            },
+            {
+              "from": "d7",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black trades the attacked bishop for our knight."
+        },
+        {
+          "san": "gxf3",
+          "text": "We take back. Both sides have doubled pawns now, but our rook is much more active.",
+          "hint": "Take back."
+        },
+        {
+          "san": "a5",
+          "text": "Black saves the a-pawn by pushing it."
+        },
+        {
+          "san": "Rb7",
+          "text": "The idea: attack the b6 pawn from behind. Pawns are hardest to defend from there.",
+          "hint": "Find the pawn that you can attack from the seventh rank.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rab8",
+          "text": "Black defends by offering a trade."
+        },
+        {
+          "san": "Rxb8",
+          "text": "We trade one pair of rooks.",
+          "hint": "Trade, because otherwise your rook has to give up its good spot.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rxb8",
+          "text": "Black takes back, but this rook is now tied to the b6 pawn."
+        },
+        {
+          "san": "Rd1",
+          "text": "The idea: our other rook takes the open file. Active rook against passive rook is a small advantage that lasts.",
+          "hint": "Your last rook is asleep. Give it the open file.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the active rook: go to d7 or d6 and make Black's rook stay passive. Bring the king toward the center.",
+        "them": "Black wants to activate the rook with ...Rc8 or trade it. With exact play it's about even."
+      },
+      "intro": "We own the d-file, but the knight on f6 guards d7. Sometimes you have to remove a guard before your rook can go in."
+    },
+    {
+      "id": "two-rooks",
+      "title": "Two rooks on the seventh",
+      "kind": "variation",
+      "start": "2r2rk1/1R4pp/4p3/4p3/8/7P/R4PP1/6K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Raa7",
+          "text": "The idea: put both rooks on the seventh rank. They now threaten to eat everything around the king.",
+          "hint": "You have one rook on the seventh. Get the other one there too.",
+          "arrows": [
+            {
+              "from": "a7",
+              "to": "g7",
+              "color": "red"
+            },
+            {
+              "from": "b7",
+              "to": "g7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rcd8",
+          "text": "Black doesn't see the danger. The f8 rook takes away the king's own escape square."
+        },
+        {
+          "san": "Rxg7+",
+          "text": "The idea: start eating with check. The other rook on a7 now backs it up along the rank.",
+          "hint": "Take a pawn next to the king, with check.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "g7",
+              "color": "red"
+            },
+            {
+              "from": "a7",
+              "to": "g7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh8",
+          "text": "The king can't take, because the a7 rook protects g7. The corner is the only place."
+        },
+        {
+          "san": "Rxh7+",
+          "text": "The idea: another pawn, another check. The king is still caught on the back rank.",
+          "hint": "Take the next pawn with check.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "Forced again."
+        },
+        {
+          "san": "Rag7#",
+          "text": "Checkmate. One rook covers the h-file, the other covers the g-file and is protected along the rank. Black's own rook blocks f8.",
+          "hint": "Bring the other rook over for the last check.",
+          "arrows": [
+            {
+              "from": "a7",
+              "to": "g7",
+              "color": "red"
+            },
+            {
+              "from": "h7",
+              "to": "g7",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Two rooks on the seventh are worth a pawn or two. With the f7 pawn gone, look for this mate at once.",
+        "them": "Black had to trade a rook, or give the king room to run."
+      },
+      "intro": "The dream of every rook owner. When both rooks reach the seventh rank and the f7 pawn is gone, they can often force mate on their own."
+    },
+    {
+      "id": "back-rank",
+      "title": "The weak back rank",
+      "kind": "variation",
+      "start": "3r2k1/ppq2ppp/8/8/8/2P5/PP2QPPP/4R1K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qe8+",
+          "text": "The idea: a queen sacrifice that can't be refused. Two of our pieces attack e8 and only one black piece defends it.",
+          "hint": "The king has no air. Use your queen and rook together on the e-file.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e8",
+              "color": "red"
+            },
+            {
+              "from": "e1",
+              "to": "e8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Rxe8",
+          "text": "Black has to take. There's no other legal way to stop the check."
+        },
+        {
+          "san": "Rxe8#",
+          "text": "Checkmate. The king is trapped behind its own pawns. This is the back-rank mate, and it decides a huge number of games at club level.",
+          "hint": "Take back and look at the king.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Look for this whenever the enemy king has no escape square, and count attackers and defenders of the back rank.",
+        "them": "One pawn move such as ...h6 would have saved the game. Players call it \"luft\", German for air."
+      },
+      "intro": "Black's king has three pawns in front of it and no way out. Only one rook guards the back rank. Count: how many of our pieces look at e8?"
+    }
+  ]
+}

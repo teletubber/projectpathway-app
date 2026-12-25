@@ -1,0 +1,304 @@
+{
+  "id": "end-minor-pieces",
+  "title": "Knights and Bishops in the Endgame",
+  "opening": "",
+  "section": "endgame",
+  "topic": "With pieces",
+  "order": 7,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "With only a knight or bishop left, small differences decide the game. Which color are the pawns on? Is the knight in the middle or on the edge? This course shows how to win with a better minor piece, and how to win when you're a whole piece up.",
+    "suits": "Players who trade down into endings and want to know which piece to keep.",
+    "keyIdeas": [
+      "A bishop is bad when its own pawns stand on its color, and a knight loves such positions.",
+      "A knight on the edge has only a few moves, and a bishop can take all of them away.",
+      "A piece up with pawns on the board: use the piece to win pawns, and the pawns to win the game.",
+      "The king is a fighting piece in every ending. Bring it to the center first."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Good knight against bad bishop",
+      "kind": "main",
+      "start": "8/pp1b1k1p/4p1p1/3pP3/3N1P2/2P1K1P1/PP5P/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kd3",
+          "text": "The idea: bring the king closer to the queenside and wait. Black can hardly do anything, so we're in no hurry.",
+          "hint": "You have time. Improve your king."
+        },
+        {
+          "san": "Ke7",
+          "text": "Black waits as well."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: gain space on the queenside and fix Black's pawns. The more pawns are stuck on light squares, the sadder the bishop.",
+          "hint": "Take space with a pawn on the queenside."
+        },
+        {
+          "san": "b6",
+          "text": "Black guards c5."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: gain space on the other side too. We prepare f5, which will open a way for our king.",
+          "hint": "Now the kingside. Prepare the push f5.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "f5",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "h6",
+          "text": "Black waits again."
+        },
+        {
+          "san": "Ke3",
+          "text": "The idea: the king goes to support the break.",
+          "hint": "Bring the king behind the pawns that are about to advance.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "f4",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Kf7",
+          "text": "Black's king comes to meet us."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: the breakthrough. Lines open for our king, and Black's light-square pawns come under attack.",
+          "hint": "It's time for the pawn break.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e6",
+              "color": "red"
+            },
+            {
+              "from": "f5",
+              "to": "g6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "gxf5",
+          "text": "Black takes."
+        },
+        {
+          "san": "gxf5",
+          "text": "We take back, and the e6 pawn is attacked twice.",
+          "hint": "Take back.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e6",
+              "color": "red"
+            },
+            {
+              "from": "d4",
+              "to": "e6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exf5",
+          "text": "Black takes again, but now the pawns on f5 and d5 are weak."
+        },
+        {
+          "san": "Kf4",
+          "text": "The idea: king and knight attack f5 together. The bishop can't protect everything.",
+          "hint": "Bring your king to attack the weak pawn.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "f5",
+              "color": "red"
+            },
+            {
+              "from": "d4",
+              "to": "f5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the f5 pawn. Then the passed e-pawn, with king and knight around it, will decide the game.",
+        "them": "Black looks for a way to give a pawn and free the bishop."
+      },
+      "intro": "Black's bishop moves on light squares, and Black's center pawns on d5 and e6 stand on light squares too. The bishop can't get past its own pawns. Our knight on d4 can't be chased away."
+    },
+    {
+      "id": "trapped-knight",
+      "title": "A bishop traps a knight",
+      "kind": "variation",
+      "start": "8/6pk/7p/n2B4/8/4K2P/6P1/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kd2",
+          "text": "The idea: go get the knight with the king. The bishop must stay on d5, because it's the jailer.",
+          "hint": "The knight has no safe square. Which of your pieces can go and take it?",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "b3",
+              "color": "green"
+            },
+            {
+              "from": "d5",
+              "to": "b7",
+              "color": "green"
+            },
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "green"
+            },
+            {
+              "from": "d5",
+              "to": "c6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kg6",
+          "text": "Black's king hurries, but it's far away."
+        },
+        {
+          "san": "Kc3",
+          "text": "Closer. The king also covers b3 and c4.",
+          "hint": "Keep walking toward the knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b4",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Kf5",
+          "text": "Black tries to attack the bishop."
+        },
+        {
+          "san": "Kb4",
+          "text": "The idea: attack the knight. It's lost: wherever it goes, we take it.",
+          "hint": "Attack the prisoner.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "a5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take the knight. Then win with the extra bishop by going after the last pawns.",
+        "them": "Black runs to e5 to attack the bishop, but we take the knight first."
+      },
+      "intro": "Look at the knight on a5. It has four moves: b3, b7, c4 and c6. Our bishop on d5 covers all four! The knight can't move without being taken. Now somebody has to pick it up."
+    },
+    {
+      "id": "piece-up",
+      "title": "A knight up: king first",
+      "kind": "variation",
+      "start": "6k1/p4ppp/1p6/8/8/1P1N4/P4PPP/6K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kf1",
+          "text": "The idea: start with the king. There are no queens on the board, so it's safe in the middle, and strong there.",
+          "hint": "Which piece isn't doing anything yet?"
+        },
+        {
+          "san": "Kf8",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Ke2",
+          "text": "Toward the center.",
+          "hint": "Keep going."
+        },
+        {
+          "san": "Ke7",
+          "text": "The kings race for the center."
+        },
+        {
+          "san": "Ke3",
+          "text": "One step more.",
+          "hint": "Keep going."
+        },
+        {
+          "san": "Kd6",
+          "text": "Black wants to keep us out."
+        },
+        {
+          "san": "Kd4",
+          "text": "The idea: take the best square. Our king stands in the middle and looks at both sides.",
+          "hint": "Claim the center.",
+          "highlights": {
+            "d4": "green"
+          }
+        },
+        {
+          "san": "f6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nb4",
+          "text": "The idea: now use the extra piece. The knight is on its way to d5, where our king protects it and it attacks pawns on both sides.",
+          "hint": "Your king is well placed. Bring the knight closer to Black's pawns, on its way to a strong central square.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "d5",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "a5",
+          "text": "Black chases the knight."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: from the center, the knight attacks the b6 pawn and f6 as well.",
+          "hint": "Step into the center and attack a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "b6",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Attack pawns on both sides. The knight attacks, and the king protects or enters. Don't trade the last pawns.",
+        "them": "Black tries to trade as many pawns as possible: without pawns, one knight can't win."
+      },
+      "intro": "We have an extra knight. But a knight alone can't mate, so our pawns matter. The plan: king to the center, use the knight to attack pawns, win them, make a queen."
+    }
+  ]
+}

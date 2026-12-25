@@ -1,0 +1,248 @@
+{
+  "id": "mikenas-defense-white",
+  "title": "Mikenas Defense: 1.d4 Nf6 2.c4 Nc6 / 1.d4 e6 2.c4 Nc6 (as White)",
+  "opening": "Mikenas Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black puts a knight on c6 before the c-pawn moves. We take space with d5 to chase it, or develop calmly with Nf3 and Nc3.",
+    "suits": "Players who play 1.d4 and 2.c4.",
+    "keyIdeas": [
+      "Chase the c6 knight with d5 when it gains space.",
+      "Take the center with e4.",
+      "Develop knights before bishops."
+    ]
+  },
+  "lines": [
+    {
+      "id": "cannstatter",
+      "title": "1...Nc6 2.c4 e5 3.d5 Nd4 (Cannstatter)",
+      "kind": "main",
+      "opening": "Mikenas Defense: Cannstatter Variation",
+      "intro": "Black plays 3...Nd4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. Black's knight hits d4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4 again."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past with tempo.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Nd4",
+          "text": "The Cannstatter. Black's knight jumps forward."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e3 to chase the knight.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: chase the knight away.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf5",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play e4, Bd3 and castle. We have more space.",
+        "them": "Black will play ...Nh4 or ...Be7."
+      }
+    },
+    {
+      "id": "lithuanian",
+      "title": "3.d5 Nce7 4.Nf3 Ng6 (Lithuanian)",
+      "kind": "variation",
+      "opening": "Mikenas Defense: Lithuanian Variation",
+      "intro": "Black plays 3...Nce7.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. Black's knight hits d4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4 again."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past with tempo.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Nce7",
+          "text": "The Lithuanian Variation. The knight heads for g6."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Ng6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: chase the g6 knight with the h-pawn.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "h5",
+          "text": "Black stops h5."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, e4 and g3. We have more space.",
+        "them": "Black will play ...Bb4+ and ...d6."
+      }
+    },
+    {
+      "id": "pozarek",
+      "title": "3.dxe5 Nxe5 4.Nc3 Nxc4 5.e4 (Pozarek Gambit)",
+      "kind": "variation",
+      "opening": "Mikenas Defense: Pozarek Gambit",
+      "intro": "If you take on e5 instead.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. Black's knight hits d4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4 again."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. We give the c4 pawn for quick development.",
+          "hint": "Develop your queenside knight.",
+          "engineNote": "The engine likes 4.e4 a little more. 4.Nc3 is the named Pozarek Gambit."
+        },
+        {
+          "san": "Nxc4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nb6",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: chase the knight with the a-pawn.",
+          "hint": "Push your a-pawn two squares.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "a5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Be3 and Nf3. Our pieces come out fast.",
+        "them": "Black will play ...a5 and ...Bb4."
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "valencia-opening-white",
+  "title": "Valencia Opening: 1.d3 and Nd2 (as White)",
+  "opening": "Valencia Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "We start with 1.d3 and 2.Nd2, then play e4 and Ngf3: a Philidor Defense with an extra move. It is solid and keeps lots of pieces on.",
+    "suits": "Players who like solid set-ups.",
+    "keyIdeas": [
+      "Build a small center with d3 and e4.",
+      "Knights to d2 and f3, then bishop to e2 and castle.",
+      "Push c3 and later d4 when the pieces are ready."
+    ]
+  },
+  "lines": [
+    {
+      "id": "valencia",
+      "title": "1...e5 2.Nd2 (Valencia Opening)",
+      "kind": "main",
+      "opening": "Valencia Opening",
+      "intro": "We play 2.Nd2 and e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d3",
+          "text": "The idea: open the dark bishop and guard e4. This is the Mieses Opening.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: develop and get ready for e4. This is the Valencia Opening.",
+          "hint": "Develop your knight to d2."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Ngf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center. It's like a Philidor with colors reversed.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play c3, Be2 and O-O.",
+        "them": "Black will play ...d5 and ...Bc5."
+      }
+    },
+    {
+      "id": "valencia-d5",
+      "title": "1.d3 d5 2.Nd2 e5 3.e4 Nf6 4.Ngf3 Nc6 5.c3",
+      "kind": "variation",
+      "opening": "Mieses Opening",
+      "intro": "Black takes the center with ...d5 and ...e5. We set up like a reversed Philidor.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d3",
+          "text": "The idea: start quietly.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: get ready to push e4.",
+          "hint": "Develop your knight to d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes more of the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: claim our share of the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "Ngf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your other knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 so we can push d4 later.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, O-O, Re1 and Qc2.",
+        "them": "Black will play ...Be7 and ...O-O."
+      }
+    }
+  ]
+}

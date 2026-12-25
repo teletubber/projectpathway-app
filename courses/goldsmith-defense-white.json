@@ -1,0 +1,189 @@
+{
+  "id": "goldsmith-defense-white",
+  "title": "Goldsmith Defense: 1...h5 (as White)",
+  "opening": "Goldsmith Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...h5 is even odder than 1...h6. We take the center with e4 and d4 and develop. Black's h-pawn push only weakens the kingside.",
+    "suits": "Anyone who wants a simple, strong answer to a joke opening.",
+    "keyIdeas": [
+      "Take the center with e4 and d4.",
+      "Develop knights and bishops quickly.",
+      "Chase Black's early knight with pawns when it gains us space.",
+      "Don't worry about ...h5-h4: it does not hurt us."
+    ]
+  },
+  "lines": [
+    {
+      "id": "goldsmith-d5",
+      "title": "1...h5 2.d4 d5 3.exd5 Qxd5 4.Nc3",
+      "kind": "main",
+      "opening": "Goldsmith Defense",
+      "intro": "Black hits the center with ...d5, but has spent a move on ...h5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "h5",
+          "text": "The Goldsmith Defense. Black pushes the rook's pawn two squares."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4 a move late."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn. Black must spend a queen move to win it back.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop with a threat to the queen. This is why an early queen move is bad.",
+          "hint": "Develop your knight to c3 and hit the queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qa5",
+          "text": "The queen steps aside to a5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop the other knight. We are two moves ahead in development.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 or Bd3, O-O and Re1. We are ahead in development.",
+        "them": "Black will play ...Nf6 and ...Bg4."
+      }
+    },
+    {
+      "id": "goldsmith",
+      "title": "1...h5 2.d4 Nf6 3.e5 (Goldsmith, Picklepuss)",
+      "kind": "variation",
+      "opening": "Goldsmith Defense: Picklepuss Defense",
+      "intro": "Black plays 1...h5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "h5",
+          "text": "The Goldsmith Defense. A slow move."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Picklepuss Defense. Black hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: chase the knight.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nd5",
+          "text": "The knight jumps to d5."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: chase it again.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and O-O. We have a huge center.",
+        "them": "Black will play ...Nb6 and ...d6."
+      }
+    },
+    {
+      "id": "goldsmith-e5",
+      "title": "1...h5 2.d4 e5 3.dxe5 Nc6 4.Nf3",
+      "kind": "variation",
+      "opening": "Goldsmith Defense",
+      "intro": "Black gives up a pawn with 2...e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "h5",
+          "text": "The Goldsmith Defense."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black gives a pawn to get pieces out."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits our e5 pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 with a developing move.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bf4, Nc3 and Qd2. Keep the extra pawn.",
+        "them": "Black will play ...Nge7 and ...Ng6 to win e5 back."
+      }
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "id": "kings-pawn-b3-white",
+  "title": "King's Pawn Opening: 2.b3 (as White)",
+  "opening": "King's Pawn Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.e4 e5 2.b3 puts a bishop on b2, where it attacks e5. It is quiet and rare. Honest warning: Stockfish slightly prefers Black. You play it for the easy plan and the surprise: bishops on b2 and b5, knights out, castle.",
+    "suits": "Players who like the Nimzo-Larsen bishop and want a sideline after 1...e5.",
+    "keyIdeas": [
+      "Bishop to b2, hitting e5.",
+      "Bishop to b5, hitting the knight that guards e5.",
+      "Guard e4 with Nc3 before you go hunting.",
+      "If Black plays ...d5 at once, take it and develop fast.",
+      "Castle before you open the center."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2...Nc6 3.Bb2 Nf6 4.Nc3",
+      "kind": "main",
+      "group": "2...Nc6",
+      "opening": "King's Pawn Opening",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and bishop.",
+          "hint": "Take the center and open two lines."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes a share."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: a bishop on b2 will attack e5.",
+          "hint": "Prepare a bishop that attacks e5 from far away.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This is the opening itself. 2.Nf3 is better, and the course says so in its overview."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: attack e5.",
+          "hint": "Finish the fianchetto.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black attacks e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4.",
+          "hint": "Guard e4 with a knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bb4",
+          "text": "Black attacks the guard."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: do the same to Black, and hit the guard of e5.",
+          "hint": "Put pressure on the knight that guards e5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nge2",
+          "text": "The idea: support c3 and get ready to castle.",
+          "hint": "Back up your c3 knight, and get ready to castle.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black opens the center."
+        },
+        {
+          "san": "exd5",
+          "text": "Take.",
+          "hint": "Take in the center."
+        }
+      ],
+      "plans": {
+        "us": "Castle and use the b2 bishop's open diagonal.",
+        "them": "Black jumps to d4 or takes back on d5."
+      }
+    },
+    {
+      "id": "d5",
+      "title": "2...d5 3.exd5 Qxd5 4.Nc3 Qe6 5.Bb2 Nf6 6.Bc4",
+      "kind": "variation",
+      "group": "Black hits back at once",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "b3",
+          "engineNote": "This is the opening itself. 2.Nf3 is better, and the course says so in its overview."
+        },
+        {
+          "san": "d5",
+          "text": "Black opens the center at once."
+        },
+        {
+          "san": "exd5",
+          "text": "Take, so that Black's queen has to come out.",
+          "hint": "Take the pawn."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The queen comes out early."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit the queen.",
+          "hint": "Gain time against the queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Qe6",
+          "text": "The queen guards e5 and looks down the e-file."
+        },
+        {
+          "san": "Bb2",
+          "text": "Develop and hit e5 again.",
+          "hint": "Finish the fianchetto."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: hit the queen again.",
+          "hint": "Attack the queen once more.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "e6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nge2 and castle. We are ahead in development.",
+        "them": "Black finds a square for the queen and develops."
+      }
+    },
+    {
+      "id": "bc5",
+      "title": "2...Bc5 3.Bb2 Nc6 4.Nf3 d6 5.Bb5",
+      "kind": "variation",
+      "group": "Black develops quietly",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "b3",
+          "engineNote": "This is the opening itself. 2.Nf3 is better, and the course says so in its overview."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black aims at f2."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: attack e5.",
+          "hint": "Finish the fianchetto.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: attack e5 again.",
+          "hint": "Add an attacker on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5 again."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the c6 knight.",
+          "hint": "Pin a guard of e5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Nge7",
+          "text": "Black guards c6."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: open the center while Black's king is there.",
+          "hint": "Open the center with an attack on the bishop.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, and use the open lines for both bishops.",
+        "them": "Black swaps on d4 and castles."
+      }
+    },
+    {
+      "id": "d6",
+      "title": "2...d6 3.Bb2 Nf6 4.Nc3 g6 5.d4",
+      "kind": "variation",
+      "group": "Black develops quietly",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "b3",
+          "engineNote": "This is the opening itself. 2.Nf3 is better, and the course says so in its overview."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5 solidly."
+        },
+        {
+          "san": "Bb2",
+          "text": "Finish the fianchetto and look at e5.",
+          "hint": "Finish the fianchetto."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black attacks e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4.",
+          "hint": "Guard e4."
+        },
+        {
+          "san": "g6",
+          "text": "Black copies the fianchetto."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center while Black is slow.",
+          "hint": "Black is slow. Take the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Qd2 and castle on either side.",
+        "them": "Black castles and keeps e5 firm."
+      }
+    }
+  ]
+}

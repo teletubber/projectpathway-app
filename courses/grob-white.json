@@ -1,0 +1,1056 @@
+{
+  "id": "grob-white",
+  "title": "Grob Opening (as White)",
+  "opening": "Grob Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.g4 is a wild surprise opening. The engine doesn't like it, but it sets traps on the long diagonal. Learn it as a surprise weapon, not a main opening.",
+    "suits": "Players who want to surprise friends in quick games.",
+    "keyIdeas": [
+      "The main idea: Bg2 and c4 hit d5 and b7.",
+      "Our kingside is weak after g4, so don't castle short too soon.",
+      "If Black takes g4, hit b7 with Qb3 to win a pawn back.",
+      "Many of White's named gambits here lose a pawn. Know them, but don't rely on them.",
+      "Against 1...g5, play d4 and take on g5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "fritz",
+      "title": "1...d5 2.Bg2 Bxg4 3.c4 c6 4.Qb3 (Fritz Gambit)",
+      "kind": "main",
+      "group": "1...d5 2.Bg2: Grob Gambit",
+      "opening": "Grob Opening: Grob Gambit, Fritz Gambit",
+      "intro": "The main idea of the Grob: Bg2 and c4 hit d5 and b7.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and hits g4 with the bishop."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal and hit d5 and b7.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bxg4",
+          "text": "Black takes the g-pawn."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5 so our bishop can reach b7. This is the Fritz Gambit.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards d5."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit b7 and d5 together.",
+          "hint": "Move your queen to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black guards d5 again."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qxb7",
+          "text": "The idea: take b7 and win our pawn back.",
+          "hint": "Take on b7 with your queen."
+        },
+        {
+          "san": "Nd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Take on a7 or d5, and play d3 and Bf4.",
+        "them": "Black will play ...Rb8 or ...Rc8 to chase our queen."
+      }
+    },
+    {
+      "id": "romford",
+      "title": "3...d4 4.Bxb7 Nd7 5.Bxa8 Qxa8 (Romford Countergambit)",
+      "kind": "variation",
+      "group": "1...d5 2.Bg2: Grob Gambit",
+      "opening": "Grob Opening: Grob Gambit, Fritz Gambit, Romford Countergambit",
+      "intro": "Black pushes 3...d4 and lets us take a rook.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and hits g4 with the bishop."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal and hit d5 and b7.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bxg4",
+          "text": "Black takes the g-pawn."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5 so our bishop can reach b7. This is the Fritz Gambit.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "Black pushes past. This is the Romford Countergambit."
+        },
+        {
+          "san": "Bxb7",
+          "text": "The idea: take b7.",
+          "hint": "Take on b7."
+        },
+        {
+          "san": "Nd7",
+          "text": "Black develops and gives up the rook."
+        },
+        {
+          "san": "Bxa8",
+          "text": "The idea: take the rook.",
+          "hint": "Take on a8."
+        },
+        {
+          "san": "Qxa8",
+          "text": "Black takes back. Black's queen and bishop aim at our king."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: block the long diagonal.",
+          "hint": "Push your f-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play d3, e4 and Nh3. We are an exchange up, but our king is weak.",
+        "them": "Black will play ...e5, ...Be7 and ...Bh5 and attack."
+      }
+    },
+    {
+      "id": "declined",
+      "title": "2...c6 3.h3",
+      "kind": "variation",
+      "group": "1...d5 2.Bg2: Grob Gambit",
+      "opening": "Grob Opening: Grob Gambit Declined",
+      "intro": "Black guards d5 with 2...c6.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and hits g4 with the bishop."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal and hit d5 and b7.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards d5 and keeps the g4 pawn for later. This is the Grob Gambit Declined."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: guard g4.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play d3, Nc3 and Ne2.",
+        "them": "Black will play ...h5 to open the h-file."
+      }
+    },
+    {
+      "id": "spike",
+      "title": "2...c6 3.g5 (Spike Attack)",
+      "kind": "variation",
+      "group": "1...d5 2.Bg2: Grob Gambit",
+      "opening": "Grob Opening: Spike Attack",
+      "intro": "We push 3.g5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and hits g4 with the bishop."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal and hit d5 and b7.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards d5 and keeps the g4 pawn for later. This is the Grob Gambit Declined."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: push the pawn on to grab space. This is the Spike Attack.",
+          "hint": "Push your g-pawn to g5."
+        },
+        {
+          "san": "h6",
+          "text": "Black hits g5."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center and guard g5 with the bishop.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "hxg5",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bxg5",
+          "text": "The idea: take back.",
+          "hint": "Take on g5 with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play c4, Nc3 and Qd2.",
+        "them": "Black will play ...Qb6 and ...Bf5."
+      }
+    },
+    {
+      "id": "richter-grob",
+      "title": "2...c6 3.c4 dxc4 4.b3 (Richter-Grob Gambit)",
+      "kind": "variation",
+      "group": "1...d5 2.Bg2: Grob Gambit",
+      "opening": "Grob Opening: Grob Gambit, Richter-Grob Gambit",
+      "intro": "Black takes on c4 and we gambit again.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and hits g4 with the bishop."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal and hit d5 and b7.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards d5 and keeps the g4 pawn for later. This is the Grob Gambit Declined."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "Black takes."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: offer another pawn. This is the Richter-Grob Gambit.",
+          "hint": "Push your b-pawn one square.",
+          "engineNote": "The engine rates 4.b3 as a bad gambit. Learn it to know the name."
+        },
+        {
+          "san": "Bxg4",
+          "text": "Black takes the g-pawn too."
+        },
+        {
+          "san": "bxc4",
+          "text": "The idea: take back.",
+          "hint": "Take back on c4."
+        }
+      ],
+      "plans": {
+        "us": "Play Qb3 and Bb2, and hit b7.",
+        "them": "Black will play ...Nd7 and ...e5."
+      }
+    },
+    {
+      "id": "basman",
+      "title": "2...h5 3.gxh5 (Basman Gambit)",
+      "kind": "variation",
+      "group": "1...d5 2.Bg2: Grob Gambit",
+      "opening": "Grob Opening: Grob Gambit, Basman Gambit",
+      "intro": "Black offers a pawn with 2...h5.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and hits g4 with the bishop."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal and hit d5 and b7.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "h5",
+          "text": "Black offers a pawn to open the h-file. This is the Basman Gambit."
+        },
+        {
+          "san": "gxh5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on h5."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Rxh5",
+          "text": "Black wins the pawn back."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: guard the g5 square.",
+          "hint": "Push your h-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Bg5 and O-O-O.",
+        "them": "Black will play ...Nc6 and ...Be6."
+      }
+    },
+    {
+      "id": "keres-gambit",
+      "title": "2...e5 3.d4 exd4 4.c3 (Keres Gambit)",
+      "kind": "variation",
+      "group": "1...d5 2.Bg2: Grob Gambit",
+      "opening": "Grob Opening: Grob Gambit, Keres Gambit",
+      "intro": "Black plays 2...e5 and we gambit with 4.c3.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and hits g4 with the bishop."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal and hit d5 and b7.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: offer a pawn to open lines. This is the Keres Gambit.",
+          "hint": "Push your c-pawn one square.",
+          "engineNote": "The engine rates this gambit as bad. Learn it to know the name."
+        },
+        {
+          "san": "Bxg4",
+          "text": "Black takes the g-pawn."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play Nh3, Bf4 and Nd2.",
+        "them": "Black will play ...Nc6 and ...Be6 and stay a pawn up."
+      }
+    },
+    {
+      "id": "hurst",
+      "title": "1...e5 2.Bg2 d5 3.c4 (Hurst Attack)",
+      "kind": "variation",
+      "group": "1...e5 and 2.h3 lines",
+      "opening": "Grob Opening: Spike, Hurst Attack",
+      "intro": "Against 1...e5 we try to hit the center with c4.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal and hit d5 and b7.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5. This is the Spike, Hurst Attack.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "The engine prefers 3.d4. 3.c4 is the named Hurst Attack."
+        },
+        {
+          "san": "dxc4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qa4+",
+          "text": "The idea: check to win c4 back.",
+          "hint": "Move your queen to a4 with check."
+        },
+        {
+          "san": "c6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Qxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take on c4 with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and d3. Black's center is big.",
+        "them": "Black will play ...Nf6 and ...Be6 with a big lead."
+      }
+    },
+    {
+      "id": "london-defense",
+      "title": "1...e5 2.h3 Nc6 (London Defense)",
+      "kind": "variation",
+      "group": "1...e5 and 2.h3 lines",
+      "opening": "Grob Opening: London Defense",
+      "intro": "We guard g4 with 2.h3.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: guard g4.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops. This is the London Defense."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: guard e4.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Bg2, Bg5 and e4.",
+        "them": "Black will play ...h5 to open the h-file."
+      }
+    },
+    {
+      "id": "keene",
+      "title": "1...d5 2.h3 e5 3.Bg2 c6 4.d4 e4 5.c4 Bd6 6.Nc3 Ne7 (Keene Defense)",
+      "kind": "variation",
+      "group": "1...e5 and 2.h3 lines",
+      "opening": "Grob Opening: Keene Defense, Main Line",
+      "intro": "Black builds a big center against 2.h3.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: guard g4.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal and hit d5 and b7.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards d5. This is the Keene Defense."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "Black pushes past and blocks our bishop."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit d5 again.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Ne7",
+          "text": "Black guards d5."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit b7 and d5.",
+          "hint": "Move your queen to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bd2 and e3, and castle long.",
+        "them": "Black will play ...O-O and ...f5."
+      }
+    },
+    {
+      "id": "zilbermints",
+      "title": "1...d5 2.e4 dxe4 3.Nc3 h5 (Schiller Defense)",
+      "kind": "variation",
+      "group": "Other replies",
+      "opening": "Grob Opening: Zilbermints Gambit, Schiller Defense",
+      "intro": "We gambit with 2.e4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: offer a pawn.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: hit e4. This is the Zilbermints Gambit.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "h5",
+          "text": "Black hits g4. This is the Schiller Defense."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: push past.",
+          "hint": "Push your g-pawn to g5."
+        },
+        {
+          "san": "Bg4",
+          "text": "Black develops with a hit on our queen."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: block and offer a swap.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "Bf5",
+          "text": "Black's bishop moves."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: hit e4.",
+          "hint": "Push your f-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Take on e4 and play d4.",
+        "them": "Black will play ...Nc6 and ...e6."
+      }
+    },
+    {
+      "id": "zilbermints-hartlaub",
+      "title": "3...e5 4.d3 (Zilbermints-Hartlaub Gambit)",
+      "kind": "variation",
+      "group": "Other replies",
+      "opening": "Grob Opening: Zilbermints Gambit, Zilbermints-Hartlaub Gambit",
+      "intro": "Black plays 3...e5 and we gambit again.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: offer a pawn.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: hit e4. This is the Zilbermints Gambit.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes more space."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: offer another pawn. This is the Zilbermints-Hartlaub Gambit.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "exd3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bxd3",
+          "text": "The idea: take back. Our pieces come out fast.",
+          "hint": "Take back with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play Qe2, Be3 and O-O-O.",
+        "them": "Black will play ...Nc6 and ...Be6 and stay a pawn up."
+      }
+    },
+    {
+      "id": "alessi",
+      "title": "1...f5 2.gxf5 (Alessi Gambit)",
+      "kind": "variation",
+      "group": "Other replies",
+      "opening": "Grob Opening: Alessi Gambit",
+      "intro": "Black offers a pawn with 1...f5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "f5",
+          "text": "Black offers a pawn. This is the Alessi Gambit."
+        },
+        {
+          "san": "gxf5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on f5."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black hits f5."
+        },
+        {
+          "san": "fxg6",
+          "text": "The idea: take.",
+          "hint": "Take on g6."
+        },
+        {
+          "san": "hxg6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g2."
+        }
+      ],
+      "plans": {
+        "us": "Play d3 and Nc3. We are a pawn up.",
+        "them": "Black will play ...d4 and ...Bh6."
+      }
+    },
+    {
+      "id": "double-grob",
+      "title": "1...g5 2.d4 (Double Grob)",
+      "kind": "variation",
+      "group": "Other replies",
+      "opening": "Grob Opening: Double Grob",
+      "intro": "Black copies with 1...g5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "g5",
+          "text": "Black copies us. This is the Double Grob."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center and hit g5 with our bishop.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bxg5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on g5."
+        },
+        {
+          "san": "Bxg4",
+          "text": "Black takes our g-pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play f3, e4 and Qd2.",
+        "them": "Black will play ...Nc6 and ...Bh5."
+      }
+    },
+    {
+      "id": "coca-cola",
+      "title": "1...g5 2.f4? (Coca-Cola Gambit)",
+      "kind": "variation",
+      "group": "Other replies",
+      "opening": "Grob Opening: Double Grob, Coca-Cola Gambit",
+      "intro": "2.f4 is a wild gambit. Don't play it.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to get the bishop to g2 fast and surprise Black. This is the Grob.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 1.g4 as one of the weakest first moves: it weakens our king and gives Black an easy game. Play it only as a surprise."
+        },
+        {
+          "san": "g5",
+          "text": "Black copies us."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: offer a pawn. This is the Coca-Cola Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "engineNote": "The engine rates 2.f4 as a bad move: our king gets very open."
+        },
+        {
+          "san": "gxf4",
+          "text": "Black takes."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits back."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: push on.",
+          "hint": "Push your h-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Bxf4 and Nc3.",
+        "them": "Black will play ...d6 and ...Nh6 and attack our open king."
+      }
+    }
+  ]
+}

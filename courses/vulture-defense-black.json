@@ -1,0 +1,165 @@
+{
+  "id": "vulture-defense-black",
+  "title": "Vulture Defense: 1.d4 Nf6 2.c4 c5 3.d5 Ne4 (as Black)",
+  "opening": "Vulture Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "After 3.d5, our knight jumps to e4 to hit f2 and to set up ...Qa5+ tricks. It is a surprise line; if White plays calmly, we develop and castle.",
+    "suits": "Players who like surprises.",
+    "keyIdeas": [
+      "Jump to e4 and look for ...Qa5+.",
+      "Develop with ...g6 and ...Bg7.",
+      "Keep the knight safe: don't let it get trapped on e4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "vulture",
+      "title": "2.c4 c5 3.d5 Ne4 (Vulture Defense)",
+      "kind": "main",
+      "opening": "Vulture Defense",
+      "intro": "A rare try against 3.d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "Ne4",
+          "text": "The Vulture. The idea: jump in and get ready for ...Qa5+.",
+          "hint": "Jump your knight to e4.",
+          "engineNote": "The engine prefers 3...e6 or 3...b5. The Vulture is a named try, but White keeps an edge."
+        },
+        {
+          "san": "Qc2",
+          "text": "White hits the knight."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check, so White must block.",
+          "hint": "Give a check with your queen on a5."
+        },
+        {
+          "san": "Nd2",
+          "text": "White blocks."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: bring the knight back to safety.",
+          "hint": "Move your knight back to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...g6 and ...Bg7, then castle.",
+        "them": "White will play e4 and Ngf3."
+      }
+    },
+    {
+      "id": "vulture-nf3",
+      "title": "3.d5 Ne4 4.Nf3 g6 5.Nbd2 Nxd2 6.Bxd2 Bg7",
+      "kind": "variation",
+      "opening": "Vulture Defense",
+      "intro": "White develops calmly.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White takes more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump into e4. This is the Vulture.",
+          "hint": "Move your knight to e4.",
+          "engineNote": "The engine prefers 3...e6 or 3...b5. The Vulture is a named try, but White keeps an edge."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nbd2",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "Nxd2",
+          "text": "The idea: swap knights.",
+          "hint": "Take on d2."
+        },
+        {
+          "san": "Bxd2",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to g7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...O-O and ...e6.",
+        "them": "White will play e4, Bd3 and O-O."
+      }
+    }
+  ]
+}

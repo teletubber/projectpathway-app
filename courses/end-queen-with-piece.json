@@ -1,0 +1,231 @@
+{
+  "id": "end-queen-with-piece",
+  "title": "Queen with Knight or Bishop: Attacking Together",
+  "opening": "",
+  "section": "endgame",
+  "topic": "Queen endings",
+  "order": 12,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The queen is strongest with a helper. A knight covers exactly the squares a queen can't, and a bishop adds power on a diagonal. This course shows the mating patterns that decide games when only a few pieces are left.",
+    "suits": "Players who like to attack and want to finish the game instead of trading.",
+    "keyIdeas": [
+      "The queen gives the mate, the helper protects her or takes away the last squares.",
+      "The queen and knight are a famous team, because the knight moves in the one way the queen can't.",
+      "With a bishop, the order of the moves matters. Often the bishop moves first and the queen checks second.",
+      "Look for squares next to the king that only the king protects, such as f7 and h7."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Queen and knight: the smothered mate",
+      "kind": "main",
+      "start": "5r1k/6pp/8/6N1/2Q5/8/1q4PP/7K w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Nf7+",
+          "text": "The idea: check with the knight. If the rook takes it, our queen takes back and threatens mate on f8.",
+          "hint": "Start with a knight check. Your queen protects the square.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "h8",
+              "color": "red"
+            },
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "The king steps out of the corner, right into a double check."
+        },
+        {
+          "san": "Nh6+",
+          "text": "The idea: a double check. The knight checks from h6 and the queen checks along the diagonal. Only a king move helps.",
+          "hint": "Move the knight away with check, so your queen gives check as well.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g8",
+              "color": "red"
+            },
+            {
+              "from": "c4",
+              "to": "g8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kh8",
+          "text": "Back into the corner. On f8 there is a rook in the way."
+        },
+        {
+          "san": "Qg8+",
+          "text": "The idea: give up the queen! Black has to take with the rook, and then the king has no free square left.",
+          "hint": "Fill the last free square next to the king, even if it costs your queen.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "g8",
+              "color": "red"
+            },
+            {
+              "from": "h6",
+              "to": "g8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Rxg8",
+          "text": "Forced. The king can't take, because our knight protects g8."
+        },
+        {
+          "san": "Nf7#",
+          "text": "Smothered mate. The king is locked in by its own rook and pawns, and nothing can take the knight.",
+          "hint": "The king is locked in by its own pieces. Which piece can still reach it?",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Remember the order: knight f7, knight h6 with double check, queen g8, knight f7.",
+        "them": "Black should have made an escape square with ...h6 earlier."
+      },
+      "intro": "The most beautiful trick of queen and knight. A smothered mate is a mate by a knight against a king that is locked in by its own pieces. We're behind in material, but it's our move."
+    },
+    {
+      "id": "f7",
+      "title": "Queen and knight against f7",
+      "kind": "variation",
+      "start": "6k1/1b3ppp/8/4N3/2Q5/7P/1q3PP1/6K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qxf7+",
+          "text": "The idea: take with check. The knight protects our queen, so the king can't take back.",
+          "hint": "Two of your pieces attack the same pawn. Take it with the one that gives check.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            },
+            {
+              "from": "e5",
+              "to": "f7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh8",
+          "text": "The only square."
+        },
+        {
+          "san": "Qf8#",
+          "text": "Checkmate on the back row. The king's own pawns lock it in.",
+          "hint": "The back row is empty.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Count attackers and defenders of f7. If the king is the only defender, look for a queen and helper.",
+        "them": "Black needed an escape square or a rook on the back row."
+      },
+      "intro": "Queen and knight both point at f7. Only the king protects that pawn, and no rook guards the back row."
+    },
+    {
+      "id": "bishop-discovery",
+      "title": "Queen and bishop: open the way with check",
+      "kind": "variation",
+      "start": "r1q1r2k/pp3p1B/8/6PQ/8/8/5PP1/6K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bg6+",
+          "text": "The idea: the bishop opens the h-file for our queen and attacks f7 at the same time.",
+          "hint": "Any bishop move gives check. Choose the square where the bishop attacks something next to the king.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h8",
+              "color": "red"
+            },
+            {
+              "from": "g6",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "The king leaves the h-file. On g7 it would end the same way."
+        },
+        {
+          "san": "Qh7+",
+          "text": "The idea: the bishop protects our queen on h7. The king has only f8.",
+          "hint": "Follow the king with a check your bishop protects.",
+          "arrows": [
+            {
+              "from": "h7",
+              "to": "g8",
+              "color": "red"
+            },
+            {
+              "from": "g6",
+              "to": "h7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf8",
+          "text": "The only square."
+        },
+        {
+          "san": "Qxf7#",
+          "text": "Checkmate. The bishop protects the queen, and Black's own rook on e8 stands in the king's way.",
+          "hint": "Take the pawn your bishop attacks.",
+          "arrows": [
+            {
+              "from": "h7",
+              "to": "f7",
+              "color": "red"
+            },
+            {
+              "from": "g6",
+              "to": "f7",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Bishop to g6 with check, queen to h7, queen takes f7.",
+        "them": "Black needed one free move to give the king more room."
+      },
+      "intro": "Black is far ahead in material, but the king has no pawns on the g and h-files. Our bishop stands between our queen and the king. When it moves, our queen gives check (a discovered check). So the bishop may go anywhere, and only one square wins."
+    }
+  ]
+}

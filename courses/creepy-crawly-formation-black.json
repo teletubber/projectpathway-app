@@ -1,0 +1,290 @@
+{
+  "id": "creepy-crawly-formation-black",
+  "title": "Creepy Crawly Formation: 1.h3 and a3 (as Black)",
+  "opening": "Creepy Crawly Formation",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White spends two moves on the edge pawns. We get the full center for free. That makes Black the one with the easy game.",
+    "suits": "Everyone. This is how to use a free move.",
+    "keyIdeas": [
+      "Take the center with ...d5 and ...e5.",
+      "Develop quickly and castle.",
+      "Don't try to punish White at once. Good moves are enough.",
+      "If White opens the center early, our development is faster."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 1...d5 2.a3 e5 3.d3 Nf6 4.Nf3 Nc6",
+      "kind": "main",
+      "opening": "Creepy Crawly Formation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h3",
+          "text": "White waits."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Take the center."
+        },
+        {
+          "san": "a3",
+          "text": "White waits again."
+        },
+        {
+          "san": "e5",
+          "text": "Take all of it.",
+          "hint": "Nobody stops you. Take the rest of the center."
+        },
+        {
+          "san": "d3",
+          "text": "White plays small."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "White attacks e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Guard it.",
+          "hint": "Guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares Bg2."
+        },
+        {
+          "san": "Be7",
+          "text": "Prepare to castle.",
+          "hint": "Clear the way to castle."
+        },
+        {
+          "san": "Bg2",
+          "text": "White looks at d5."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Re8",
+          "text": "Support e5.",
+          "hint": "Put a rook behind your e-pawn.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Gain space with ...a5 or ...d4.",
+        "them": "White hits the center with c4 or e4."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "3.c4 d4 4.d3 c5",
+      "kind": "variation",
+      "group": "White hits the center",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "h3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "a3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "c4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "d4",
+          "text": "Gain space.",
+          "hint": "Push past and gain space.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White stops the pawn."
+        },
+        {
+          "san": "c5",
+          "text": "Support it.",
+          "hint": "Support your far pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Nf6 and ...Be7 and enjoy the space.",
+        "them": "White plays g3, Bg2 and tries b4."
+      }
+    },
+    {
+      "id": "e3",
+      "title": "3.e3 Nf6 4.d4 exd4 5.exd4 Bd6",
+      "kind": "variation",
+      "group": "White hits the center",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "a3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "e3",
+          "text": "White prepares d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5."
+        },
+        {
+          "san": "exd4",
+          "text": "Swap.",
+          "hint": "Take in the center.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bd6",
+          "text": "Develop actively.",
+          "hint": "Develop your bishop to its best diagonal.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "h2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and put a rook on e8.",
+        "them": "White castles. The game is even."
+      }
+    },
+    {
+      "id": "d4",
+      "title": "3.d4 exd4 4.Qxd4 Nf6",
+      "kind": "variation",
+      "group": "White hits the center",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "a3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "d4",
+          "text": "White hits e5 at once."
+        },
+        {
+          "san": "exd4",
+          "text": "Bring the queen out.",
+          "hint": "Take in the center.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop before you chase the queen."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "Gain time on the queen.",
+          "hint": "Hit the queen.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd6 and castle.",
+        "them": "White plays Bf4 and attacks d5."
+      }
+    }
+  ]
+}

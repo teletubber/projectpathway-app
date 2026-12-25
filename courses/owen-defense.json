@@ -1,0 +1,601 @@
+{
+  "id": "owen-defense",
+  "title": "Owen Defense",
+  "opening": "Owen Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Owen Defense answers 1.e4 with 1...b6. The bishop goes to b7 and hits e4 from afar, then ...e6 and ...c5 hit White's center. It is rare, so White is often on their own.",
+    "suits": "Players who want a surprise against 1.e4 and like hitting the center from the side.",
+    "keyIdeas": [
+      "Put the bishop on b7 and hit e4.",
+      "If White leaves e4, take it.",
+      "Play ...e6, ...c5 and ...Nf6.",
+      "Castle short, then hit d4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.d4 Bb7 3.Bd3 e6 4.Nf3 c5",
+      "kind": "main",
+      "opening": "Owen Defense",
+      "intro": "The Owen Defense hits e4 from b7. It is a surprise weapon.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "b6",
+          "text": "The Owen Defense. The idea: put the bishop on b7 and hit e4 from afar.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.6. The Owen is a playable surprise."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: hit e4.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "c3",
+          "text": "White keeps a pawn on d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4 again.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7, ...O-O and ...d5 or ...cxd4. Hit White's center.",
+        "them": "White will play Qe2 and O-O and push e5."
+      }
+    },
+    {
+      "id": "smith",
+      "title": "3.Nf3 Bxe4 (Smith Gambit)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Owen Defense: Smith Gambit",
+      "intro": "White gives the e4 pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "b6",
+          "text": "The Owen Defense. The idea: put the bishop on b7 and hit e4 from afar.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.6. The Owen is a playable surprise."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: hit e4.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "The Smith Gambit. White leaves e4."
+        },
+        {
+          "san": "Bxe4",
+          "text": "The idea: take the free pawn.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "White hits our bishop."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: step back.",
+          "hint": "Move your bishop back to b7."
+        },
+        {
+          "san": "d5",
+          "text": "White grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: hit d5.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...Be7 and ...O-O. We are a pawn up.",
+        "them": "White will play Bf4 and Bc4."
+      }
+    },
+    {
+      "id": "naselwaus",
+      "title": "3.Bg5 Bxe4 (Naselwaus Gambit)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Owen Defense: Naselwaus Gambit",
+      "intro": "White gives the e4 pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "b6",
+          "text": "The Owen Defense. The idea: put the bishop on b7 and hit e4 from afar.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.6. The Owen is a playable surprise."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: hit e4.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "The Naselwaus Gambit. White leaves e4."
+        },
+        {
+          "san": "Bxe4",
+          "text": "The idea: take the free pawn.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "Nd2",
+          "text": "White hits our bishop."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: step back.",
+          "hint": "Move your bishop back to b7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...h6, ...Nf6 and ...e6. We are a pawn up.",
+        "them": "White will play Ngf3 and Bd3."
+      }
+    },
+    {
+      "id": "wind",
+      "title": "3.f3 e5 (Wind Gambit)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Owen Defense: Wind Gambit",
+      "intro": "White guards e4 with f3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "b6",
+          "text": "The Owen Defense. The idea: put the bishop on b7 and hit e4 from afar.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.6. The Owen is a playable surprise."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: hit e4.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn."
+        },
+        {
+          "san": "e5",
+          "text": "The Wind Gambit. The idea: hit d4 and open lines.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your knight to c6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb4, ...Qh4+ ideas and ...Nge7.",
+        "them": "White will play Nc3 and Ne2. White is a pawn up."
+      }
+    },
+    {
+      "id": "z-hekili",
+      "title": "1.e4 b6 2.d4 c5 3.dxc5 Nc6 (Hekili-Loa Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Owen Defense: Hekili-Loa Gambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "b6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.6. The Owen is a playable surprise."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c5",
+          "text": "Offer a wing pawn.",
+          "hint": "Hit d4 with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nc6",
+          "text": "Don't take back yet.",
+          "hint": "Develop instead of taking back.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "cxb6",
+          "text": "White takes again."
+        },
+        {
+          "san": "Qxb6",
+          "text": "Take back and look at b2 and f2.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "b6"
+            },
+            {
+              "from": "b6",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the open b- and c-files.",
+        "them": "White is a clean pawn up."
+      }
+    },
+    {
+      "id": "z-matov",
+      "title": "2.d4 Bb7 3.Bd3 f5 4.exf5 Bxg2 (Matovinsky Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Owen Defense: Matovinsky Gambit",
+      "intro": "We win a rook, but White's attack is stronger. Know it so you don't fall into it.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "b6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.6. The Owen is a playable surprise."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bb7"
+        },
+        {
+          "san": "Bd3"
+        },
+        {
+          "san": "f5",
+          "text": "Hit e4 to open the bishop.",
+          "hint": "Attack e4 with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "exf5",
+          "text": "White lets us in."
+        },
+        {
+          "san": "Bxg2",
+          "text": "Take and hit the rook.",
+          "hint": "Take the pawn next to the rook.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "g2"
+            },
+            {
+              "from": "g2",
+              "to": "h1"
+            }
+          ]
+        },
+        {
+          "san": "Qh5+",
+          "text": "White checks."
+        },
+        {
+          "san": "g6",
+          "text": "Block.",
+          "hint": "Block with the g-pawn.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "fxg6",
+          "text": "White opens the way."
+        },
+        {
+          "san": "Bg7",
+          "text": "Make room for the king.",
+          "hint": "Clear f8 for your king.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "f8"
+            }
+          ]
+        },
+        {
+          "san": "gxh7+",
+          "text": "White checks again."
+        },
+        {
+          "san": "Kf8",
+          "text": "Step aside.",
+          "hint": "Move the king off the line.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on h1 and try to survive.",
+        "them": "White has a winning attack."
+      }
+    },
+    {
+      "id": "n-owgu",
+      "title": "2.d4 Ba6 (Guatemala)",
+      "kind": "variation",
+      "group": "Our odd tries",
+      "opening": "Owen Defense: Guatemala Defense",
+      "intro": "A trade that only helps White. 2...Bb7 is better.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "b6",
+          "engineNote": "Stockfish prefers 1...e5 or 1...c5 by about 0.6. The Owen is a playable surprise."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Ba6",
+          "text": "Offer the bishop trade.",
+          "hint": "This line shows an odd bishop move.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "f1"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Bxa6",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxa6",
+          "text": "Take back.",
+          "hint": "Take with the knight.",
+          "arrows": [
+            {
+              "from": "b8",
+              "to": "a6"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "e6",
+          "text": "Open the other bishop.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Ne7",
+          "text": "Develop quietly.",
+          "hint": "Bring out the last knight.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White takes a wide center."
+        },
+        {
+          "san": "Ng6",
+          "text": "Head for a safe square near the king.",
+          "hint": "Move the knight toward the king's side.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Be7",
+          "text": "Get ready to castle.",
+          "hint": "Make room to castle.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, play ...d6 or ...c5 and hold on.",
+        "them": "White has a big center and more space."
+      }
+    }
+  ]
+}

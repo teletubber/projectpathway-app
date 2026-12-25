@@ -1,0 +1,1620 @@
+{
+  "id": "ponziani-opening-black",
+  "title": "Ponziani Opening",
+  "opening": "Ponziani Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "How to meet the Ponziani (1.e4 e5 2.Nf3 Nc6 3.c3) as Black. We hit e4 at once with 3...Nf6, the Jaenisch Counterattack. After 4.d4 we take on e4, and against slow moves we take the center with ...d5.",
+    "suits": "Players who play 2...Nc6 and want a simple, active answer to the Ponziani.",
+    "keyIdeas": [
+      "Hit e4 with 3...Nf6. White's knight can't use c3.",
+      "After 4.d4, take on e4.",
+      "Against 5.Bd3, guard the knight with ...d5.",
+      "Against 5.d5, hit f2 with ...Bc5.",
+      "Against slow moves (d3, Qc2), take the center with ...d5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.d4 Nxe4 5.Bd3",
+      "kind": "main",
+      "opening": "Ponziani Opening: Jaenisch Counterattack",
+      "intro": "White plays 4.d4 and we take on e4. After 5.Bd3 we guard the knight with ...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight to guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. White wants d4. The c3 pawn takes the c3 square from White's knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Jaenisch Counterattack. The idea: hit e4 at once. With c3 played, White's knight can't come to c3 to guard it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center and hits e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn. Our knight is safe for now, and White has to spend time winning it back.",
+          "hint": "Take the e4 pawn with your knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: guard the knight with a pawn and take the center.",
+          "hint": "Guard your knight with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "White wins back the pawn."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop with an attack on White's knight.",
+          "hint": "Develop your bishop to d6 and hit the knight.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxc6",
+          "text": "White swaps."
+        },
+        {
+          "san": "bxc6",
+          "text": "The idea: take back towards the center. The b-file opens for our rook.",
+          "hint": "Take back with your b-pawn.",
+          "arrows": [
+            {
+              "from": "b8",
+              "to": "b1"
+            }
+          ]
+        },
+        {
+          "san": "Nd2",
+          "text": "White hits our knight again."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. If White swaps on e4, our pieces come out fast.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the open e-file. It guards our knight.",
+          "hint": "Put your rook on e8.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qh4 or ...Bf5. Our pieces are very active.",
+        "them": "White will play c4 to break up our center."
+      }
+    },
+    {
+      "id": "d5-5",
+      "title": "5.d5",
+      "kind": "variation",
+      "group": "4.d4 Nxe4: White's 5th moves",
+      "opening": "Ponziani Opening: Vukovic Gambit",
+      "intro": "White chases our knight with d5. We hit f2 instead (the Vukovic Gambit).",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight to guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. White wants d4. The c3 pawn takes the c3 square from White's knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Jaenisch Counterattack. The idea: hit e4 at once. With c3 played, White's knight can't come to c3 to guard it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center and hits e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn. Our knight is safe for now, and White has to spend time winning it back.",
+          "hint": "Take the e4 pawn with your knight."
+        },
+        {
+          "san": "d5",
+          "text": "White hits our c6 knight."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: let the knight go and hit f2 instead. Our pieces come out fast.",
+          "hint": "Develop your bishop to c5, aiming at f2.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc6",
+          "text": "White takes the knight."
+        },
+        {
+          "san": "Bxf2+",
+          "text": "The idea: take with check. White's king must move.",
+          "hint": "Take on f2 with check."
+        },
+        {
+          "san": "Ke2",
+          "text": "White's king steps up."
+        },
+        {
+          "san": "Bb6",
+          "text": "The idea: the bishop steps back to safety. We have two pawns for the piece and White's king is open.",
+          "hint": "Move your bishop back to b6."
+        },
+        {
+          "san": "Qd5",
+          "text": "White hits our knight and f7."
+        },
+        {
+          "san": "Nf2",
+          "text": "The idea: jump to f2 and hit White's rook on h1. The knight is safe there.",
+          "hint": "Jump your knight to f2.",
+          "arrows": [
+            {
+              "from": "f2",
+              "to": "h1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rg1",
+          "text": "White's rook steps away."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe and White's king is not.",
+          "hint": "Castle."
+        },
+        {
+          "san": "cxb7",
+          "text": "White takes a pawn."
+        },
+        {
+          "san": "Bxb7",
+          "text": "The idea: take back. Now our bishop hits White's queen.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6 and ...Qe7 or ...Re8. White's king is stuck on e2.",
+        "them": "White is a piece up but the king is in danger."
+      }
+    },
+    {
+      "id": "dxe5-5",
+      "title": "5.dxe5?",
+      "kind": "variation",
+      "group": "4.d4 Nxe4: White's 5th moves",
+      "opening": "Ponziani Opening: Jaenisch Counterattack",
+      "intro": "White takes on e5. We hit f2.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight to guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. White wants d4. The c3 pawn takes the c3 square from White's knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Jaenisch Counterattack. The idea: hit e4 at once. With c3 played, White's knight can't come to c3 to guard it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center and hits e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn. Our knight is safe for now, and White has to spend time winning it back.",
+          "hint": "Take the e4 pawn with your knight."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes on e5."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: develop and hit f2. White can't easily guard it.",
+          "hint": "Develop your bishop to c5, aiming at f2.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qd5",
+          "text": "White hits our bishop and f7."
+        },
+        {
+          "san": "Bxf2+",
+          "text": "The idea: take with check.",
+          "hint": "Take on f2 with check."
+        },
+        {
+          "san": "Kd1",
+          "text": "White's king steps aside."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: guard our knight on e4. We are a pawn up and White's king can't castle.",
+          "hint": "Guard your knight with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Ne7 and ...d6. White's king is in the open.",
+        "them": "White is a pawn down and can't castle."
+      }
+    },
+    {
+      "id": "d3-4",
+      "title": "4.d3",
+      "kind": "variation",
+      "group": "White's 4th moves",
+      "opening": "Ponziani Opening: Jaenisch Counterattack",
+      "intro": "White plays slowly with d3. We take the center with ...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight to guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. White wants d4. The c3 pawn takes the c3 square from White's knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Jaenisch Counterattack. The idea: hit e4 at once. With c3 played, White's knight can't come to c3 to guard it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White guards e4 with a pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nbd2",
+          "text": "White guards e4 again."
+        },
+        {
+          "san": "a5",
+          "text": "The idea: take space and stop b4.",
+          "hint": "Push your a-pawn two squares."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: develop the bishop to its best square.",
+          "hint": "Develop your bishop to c5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8 and ...h6. We have a nice center.",
+        "them": "White is solid but passive."
+      }
+    },
+    {
+      "id": "bc4-4",
+      "title": "4.Bc4?",
+      "kind": "variation",
+      "group": "White's 4th moves",
+      "opening": "Ponziani Opening: Neumann Gambit",
+      "intro": "White plays Bc4 and leaves e4. We take it.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight to guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. White wants d4. The c3 pawn takes the c3 square from White's knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Jaenisch Counterattack. The idea: hit e4 at once. With c3 played, White's knight can't come to c3 to guard it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White develops and gives up e4 (the Neumann Gambit)."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the free pawn.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit the bishop and guard our knight.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "White's bishop steps away."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your bishop to d6.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "Nc5",
+          "text": "The idea: the knight steps back to a safe square.",
+          "hint": "Move your knight back to c5."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Re8. We are a pawn up.",
+        "them": "White has a little development for the pawn."
+      }
+    },
+    {
+      "id": "qc2-4",
+      "title": "4.Qc2",
+      "kind": "variation",
+      "group": "White's 4th moves",
+      "opening": "Ponziani Opening: Jaenisch Counterattack",
+      "intro": "White guards e4 with the queen. We take the center with ...d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight to guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. White wants d4. The c3 pawn takes the c3 square from White's knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Jaenisch Counterattack. The idea: hit e4 at once. With c3 played, White's knight can't come to c3 to guard it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qc2",
+          "text": "White guards e4 with the queen."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White guards e4 again."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: stop Bg5 so our knight stays on f6.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your bishop to d6.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8 and ...a5. We have the center.",
+        "them": "White's queen on c2 is passive."
+      }
+    },
+    {
+      "id": "bd3-4",
+      "title": "4.Bd3?",
+      "kind": "variation",
+      "group": "White's 4th moves",
+      "opening": "Ponziani Opening: Jaenisch Counterattack",
+      "intro": "White blocks the d-pawn with the bishop. We hit e4 with ...d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your queenside knight to guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. White wants d4. The c3 pawn takes the c3 square from White's knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Jaenisch Counterattack. The idea: hit e4 at once. With c3 played, White's knight can't come to c3 to guard it.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4 with the bishop, but it blocks the d-pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4 again. White's bishop is in the way.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qa4",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take on e4. The bishop has to take back.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Bxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: swap.",
+          "hint": "Take the bishop."
+        },
+        {
+          "san": "Qxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: guard e5 and get ready for ...Bd7 and ...O-O-O.",
+          "hint": "Move your queen to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf5 or ...f6 and castle long. We have the bishop pair.",
+        "them": "White has no pieces out."
+      }
+    },
+    {
+      "id": "z-caro",
+      "title": "3.c3 d5 4.Qa4 Bd7 (Caro Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Ponziani Opening: Caro Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "d5",
+          "text": "Strike before White plays d4.",
+          "hint": "Strike in the center first.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qa4",
+          "text": "White pins c6."
+        },
+        {
+          "san": "Bd7",
+          "text": "Break the pin and set a trick.",
+          "hint": "Break the pin and look at the queen.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "a4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nd4",
+          "text": "Uncover an attack on the queen.",
+          "hint": "Move the knight and hit the queen.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c2"
+            },
+            {
+              "from": "d7",
+              "to": "a4"
+            }
+          ]
+        },
+        {
+          "san": "Qd1",
+          "text": "White runs."
+        },
+        {
+          "san": "Nxf3+",
+          "text": "Swap.",
+          "hint": "Take the knight with check.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Qxf3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit d5.",
+          "hint": "Develop and hit d5.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use quick development for the pawn.",
+        "them": "White tries to hold d5."
+      }
+    },
+    {
+      "id": "z-schm",
+      "title": "3.c3 f5 4.d4 d6 5.d5 (Schmidt Attack)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Ponziani Opening: Ponziani Countergambit, Schmidt Attack",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "f5",
+          "text": "Hit e4 at once.",
+          "hint": "Strike at e4 with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White opens the center."
+        },
+        {
+          "san": "d6",
+          "text": "Hold e5.",
+          "hint": "Support e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "d5",
+          "text": "White chases the knight."
+        },
+        {
+          "san": "fxe4",
+          "text": "Take first.",
+          "hint": "Answer a threat with a threat.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Ng5",
+          "text": "White steps aside."
+        },
+        {
+          "san": "Nce7",
+          "text": "Step back.",
+          "hint": "Bring the knight back to safety.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and ...h6.",
+        "them": "White wins e4 back and uses e6."
+      }
+    },
+    {
+      "id": "z-nikit",
+      "title": "3.c3 d5 4.Bb5 dxe4 5.Nxe5 Qd5 6.Qa4 (Nikitin)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Ponziani Opening: Spanish Variation, Harrwitz Attack, Nikitin Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Bb5",
+          "text": "White pins c6."
+        },
+        {
+          "san": "dxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qd5",
+          "text": "Hit e5 and guard c6.",
+          "hint": "Put the queen in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e5"
+            },
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Qa4",
+          "text": "White adds pressure."
+        },
+        {
+          "san": "Ne7",
+          "text": "Guard c6 again.",
+          "hint": "Develop and guard c6.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White holds e5."
+        },
+        {
+          "san": "Be6",
+          "text": "Develop.",
+          "hint": "Develop and get ready to castle long.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "a2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle long and use the open d-file.",
+        "them": "White tries to hold the center."
+      }
+    },
+    {
+      "id": "n-pole",
+      "title": "3...d5 4.Qa4 Nf6 (Leonhardt)",
+      "kind": "variation",
+      "group": "3...d5: our sharp answers",
+      "opening": "Ponziani Opening: Leonhardt Variation",
+      "intro": "We let White take a pawn and get fast development for it.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Qa4"
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and offer the pawn.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Bd6",
+          "text": "Hit the knight.",
+          "hint": "Develop and hit e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nxc6",
+          "text": "White trades."
+        },
+        {
+          "san": "bxc6",
+          "text": "Take back.",
+          "hint": "Take with the b-pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White holds e4."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "Re8",
+          "text": "Press on e4.",
+          "hint": "Put the rook on the e-file.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Attack while White is behind in development.",
+        "them": "White is a pawn up."
+      }
+    },
+    {
+      "id": "n-poro",
+      "title": "3...Be7 (Romanishin)",
+      "kind": "variation",
+      "group": "Our other 3rd moves",
+      "opening": "Ponziani Opening: Romanishin Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Be7",
+          "text": "Wait and get ready to castle.",
+          "hint": "Make room to castle.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f6"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "Hold e5.",
+          "hint": "Hold e5 with a pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "White pins the knight."
+        },
+        {
+          "san": "Bd7",
+          "text": "Break the pin.",
+          "hint": "Unpin with a bishop.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nf6",
+          "text": "Hit e4.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Re1",
+          "text": "White guards it."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold e5 and play ...Re8 and ...Bf8.",
+        "them": "White has a little more space."
+      }
+    },
+    {
+      "id": "n-pore",
+      "title": "3...Nge7 (Réti)",
+      "kind": "variation",
+      "group": "Our other 3rd moves",
+      "opening": "Ponziani Opening: Réti Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Nge7",
+          "text": "Back up ...d5.",
+          "hint": "Bring the knight out behind the other one.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "Strike back.",
+          "hint": "Strike in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Take back.",
+          "hint": "Take with the knight.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes again."
+        },
+        {
+          "san": "Be7",
+          "text": "Develop and plan to win e5 back.",
+          "hint": "Make room to castle.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White hits the knight."
+        },
+        {
+          "san": "Be6",
+          "text": "Hold it.",
+          "hint": "Guard the knight with a bishop.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and hit e5.",
+        "them": "White is a pawn up for now."
+      }
+    },
+    {
+      "id": "n-post",
+      "title": "3...d5 4.Qa4 f6 (Steinitz)",
+      "kind": "variation",
+      "group": "3...d5: our sharp answers",
+      "opening": "Ponziani Opening: Steinitz Variation",
+      "intro": "Steinitz's solid way: hold e5 and keep the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Qa4"
+        },
+        {
+          "san": "f6",
+          "text": "Hold e5 firmly.",
+          "hint": "Guard e5 with a pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "White adds pressure on c6."
+        },
+        {
+          "san": "Ne7",
+          "text": "Guard c6.",
+          "hint": "Support the knight with the other one.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Take back and hold the center.",
+          "hint": "Take with the queen.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bd7",
+          "text": "Break the pin.",
+          "hint": "Unpin with a bishop.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White opens the center."
+        },
+        {
+          "san": "exd4",
+          "text": "Trade in the center.",
+          "hint": "Take the d-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qf5",
+          "text": "Step away before a knight hits the queen.",
+          "hint": "Move the queen to a safe square.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "d7"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O-O",
+          "text": "Castle long.",
+          "hint": "Get your king safe on the queenside.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Press on the d4 pawn.",
+        "them": "White uses open lines against our king."
+      }
+    }
+  ]
+}

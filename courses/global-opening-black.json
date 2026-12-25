@@ -1,0 +1,220 @@
+{
+  "id": "global-opening-black",
+  "title": "Global Opening: 1.h3 and a3 (as Black)",
+  "opening": "Global Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White plays 1.h3 and 2.a3. After 1...e5 and 2...d5 we have what White usually has: the center and an easy game.",
+    "suits": "Everyone who meets odd first moves.",
+    "keyIdeas": [
+      "Take the center with ...e5 and ...d5.",
+      "Develop knights, then bishops, then castle.",
+      "If White attacks the center, push past or hold it.",
+      "Stay calm. A free move is worth more than a quick attack."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 1...e5 2.a3 d5 3.d3 c5 4.Nf3 Nc6",
+      "kind": "main",
+      "opening": "Global Opening",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "h3",
+          "text": "White waits."
+        },
+        {
+          "san": "e5",
+          "text": "Take the center.",
+          "hint": "Take the center."
+        },
+        {
+          "san": "a3",
+          "text": "White waits again."
+        },
+        {
+          "san": "d5",
+          "text": "Take all of it.",
+          "hint": "Take the rest of the center."
+        },
+        {
+          "san": "d3",
+          "text": "White plays small."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: take even more space.",
+          "hint": "Take more space on the queen side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White attacks e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Guard it.",
+          "hint": "Guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and guard d5.",
+          "hint": "Develop and guard d5.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7 and castle.",
+        "them": "White plays g3 and Bg2 against our center."
+      }
+    },
+    {
+      "id": "e3",
+      "title": "3.e3 Bd6 4.c4 d4",
+      "kind": "variation",
+      "group": "White hits the center",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "h3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "a3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e3",
+          "text": "White prepares d4."
+        },
+        {
+          "san": "Bd6",
+          "text": "Support e5.",
+          "hint": "Develop and support e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: push past and cramp White.",
+          "hint": "Push past the attack.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, castle and hold d4 with ...c5.",
+        "them": "White swaps on d4 and attacks the pawn."
+      }
+    },
+    {
+      "id": "e4",
+      "title": "3.e4 dxe4 4.Nc3 Nf6",
+      "kind": "variation",
+      "group": "White hits the center",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "h3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "a3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "dxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White attacks it."
+        },
+        {
+          "san": "Nf6",
+          "text": "Guard it.",
+          "hint": "Develop and guard e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White looks at f7."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and guard e5.",
+          "hint": "Develop your other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf5 to hold the pawn, then castle.",
+        "them": "White plays Nge2-g3 to win e4 back."
+      }
+    }
+  ]
+}

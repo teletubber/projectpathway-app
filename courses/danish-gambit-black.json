@@ -1,0 +1,1651 @@
+{
+  "id": "danish-gambit-black",
+  "title": "Danish Gambit (Black)",
+  "opening": "Danish Gambit",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "How to meet the Danish Gambit, 1.e4 e5 2.d4 exd4 3.c3. Main plan: take two pawns, then give one back with ...d5. The queens come off and we keep an extra pawn. Simple choice: decline with 3...d5 at once.",
+    "suits": "Every Black player who answers 1.e4 with 1...e5. The Danish is dangerous if you don't know it, and easy to meet if you do.",
+    "keyIdeas": [
+      "Take on c3 and b2, then hit back with ...d5.",
+      "After Bxf7+ Kxf7 Qxd8, check with ...Bb4+ and take the queen back.",
+      "Don't keep every pawn: giving one back stops White's bishops.",
+      "Simple choice: 3...d5, then hit the d4 pawn with ...Nc6 and ...Bg4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 5...d5 (Schlechter)",
+      "kind": "main",
+      "opening": "Danish Gambit Accepted: Schlechter Defense",
+      "intro": "We take two pawns and give one back with ...d5. The queens come off and we keep an extra pawn. Stockfish calls it equal.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: accept. We will give some pawns back later, at a moment that suits us.",
+          "hint": "Take the c3 pawn."
+        },
+        {
+          "san": "Bc4",
+          "text": "White offers a third pawn. The bishop aims at f7."
+        },
+        {
+          "san": "cxb2",
+          "text": "The idea: take the b2 pawn too. Otherwise White plays bxc3 and gets a big center for nothing.",
+          "hint": "Take the b2 pawn."
+        },
+        {
+          "san": "Bxb2",
+          "text": "White's two bishops now aim straight at our king: one at f7, one at g7."
+        },
+        {
+          "san": "d5",
+          "text": "The Schlechter Defense. The idea: give a pawn back to block the c4 bishop and open lines for our own pieces.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxd5",
+          "text": "White takes, keeping the bishop on the diagonal."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit the d5 bishop.",
+          "hint": "Develop your kingside knight, hitting the bishop.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White gives the bishop for the f7 pawn to swap queens."
+        },
+        {
+          "san": "Kxf7",
+          "text": "The idea: take the bishop. Our king is safe because the queens are about to come off.",
+          "hint": "Take the bishop with your king."
+        },
+        {
+          "san": "Qxd8",
+          "text": "White takes our queen."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check first. After White blocks, we take back the queen with the bishop.",
+          "hint": "Check with your bishop."
+        },
+        {
+          "san": "Qd2",
+          "text": "White blocks with the queen."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "The idea: take the queen.",
+          "hint": "Take the queen with your bishop."
+        },
+        {
+          "san": "Nxd2",
+          "text": "White takes back."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the open e-file. It hits e4.",
+          "hint": "Put your rook on e8.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Bf5 or ...Be6. We have an extra pawn on the queenside.",
+        "them": "White will try to use the b2 bishop and the open files."
+      }
+    },
+    {
+      "id": "qb3-7",
+      "title": "7.Qb3?",
+      "kind": "variation",
+      "group": "Accept: White's other tries",
+      "opening": "Danish Gambit Accepted: Schlechter Defense",
+      "intro": "7.Qb3 gives us the bishop for a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: accept. We will give some pawns back later, at a moment that suits us.",
+          "hint": "Take the c3 pawn."
+        },
+        {
+          "san": "Bc4",
+          "text": "White offers a third pawn. The bishop aims at f7."
+        },
+        {
+          "san": "cxb2",
+          "text": "The idea: take the b2 pawn too. Otherwise White plays bxc3 and gets a big center for nothing.",
+          "hint": "Take the b2 pawn."
+        },
+        {
+          "san": "Bxb2",
+          "text": "White's two bishops now aim straight at our king: one at f7, one at g7."
+        },
+        {
+          "san": "d5",
+          "text": "The Schlechter Defense. The idea: give a pawn back to block the c4 bishop and open lines for our own pieces.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxd5",
+          "text": "White takes, keeping the bishop on the diagonal."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit the d5 bishop.",
+          "hint": "Develop your kingside knight, hitting the bishop.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qb3",
+          "text": "White guards the d5 bishop and hits f7 and b7."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take the bishop.",
+          "hint": "Take the bishop with your knight."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qe7+",
+          "text": "The idea: check and develop. White's king is stuck in the center.",
+          "hint": "Check with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qb4+ to swap queens, or ...Nd7 and ...Nc5. We are a piece up for two pawns.",
+        "them": "White will try Ne2 and O-O."
+      }
+    },
+    {
+      "id": "nc3-7",
+      "title": "7.Nc3",
+      "kind": "variation",
+      "group": "Accept: White's other tries",
+      "opening": "Danish Gambit Accepted: Schlechter Defense",
+      "intro": "White keeps the bishop. We develop and castle.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: accept. We will give some pawns back later, at a moment that suits us.",
+          "hint": "Take the c3 pawn."
+        },
+        {
+          "san": "Bc4",
+          "text": "White offers a third pawn. The bishop aims at f7."
+        },
+        {
+          "san": "cxb2",
+          "text": "The idea: take the b2 pawn too. Otherwise White plays bxc3 and gets a big center for nothing.",
+          "hint": "Take the b2 pawn."
+        },
+        {
+          "san": "Bxb2",
+          "text": "White's two bishops now aim straight at our king: one at f7, one at g7."
+        },
+        {
+          "san": "d5",
+          "text": "The Schlechter Defense. The idea: give a pawn back to block the c4 bishop and open lines for our own pieces.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxd5",
+          "text": "White takes, keeping the bishop on the diagonal."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit the d5 bishop.",
+          "hint": "Develop your kingside knight, hitting the bishop.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards the d5 bishop."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and castle next.",
+          "hint": "Develop your bishop to d6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Our king is safe and we are a pawn up.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxd5, ...Nc6 and ...Re8.",
+        "them": "White will castle and try Ng5."
+      }
+    },
+    {
+      "id": "trap-qb3",
+      "title": "Trap: 7.Bxf7+ Kxf7 8.Qb3+?",
+      "kind": "trap",
+      "group": "Accept: White's other tries",
+      "trapFor": "us",
+      "opening": "Danish Gambit Accepted: Schlechter Defense",
+      "intro": "White must swap queens after Bxf7+. If White checks with Qb3+ instead, we are a piece up.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: accept. We will give some pawns back later, at a moment that suits us.",
+          "hint": "Take the c3 pawn."
+        },
+        {
+          "san": "Bc4",
+          "text": "White offers a third pawn. The bishop aims at f7."
+        },
+        {
+          "san": "cxb2",
+          "text": "The idea: take the b2 pawn too. Otherwise White plays bxc3 and gets a big center for nothing.",
+          "hint": "Take the b2 pawn."
+        },
+        {
+          "san": "Bxb2",
+          "text": "White's two bishops now aim straight at our king: one at f7, one at g7."
+        },
+        {
+          "san": "d5",
+          "text": "The Schlechter Defense. The idea: give a pawn back to block the c4 bishop and open lines for our own pieces.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxd5",
+          "text": "White takes, keeping the bishop on the diagonal."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit the d5 bishop.",
+          "hint": "Develop your kingside knight, hitting the bishop.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White gives the bishop for the f7 pawn."
+        },
+        {
+          "san": "Kxf7",
+          "text": "Take the bishop.",
+          "hint": "Take the bishop with your king."
+        },
+        {
+          "san": "Qb3+",
+          "text": "White checks instead of swapping queens."
+        },
+        {
+          "san": "Be6",
+          "text": "The idea: block the check with a bishop that hits White's queen. White gave a bishop, and now gets nothing for it.",
+          "hint": "Block the check with your bishop.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "b3",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7 and ...Bd6. We are a piece up.",
+        "them": "White will grab the b7 pawn."
+      }
+    },
+    {
+      "id": "exd5-6",
+      "title": "6.exd5",
+      "kind": "variation",
+      "group": "Accept: White's other tries",
+      "opening": "Danish Gambit Accepted: Schlechter Defense",
+      "intro": "White takes with the pawn. We develop and stay two pawns up for one.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: accept. We will give some pawns back later, at a moment that suits us.",
+          "hint": "Take the c3 pawn."
+        },
+        {
+          "san": "Bc4",
+          "text": "White offers a third pawn. The bishop aims at f7."
+        },
+        {
+          "san": "cxb2",
+          "text": "The idea: take the b2 pawn too. Otherwise White plays bxc3 and gets a big center for nothing.",
+          "hint": "Take the b2 pawn."
+        },
+        {
+          "san": "Bxb2",
+          "text": "White's two bishops now aim straight at our king: one at f7, one at g7."
+        },
+        {
+          "san": "d5",
+          "text": "The Schlechter Defense. The idea: give a pawn back to block the c4 bishop and open lines for our own pieces.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes with the pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and attack the d5 pawn.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to d6."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. We are a pawn up and will win back d5.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 and ...Nbd7. The d5 pawn will fall.",
+        "them": "White will play Nc3 and Re1."
+      }
+    },
+    {
+      "id": "nxc3-4",
+      "title": "4.Nxc3",
+      "kind": "variation",
+      "group": "Accept: White's other tries",
+      "opening": "Danish Gambit Accepted",
+      "intro": "White only gives one pawn. We develop calmly.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: accept. We will give some pawns back later, at a moment that suits us.",
+          "hint": "Take the c3 pawn."
+        },
+        {
+          "san": "Nxc3",
+          "text": "White takes back and develops. One pawn for fast development."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5 and d4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: take e5 away from White and open our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and castle next. We are a pawn up.",
+          "hint": "Develop your bishop to e7."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then ...Be6 or ...Bg4. Keep the extra pawn.",
+        "them": "White will play Qb3 and Rd1 and push e5."
+      }
+    },
+    {
+      "id": "d5",
+      "title": "3...d5 4.exd5 Qxd5 5.cxd4",
+      "kind": "variation",
+      "group": "Simple choice: decline with 3...d5",
+      "opening": "Danish Gambit Declined: Sörensen Defense",
+      "intro": "The simplest answer: decline with ...d5. White ends up with a weak pawn on d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "d5",
+          "text": "The Sörensen Defense. The idea: decline the gambit and hit back in the center. This keeps things simple.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: take back. Our queen also guards the d4 pawn.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "cxd4",
+          "text": "White wins back the pawn. Material is equal."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your queenside knight, hitting d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the knight that guards d4.",
+          "hint": "Pin the knight with your bishop.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "d1"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check so the c3 knight gets pinned too.",
+          "hint": "Check with your bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Bxf3",
+          "text": "The idea: swap off the knight that guards d4.",
+          "hint": "Take the knight."
+        },
+        {
+          "san": "Bxf3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qc4",
+          "text": "The idea: keep the pin on c3 and stop White from castling.",
+          "hint": "Move your queen to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O-O and ...Nge7. The d4 pawn is weak.",
+        "them": "White will swap on c6 and offer a queen trade."
+      }
+    },
+    {
+      "id": "nc3-6",
+      "title": "3...d5 ... 6.Nc3?",
+      "kind": "variation",
+      "group": "Simple choice: decline with 3...d5",
+      "opening": "Danish Gambit Declined: Sörensen Defense",
+      "intro": "If White hits our queen before guarding d4, we take the pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "d5",
+          "text": "The Sörensen Defense. The idea: decline the gambit and hit back in the center. This keeps things simple.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: take back. Our queen also guards the d4 pawn.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "cxd4",
+          "text": "White wins back the pawn. Material is equal."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your queenside knight, hitting d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White hits our queen, but stops guarding d4."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take the d4 pawn. White's queen is the only guard and we offer a swap.",
+          "hint": "Take the d4 pawn with your queen."
+        },
+        {
+          "san": "Qxd4",
+          "text": "White swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back. We are a pawn up.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Bf5 and ...O-O-O.",
+        "them": "White will try Bd3 and Nf3."
+      }
+    },
+    {
+      "id": "e5-4",
+      "title": "3...d5 4.e5?",
+      "kind": "variation",
+      "group": "Simple choice: decline with 3...d5",
+      "opening": "Danish Gambit Declined: Sörensen Defense",
+      "intro": "4.e5 just gives us a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "d5",
+          "text": "The Sörensen Defense. The idea: decline the gambit and hit back in the center. This keeps things simple.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: take the c3 pawn. Now we are a pawn up.",
+          "hint": "Take on c3."
+        },
+        {
+          "san": "Nxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: push and hit the c3 knight.",
+          "hint": "Push your d-pawn, hitting the knight.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb5+",
+          "text": "White checks."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: block with a developing move.",
+          "hint": "Block the check with your knight."
+        },
+        {
+          "san": "Nce2",
+          "text": "White's knight steps back."
+        },
+        {
+          "san": "Qd5",
+          "text": "The idea: hit the b5 bishop and the g2 pawn together.",
+          "hint": "Move your queen to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "b5",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "g2",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Bf5 and ...O-O-O. We are a pawn up.",
+        "them": "White will try Nf3 and O-O."
+      }
+    },
+    {
+      "id": "qxd4-4",
+      "title": "3...d5 4.Qxd4",
+      "kind": "variation",
+      "group": "Simple choice: decline with 3...d5",
+      "opening": "Danish Gambit Declined: Sörensen Defense",
+      "intro": "White takes back on d4 at once. We develop and take back on d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "d5",
+          "text": "The Sörensen Defense. The idea: decline the gambit and hit back in the center. This keeps things simple.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes on d4 with the queen."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: take back and offer a queen swap.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Swap queens if White allows it. Develop with ...Nc6 and ...Bf5.",
+        "them": "White will play Nf3 and Be2."
+      }
+    },
+    {
+      "id": "qxd4-5",
+      "title": "3...d5 4.exd5 Qxd5 5.Qxd4",
+      "kind": "variation",
+      "group": "Simple choice: decline with 3...d5",
+      "opening": "Danish Gambit Declined: Sörensen Defense",
+      "intro": "An early queen swap. We hit d4 and develop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "d5",
+          "text": "The Sörensen Defense. The idea: decline the gambit and hit back in the center. This keeps things simple.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: take back. Our queen also guards the d4 pawn.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Qxd4",
+          "text": "White offers a queen swap."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: swap queens. Without queens White has no attack, and the d4 pawn will be a weak target.",
+          "hint": "Take White's queen."
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Develop your queenside knight, hitting d4."
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check, so White's knight can't easily come to c3.",
+          "hint": "Check with your bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the knight that guards d4.",
+          "hint": "Pin the knight with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O-O and ...Nge7. The d4 pawn is weak.",
+        "them": "White will play Be3 and Bb5."
+      }
+    },
+    {
+      "id": "be3-5",
+      "title": "3...d5 4.exd5 Qxd5 5.Be3",
+      "kind": "variation",
+      "group": "Simple choice: decline with 3...d5",
+      "opening": "Danish Gambit Declined: Sörensen Defense",
+      "intro": "Against 5.Be3 we hit d4 and check.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White strikes in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the d4 pawn."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. White offers a second pawn to open lines for the bishops."
+        },
+        {
+          "san": "d5",
+          "text": "The Sörensen Defense. The idea: decline the gambit and hit back in the center. This keeps things simple.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: take back. Our queen also guards the d4 pawn.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Be3",
+          "text": "White guards d4 with the bishop."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4 once more.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check and develop. White can't play Nc3 without a pin.",
+          "hint": "Check with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and ...Bg4. Our pieces are very active.",
+        "them": "White will block with Nc3 or Nd2."
+      }
+    },
+    {
+      "id": "g-classical",
+      "title": "Danish accepted: 5.Bxb2 Nf6",
+      "kind": "variation",
+      "group": "Accept: other ways to keep the pawns",
+      "opening": "Danish Gambit Accepted: Classical Defense",
+      "intro": "A natural developing move.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "dxc3"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "cxb2"
+        },
+        {
+          "san": "Bxb2"
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and block the b2 bishop.",
+          "hint": "Develop and get in the bishop's way.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4. After e5 we would answer ...d5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: give a pawn back to get our pieces out.",
+          "hint": "Give a pawn back for development.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nxd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Swap a pair of knights.",
+          "hint": "Swap pieces when you are ahead."
+        },
+        {
+          "san": "Bxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: develop with check. White's king can't castle comfortably.",
+          "hint": "Develop with check.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle quickly. We are a pawn up.",
+        "them": "White aims both bishops at our king."
+      }
+    },
+    {
+      "id": "g-copenhagen",
+      "title": "Danish accepted: 5.Bxb2 Bb4+",
+      "kind": "variation",
+      "group": "Accept: other ways to keep the pawns",
+      "opening": "Danish Gambit Accepted: Copenhagen Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "dxc3"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "cxb2"
+        },
+        {
+          "san": "Bxb2"
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: develop with check.",
+          "hint": "Develop with check.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and cover g7.",
+          "hint": "Develop and block the long diagonal.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qb3",
+          "text": "White attacks our bishop and f7."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Take the knight before it causes trouble.",
+          "hint": "Swap the attacked bishop."
+        },
+        {
+          "san": "Qxc3",
+          "text": "White lines up against g7."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop e5 and open the c8 bishop.",
+          "hint": "Stop White's e-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and swap pieces. We are two pawns up.",
+        "them": "White attacks on the long diagonal toward g7."
+      }
+    },
+    {
+      "id": "g-chigorin",
+      "title": "Danish accepted: 5.Bxb2 Qe7",
+      "kind": "variation",
+      "group": "Accept: other ways to keep the pawns",
+      "opening": "Danish Gambit Accepted: Chigorin Defense",
+      "intro": "It guards f7 but blocks our own bishop. The other lines are easier.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "dxc3"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "cxb2"
+        },
+        {
+          "san": "Bxb2"
+        },
+        {
+          "san": "Qe7",
+          "text": "It guards f7 and looks at e4.",
+          "hint": "Guard f7 with the queen.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 and wants Nd5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Cover d5 and develop.",
+          "hint": "Develop and keep the knight out of d5.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nge2",
+          "text": "White is ready to castle."
+        },
+        {
+          "san": "d6",
+          "text": "Open the way for the c8 bishop.",
+          "hint": "Let your bishop out and stop e5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c6 and ...Qd8 or ...Nbd7, then finish developing.",
+        "them": "White castles and plays for e5 and Nd5."
+      }
+    },
+    {
+      "id": "g-svenonius",
+      "title": "Danish: 3...Ne7 (Svenonius Defense)",
+      "kind": "variation",
+      "group": "Simple choice: decline with 3...d5",
+      "opening": "Danish Gambit Accepted: Svenonius Defense",
+      "intro": "A calm way out that avoids all the theory.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "c3"
+        },
+        {
+          "san": "Ne7",
+          "text": "The idea: prepare ...d5 and take back with the knight.",
+          "hint": "Support ...d5 with a knight.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "cxd4",
+          "text": "White builds the center."
+        },
+        {
+          "san": "d5",
+          "text": "Hit it at once.",
+          "hint": "Strike before White settles.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "dxe4",
+          "text": "Swap and leave White with a lone d-pawn.",
+          "hint": "Take in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: sit in front of the lone pawn.",
+          "hint": "Block the lone pawn with a knight."
+        }
+      ],
+      "plans": {
+        "us": "Develop, castle and put pressure on d4.",
+        "them": "White has open lines and quick development."
+      }
+    }
+  ]
+}

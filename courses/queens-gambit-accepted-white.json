@@ -1,0 +1,3550 @@
+{
+  "id": "queens-gambit-accepted-white",
+  "title": "Queen's Gambit Accepted (as White)",
+  "opening": "Queen's Gambit Accepted",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Queen's Gambit Accepted starts 1.d4 d5 2.c4 dxc4. Black takes our c-pawn. We take the whole center with 3.e4 and win the pawn back with Bxc4. There is also a calmer plan: 3.Nf3, e3 and Bxc4.",
+    "suits": "Players who like a big center and quick development.",
+    "keyIdeas": [
+      "Don't rush to win c4 back: Bxc4 comes in time.",
+      "Take the center with e4 when Black lets you.",
+      "If Black holds c4 with ...b5, hit the chain with a4.",
+      "Against ...c5, push d5 to cramp Black.",
+      "Aim the c4 bishop at f7 and e6."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3.e4 e5 (McDonnell Defense)",
+      "kind": "main",
+      "group": "Our main plan: 3.e4 (the Central Variation)",
+      "opening": "Queen's Gambit Accepted: Central Variation, McDonnell Defense",
+      "intro": "Our main plan: take the center with 3.e4. Black's most common answer is ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "e4",
+          "text": "The Central Variation. The idea: take the whole center at once. The c4 pawn can wait: Bxc4 wins it back.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "The McDonnell Defense. Black hits d4 at once."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard d4 and develop.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes on d4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back. The bishop also aims at f7.",
+          "hint": "Take back on c4 with the bishop.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: block with the knight. It goes to b3 next to win d4 back.",
+          "hint": "Block with your queenside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards d4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: chase the knight away from the kingside.",
+          "hint": "Push your e-pawn to e5."
+        },
+        {
+          "san": "Nd5",
+          "text": "The knight jumps to d5."
+        },
+        {
+          "san": "Nb3",
+          "text": "The idea: hit d4 again. We win the pawn back next.",
+          "hint": "Move your knight to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on d4, then play Qb3 or Bg5. Our pieces are faster.",
+        "them": "Black will play ...Be7 and ...O-O."
+      }
+    },
+    {
+      "id": "e4-nf6",
+      "title": "3...Nf6 (Alekhine System)",
+      "kind": "variation",
+      "group": "Our main plan: 3.e4 (the Central Variation)",
+      "opening": "Queen's Gambit Accepted: Central Variation, Alekhine System",
+      "intro": "Black hits e4 with the knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "e4",
+          "text": "The Central Variation. The idea: take the whole center at once. The c4 pawn can wait: Bxc4 wins it back.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: chase the knight with tempo.",
+          "hint": "Push your e-pawn to e5."
+        },
+        {
+          "san": "Nd5",
+          "text": "The knight jumps to d5."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back and hit the d5 knight.",
+          "hint": "Take back on c4 with the bishop.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nb6",
+          "text": "The knight hits our bishop."
+        },
+        {
+          "san": "Bb3",
+          "text": "The idea: step back and keep aiming at f7.",
+          "hint": "Move your bishop back to b3."
+        },
+        {
+          "san": "Bf5",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Nge2, Be3 and O-O. We have more space.",
+        "them": "Black will play ...e6, ...Nc6 and ...Qd7."
+      }
+    },
+    {
+      "id": "e4-b5",
+      "title": "3...b5 (Greco Variation)",
+      "kind": "variation",
+      "group": "Our main plan: 3.e4 (the Central Variation)",
+      "opening": "Queen's Gambit Accepted: Central Variation, Greco Variation",
+      "intro": "Black tries to keep the pawn with ...b5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "e4",
+          "text": "The Central Variation. The idea: take the whole center at once. The c4 pawn can wait: Bxc4 wins it back.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "b5",
+          "text": "The Greco Variation. Black holds on to the c4 pawn."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: hit the pawn chain.",
+          "hint": "Push your a-pawn two squares.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards b5."
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: take on b5.",
+          "hint": "Take on b5."
+        },
+        {
+          "san": "cxb5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit b5 again.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play b3 to win the c4 pawn back, or Nxb5.",
+        "them": "Black will guard b5 with ...Qb6 or ...Bd7."
+      }
+    },
+    {
+      "id": "e4-nc6",
+      "title": "3...Nc6 (Modern Defense)",
+      "kind": "variation",
+      "group": "Our main plan: 3.e4 (the Central Variation)",
+      "opening": "Queen's Gambit Accepted: Central Variation, Modern Defense",
+      "intro": "Black develops the knight to c6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "e4",
+          "text": "The Central Variation. The idea: take the whole center at once. The c4 pawn can wait: Bxc4 wins it back.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops and hits d4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard d4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and chase the c6 knight.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Ne5",
+          "text": "The knight jumps to e5."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: hit the e5 knight.",
+          "hint": "Move your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ng6",
+          "text": "The knight steps back and hits our bishop."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: step back. Now Bxc4 comes next.",
+          "hint": "Move your bishop back to e3."
+        }
+      ],
+      "plans": {
+        "us": "Take back on c4 and castle. Our pawns on d5 and e4 give us space.",
+        "them": "Black will play ...Nf6 and ...e5."
+      }
+    },
+    {
+      "id": "e4-linares",
+      "title": "3...c5 4.d5 Nf6 5.Nc3 b5 (Linares Variation)",
+      "kind": "variation",
+      "group": "Our main plan: 3.e4 (the Central Variation)",
+      "opening": "Queen's Gambit Accepted: Linares Variation",
+      "intro": "Black plays ...c5 and ...b5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "e4",
+          "text": "The Central Variation. The idea: take the whole center at once. The c4 pawn can wait: Bxc4 wins it back.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Rubinstein Defense. Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past. Our pawn on d5 cramps Black.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "b5",
+          "text": "The Linares Variation. Black holds c4 with ...b5."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop and stop ...e5. The b5 pawn can wait.",
+          "hint": "Move your bishop to f4."
+        }
+      ],
+      "plans": {
+        "us": "Play e5 and Nxb5 or a4. Black's queenside is loose.",
+        "them": "Black will play ...b4 to chase our knight."
+      }
+    },
+    {
+      "id": "e4-yefimov",
+      "title": "3...c5 4.d5 b5 (Yefimov Gambit)",
+      "kind": "variation",
+      "group": "Our main plan: 3.e4 (the Central Variation)",
+      "opening": "Queen's Gambit Accepted: Central Variation, Rubinstein Defense, Yefimov Gambit",
+      "intro": "Black pushes ...b5 at once.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "e4",
+          "text": "The Central Variation. The idea: take the whole center at once. The c4 pawn can wait: Bxc4 wins it back.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "b5",
+          "text": "The Yefimov Gambit. Black holds c4 with ...b5."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: hit the pawn chain at once.",
+          "hint": "Push your a-pawn two squares.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on b5 and win the c4 pawn back.",
+        "them": "Black will play ...Nf6 and ...e6."
+      }
+    },
+    {
+      "id": "e4-f5",
+      "title": "3...f5 (Schwartz Defense)",
+      "kind": "variation",
+      "group": "Our main plan: 3.e4 (the Central Variation)",
+      "opening": "Queen's Gambit Accepted: Schwartz Defense",
+      "intro": "Black hits e4 with the f-pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "e4",
+          "text": "The Central Variation. The idea: take the whole center at once. The c4 pawn can wait: Bxc4 wins it back.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The Schwartz Defense. Black hits e4 with a pawn."
+        },
+        {
+          "san": "exf5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on f5."
+        },
+        {
+          "san": "Bxf5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back. Black's kingside is open.",
+          "hint": "Take back on c4 with the bishop.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "g8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, O-O and Re1. Black's king is weak.",
+        "them": "Black will play ...Nc6 and ...e6."
+      }
+    },
+    {
+      "id": "flohr",
+      "title": "3.Nf3: the Classical, Flohr Variation",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Classical, Flohr Variation",
+      "intro": "The Classical Queen's Gambit Accepted, with 7.Qe2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop to win the pawn back.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c4 with the bishop."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "a6",
+          "text": "Black gets ready for ...b5."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: get ready for Rd1 and e4.",
+          "hint": "Move your queen to e2."
+        },
+        {
+          "san": "b5",
+          "text": "Black chases our bishop."
+        },
+        {
+          "san": "Bb3",
+          "text": "The idea: step back and keep aiming at e6.",
+          "hint": "Move your bishop back to b3."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops and hits d4."
+        },
+        {
+          "san": "Rd1",
+          "text": "The idea: put the rook on the d-file, behind our d-pawn.",
+          "hint": "Move your rook to d1."
+        },
+        {
+          "san": "c4",
+          "text": "Black chases our bishop."
+        },
+        {
+          "san": "Bc2",
+          "text": "The idea: step back. The bishop aims at h7.",
+          "hint": "Move your bishop back to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "h7"
+            }
+          ]
+        },
+        {
+          "san": "Nb4",
+          "text": "The knight hits our bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nxc2",
+          "text": "Black takes the bishop."
+        },
+        {
+          "san": "Qxc2",
+          "text": "The idea: take back.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push d5 and open the center.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Qc7",
+          "text": "Black's queen steps out of the d-file."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: support d5 with a pawn. Our center is strong.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Bg5 and Re1. Our pieces are well placed.",
+        "them": "Black will play ...Rd8 and ...Be7."
+      }
+    },
+    {
+      "id": "steinitz-cxd4",
+      "title": "6...cxd4 (Steinitz, Exchange Variation)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Classical Defense, Steinitz Variation, Exchange Variation",
+      "intro": "Black swaps on d4 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop to win the pawn back.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c4 with the bishop."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black swaps on d4."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take back. We have a lone pawn on d4, but our pieces are active.",
+          "hint": "Take back with your e-pawn."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Re1",
+          "text": "The idea: put the rook on the open e-file.",
+          "hint": "Move your rook to e1."
+        }
+      ],
+      "plans": {
+        "us": "Play Bg5 and Ne5, and attack the kingside.",
+        "them": "Black will put a knight on d5 and attack d4."
+      }
+    },
+    {
+      "id": "steinitz-nc6",
+      "title": "6...Nc6 (Steinitz, Development Variation)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Classical Defense, Steinitz Variation, Development Variation",
+      "intro": "Black develops the knight to c6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop to win the pawn back.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c4 with the bishop."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: get ready for Rd1.",
+          "hint": "Move your queen to e2."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Rd1",
+          "text": "The idea: pin the d4 pawn to Black's queen.",
+          "hint": "Move your rook to d1."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take the pawn back.",
+          "hint": "Take back with your e-pawn."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play d5 or Bg5. Our pieces are active.",
+        "them": "Black will play ...Na5 and ...b6."
+      }
+    },
+    {
+      "id": "a6-sideline",
+      "title": "5...a6 (Normal Variation)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Normal Variation, .. a6 Sideline",
+      "intro": "Black plays ...a6 before ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop to win the pawn back.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c4 with the bishop."
+        },
+        {
+          "san": "a6",
+          "text": "Black gets ready for ...b5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "b5",
+          "text": "Black chases our bishop."
+        },
+        {
+          "san": "Bb3",
+          "text": "The idea: step back.",
+          "hint": "Move your bishop back to b3."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Push e5 to chase the f6 knight.",
+        "them": "Black will play ...b4 to chase our knight."
+      }
+    },
+    {
+      "id": "traditional",
+      "title": "5...Be7 6.O-O O-O (Traditional System)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Classical Defense, Rubinstein Variation",
+      "intro": "Black plays ...Be7 and castles.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop to win the pawn back.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c4 with the bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops quietly."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "a6",
+          "text": "Black gets ready for ...b5."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: stop ...b5.",
+          "hint": "Push your a-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: get ready for Rd1.",
+          "hint": "Move your queen to e2."
+        }
+      ],
+      "plans": {
+        "us": "Play Rd1 and push e4 or d5.",
+        "them": "Black will play ...Nc6 and ...cxd4."
+      }
+    },
+    {
+      "id": "traditional-a6",
+      "title": "5...Be7 6.O-O a6",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Normal Variation, Traditional System",
+      "intro": "Black plays ...a6 before castling.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop to win the pawn back.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c4 with the bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops quietly."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "a6",
+          "text": "Black gets ready for ...b5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "b5",
+          "text": "Black chases our bishop."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: step back. The bishop aims at h7.",
+          "hint": "Move your bishop back to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push e4 and e5.",
+        "them": "Black will play ...Bb7 and ...Nbd7."
+      }
+    },
+    {
+      "id": "janowski",
+      "title": "4...Bg4 (Janowski-Larsen Variation)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Janowski-Larsen Variation",
+      "intro": "Black pins our knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop to win the pawn back.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "The Janowski-Larsen Variation. Black pins our knight."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c4 with the bishop."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bh5",
+          "text": "Black keeps the pin."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play O-O, Be2 and Qb3. Black's queenside is loose.",
+        "them": "Black will play ...Nc6 and ...Bd6."
+      }
+    },
+    {
+      "id": "smyslov",
+      "title": "4...g6 (Smyslov Variation)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Smyslov Variation",
+      "intro": "Black fianchettoes.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop to win the pawn back.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "The Smyslov Variation. Black fianchettoes."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c4 with the bishop."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Push e4 and take the center.",
+        "them": "Black will play ...c5 to hit d4."
+      }
+    },
+    {
+      "id": "winawer",
+      "title": "4...Be6 (Winawer Defense)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Winawer Defense",
+      "intro": "Black guards c4 with the bishop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop to win the pawn back.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Be6",
+          "text": "The Winawer Defense. Black guards c4 with the bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "c6",
+          "text": "Black guards b5."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: stop ...b5.",
+          "hint": "Push your a-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Ng5 to hit the e6 bishop, then e4.",
+        "them": "Black will play ...g6 and ...Bg7."
+      }
+    },
+    {
+      "id": "alatortsev",
+      "title": "3...a6 (Alekhine Defense, Alatortsev Variation)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3, Black's other 3rd moves",
+      "opening": "Queen's Gambit Accepted: Alekhine Defense, Alatortsev Variation",
+      "intro": "Black plays ...a6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "a6",
+          "text": "The Alekhine Defense. Black gets ready for ...b5."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c4 with the bishop."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "d5",
+          "text": "The Alatortsev Variation. The idea: push d5 and hit e6.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bxd5",
+          "text": "The idea: take back. Our bishop is strong on d5 and hits b7.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "b7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qb3 and Nc3. Black's queenside is weak.",
+        "them": "Black will play ...Qd6 and ...Nc6."
+      }
+    },
+    {
+      "id": "haberditz",
+      "title": "3...a6 4.e3 b5 (Haberditz Variation)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3, Black's other 3rd moves",
+      "opening": "Queen's Gambit Accepted: Alekhine Defense, Haberditz Variation",
+      "intro": "Black holds c4 with ...b5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "a6",
+          "text": "Black gets ready for ...b5."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "b5",
+          "text": "The Haberditz Variation. Black holds c4."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: hit the pawn chain.",
+          "hint": "Push your a-pawn two squares.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops."
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: take on b5.",
+          "hint": "Take on b5."
+        },
+        {
+          "san": "axb5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Rxa8",
+          "text": "The idea: swap rooks.",
+          "hint": "Take the a8 rook."
+        },
+        {
+          "san": "Bxa8",
+          "text": "Black takes back."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: break up Black's pawns and win c4 back.",
+          "hint": "Push your b-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Take on c4 and play Bxb5+ or Qa4.",
+        "them": "Black will play ...e6 and ...Bd6."
+      }
+    },
+    {
+      "id": "borisenko",
+      "title": "3...a6 4.e4 (Borisenko-Furman)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3, Black's other 3rd moves",
+      "opening": "Queen's Gambit Accepted: Alekhine Defense, Borisenko-Furman Variation",
+      "intro": "Against ...a6, we can also push e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "a6",
+          "text": "Black gets ready for ...b5."
+        },
+        {
+          "san": "e4",
+          "text": "A sharper try. The idea: take the center at once.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "b5",
+          "text": "Black holds c4."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: hit the pawn chain.",
+          "hint": "Push your a-pawn two squares."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: take on b5.",
+          "hint": "Take on b5."
+        },
+        {
+          "san": "axb5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Rxa8",
+          "text": "The idea: swap rooks.",
+          "hint": "Take the a8 rook."
+        },
+        {
+          "san": "Bxa8",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit b5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on b5 or guard e4 with Qe2.",
+        "them": "Black will play ...e6 or ...b4."
+      }
+    },
+    {
+      "id": "godes",
+      "title": "3...Nd7 (Godes Variation)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3, Black's other 3rd moves",
+      "opening": "Queen's Gambit Accepted: Godes Variation",
+      "intro": "Black's knight heads for b6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nd7",
+          "text": "The Godes Variation. The knight heads for b6 to guard c4."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nb6",
+          "text": "Black guards c4."
+        },
+        {
+          "san": "Ne5",
+          "text": "The idea: hit c4 with the knight.",
+          "hint": "Move your knight to e5.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take the c4 pawn with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2 and O-O. Our center is big.",
+        "them": "Black will play ...Be7 and ...O-O."
+      }
+    },
+    {
+      "id": "gunsberg",
+      "title": "3...c5 (Gunsberg Defense)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3, Black's other 3rd moves",
+      "opening": "Queen's Gambit Accepted: Gunsberg Defense",
+      "intro": "Black hits d4 with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "c5",
+          "text": "The Gunsberg Defense. Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "e6",
+          "text": "Black hits d5."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: support d5.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back. Our d5 pawn cramps Black.",
+          "hint": "Take back with your e-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play Bxc4, O-O and Re1.",
+        "them": "Black will play ...Bd6 and ...O-O."
+      }
+    },
+    {
+      "id": "rosenthal",
+      "title": "3...e6 (Rosenthal Variation)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3, Black's other 3rd moves",
+      "opening": "Queen's Gambit Accepted: Rosenthal Variation",
+      "intro": "Black plays ...e6 first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e6",
+          "text": "The Rosenthal Variation. Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take back on c4 with the bishop."
+        },
+        {
+          "san": "a6",
+          "text": "Black gets ready for ...b5."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        }
+      ],
+      "plans": {
+        "us": "Play Qe2, Rd1 and Nc3.",
+        "them": "Black will play ...b5 and ...Bb7."
+      }
+    },
+    {
+      "id": "slav-gambit",
+      "title": "3...b5 (Slav Gambit)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3, Black's other 3rd moves",
+      "opening": "Queen's Gambit Accepted: Slav Gambit",
+      "intro": "Black tries to keep the pawn with ...b5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit. Attack d5 from the side. If Black takes, we win the pawn back soon.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "The Queen's Gambit Accepted. Black takes the pawn. Black can't keep it for long, but gets time to develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "Another plan. The idea: develop first and stop ...e5. We win c4 back with e3 and Bxc4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "b5",
+          "text": "The Slav Gambit. Black holds c4."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: hit the pawn chain.",
+          "hint": "Push your a-pawn two squares.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards b5."
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: take on b5.",
+          "hint": "Take on b5."
+        },
+        {
+          "san": "cxb5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: break up Black's pawns.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "bxc4",
+          "text": "The idea: take on c4.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "bxc4",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Ne5",
+          "text": "The idea: hit c4 with the knight.",
+          "hint": "Move your knight to e5.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on c4 and play e3 and Bd2.",
+        "them": "Black will play ...Bb4+ and ...Bb7."
+      }
+    },
+    {
+      "id": "qgd-order",
+      "title": "2...e6 3.Nf3 Nf6 4.Nc3 dxc4 5.e4",
+      "kind": "variation",
+      "group": "Move order: 2...e6 and a later ...dxc4",
+      "opening": "Queen's Gambit Accepted",
+      "intro": "Black can also take on c4 after ...e6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: the Queen's Gambit.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black declines for now."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit d5.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "dxc4",
+          "text": "Black takes on c4 now."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center at once.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight and hits e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the f6 knight back.",
+          "hint": "Move your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take back on c4 and castle.",
+        "them": "Black will play ...c5 to hit d4."
+      }
+    },
+    {
+      "id": "w-smysl",
+      "title": "Alekhine System: 11...Bd6 12.e4 (Smyslov)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Classical Defense, Alekhine System, Smyslov Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Bxc4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "a6",
+          "text": "Black prepares ...b5."
+        },
+        {
+          "san": "Qe2",
+          "text": "Prepare Rd1 and e4.",
+          "hint": "Prepare e4 and a rook on d1.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "b5",
+          "text": "Black gains time."
+        },
+        {
+          "san": "Bb3",
+          "text": "Keep the bishop aimed at e6 and d5.",
+          "hint": "Keep the bishop on its diagonal.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Rd1",
+          "text": "Line up with the queen on d8.",
+          "hint": "Put the rook opposite the queen.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop.",
+          "hint": "Develop toward d5.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bd6",
+          "text": "Black aims at h2."
+        },
+        {
+          "san": "e4",
+          "text": "Push in the center.",
+          "hint": "Push in the center.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Rxd4",
+          "text": "Take back and hit d6.",
+          "hint": "Take back with the rook.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "d6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push e5 and attack d6.",
+        "them": "Black hits the rook with ...Bc5."
+      }
+    },
+    {
+      "id": "w-class",
+      "title": "7.Qe2 a6 8.dxc5 Bxc5 9.O-O Nc6 10.e4 b5 11.e5",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Classical, Furman Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Bxc4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "Qe2",
+          "text": "Prepare e4 before castling.",
+          "hint": "Prepare the e4 push.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "Black prepares ...b5."
+        },
+        {
+          "san": "dxc5",
+          "text": "Take now, so our e-pawn can run.",
+          "hint": "Take on c5.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Bxc5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e4",
+          "text": "Push.",
+          "hint": "Push the e-pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "b5",
+          "text": "Black hits the bishop."
+        },
+        {
+          "san": "e5",
+          "text": "Ignore it and hit the knight.",
+          "hint": "Answer a threat with a threat.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "bxc4",
+          "text": "Black takes."
+        },
+        {
+          "san": "exf6",
+          "text": "Take.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Qd3",
+          "text": "Black offers queens."
+        },
+        {
+          "san": "fxg7",
+          "text": "Take g7 first.",
+          "hint": "Take the pawn with a threat on the rook.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Rg8",
+          "text": "Black must move."
+        },
+        {
+          "san": "Qxd3",
+          "text": "Now swap.",
+          "hint": "Swap queens.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "d3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Rd1 and use the g7 pawn.",
+        "them": "Black has a passed pawn on d3."
+      }
+    },
+    {
+      "id": "w-furman",
+      "title": "7.dxc5 Bxc5 (Furman)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Furman Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Bxc4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "a6"
+        },
+        {
+          "san": "dxc5",
+          "text": "Swap and play a calm endgame.",
+          "hint": "Take on c5.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Bxc5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "Swap queens so Black can't castle.",
+          "hint": "Swap queens.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Kxd8",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Ne5",
+          "text": "Hit f7.",
+          "hint": "Jump forward and hit f7.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Ke7",
+          "text": "Black guards."
+        },
+        {
+          "san": "Be2",
+          "text": "Bring the bishop to f3.",
+          "hint": "Turn the bishop to the long diagonal.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bf3 and Nbd2-b3 with light pressure.",
+        "them": "Black plays ...Bd7 and is about equal."
+      }
+    },
+    {
+      "id": "w-russian",
+      "title": "7.e4 (Russian Gambit)",
+      "kind": "variation",
+      "group": "Another plan: 3.Nf3 Nf6 4.e3 (the Classical)",
+      "opening": "Queen's Gambit Accepted: Classical Defense, Russian Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Bxc4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "a6"
+        },
+        {
+          "san": "e4",
+          "text": "Give a pawn for fast play.",
+          "hint": "Push at once and let e4 hang.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "d5",
+          "text": "Open the center.",
+          "hint": "Open lines against the king.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e6"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        }
+      ],
+      "plans": {
+        "us": "Play Re1 and attack in the center.",
+        "them": "Black blocks with ...Be7 and castles."
+      }
+    },
+    {
+      "id": "w-accman",
+      "title": "3.Qa4+ (Accelerated Mannheim)",
+      "kind": "variation",
+      "group": "Another plan: win the pawn back with Qa4+ or play Nc3",
+      "opening": "Queen's Gambit Accepted: Accelerated Mannheim Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "Qa4+",
+          "text": "Win the pawn back with check.",
+          "hint": "Give a check that also sees c4.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "e8"
+            },
+            {
+              "from": "a4",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop.",
+          "hint": "Develop your knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "Black prepares ...b5."
+        },
+        {
+          "san": "Qxc4",
+          "text": "Take the pawn.",
+          "hint": "Take the pawn back.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, e4 or g3.",
+        "them": "Black gains time with ...Ngf6 and ...b5."
+      }
+    },
+    {
+      "id": "w-mann",
+      "title": "3.Nf3 Nf6 4.Qa4+ (Mannheim)",
+      "kind": "variation",
+      "group": "Another plan: win the pawn back with Qa4+ or play Nc3",
+      "opening": "Queen's Gambit Accepted: Mannheim Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Qa4+",
+          "text": "Win the pawn back with check.",
+          "hint": "Give a check that also sees c4.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "e8"
+            },
+            {
+              "from": "a4",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Qxc4",
+          "text": "Take the pawn.",
+          "hint": "Take the pawn back.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Be6",
+          "text": "Black hits the queen."
+        },
+        {
+          "san": "Qa4",
+          "text": "Step back to the pin.",
+          "hint": "Step back and keep the pin.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, e3 and Bb5.",
+        "them": "Black plays ...Bd7 and ...e5."
+      }
+    },
+    {
+      "id": "w-bogo",
+      "title": "3.Nf3 Nf6 4.Nc3 a6 5.e4 (Bogoljubow)",
+      "kind": "variation",
+      "group": "Another plan: win the pawn back with Qa4+ or play Nc3",
+      "opening": "Queen's Gambit Accepted: Bogoljubow Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop and plan e4.",
+          "hint": "Develop and prepare e4.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "Black prepares ...b5."
+        },
+        {
+          "san": "e4",
+          "text": "Take the whole center.",
+          "hint": "Take the whole center.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "b5",
+          "text": "Black holds c4."
+        },
+        {
+          "san": "e5",
+          "text": "Hit the knight.",
+          "hint": "Push and hit the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "Black jumps in."
+        },
+        {
+          "san": "a4",
+          "text": "Attack the chain.",
+          "hint": "Attack the pawn chain.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the center and attack the king side.",
+        "them": "Black swaps on c3 and holds the pawn."
+      }
+    },
+    {
+      "id": "w-prian",
+      "title": "4.Nc3 c5 5.d5 e6 6.e4 exd5 7.e5 (Prianishenmo)",
+      "kind": "variation",
+      "group": "Another plan: win the pawn back with Qa4+ or play Nc3",
+      "opening": "Queen's Gambit Accepted: Gunsberg Defense, Prianishenmo Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "Push past.",
+          "hint": "Push past and gain space.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e6"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black breaks."
+        },
+        {
+          "san": "e4",
+          "text": "Support d5.",
+          "hint": "Support d5 with a pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes."
+        },
+        {
+          "san": "e5",
+          "text": "Hit the knight and let d5 go.",
+          "hint": "Push and hit the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black jumps in."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Take the pawn and hit e4.",
+          "hint": "Take with the queen and hit e4.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d5"
+            },
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nxc3",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "Swap queens.",
+          "hint": "Swap queens first.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Kxd8",
+          "text": "Black takes back."
+        },
+        {
+          "san": "bxc3",
+          "text": "Take the knight.",
+          "hint": "Take back the knight.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take c4 and hit f7.",
+        "them": "Black has an extra pawn for a moment."
+      }
+    },
+    {
+      "id": "w-christ",
+      "title": "3.e3 e5 4.Bxc4 exd4 5.Qb3 (Christensen Gambit)",
+      "kind": "variation",
+      "group": "Another plan: 3.e3, and gambits with Qb3",
+      "opening": "Queen's Gambit Accepted: Old Variation, Christensen Gambit",
+      "intro": "Instead of taking on d4 we attack f7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "e3",
+          "text": "Open the bishop onto c4.",
+          "hint": "Open the bishop's path to c4.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black hits back."
+        },
+        {
+          "san": "Bxc4",
+          "text": "Take.",
+          "hint": "Take the pawn back.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qb3",
+          "text": "Hit f7.",
+          "hint": "Attack f7 a second time.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Qe7",
+          "text": "Black guards."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop.",
+          "hint": "Develop and hit d4.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qb4+",
+          "text": "Black offers queens."
+        },
+        {
+          "san": "Ke2",
+          "text": "Step up and keep the threats.",
+          "hint": "Step up with the king.",
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Qxb3",
+          "text": "Black swaps."
+        },
+        {
+          "san": "axb3",
+          "text": "Take back.",
+          "hint": "Take back and open the a-file.",
+          "arrows": [
+            {
+              "from": "a2",
+              "to": "b3"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        }
+      ],
+      "plans": {
+        "us": "Take d4 and use quick development.",
+        "them": "Black holds for a while and is fine."
+      }
+    },
+    {
+      "id": "w-billing",
+      "title": "3.e3 e5 4.Bxc4 exd4 5.Qb3 Qe7 6.a3 (Billinger Gambit)",
+      "kind": "variation",
+      "group": "Another plan: 3.e3, and gambits with Qb3",
+      "opening": "Queen's Gambit Accepted: Old Variation, Billinger Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Bxc4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Qb3",
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Qe7"
+        },
+        {
+          "san": "a3",
+          "text": "Stop the check on b4.",
+          "hint": "Stop the check on b4.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "b4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nd7",
+          "text": "Black hunts the queen."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop.",
+          "hint": "Develop and hit d4.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nb6",
+          "text": "Black hits c4."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Use the open lines with Re1 or exd4.",
+        "them": "Black takes c4 and swaps pieces."
+      }
+    },
+    {
+      "id": "w-korch",
+      "title": "3.e3 e5 4.Bxc4 exd4 5.Qb3 Qe7 6.Kf1 (Korchnoi Gambit)",
+      "kind": "variation",
+      "group": "Another plan: 3.e3, and gambits with Qb3",
+      "opening": "Queen's Gambit Accepted: Old Variation, Korchnoi Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Bxc4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Qb3",
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Qe7"
+        },
+        {
+          "san": "Kf1",
+          "text": "Avoid the check on b4 and threaten exd4.",
+          "hint": "Step off the e-file and avoid the check.",
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop.",
+          "hint": "Develop and hit d4.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take d4 and use quick development.",
+        "them": "Black develops with ...Bd7 and castles long."
+      }
+    },
+    {
+      "id": "w-novik",
+      "title": "3.e3 e5 4.Bxc4 exd4 5.Qb3 Qe7 6.Nd2 (Novikov Gambit)",
+      "kind": "variation",
+      "group": "Another plan: 3.e3, and gambits with Qb3",
+      "opening": "Queen's Gambit Accepted: Old Variation, Novikov Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Bxc4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Qb3",
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Qe7"
+        },
+        {
+          "san": "Nd2",
+          "text": "Block the check in advance.",
+          "hint": "Develop and cover the check.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "f3"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "dxe3",
+          "text": "Black takes."
+        },
+        {
+          "san": "fxe3",
+          "text": "Take back and open the f-file.",
+          "hint": "Take back and open the f-file.",
+          "arrows": [
+            {
+              "from": "f2",
+              "to": "e3"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Ngf3",
+          "text": "Develop.",
+          "hint": "Develop your knight.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "f3"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        }
+      ],
+      "plans": {
+        "us": "Castle and attack f7.",
+        "them": "Black is a pawn up."
+      }
+    },
+    {
+      "id": "w-somov",
+      "title": "3.e4 e5 4.Bxc4 (Somov Gambit)",
+      "kind": "variation",
+      "group": "Another plan: 3.e3, and gambits with Qb3",
+      "opening": "Queen's Gambit Accepted: Central Variation, McDonnell Defense, Somov Gambit",
+      "intro": "4.Nf3 is better. This gives a pawn for quick play.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "dxc4"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Bxc4",
+          "text": "Develop and let d4 go.",
+          "hint": "Take c4 and let d4 hang.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qe2",
+          "text": "Keep queens on.",
+          "hint": "Keep queens on and guard e4.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3 and gain time on the queen.",
+        "them": "Black is a pawn up and swaps pieces."
+      }
+    }
+  ]
+}

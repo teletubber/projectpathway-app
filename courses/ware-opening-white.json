@@ -1,0 +1,397 @@
+{
+  "id": "ware-opening-white",
+  "title": "Ware Opening: 1.a4 (as White)",
+  "opening": "Ware Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.a4 does nothing for the center. After it we take the center with e4 or d4 and play normal chess. Learn the named gambits and traps after 1.a4 as tricks.",
+    "suits": "Curious players who want to know the names.",
+    "keyIdeas": [
+      "Take the center right after a4.",
+      "Don't bring the rook out on a3 early: Black's f8 bishop can take it.",
+      "Develop before pushing more wing pawns."
+    ]
+  },
+  "lines": [
+    {
+      "id": "ware",
+      "title": "1.a4 e5 2.e4",
+      "kind": "main",
+      "opening": "Ware Opening",
+      "intro": "1.a4 is odd. We follow up with e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "a4",
+          "text": "The idea: push the a-pawn. This is the Ware Opening.",
+          "hint": "Push your a-pawn two squares.",
+          "engineNote": "The engine rates 1.a4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center too.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: jump out of the pin.",
+          "hint": "Jump your knight to d5."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3 and Bc4. Later a4 can help with Ra3.",
+        "them": "Black will play ...Nxd5 and ...O-O."
+      }
+    },
+    {
+      "id": "cologne",
+      "title": "1...b6 2.d4 d5 3.Nc3 Nd7 4.Nxd5 (Cologne Gambit)",
+      "kind": "variation",
+      "opening": "Ware Opening: Cologne Gambit",
+      "intro": "Black offers a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a4",
+          "text": "The idea: push the a-pawn. This is the Ware Opening.",
+          "hint": "Push your a-pawn two squares.",
+          "engineNote": "The engine rates 1.a4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "b6",
+          "text": "Black will put a bishop on b7."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit d5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "Black leaves d5 loose. This is the Cologne Gambit."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: bring the knight back.",
+          "hint": "Move your knight back to c3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, g3 and Bg2. We are a pawn up.",
+        "them": "Black will play ...e6 and ...Bb4."
+      }
+    },
+    {
+      "id": "crab",
+      "title": "1...e5 2.h4 (Crab Variation)",
+      "kind": "variation",
+      "opening": "Ware Opening: Crab Variation",
+      "intro": "Pushing both rook pawns. Don't do this!",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "a4",
+          "text": "The idea: push the a-pawn. This is the Ware Opening.",
+          "hint": "Push your a-pawn two squares.",
+          "engineNote": "The engine rates 1.a4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: push the other rook's pawn. This is the Crab Variation.",
+          "hint": "Push your h-pawn two squares.",
+          "engineNote": "The engine rates 2.h4 as a waste of time. It's here so you know the name."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e4",
+          "text": "Black kicks our knight."
+        },
+        {
+          "san": "Nh2",
+          "text": "The idea: step back. It looks ugly, but the knight is safe here and can come back via g4 or f1.",
+          "hint": "Move your knight to h2."
+        }
+      ],
+      "plans": {
+        "us": "Play d3 to break up Black's pawn on e4, then e3 and Nc3.",
+        "them": "Black will play ...d5, ...Bd6 and ...O-O with a big lead."
+      }
+    },
+    {
+      "id": "meadow-hay",
+      "title": "1...e5 2.Ra3?? Bxa3 (Meadow Hay Trap)",
+      "kind": "variation",
+      "trapFor": "them",
+      "opening": "Ware Opening: Meadow Hay Trap",
+      "intro": "A trap that backfires: don't move a rook out early.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "a4",
+          "text": "The idea: push the a-pawn. This is the Ware Opening.",
+          "hint": "Push your a-pawn two squares.",
+          "engineNote": "The engine rates 1.a4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Ra3",
+          "text": "The mistake: bring the rook out, hoping for Rg3 and an attack. But the bishop on f8 can take it.",
+          "hint": "Move your rook to a3.",
+          "mistake": true,
+          "engineNote": "2.Ra3 just loses the rook to ...Bxa3."
+        },
+        {
+          "san": "Bxa3",
+          "text": "Black takes the rook."
+        },
+        {
+          "san": "Nxa3",
+          "text": "The idea: take back. We lost a rook for a bishop.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "We are an exchange down. Remember: rooks don't come out early.",
+        "them": "Black will develop and win."
+      }
+    },
+    {
+      "id": "symmetric",
+      "title": "1...a5 2.e4 (Symmetric Variation)",
+      "kind": "variation",
+      "opening": "Ware Opening: Symmetric Variation",
+      "intro": "Black copies with 1...a5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a4",
+          "text": "The idea: push the a-pawn. This is the Ware Opening.",
+          "hint": "Push your a-pawn two squares.",
+          "engineNote": "The engine rates 1.a4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "a5",
+          "text": "Black copies us. This is the Symmetric Variation."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the pawn. It's a Petroff.",
+          "hint": "Take on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: bring the knight back.",
+          "hint": "Move your knight back to f3."
+        }
+      ],
+      "plans": {
+        "us": "Take back on e4 with d3, then develop.",
+        "them": "Black will take on e4 and play ...d5."
+      }
+    },
+    {
+      "id": "ware-gambit",
+      "title": "1...e5 2.a5 d5 3.e3 f5 4.a6 (Ware Gambit)",
+      "kind": "variation",
+      "opening": "Ware Opening: Ware Gambit",
+      "intro": "We push the a-pawn all the way to a6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "a4",
+          "text": "The idea: push the a-pawn. This is the Ware Opening.",
+          "hint": "Push your a-pawn two squares.",
+          "engineNote": "The engine rates 1.a4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "a5",
+          "text": "The idea: push on.",
+          "hint": "Push your a-pawn to a5."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes more of the center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "f5",
+          "text": "Black takes even more space."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer the pawn to break up Black's queenside. This is the Ware Gambit.",
+          "hint": "Push your a-pawn to a6.",
+          "engineNote": "The engine prefers 4.d4. 4.a6 is the named Ware Gambit."
+        },
+        {
+          "san": "Nxa6",
+          "text": "Black takes with the knight."
+        },
+        {
+          "san": "Bxa6",
+          "text": "The idea: take the knight.",
+          "hint": "Take on a6."
+        },
+        {
+          "san": "bxa6",
+          "text": "Black takes back. Black's queenside pawns are broken."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, b3 and Ba3. Black's pawns on a6 and a7 are weak.",
+        "them": "Black will play ...e4 and ...Nf6."
+      }
+    },
+    {
+      "id": "wing-gambit",
+      "title": "1...b5 2.axb5 Bb7 (Wing Gambit)",
+      "kind": "variation",
+      "opening": "Ware Opening: Wing Gambit",
+      "intro": "Black gives a pawn with 1...b5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a4",
+          "text": "The idea: push the a-pawn. This is the Ware Opening.",
+          "hint": "Push your a-pawn two squares.",
+          "engineNote": "The engine rates 1.a4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "b5",
+          "text": "Black offers a pawn."
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: take it.",
+          "hint": "Take on b5."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops. This is the Wing Gambit."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play b3, Bb2 and d4. We are a pawn up.",
+        "them": "Black will play ...a6 and ...Nf6."
+      }
+    }
+  ]
+}

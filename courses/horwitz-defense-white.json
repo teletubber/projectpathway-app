@@ -1,0 +1,137 @@
+{
+  "id": "horwitz-defense-white",
+  "title": "Horwitz Defense: 1.d4 e6 (as White)",
+  "opening": "Horwitz Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...e6 keeps Black's options open: it can become a French, a Queen's Gambit or a Dutch. We play 2.c4 and take space, and take the ...e5 gambit pawn if Black offers it.",
+    "suits": "Players who play 1.d4 and 2.c4.",
+    "keyIdeas": [
+      "Take space with c4.",
+      "Develop knights to c3 and f3.",
+      "Against the ...e5 gambit, take and guard the pawn."
+    ]
+  },
+  "lines": [
+    {
+      "id": "horwitz-d5",
+      "title": "1.d4 e6 2.c4 d5 3.Nc3 Nf6 4.Bg5",
+      "kind": "main",
+      "opening": "Horwitz Defense",
+      "intro": "Black goes into a Queen's Gambit Declined.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "The Horwitz Defense. Black waits."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take more space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black goes into a Queen's Gambit Declined."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit d5.",
+          "hint": "Develop your knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards d5."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the knight that guards d5.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play e3, Nf3 and Bd3, then castle.",
+        "them": "Black will play ...Be7 and ...O-O."
+      }
+    },
+    {
+      "id": "horwitz-z",
+      "title": "1...e6 2.c4 e5 3.dxe5 (Zilbermints Gambit)",
+      "kind": "variation",
+      "opening": "Horwitz Defense: Zilbermints Gambit",
+      "intro": "Black plays 2...e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Zilbermints Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block and develop.",
+          "hint": "Block with your bishop on d2."
+        }
+      ],
+      "plans": {
+        "us": "Play a3, e3 and Nc3. Keep the extra pawn.",
+        "them": "Black will play ...Qe7 to win e5 back."
+      }
+    }
+  ]
+}

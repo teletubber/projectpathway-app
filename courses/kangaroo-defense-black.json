@@ -1,0 +1,403 @@
+{
+  "id": "kangaroo-defense-black",
+  "title": "Kangaroo Defense: 1.d4 e6 2.c4 Bb4+ (as Black)",
+  "opening": "Kangaroo Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "We check on b4 on move two. If White blocks with the bishop, we swap and castle fast. If White blocks with the knight, we get a Nimzo-Indian Defense. It is sound and avoids a lot of theory.",
+    "suits": "Nimzo-Indian fans and players who like quick castling.",
+    "keyIdeas": [
+      "Check on b4, then decide by how White blocks.",
+      "After Bd2, swap bishops and castle.",
+      "After Nc3, play ...Nf6: a Nimzo-Indian.",
+      "After Nd2, take the center with ...d5.",
+      "Once castled, hit the center with ...d5 or ...c5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3.Bd2 Bxd2+ 4.Qxd2 Nf6 5.Nf3 O-O",
+      "kind": "main",
+      "group": "3.Bd2: we swap bishops",
+      "opening": "Kangaroo Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Open a path for your bishop."
+        },
+        {
+          "san": "c4",
+          "text": "White takes more space."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Kangaroo. The idea: develop with check and castle soon.",
+          "hint": "Develop with check.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks with the bishop."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "The idea: White has more space, so swaps make our life easier.",
+          "hint": "You have less space. What do swaps do for you?"
+        },
+        {
+          "san": "Qxd2",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and control e4.",
+          "hint": "Develop, and control e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "Castled on move five.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Nc3",
+          "text": "White prepares e4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: stop e4 and take our share.",
+          "hint": "White wants e4. Stop it with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White opens the bishop."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and prepare ...c5.",
+          "hint": "Develop, and support ...c5.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qe7, ...b6 or ...c5. The position is simple and solid.",
+        "them": "White swaps on d5 and plays on the queen side."
+      }
+    },
+    {
+      "id": "e4",
+      "title": "3.Bd2 Bxd2+ 4.Qxd2 Nf6 5.Nc3 O-O 6.e4 d5",
+      "kind": "variation",
+      "group": "3.Bd2: we swap bishops",
+      "opening": "Kangaroo Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Bd2"
+        },
+        {
+          "san": "Bxd2+"
+        },
+        {
+          "san": "Qxd2"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3",
+          "text": "White wants a big center."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle first.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the whole center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit it at once, while White's king is in the middle.",
+          "hint": "Hit the center before White castles.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "If White plays e5, jump to e4 and break with ...c5.",
+        "them": "White pushes e5 and gains space."
+      }
+    },
+    {
+      "id": "nc3-e3",
+      "title": "3.Nc3 Nf6 4.e3 O-O 5.Bd3 d5 (Nimzo-Indian)",
+      "kind": "variation",
+      "group": "3.Nc3: a Nimzo-Indian",
+      "opening": "Kangaroo Defense: Keres Defense, Transpositional Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks with the knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: control e4. This is a Nimzo-Indian Defense.",
+          "hint": "Control e4 with a knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Bd3",
+          "text": "White looks at our king."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Take your share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 too.",
+          "hint": "Hit d4 from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: make the bishop move a second time.",
+          "hint": "White's bishop has moved once. Make it move again."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and guard c5.",
+          "hint": "Develop, and guard c5.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4 and ...b6 with a bishop on b7.",
+        "them": "White plays a3 or Qe2."
+      }
+    },
+    {
+      "id": "nc3-qc2",
+      "title": "3.Nc3 Nf6 4.Qc2 O-O 5.a3 Bxc3+",
+      "kind": "variation",
+      "group": "3.Nc3: a Nimzo-Indian",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Qc2",
+          "text": "White avoids doubled pawns and wants e4."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: swap off a knight that supports e4. White spent a move on a3.",
+          "hint": "Swap it for the knight that supports e4."
+        },
+        {
+          "san": "Qxc3",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: stop e4 for good.",
+          "hint": "Take away White's e4 push.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...b6, ...Bb7 and ...Ne4.",
+        "them": "White has two bishops but is behind in development."
+      }
+    },
+    {
+      "id": "nd2",
+      "title": "3.Nd2 d5 4.a3 Be7 5.Ngf3 Nf6",
+      "kind": "variation",
+      "group": "3.Nd2",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Nd2",
+          "text": "White blocks with the other knight and wants a3."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center. The knight on d2 doesn't attack d5.",
+          "hint": "The knight isn't on c3. What does that make easier?",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: go back. White's knight is a bit clumsy on d2.",
+          "hint": "Step back to a solid square."
+        },
+        {
+          "san": "Ngf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and get ready to castle.",
+          "hint": "Develop and prepare to castle."
+        }
+      ],
+      "plans": {
+        "us": "Castle, play ...b6, ...Bb7 and ...c5.",
+        "them": "White plays e3 and b3 or b4."
+      }
+    }
+  ]
+}

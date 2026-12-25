@@ -1,0 +1,1729 @@
+{
+  "id": "modern-d4-white",
+  "title": "Modern Defense vs 1.d4 (as White)",
+  "opening": "Modern Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "After 1.d4 g6 we play 2.c4 and 3.Nc3, then build a big center with e4. This is the Averbakh System. It also covers the Pterodactyl, where Black plays ...c5 and ...Qa5.",
+    "suits": "Players who play 1.d4 and want space against 1...g6.",
+    "keyIdeas": [
+      "Build a big center with c4, Nc3 and e4.",
+      "When Black hits d4 with ...c5 or ...e5, push past with d5.",
+      "If Black gives up the g7 bishop with ...Bxc3+, our two bishops are strong.",
+      "Against the Pterodactyl, guard c3 and e4 with Qc2.",
+      "Attack with h4-h5 when Black's pawns move in front of the king."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4...e5 5.Nf3 exd4 6.Nxd4",
+      "kind": "main",
+      "group": "Main line: 3...d6 4.e4",
+      "opening": "Modern Defense: Averbakh System",
+      "intro": "This is the main line. We build a big center and Black hits it with ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black keeps the pawns flexible."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big pawn center. This is the Averbakh System.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard d4 and develop.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps pawns."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back. Our knight sits in the middle.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Ne7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: guard the knight and develop.",
+          "hint": "Develop your bishop to e3."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "Nbc6",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2 and Rad1. We have more space.",
+        "them": "Black will push ...f5 to hit e4."
+      }
+    },
+    {
+      "id": "e5-d5",
+      "title": "4...e5 5.d5",
+      "kind": "variation",
+      "group": "Main line: 3...d6 4.e4",
+      "opening": "Modern Defense: Averbakh System",
+      "intro": "A simple way: close the center with 5.d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black keeps the pawns flexible."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big pawn center. This is the Averbakh System.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and close the center. We get more space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Nd7",
+          "text": "Black heads for c5."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "a5",
+          "text": "Black keeps our b-pawn back."
+        },
+        {
+          "san": "Nge2",
+          "text": "The idea: develop. The knight can go to g3 to guard e4.",
+          "hint": "Develop your knight to e2."
+        }
+      ],
+      "plans": {
+        "us": "Play Be3, Qd2 and castle. Push f4 later.",
+        "them": "Black will play ...Nc5 and ...f5."
+      }
+    },
+    {
+      "id": "kotov",
+      "title": "4...Nc6 5.Be3 e5 6.d5 Nce7 7.h4 (Kotov Variation)",
+      "kind": "variation",
+      "group": "Main line: 3...d6 4.e4",
+      "opening": "Modern Defense: Kotov Variation",
+      "intro": "Black plays 4...Nc6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black keeps the pawns flexible."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big pawn center. This is the Averbakh System.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Kotov Variation. Black hits d4."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: guard d4 and develop.",
+          "hint": "Develop your bishop to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4 again."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past with tempo. The knight must move.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Nce7",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: attack on the king's side with the h-pawn.",
+          "hint": "Push your h-pawn two squares."
+        },
+        {
+          "san": "f5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: keep pushing to open Black's king.",
+          "hint": "Push your h-pawn to h5."
+        }
+      ],
+      "plans": {
+        "us": "Open the h-file with hxg6, then bring the queen and rook there.",
+        "them": "Black will play ...f4 or ...Nf6."
+      }
+    },
+    {
+      "id": "randspringer",
+      "title": "4...f5 5.exf5 Bxf5 6.Be3 (Randspringer Variation)",
+      "kind": "variation",
+      "group": "Main line: 3...d6 4.e4",
+      "opening": "Modern Defense: Randspringer Variation",
+      "intro": "Black plays 4...f5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black keeps the pawns flexible."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big pawn center. This is the Averbakh System.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "f5",
+          "text": "The Randspringer. Black hits e4."
+        },
+        {
+          "san": "exf5",
+          "text": "The idea: take the pawn. Black's king side is now loose.",
+          "hint": "Take on f5."
+        },
+        {
+          "san": "Bxf5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: develop and guard d4.",
+          "hint": "Develop your bishop to e3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play h3, Be2 or Bd3, and castle. Black's e6 square is weak.",
+        "them": "Black will castle and play ...e5."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "4...c5 5.d5 Bxc3+ 6.bxc3",
+      "kind": "variation",
+      "group": "Main line: 3...d6 4.e4",
+      "opening": "Modern Defense: Averbakh System",
+      "intro": "Black plays 4...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black keeps the pawns flexible."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big pawn center. This is the Averbakh System.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Black gives up the bishop to double our pawns."
+        },
+        {
+          "san": "bxc3",
+          "text": "The idea: take back. Our pawns are doubled, but Black has no dark bishop.",
+          "hint": "Take back with your b-pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Play Ne2, castle and push f4. Use the dark squares.",
+        "them": "Black will play ...e5 and hit c4."
+      }
+    },
+    {
+      "id": "nf6",
+      "title": "4...Nf6 5.Nf3 O-O 6.Be2 (King's Indian)",
+      "kind": "variation",
+      "group": "Main line: 3...d6 4.e4",
+      "opening": "Modern Defense: Averbakh System",
+      "intro": "Black plays 4...Nf6. This turns into the King's Indian.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black keeps the pawns flexible."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big pawn center. This is the Averbakh System.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops. This is now a King's Indian."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "See the King's Indian course for more.",
+        "them": "Black will play ...Nc6 or ...Na6."
+      }
+    },
+    {
+      "id": "beefeater",
+      "title": "4...Bxc3+ 5.bxc3 f5 6.h4 (Beefeater)",
+      "kind": "variation",
+      "group": "Pterodactyl: 3...c5",
+      "opening": "Modern Defense: Beefeater Variation",
+      "intro": "Black plays the Pterodactyl with ...Bxc3+ and ...f5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Pterodactyl. Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Black gives up the bishop to double our pawns."
+        },
+        {
+          "san": "bxc3",
+          "text": "The idea: take back. Black has no dark bishop now.",
+          "hint": "Take back with your b-pawn."
+        },
+        {
+          "san": "f5",
+          "text": "The Beefeater. Black stops e4."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: attack on the king's side. Black's king has no dark bishop to guard it.",
+          "hint": "Push your h-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black opens the c8 bishop."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: keep pushing to open the h-file.",
+          "hint": "Push your h-pawn to h5."
+        }
+      ],
+      "plans": {
+        "us": "Open the h-file, then play Nf3 and Qc2.",
+        "them": "Black will play ...Qa5 and ...Nd7 and hit c3 and c4."
+      }
+    },
+    {
+      "id": "pteranodon",
+      "title": "4...Bxc3+ 5.bxc3 Qa5 6.e4 (Queen Pteranodon)",
+      "kind": "variation",
+      "group": "Pterodactyl: 3...c5",
+      "opening": "Pterodactyl Defense: Fianchetto, Queen Pteranodon",
+      "intro": "Black plays ...Bxc3+ and ...Qa5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Pterodactyl. Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Black gives up the bishop to double our pawns."
+        },
+        {
+          "san": "bxc3",
+          "text": "The idea: take back.",
+          "hint": "Take back with your b-pawn."
+        },
+        {
+          "san": "Qa5",
+          "text": "Black hits c3."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build the center. If Black takes on c3, Bd2 hits the queen.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: guard c3 and e4 at once.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "c3"
+            },
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, Nf3 and castle. Our two bishops are strong.",
+        "them": "Black will play ...d6 and ...Nbd7."
+      }
+    },
+    {
+      "id": "queen-benoni",
+      "title": "4...Qa5 5.Bd2 (Queen Benoni Pterodactyl)",
+      "kind": "variation",
+      "group": "Pterodactyl: 3...c5",
+      "opening": "Pterodactyl Defense: Fianchetto, Queen Benoni Pterodactyl",
+      "intro": "Black plays 4...Qa5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Pterodactyl. Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Qa5",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: unpin the knight.",
+          "hint": "Develop your bishop to d2."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "d6",
+          "text": "Black opens the c8 bishop."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big center.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2 and castle. We have lots of space.",
+        "them": "Black will play ...a6 and ...b5."
+      }
+    },
+    {
+      "id": "benoni-beefeater",
+      "title": "4...d6 5.e4 Bxc3+ 6.bxc3 Qa5 7.Qc2",
+      "kind": "variation",
+      "group": "Pterodactyl: 3...c5",
+      "opening": "Pterodactyl Defense: Central, Benoni Beefeater Pterodactyl",
+      "intro": "Black plays ...d6 first, then ...Bxc3+.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "The Modern Defense. Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Pterodactyl. Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "d6",
+          "text": "Black opens the c8 bishop."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Black doubles our pawns."
+        },
+        {
+          "san": "bxc3",
+          "text": "The idea: take back.",
+          "hint": "Take back with your b-pawn."
+        },
+        {
+          "san": "Qa5",
+          "text": "Black hits c3."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: guard c3 and e4.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard e4 again and develop.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3 or Ne2, and castle. Our two bishops are strong.",
+        "them": "Black will play ...Nf6 and ...Nbd7."
+      }
+    },
+    {
+      "id": "caro-kann-two-g6-d5",
+      "title": "2...g6 3.Nc3 d5",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "intro": "Black plays ...g6 and ...d5. We push e5 and f4 to block the g7 bishop.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: put a pawn in the center. It controls d5 and f5 and opens lines for our queen and light-squared bishop.",
+          "hint": "Start with a center pawn that also frees your queen and light-squared bishop."
+        },
+        {
+          "san": "c6",
+          "text": "The Caro-Kann. Black prepares ...d5 with a pawn, without blocking the c8 bishop."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Put your other center pawn next to the first one."
+        },
+        {
+          "san": "g6",
+          "text": "Black fianchettoes the bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: push past. Black's g7 bishop runs into the e5 pawn.",
+          "hint": "Push your e-pawn forward."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: guard e5 with a pawn. Black's bishop is blocked.",
+          "hint": "Guard your e5 pawn with a pawn.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "h5",
+          "text": "Black stops g4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2 or Be3, and h3.",
+        "them": "Black will try ...Bg4 and ...e6."
+      }
+    },
+    {
+      "id": "zukertort-semi-averbakh-polish",
+      "title": "4...Qb6 5.dxc5",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Modern Defense: Semi-Averbakh Variation, Polish Variation",
+      "intro": "Black plays 4...Qb6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "The idea: develop a knight and wait to see what Black does. This is the Zukertort Opening.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space, like a Sicilian."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space on d5 too.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops and hits d4."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Qb6",
+          "text": "Black hits d4 and b2."
+        },
+        {
+          "san": "dxc5",
+          "text": "The idea: take the pawn and hit the queen.",
+          "hint": "Take on c5."
+        },
+        {
+          "san": "Qxc5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "d6",
+          "text": "Black opens the light bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and Be3 to chase the queen.",
+        "them": "Black will play ...Bg4 and ...Nc6."
+      }
+    },
+    {
+      "id": "zukertort-pterodactyl-accepted",
+      "title": "4...c5 5.dxc5 Qa5+ (Pterodactyl Accepted)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Modern Defense: Semi-Averbakh Variation, Pterodactyl Variation Accepted",
+      "intro": "Black hits d4 with 4...c5 and wins the pawn back with a check.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "The idea: develop a knight and wait to see what Black does. This is the Zukertort Opening.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7. This is the Kingside Fianchetto."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take even more space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "dxc5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on c5."
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks and will win the pawn back."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block the check and develop.",
+          "hint": "Block with your bishop on d2."
+        },
+        {
+          "san": "Qxc5",
+          "text": "Black takes the pawn back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Rc1 and Be3 to chase the queen.",
+        "them": "Black will play ...Bg4 and ...Nc6."
+      }
+    },
+    {
+      "id": "z-quetz",
+      "title": "3.c4 c5 4.Nc3 d6 5.dxc5 Qa5 (Quetzalcoatlus Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Pterodactyl Defense: Central, Quetzalcoatlus Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "e4",
+          "text": "Take the whole center.",
+          "hint": "Put a third pawn in the center.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "d6",
+          "text": "Black holds c5."
+        },
+        {
+          "san": "dxc5",
+          "text": "Take.",
+          "hint": "Take the c-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Qa5",
+          "text": "Black pins the knight and leaves the pawn."
+        },
+        {
+          "san": "cxd6",
+          "text": "Take again.",
+          "hint": "Take the second pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Black breaks our pawns."
+        },
+        {
+          "san": "bxc3",
+          "text": "Take back.",
+          "hint": "Take back.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qxc3+",
+          "text": "Black wins a pawn with check."
+        },
+        {
+          "san": "Bd2",
+          "text": "Block and hit the queen.",
+          "hint": "Block with a developing move.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the d-pawn, the two bishops and the dark squares.",
+        "them": "Black takes on d6 or hits e4."
+      }
+    },
+    {
+      "id": "n-mdpz",
+      "title": "2.c4 Bg7 3.e4 d6 4.Be3 Nf6 5.f3 (Pseudo-Sämisch)",
+      "kind": "variation",
+      "group": "Main line: 3...d6 4.e4",
+      "opening": "Modern Defense: Averbakh Variation, Pseudo-Sämisch",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "e4",
+          "text": "Take the whole center at once.",
+          "hint": "Put a third pawn in the center.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black covers e5."
+        },
+        {
+          "san": "Be3",
+          "text": "Develop and hold d4.",
+          "hint": "Bring the bishop out to guard d4.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "f3",
+          "text": "Hold e4 as in the Sämisch.",
+          "hint": "Guard e4 with a pawn.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop.",
+          "hint": "Bring out a knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "Nge2",
+          "text": "Keep the center and develop.",
+          "hint": "Bring out the last knight.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle long after Qd2 and push h4.",
+        "them": "Black hits d4 and plays ...f5 or ...c5."
+      }
+    },
+    {
+      "id": "n-mdne",
+      "title": "2.c4 Bg7 3.e4 e5 (Neo-Modern)",
+      "kind": "variation",
+      "group": "Main line: 3...d6 4.e4",
+      "opening": "Modern Defense: Neo-Modern Defense",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4 at once. The Neo-Modern Defense."
+        },
+        {
+          "san": "dxe5",
+          "text": "Take.",
+          "hint": "Take the e-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black wants the pawn back."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop and let it go.",
+          "hint": "Bring out a knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black takes."
+        },
+        {
+          "san": "f4",
+          "text": "Chase the knight and gain space.",
+          "hint": "Kick the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black steps back."
+        },
+        {
+          "san": "Be3",
+          "text": "Develop and stop ...Bd4.",
+          "hint": "Guard d4 with a bishop.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the big center and develop with Nf3 and Bd3.",
+        "them": "Black hits the center with pieces."
+      }
+    },
+    {
+      "id": "n-ptqb",
+      "title": "2.c4 Bg7 3.e4 c5 4.d5 Qa5+ (Benoni Pterodactyl)",
+      "kind": "variation",
+      "group": "Pterodactyl: 3...c5",
+      "opening": "Pterodactyl Defense: Central, Benoni Pterodactyl",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4 from the side."
+        },
+        {
+          "san": "d5",
+          "text": "Push past and gain space.",
+          "hint": "Push the d-pawn past c5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e6"
+            }
+          ]
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Bd2",
+          "text": "Block and hit the queen.",
+          "hint": "Block with a bishop.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "a5"
+            }
+          ]
+        },
+        {
+          "san": "Qb6",
+          "text": "Black looks at b2."
+        },
+        {
+          "san": "Bc3",
+          "text": "Trade the strong bishop.",
+          "hint": "Offer to trade the long bishop.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Bxc3+",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxc3",
+          "text": "Take back and develop.",
+          "hint": "Take with the knight.",
+          "arrows": [
+            {
+              "from": "b1",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "The dark squares near Black's king are weak. Develop and push e5.",
+        "them": "Black plays ...d6 and ...Nf6."
+      }
+    },
+    {
+      "id": "n-ptbo",
+      "title": "2.c4 Bg7 3.Nc3 d6 4.e4 c5 5.Nge2 Qa5 (Bogolubovia)",
+      "kind": "variation",
+      "group": "Pterodactyl: 3...c5",
+      "opening": "Pterodactyl Defense: Central, Bogolubovia",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Nge2",
+          "text": "Guard d4 with the knight.",
+          "hint": "Guard d4 and keep the f-pawn free.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qa5",
+          "text": "Black pins the other knight."
+        },
+        {
+          "san": "d5",
+          "text": "Push past.",
+          "hint": "Push the d-pawn past c5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e6"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Bd2",
+          "text": "Break the pin.",
+          "hint": "Unpin with a bishop.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Ng3",
+          "text": "Hold e4 and free the bishop.",
+          "hint": "Move the knight to guard e4.",
+          "arrows": [
+            {
+              "from": "g3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, castle and push f4.",
+        "them": "Black plays ...e6 or ...b5."
+      }
+    },
+    {
+      "id": "n-ptqq",
+      "title": "2.c4 Bg7 3.Nc3 c5 4.e3 (Queen Pterodactyl, Quiet Line)",
+      "kind": "variation",
+      "group": "Pterodactyl: 3...c5",
+      "opening": "Pterodactyl Defense: Queen Pterodactyl, Quiet Line",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "e3",
+          "text": "Hold d4 quietly.",
+          "hint": "Guard d4 with a pawn.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "text": "Get ready to castle.",
+          "hint": "Make room to castle.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "cxd4",
+          "text": "Black opens the center."
+        },
+        {
+          "san": "exd4",
+          "text": "Take back and keep a pawn in the center.",
+          "hint": "Take with the e-pawn.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black hits back."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "h1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We play with an open e-file and active pieces.",
+        "them": "Black aims at d4."
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "paleface-attack-white",
+  "title": "Paleface Attack: 1.d4 Nf6 2.f3 (as White)",
+  "opening": "Paleface Attack",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "We play f3 to get e4 in. If Black stops it with ...d5, we can gambit with e4, like the Blackmar-Diemer. If Black hits d4 with ...c5, we push d5 and grab space.",
+    "suits": "Attacking players who like the Blackmar-Diemer Gambit.",
+    "keyIdeas": [
+      "f3 prepares e4.",
+      "Against ...d5, gambit with e4 and develop fast.",
+      "Against ...c5, push d5 and play e4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "paleface",
+      "title": "1...Nf6 2.f3 d5 3.e4 (Paleface move order)",
+      "kind": "main",
+      "opening": "Indian Defense: Paleface Attack, Blackmar-Diemer Gambit Deferred",
+      "intro": "Against 1...Nf6 we can reach the gambit with 2.f3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f3",
+          "text": "The Paleface Attack. The idea: get ready for e4.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.c4 or 2.Nf3. The Paleface Attack is a named way to reach the gambit."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: the Blackmar-Diemer by another move order.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "Stockfish prefers quieter play. This is the Blackmar-Diemer Gambit by another move order."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4. We are back in the main line.",
+          "hint": "Develop your queenside knight to c3."
+        }
+      ],
+      "plans": {
+        "us": "Take on e4 or play Nxf3 after ...exf3.",
+        "them": "Black will take on f3."
+      }
+    },
+    {
+      "id": "paleface-c5",
+      "title": "2.f3 c5 3.d5 g6 4.e4 d6",
+      "kind": "variation",
+      "opening": "Paleface Attack",
+      "intro": "Black hits d4 with ...c5. We push past.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: get ready to push e4.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and gain space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "g6",
+          "text": "Black prepares ...Bg7."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the whole center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black sets up a Benoni."
+        }
+      ],
+      "plans": {
+        "us": "Play c4, Nc3 and Be3 for a big space edge.",
+        "them": "Black will play ...Bg7, ...O-O and ...e6 or ...b5."
+      }
+    }
+  ]
+}

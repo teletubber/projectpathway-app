@@ -1,0 +1,5035 @@
+{
+  "id": "philidor-defense-white",
+  "title": "Philidor Defense for White",
+  "opening": "Philidor Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "How to meet 2...d6 as White. We play 3.d4 and take the center. After 3...exd4 4.Nxd4 we develop with Nc3, Bf4 and Qd2, castle long and attack. Against the sidelines we use quick tactics on e5 and f7.",
+    "suits": "Players who want an active, attacking plan against a quiet defense.",
+    "keyIdeas": [
+      "Play 3.d4 at once: Black must swap or get squeezed.",
+      "After 3...exd4, take back with the knight and play Nc3, Bf4, Qd2 and O-O-O.",
+      "Attack with f3, g4 and h4 when Black castles short.",
+      "Against ...Nd7 and ...Be7, aim at f7 with Bc4, dxe5 and Qd5 or Ng5.",
+      "Against ...Bg4, swap on e5 and hit b7 and f7 with Qb3."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: Exchange, 7...Nc6",
+      "kind": "main",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "The main line. We take back with the knight, develop with Bf4 and Qd2, castle long and attack with our kingside pawns. Stockfish says White is better.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight. It sits well in the center.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your queenside knight to guard e4."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop the bishop to an active square. Next Qd2 and O-O-O.",
+          "hint": "Develop your dark-squared bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: connect the rooks and get ready to castle long.",
+          "hint": "Move your queen to d2."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops and offers a knight swap."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long. Our rook lands on the d-file at once.",
+          "hint": "Castle queenside."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Black swaps knights."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back. Our queen is strong in the center.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Be6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: guard e4 and get ready for g4 and h4, a pawn storm against Black's king.",
+          "hint": "Guard e4 with your f-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Push g4, h4 and g5. Black's king is the target.",
+        "them": "Black will try ...a6, ...b5 and ...c5."
+      }
+    },
+    {
+      "id": "re8",
+      "title": "Exchange: 7...Re8",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: Black's choices",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "Black puts a rook on e8. We castle long and attack with our pawns.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight. It sits well in the center.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your queenside knight to guard e4."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop the bishop to an active square. Next Qd2 and O-O-O.",
+          "hint": "Develop your dark-squared bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: connect the rooks and get ready to castle long.",
+          "hint": "Move your queen to d2."
+        },
+        {
+          "san": "Re8",
+          "text": "Black puts the rook on the e-file."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long.",
+          "hint": "Castle queenside."
+        },
+        {
+          "san": "Bf8",
+          "text": "Black steps the bishop back."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: guard e4 and get ready for g4.",
+          "hint": "Guard e4 with your f-pawn."
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...d5."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: start the pawn storm. Next g5 kicks the f6 knight.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "g5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push g5 and h4. Black's king is the target.",
+        "them": "Black will try ...d5 to open the center."
+      }
+    },
+    {
+      "id": "c6",
+      "title": "Exchange: 7...c6",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: Black's choices",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "Black hits the center with ...c6 and ...d5. We swap and kick the queen.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight. It sits well in the center.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your queenside knight to guard e4."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop the bishop to an active square. Next Qd2 and O-O-O.",
+          "hint": "Develop your dark-squared bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: connect the rooks and get ready to castle long.",
+          "hint": "Move your queen to d2."
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...d5."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long.",
+          "hint": "Castle queenside."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: swap knights.",
+          "hint": "Swap knights."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: kick the queen and grab space.",
+          "hint": "Kick the queen with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Kb1, Nf3 and Bd3. Our pieces are more active.",
+        "them": "Black will develop with ...Be6 and ...Na6."
+      }
+    },
+    {
+      "id": "d5",
+      "title": "Exchange: 7...d5",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: Black's choices",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "Black pushes ...d5 early. Our knight jumps to b5 and hits c7.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight. It sits well in the center.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your queenside knight to guard e4."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop the bishop to an active square. Next Qd2 and O-O-O.",
+          "hint": "Develop your dark-squared bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: connect the rooks and get ready to castle long.",
+          "hint": "Move your queen to d2."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits the center at once."
+        },
+        {
+          "san": "Ndb5",
+          "text": "The idea: jump to b5. It hits c7 and c3 is guarded.",
+          "hint": "Jump your d4 knight to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle long next. If ...Bb4, play O-O-O and the d5 pawn falls.",
+        "them": "Black's pieces are loose."
+      }
+    },
+    {
+      "id": "larsen",
+      "title": "Larsen Variation: 4...g6",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: Black's choices",
+      "opening": "Philidor Defense: Larsen Variation",
+      "intro": "Black fianchettoes. We use the Yugoslav plan: Be3, Qd2, O-O-O, f3 and a pawn storm.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight. It sits well in the center.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "g6",
+          "text": "Black fianchettoes."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop goes to g7."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: develop and guard d4.",
+          "hint": "Develop your dark-squared bishop to e3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: get ready to castle long and to swap Black's g7 bishop with Bh6.",
+          "hint": "Move your queen to d2.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "h6"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long.",
+          "hint": "Castle queenside."
+        },
+        {
+          "san": "Re8",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: guard e4 and get ready for g4 and h4.",
+          "hint": "Guard e4 with your f-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play Bh6, h4 and h5. Black's king is the target.",
+        "them": "Black will try ...Nc6 and ...a6, ...b5."
+      }
+    },
+    {
+      "id": "paulsen",
+      "title": "Paulsen Attack: 4...d5",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: Black's choices",
+      "opening": "Philidor Defense: Paulsen Attack",
+      "intro": "Black hits back with ...d5. We take and check.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight. It sits well in the center.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4 at once."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Qe2+",
+          "text": "The idea: check. Black has to block.",
+          "hint": "Check with your queen on e2."
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: develop and guard d4.",
+          "hint": "Develop your bishop to e3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 to kick the queen, then O-O-O.",
+        "them": "Black's queen will be kicked around."
+      }
+    },
+    {
+      "id": "paulsen-nf6",
+      "title": "Paulsen Attack: 5...Nf6",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: Black's choices",
+      "opening": "Philidor Defense: Paulsen Attack",
+      "intro": "Black develops instead of taking back. We keep the pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight. It sits well in the center.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4 at once."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops instead of taking back."
+        },
+        {
+          "san": "Bb5+",
+          "text": "The idea: check and develop.",
+          "hint": "Check with your bishop on b5."
+        },
+        {
+          "san": "Bd7",
+          "text": "Black blocks."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. We are a pawn up.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play c4 and Nc3. Keep the extra pawn.",
+        "them": "Black has nothing for the pawn."
+      }
+    },
+    {
+      "id": "nc6-4",
+      "title": "Exchange: 4...Nc6",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: Black's choices",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "Black offers a knight swap. We develop and pin.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight. It sits well in the center.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black offers a knight swap."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the knight.",
+          "hint": "Pin the knight with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Re1. We have more space.",
+        "them": "Black will play ...Bd7 and ...Be7."
+      }
+    },
+    {
+      "id": "nimzo",
+      "title": "Nimzowitsch Variation: 3...Nf6",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Nimzowitsch Variation, Rellstab Variation",
+      "intro": "Black plays ...Nf6. We swap on e5 and our queen comes in with Qd5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "The Nimzowitsch Variation. Black develops and hits e4."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5. Black's knight has to take e4, and then our queen comes in.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes back e4."
+        },
+        {
+          "san": "Qd5",
+          "text": "The idea: hit the knight and f7 at the same time.",
+          "hint": "Move your queen to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc5",
+          "text": "The knight steps back and guards e6."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: develop with an attack on Black's queen.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qd7",
+          "text": "Black steps the queen up."
+        },
+        {
+          "san": "exd6",
+          "text": "The idea: swap on d6. Black's pieces get tangled.",
+          "hint": "Take on d6."
+        },
+        {
+          "san": "Bxd6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long. Our rook lines up with Black's queen on the d-file.",
+          "hint": "Castle queenside.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bb5 and Rhe1. Our pieces are very active.",
+        "them": "Black will try ...Nc6 and ...Qe6."
+      }
+    },
+    {
+      "id": "nimzo-be7",
+      "title": "Nimzowitsch: 6...Be7",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Nimzowitsch Variation, Rellstab Variation",
+      "intro": "Black blocks with ...Be7. We swap on d6 and castle long.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "The Nimzowitsch Variation. Black develops and hits e4."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5. Black's knight has to take e4, and then our queen comes in.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes back e4."
+        },
+        {
+          "san": "Qd5",
+          "text": "The idea: hit the knight and f7 at the same time.",
+          "hint": "Move your queen to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc5",
+          "text": "The knight steps back and guards e6."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: develop with an attack on Black's queen.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks the pin."
+        },
+        {
+          "san": "exd6",
+          "text": "The idea: swap on d6.",
+          "hint": "Take on d6."
+        },
+        {
+          "san": "Qxd6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long. Our rook faces Black's queen.",
+          "hint": "Castle queenside."
+        }
+      ],
+      "plans": {
+        "us": "Play Bxe7 and Qxd6 if Black allows, or Nb5 and Rhe1.",
+        "them": "Black must be careful on the d-file."
+      }
+    },
+    {
+      "id": "trap-nimzo-qxd5",
+      "title": "Trap: Nimzowitsch 9...Qxd5? 10.Nxd5",
+      "kind": "trap",
+      "group": "Traps you can set",
+      "trapFor": "us",
+      "opening": "Philidor Defense: Nimzowitsch Variation, Rellstab Variation",
+      "intro": "Swapping queens helps us: our knight lands on d5 with two threats.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "The Nimzowitsch Variation. Black develops and hits e4."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5. Black's knight has to take e4, and then our queen comes in.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes back e4."
+        },
+        {
+          "san": "Qd5",
+          "text": "The idea: hit the knight and f7 at the same time.",
+          "hint": "Move your queen to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc5",
+          "text": "The knight steps back and guards e6."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: develop with an attack on Black's queen.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks the pin."
+        },
+        {
+          "san": "exd6",
+          "text": "The idea: swap on d6.",
+          "hint": "Take on d6."
+        },
+        {
+          "san": "Qxd6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long.",
+          "hint": "Castle queenside."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The mistake: Black swaps queens, but our knight takes back with a big attack.",
+          "mistake": true
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back. The knight hits e7 and c7.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e7",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "c7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on e7 or c7 next and win material.",
+        "them": "Black is losing material."
+      }
+    },
+    {
+      "id": "nimzo-dxe5",
+      "title": "Nimzowitsch: 4...dxe5?",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Nimzowitsch Variation",
+      "intro": "If Black takes back on e5 with the pawn, the queens come off and e5 falls.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back with the pawn."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "The idea: swap queens with check. Black's king can't castle.",
+          "hint": "Swap queens with check."
+        },
+        {
+          "san": "Kxd8",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the e5 pawn. We are a pawn up.",
+          "hint": "Take the e5 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 and f3. Keep the extra pawn.",
+        "them": "Black's king is stuck in the middle."
+      }
+    },
+    {
+      "id": "hanham",
+      "title": "Hanham Variation: 3...Nd7",
+      "kind": "variation",
+      "group": "Hanham 3...Nd7",
+      "opening": "Philidor Defense: Hanham Variation, Steiner Variation",
+      "intro": "Black guards e5 with the knight. We aim at f7 and use Ng5 tricks.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "The Hanham Variation. Black guards e5 with the knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7, the weak point next to Black's king.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...b5 or ...d5."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5 to open lines towards f7.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: hit f7 twice. Black has to deal with it.",
+          "hint": "Jump your knight to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxg5",
+          "text": "Black takes the knight."
+        },
+        {
+          "san": "Qh5",
+          "text": "The idea: hit f7 and the g5 bishop at once.",
+          "hint": "Move your queen to h5.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "f7",
+              "color": "red"
+            },
+            {
+              "from": "h5",
+              "to": "g5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "Black guards f7."
+        },
+        {
+          "san": "Qxg5",
+          "text": "The idea: take the bishop back. We have the bishop pair.",
+          "hint": "Take the g5 bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Be3 and Rad1. Our bishops are strong.",
+        "them": "Black's position is cramped."
+      }
+    },
+    {
+      "id": "trap-hanham-nh6",
+      "title": "Trap: Hanham 7...Nh6? 8.Ne6!",
+      "kind": "trap",
+      "group": "Traps you can set",
+      "trapFor": "us",
+      "opening": "Philidor Defense: Hanham Variation, Steiner Variation",
+      "intro": "After ...Nh6, Ne6 and Bxh6 rip open Black's king.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "The Hanham Variation. Black guards e5 with the knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7, the weak point next to Black's king.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...b5 or ...d5."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5 to open lines towards f7.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: hit f7 twice. Black has to deal with it.",
+          "hint": "Jump your knight to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nh6",
+          "text": "The mistake: the knight guards f7, but it can be removed.",
+          "mistake": true
+        },
+        {
+          "san": "Ne6",
+          "text": "The idea: jump into e6. It hits the queen and g7.",
+          "hint": "Jump your knight to e6.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d8",
+              "color": "red"
+            },
+            {
+              "from": "e6",
+              "to": "g7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe6",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bxh6",
+          "text": "The idea: take the knight. Now g7 is weak.",
+          "hint": "Take the h6 knight."
+        },
+        {
+          "san": "gxh6",
+          "text": "The mistake: Black takes, and the king is open.",
+          "mistake": true
+        },
+        {
+          "san": "Qh5+",
+          "text": "The idea: check. Black's king can't escape.",
+          "hint": "Check with your queen on h5."
+        }
+      ],
+      "plans": {
+        "us": "Mate is coming on f7.",
+        "them": "Black's king is caught."
+      }
+    },
+    {
+      "id": "trap-hanham-be7",
+      "title": "Trap: Hanham 4...Be7? 5.dxe5",
+      "kind": "trap",
+      "group": "Traps you can set",
+      "trapFor": "us",
+      "opening": "Philidor Defense: Hanham Variation",
+      "intro": "With ...Nd7 and ...Be7, the f7 square is weak.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "The Hanham Variation. Black guards e5 with the knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7, the weak point next to Black's king.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "The mistake: it looks normal, but f7 is weak.",
+          "mistake": true
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "The mistake: now Qd5 hits f7 twice.",
+          "mistake": true
+        },
+        {
+          "san": "Qd5",
+          "text": "The idea: threaten Qxf7 mate.",
+          "hint": "Move your queen to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nh6",
+          "text": "Black guards f7."
+        },
+        {
+          "san": "Bxh6",
+          "text": "The idea: take the knight. Black's king is open and we are a piece up.",
+          "hint": "Take the h6 knight."
+        }
+      ],
+      "plans": {
+        "us": "Keep the extra piece and castle.",
+        "them": "Black has lost a piece."
+      }
+    },
+    {
+      "id": "trap-hanham-ngf6",
+      "title": "Trap: Hanham 4...Ngf6? 5.dxe5",
+      "kind": "trap",
+      "group": "Traps you can set",
+      "trapFor": "us",
+      "opening": "Philidor Defense: Hanham Variation",
+      "intro": "After ...Ngf6, the swaps on e5 open the d-file and Bxf7+ wins the queen.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "The Hanham Variation. Black guards e5 with the knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7, the weak point next to Black's king.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Ngf6",
+          "text": "The mistake: it looks natural, but e5 and f7 are weak.",
+          "mistake": true
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black takes back with the knight."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: swap knights.",
+          "hint": "Swap knights."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "The idea: check! The king must take, and then the d8 queen falls.",
+          "hint": "Take on f7 with check.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kxf7",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd8",
+          "text": "The idea: take the queen.",
+          "hint": "Take the queen."
+        }
+      ],
+      "plans": {
+        "us": "Use the extra material.",
+        "them": "Black has lost the queen for a bishop."
+      }
+    },
+    {
+      "id": "hanham-nb6",
+      "title": "Hanham: 4...Nb6",
+      "kind": "variation",
+      "group": "Hanham 3...Nd7",
+      "opening": "Philidor Defense: Hanham Variation, Sharp Variation",
+      "intro": "Black hits the bishop with ...Nb6. We step back and take on d4 with the queen.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "The Hanham Variation. Black guards e5 with the knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7, the weak point next to Black's king.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nb6",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Bb3",
+          "text": "The idea: step back but stay on the diagonal.",
+          "hint": "Move your bishop back to b3."
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It hits g7, and Black's pieces are passive.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Bf4 and O-O-O, or e5.",
+        "them": "Black's knight on b6 is out of play."
+      }
+    },
+    {
+      "id": "hanham-c3",
+      "title": "5.c3 (Delmar)",
+      "kind": "variation",
+      "group": "Hanham 3...Nd7",
+      "opening": "Philidor Defense: Hanham Variation, Delmar Variation",
+      "intro": "Against the Hanham we can support d4 with c3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "c6"
+        },
+        {
+          "san": "c3",
+          "text": "The Delmar Variation. The idea: support d4 so it can't be swapped off.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Ngf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Re1, a4 and Nbd2.",
+        "them": "Black will play ...Be7 and ...O-O."
+      }
+    },
+    {
+      "id": "hanham-nc3",
+      "title": "5.Nc3 (Schlechter)",
+      "kind": "variation",
+      "group": "Hanham 3...Nd7",
+      "opening": "Philidor Defense: Hanham Variation, Schlechter Variation",
+      "intro": "Against the Hanham, 5.Nc3 and a quick Ng5 cause trouble.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "c6"
+        },
+        {
+          "san": "Nc3",
+          "text": "The Schlechter Variation. The idea: develop quickly.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "b5",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Bb3",
+          "text": "The idea: keep the bishop aimed at f7.",
+          "hint": "Move your bishop back to b3."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: open the d-file.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nxb5",
+          "text": "The idea: grab b5. If ...cxb5, Qd5 hits the a8 rook and f7 at once.",
+          "hint": "Take the b5 pawn with your knight."
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks and hits the knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: step back and block the check.",
+          "hint": "Move your knight back to c3."
+        },
+        {
+          "san": "Ngf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. We are a clean pawn up.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Qe2, Be3 and Rd1. Keep the extra pawn.",
+        "them": "Black will play ...O-O and ...Qc7 and hope for play on the queen side."
+      }
+    },
+    {
+      "id": "hanham-ng5",
+      "title": "5.Ng5 (Kmoch)",
+      "kind": "variation",
+      "group": "Hanham 3...Nd7",
+      "opening": "Philidor Defense: Hanham, Kmoch Variation",
+      "intro": "Against the Hanham we can hit f7 at once.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "c6"
+        },
+        {
+          "san": "Ng5",
+          "text": "The Kmoch Variation. The idea: hit f7 straight away.",
+          "hint": "Jump your knight to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nh6",
+          "text": "Black guards f7."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play a4, f4 or dxe5 to open lines.",
+        "them": "Black will play ...b5 and ...Be7."
+      }
+    },
+    {
+      "id": "countergambit",
+      "title": "Philidor Countergambit: 3...f5",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Philidor Countergambit",
+      "intro": "Black's ...f5 weakens the king. We play Bc4 and go for it.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The Philidor Countergambit. Black hits e4 at once."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at g8 and f7. Black's king is weak now.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "g8"
+            }
+          ]
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes on e4."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take e5. Our knight and queen aim at Black's king.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Qh5+",
+          "text": "The idea: check. Black has to block with ...g6.",
+          "hint": "Check with your queen on h5."
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Nxg6",
+          "text": "The idea: take g6. Black can't take back because of the pin on the h-file.",
+          "hint": "Take the g6 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our queen."
+        },
+        {
+          "san": "Qe5+",
+          "text": "The idea: check and hit the h8 rook.",
+          "hint": "Check with your queen on e5."
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Nxe7",
+          "text": "The idea: take the bishop. We are well ahead.",
+          "hint": "Take the e7 bishop."
+        }
+      ],
+      "plans": {
+        "us": "Take more material and castle.",
+        "them": "Black's position has collapsed."
+      }
+    },
+    {
+      "id": "countergambit-exd4",
+      "title": "Countergambit: 4...exd4",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Philidor Countergambit",
+      "intro": "Black takes on d4. We castle and aim at the king.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The Philidor Countergambit. Black hits e4 at once."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at g8 and f7. Black's king is weak now.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "g8"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes on d4."
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: jump to g5, aiming at g8 and f7.",
+          "hint": "Jump your knight to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nh6",
+          "text": "Black guards f7."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle and bring the rook to e1.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play exf5, Re1 and Qh5. Black's king is in danger.",
+        "them": "Black is a pawn up but far behind."
+      }
+    },
+    {
+      "id": "countergambit-nf6",
+      "title": "Countergambit: 4...Nf6",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Philidor Countergambit",
+      "intro": "Black develops. We swap on e5 and hit the e4 knight.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The Philidor Countergambit. Black hits e4 at once."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at g8 and f7. Black's king is weak now.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "g8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: hit the knight.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd5 and Bxe4. Black's king is weak.",
+        "them": "Black has nothing for the weak king."
+      }
+    },
+    {
+      "id": "bg4",
+      "title": "3...Bg4",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense",
+      "intro": "Black pins. We swap on e5, and our queen hits b7 and f7.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5. The pin means e5 is hard to guard.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black takes our knight."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit b7 and f7 at the same time.",
+          "hint": "Move your queen to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b7",
+              "color": "red"
+            },
+            {
+              "from": "b3",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on b7, or play Bc4 to hit f7. We have the bishop pair.",
+        "them": "Black must guard both b7 and f7."
+      }
+    },
+    {
+      "id": "trap-bg4-nc6",
+      "title": "Trap: 3...Bg4 ... 6...Nc6? 7.Qxb7",
+      "kind": "trap",
+      "group": "Traps you can set",
+      "trapFor": "us",
+      "opening": "Philidor Defense",
+      "intro": "Black forgets b7.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5. The pin means e5 is hard to guard.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black takes our knight."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit b7 and f7.",
+          "hint": "Move your queen to b3."
+        },
+        {
+          "san": "Nc6",
+          "text": "The mistake: Black develops, but b7 falls.",
+          "mistake": true
+        },
+        {
+          "san": "Qxb7",
+          "text": "The idea: take b7. Next Qxc6+ or Bb5 wins more.",
+          "hint": "Take the b7 pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bb5 and Qxc6+.",
+        "them": "Black is losing material."
+      }
+    },
+    {
+      "id": "trap-bg4-qc8",
+      "title": "Trap: 3...Bg4 ... 6...Qc8? 7.Bc4",
+      "kind": "trap",
+      "group": "Traps you can set",
+      "trapFor": "us",
+      "opening": "Philidor Defense",
+      "intro": "Guarding b7 with the queen leaves f7 weak.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5. The pin means e5 is hard to guard.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black takes our knight."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit b7 and f7.",
+          "hint": "Move your queen to b3."
+        },
+        {
+          "san": "Qc8",
+          "text": "The mistake: the queen guards b7, but f7 is still weak.",
+          "mistake": true
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: hit f7 twice.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "The idea: take f7 with check.",
+          "hint": "Take on f7 with check."
+        }
+      ],
+      "plans": {
+        "us": "Play Qe6 or Bxg8. Black's king is wide open.",
+        "them": "Black's king is exposed."
+      }
+    },
+    {
+      "id": "albin",
+      "title": "Albin-Blackburne Gambit: 4...Nd7",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Albin-Blackburne Gambit",
+      "intro": "Black offers a pawn. We kick the bishop first.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5. The pin means e5 is hard to guard.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nd7",
+          "text": "Black offers a pawn."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: kick the bishop first.",
+          "hint": "Kick the bishop with your h-pawn."
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Be3 and O-O-O. We have the bishop pair.",
+        "them": "Black is solid but passive."
+      }
+    },
+    {
+      "id": "bg4-nc6",
+      "title": "3...Bg4 4.dxe5 Nc6",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense",
+      "intro": "Black develops. We take a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5. The pin means e5 is hard to guard.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "exd6",
+          "text": "The idea: take a pawn.",
+          "hint": "Take on d6."
+        },
+        {
+          "san": "Bxd6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: kick the bishop.",
+          "hint": "Kick the bishop with your h-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, Nc3 and O-O. We are a pawn up.",
+        "them": "Black has some development for the pawn."
+      }
+    },
+    {
+      "id": "bd7",
+      "title": "Philidor Gambit: 3...Bd7?",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Philidor Gambit",
+      "intro": "Black's ...Bd7 doesn't guard e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd7",
+          "text": "Black develops, but e5 is weak."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap on e5.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the e5 pawn.",
+          "hint": "Take the e5 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 and O-O. Keep the extra pawn.",
+        "them": "Black has nothing for the pawn."
+      }
+    },
+    {
+      "id": "nc6-3",
+      "title": "3...Nc6",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense",
+      "intro": "Black guards e5 with the knight. We pin it.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Philidor's Defense. Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center. Black must swap or get squeezed.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5 with the knight."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the knight that guards e5.",
+          "hint": "Pin the knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Bd7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Re1 and Bf4. We have more space.",
+        "them": "Black is solid but passive."
+      }
+    },
+    {
+      "id": "cg-nxh7",
+      "title": "4.Bc4 exd4 5.Ng5 Nh6 6.Nxh7 (Jaenisch)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Lopez Countergambit, Jaenisch Variation",
+      "intro": "A named sideline in the Philidor Countergambit.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Ng5"
+        },
+        {
+          "san": "Nh6",
+          "text": "Black guards f7."
+        },
+        {
+          "san": "Nxh7",
+          "text": "The Jaenisch Variation. The idea: grab the h7 pawn and hit the f8 bishop.",
+          "hint": "Take the h7 pawn.",
+          "engineNote": "Stockfish prefers 6.O-O (about +2.6). 6.Nxh7 is the named Jaenisch Variation, but after 6...Ng4 Black is fine."
+        },
+        {
+          "san": "Ng4",
+          "text": "Black's knight jumps out."
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: the knight goes back.",
+          "hint": "Move your knight back to g5."
+        }
+      ],
+      "plans": {
+        "us": "Win back the d4 pawn and castle.",
+        "them": "Black will play ...Qf6 and ...Nc6."
+      }
+    },
+    {
+      "id": "cg-dxe5",
+      "title": "4.dxe5 fxe4 5.Ng5 d5 6.e6 Bc5 7.Nc3 (del Rio, Berger)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Philidor Countergambit, Berger Variation",
+      "intro": "Against the Philidor Countergambit we can take on e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take e5 and open lines.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: jump forward, aiming at e6 and f7.",
+          "hint": "Jump your knight to g5."
+        },
+        {
+          "san": "d5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "e6",
+          "text": "The del Rio Attack. The idea: push the pawn into Black's camp.",
+          "hint": "Push your e-pawn to e6."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Berger Variation. The idea: hit d5 and e4.",
+          "hint": "Develop your queenside knight.",
+          "engineNote": "Stockfish prefers 7.Nxe4. 7.Nc3 is the named Berger Variation and still keeps an edge."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf7",
+          "text": "The idea: fork the queen and the h8 rook.",
+          "hint": "Jump your knight to f7.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "d8",
+              "color": "red"
+            },
+            {
+              "from": "f7",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "Black's queen steps away."
+        },
+        {
+          "san": "Nxh8",
+          "text": "The idea: take the rook.",
+          "hint": "Take the h8 rook."
+        }
+      ],
+      "plans": {
+        "us": "Get the knight out with Ng6 or give it back for more pawns. We're up material.",
+        "them": "Black will play ...Bxe6 and ...Nc6 to trap our knight."
+      }
+    },
+    {
+      "id": "cg-nc3",
+      "title": "4.Nc3 (Zukertort)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Philidor Countergambit, Zukertort Variation",
+      "intro": "A simple answer to the Philidor Countergambit.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Nc3",
+          "text": "The Zukertort Variation. The idea: develop and guard e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black offers a swap."
+        },
+        {
+          "san": "Nxf6+",
+          "text": "The idea: swap with check and break Black's pawns.",
+          "hint": "Take the f6 knight with check."
+        },
+        {
+          "san": "gxf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7. Black's king is weak.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "g8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Re1. Black's king has no safe home.",
+        "them": "Black will play ...Nc6 and ...Bg4."
+      }
+    },
+    {
+      "id": "z-bird",
+      "title": "3.d4 exd4 4.c3 (Bird Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Philidor Defense: Bird Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4",
+          "text": "Open the center.",
+          "hint": "Open the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "Offer a pawn like in the Göring.",
+          "hint": "Offer a pawn to open lines.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4 and doesn't take."
+        },
+        {
+          "san": "Bd3",
+          "text": "Guard it.",
+          "hint": "Guard e4 with a developing move.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take d4 back and castle.",
+        "them": "Black develops with ...Be7 and ...Nc6."
+      }
+    },
+    {
+      "id": "z-shirov",
+      "title": "3.d4 Nd7 4.Nc3 Ngf6 5.g4 (Shirov Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Philidor Defense: Lion Variation, Shirov Gambit",
+      "intro": "A modern pawn storm against the Lion.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nd7",
+          "text": "Black holds e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop.",
+          "hint": "Develop and guard e4.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Ngf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "g4",
+          "text": "Attack the knight that guards e5's side.",
+          "hint": "Push the g-pawn at the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nxg4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Rg1",
+          "text": "Take the g-file.",
+          "hint": "Put the rook on the open file.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Ngf6",
+          "text": "Black steps back."
+        },
+        {
+          "san": "Bc4",
+          "text": "Aim at f7.",
+          "hint": "Develop toward f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Ng5 or Bg5 and castle long.",
+        "them": "Black takes d4 and holds the pawn."
+      }
+    },
+    {
+      "id": "z-lopcg",
+      "title": "3.Bc4 f5? (Lopez Countergambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Philidor Defense: Lopez Countergambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Bc4",
+          "text": "Develop.",
+          "hint": "Develop toward f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "Black strikes too early."
+        },
+        {
+          "san": "d4",
+          "text": "Open the center against the weak king.",
+          "hint": "Open the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop.",
+          "hint": "Develop your other knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Attack f7 and e5 with Ng5 and dxe5.",
+        "them": "Black has holes around the king."
+      }
+    },
+    {
+      "id": "n-pdbe",
+      "title": "Exchange: 6.Be2 O-O 7.O-O c5 8.Nf3 Nc6 9.Bg5 Be6 10.Re1 (Berger)",
+      "kind": "variation",
+      "group": "Exchange 3...exd4: Black's choices",
+      "opening": "Philidor Defense: Berger Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Nxd4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Be7"
+        },
+        {
+          "san": "Be2",
+          "text": "Get ready to castle short.",
+          "hint": "Develop your bishop quietly.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "g1"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black chases the knight but weakens d5."
+        },
+        {
+          "san": "Nf3",
+          "text": "Step back.",
+          "hint": "Retreat the knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "Hit the guard of d5.",
+          "hint": "Pin the knight on f6.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Be6",
+          "text": "Black covers d5."
+        },
+        {
+          "san": "Re1",
+          "text": "Support e4.",
+          "hint": "Bring a rook behind the e-pawn.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Fight for d5.",
+        "them": "Black plays ...h6 and ...d5."
+      }
+    },
+    {
+      "id": "n-pdbo",
+      "title": "3...exd4 4.Qxd4 Bd7 (Boden)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Boden Variation",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Qxd4",
+          "text": "Take with the queen. The Morphy way.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "Bd7",
+          "text": "Black prepares ...Nc6 without a pin."
+        },
+        {
+          "san": "Bf4",
+          "text": "Develop and look at d6.",
+          "hint": "Develop the bishop to hit d6.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits the queen."
+        },
+        {
+          "san": "Qd2",
+          "text": "Step back.",
+          "hint": "Retreat the queen in front of the king.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "h6"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "Guard it.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle long and attack with more space.",
+        "them": "Black castles and plays ...Re8."
+      }
+    },
+    {
+      "id": "n-pdls",
+      "title": "Lion: 5.Bc4 Be7 6.Bxf7+ (Bishop Sacrifice)",
+      "kind": "variation",
+      "group": "The Lion: 3...Nf6 4.Nc3 Nbd7",
+      "opening": "Philidor Defense: Lion Variation, Bishop Sacrifice",
+      "intro": "A tricky sacrifice. It is not fully sound, but Black must find good moves.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black holds e5. This set-up is called the Lion."
+        },
+        {
+          "san": "Bc4",
+          "text": "Aim at f7.",
+          "hint": "Develop a bishop at f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black gets ready to castle."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "Give the bishop to pull the king out.",
+          "hint": "Sacrifice on f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Kxf7",
+          "text": "Black takes."
+        },
+        {
+          "san": "Ng5+",
+          "text": "Check and head for e6.",
+          "hint": "Jump forward with check.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "e6"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "Black steps back."
+        },
+        {
+          "san": "Ne6",
+          "text": "Hit the trapped queen.",
+          "hint": "Jump in to hit the queen.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Qe8",
+          "text": "Black saves the queen."
+        },
+        {
+          "san": "Nxc7",
+          "text": "Take a pawn and hit the queen and the rook.",
+          "hint": "Take on c7.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "e8"
+            },
+            {
+              "from": "c7",
+              "to": "a8"
+            }
+          ]
+        },
+        {
+          "san": "Qg6",
+          "text": "Black attacks g2."
+        },
+        {
+          "san": "Nxa8",
+          "text": "Take the rook.",
+          "hint": "Take the rook.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "a8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Get the king safe and hold on.",
+        "them": "Black attacks on the kingside."
+      }
+    },
+    {
+      "id": "n-pdld",
+      "title": "Lion: 5.Bc4 Be7 6.dxe5 dxe5 7.Bxf7+ (Delayed Sacrifice)",
+      "kind": "variation",
+      "group": "The Lion: 3...Nf6 4.Nc3 Nbd7",
+      "opening": "Philidor Defense: Lion Variation, Delayed Bishop Sacrifice",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Be7"
+        },
+        {
+          "san": "dxe5",
+          "text": "Trade first so d6 is empty.",
+          "hint": "Take on e5.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "Now give the bishop.",
+          "hint": "Sacrifice on f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Kxf7",
+          "text": "Black takes."
+        },
+        {
+          "san": "Ng5+",
+          "text": "Check and head for e6.",
+          "hint": "Jump forward with check.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "e6"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "Black steps back. ...Kg6 is braver and better."
+        },
+        {
+          "san": "Ne6",
+          "text": "Hit the queen.",
+          "hint": "Jump in to hit the queen.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Qe8",
+          "text": "Black saves it."
+        },
+        {
+          "san": "Nxc7",
+          "text": "Take a pawn and hit two pieces.",
+          "hint": "Take on c7.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "e8"
+            },
+            {
+              "from": "c7",
+              "to": "a8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take the rook and get the king safe.",
+        "them": "Black attacks with ...Qg6."
+      }
+    },
+    {
+      "id": "n-pdlf",
+      "title": "Lion: 5.Bc4 Be7 6.Ng5 O-O 7.Bxf7+ Rxf7 8.Ne6 (Forcing Line)",
+      "kind": "variation",
+      "group": "The Lion: 3...Nf6 4.Nc3 Nbd7",
+      "opening": "Philidor Defense: Lion Variation, Forcing Line",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Be7"
+        },
+        {
+          "san": "Ng5",
+          "text": "Hit f7.",
+          "hint": "Jump forward to hit f7.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "Take.",
+          "hint": "Take on f7 with check.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Rxf7",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Ne6",
+          "text": "Hit the queen and c7.",
+          "hint": "Jump in to hit the queen.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d8"
+            },
+            {
+              "from": "e6",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "Qe8",
+          "text": "Black saves the queen."
+        },
+        {
+          "san": "Nxc7",
+          "text": "Take a pawn and hit two pieces.",
+          "hint": "Take on c7.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "e8"
+            },
+            {
+              "from": "c7",
+              "to": "a8"
+            }
+          ]
+        },
+        {
+          "san": "Qd8",
+          "text": "Black hits the knight back."
+        },
+        {
+          "san": "Nxa8",
+          "text": "Take the rook.",
+          "hint": "Take the rook.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "a8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and keep the rook and pawns for two pieces.",
+        "them": "Black traps the knight on a8."
+      }
+    },
+    {
+      "id": "n-pdlc",
+      "title": "Lion: 5.Bc4 Be7 6.O-O h6 (Lion's Claw)",
+      "kind": "variation",
+      "group": "The Lion: 3...Nf6 4.Nc3 Nbd7",
+      "opening": "Philidor Defense: Lion Variation, Lion's Claw, with Bc4 and h6",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Be7"
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "h6",
+          "text": "Black plans ...g5 and an attack."
+        },
+        {
+          "san": "Re1",
+          "text": "Support e4.",
+          "hint": "Bring a rook behind the e-pawn.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black prepares ...Qc7."
+        },
+        {
+          "san": "a4",
+          "text": "Stop ...b5.",
+          "hint": "Push the a-pawn two steps.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qc7",
+          "text": "Black holds e5."
+        },
+        {
+          "san": "Nh4",
+          "text": "Hit back: head for f5.",
+          "hint": "Bring the knight to the edge to reach f5.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "f5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Jump to f5 and open the center.",
+        "them": "Black attacks with ...g5 and ...Nf8."
+      }
+    },
+    {
+      "id": "n-pdlb",
+      "title": "Lion: 5.Be2 Be7 6.O-O c6",
+      "kind": "variation",
+      "group": "The Lion: 3...Nf6 4.Nc3 Nbd7",
+      "opening": "Philidor Defense: Lion Variation, Lion's Claw, with Be2 and c6",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "Be2",
+          "text": "Develop without giving Black a target.",
+          "hint": "Develop your bishop quietly.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "g1"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black prepares ...Qc7 and ...b5."
+        },
+        {
+          "san": "a4",
+          "text": "Stop ...b5.",
+          "hint": "Push the a-pawn two steps.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Re1",
+          "text": "Support e4.",
+          "hint": "Bring a rook behind the e-pawn.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play b3 and Bb2 or Be3.",
+        "them": "Black trades on d4 and plays ...Re8."
+      }
+    },
+    {
+      "id": "n-pdsz",
+      "title": "Lion: 7.Qe2 c6 8.a4 exd4 (Sozin)",
+      "kind": "variation",
+      "group": "The Lion: 3...Nf6 4.Nc3 Nbd7",
+      "opening": "Philidor Defense: Lion Variation, Sozin Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nbd7"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Be7"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Qe2",
+          "text": "Support e4.",
+          "hint": "Bring the queen up behind the e-pawn.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black prepares ...b5."
+        },
+        {
+          "san": "a4",
+          "text": "Stop it.",
+          "hint": "Push the a-pawn two steps.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black trades."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Take back.",
+          "hint": "Take back with the knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Re8",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "f3",
+          "text": "Hold e4 solidly.",
+          "hint": "Support e4 with a small pawn move.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Be3 and Rad1.",
+        "them": "Black breaks with ...d5."
+      }
+    },
+    {
+      "id": "n-pdkl",
+      "title": "3...Nf6 4.Bc4 (Klein)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Nimzowitsch Variation, Klein Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bc4",
+          "text": "Offer the e-pawn and look at f7.",
+          "hint": "Develop a bishop at f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black trades."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle first.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black gets ready to castle."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Take back.",
+          "hint": "Take back with the knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nc3",
+          "text": "Guard e4.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Re1 and h3 with more space.",
+        "them": "Black hits e4 with ...Nxe4 tricks."
+      }
+    },
+    {
+      "id": "n-pdso",
+      "title": "3...Nf6 4.dxe5 Nxe4 5.Nbd2 (Sokolsky)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Nimzowitsch Variation, Sokolsky Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "dxe5"
+        },
+        {
+          "san": "Nxe4"
+        },
+        {
+          "san": "Nbd2",
+          "text": "Challenge the knight.",
+          "hint": "Bring out the knight to hit e4.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nxd2",
+          "text": "Black trades."
+        },
+        {
+          "san": "Bxd2",
+          "text": "Take back and develop.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "d2"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "exd6",
+          "text": "Trade.",
+          "hint": "Take on d6.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "Qxd6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bd3",
+          "text": "Develop.",
+          "hint": "Aim a bishop at the king.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and use the lead in development.",
+        "them": "Black castles and plays ...Nc6."
+      }
+    },
+    {
+      "id": "n-pdlo",
+      "title": "3...Nf6 4.Ng5 (Locock)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Philidor Defense: Nimzowitsch, Locock Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Ng5",
+          "text": "Go for f7 early. 4.dxe5 is stronger.",
+          "hint": "This line shows an early jump.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "Aim at f7 again.",
+          "hint": "Develop a bishop at f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black blocks."
+        },
+        {
+          "san": "exd5",
+          "text": "Take.",
+          "hint": "Take on d5.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black gets ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Take the pawn back.",
+          "hint": "Take the d-pawn.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and hold d5.",
+        "them": "Black hits d5 with ...c6 or ...Nbd7-b6."
+      }
+    },
+    {
+      "id": "n-pdst",
+      "title": "3.Bc4 Be7 4.c3 (Steinitz)",
+      "kind": "variation",
+      "group": "White's quiet choice: 3.Bc4",
+      "opening": "Philidor Defense: Steinitz Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Bc4",
+          "text": "Aim at f7 before d4.",
+          "hint": "Develop a bishop at f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "c3",
+          "text": "Prepare d4.",
+          "hint": "Prepare d4 with a small pawn move.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "d3",
+          "text": "Hold it.",
+          "hint": "Guard e4 with a small move.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "e1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Re1, Nbd2 and later d4.",
+        "them": "Black plays ...c6 and ...d5."
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "polish-defense-white",
+  "title": "Polish Defense: 1.d4 b5 (as White)",
+  "opening": "Polish Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...b5 puts the bishop on b7 to hit e4. We take the center with e4 and guard it with Bd3, then develop and castle. If Black takes on e4 with the bishop after Bxb5, we hunt the bishop with Nf3 and Nc3.",
+    "suits": "Players who want a strong answer to 1...b5.",
+    "keyIdeas": [
+      "Take the center with e4.",
+      "Guard e4 with Bd3 against ...Bb7.",
+      "The b5 pawn can be hit by a4 or Bxb5 later.",
+      "Castle and then play c3 and Re1."
+    ]
+  },
+  "lines": [
+    {
+      "id": "polish-def-bd3",
+      "title": "1.d4 b5 2.e4 Bb7 3.Bd3 a6 4.Nf3 e6 5.O-O",
+      "kind": "main",
+      "opening": "Polish Defense",
+      "intro": "Black guards b5 with ...a6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "b5",
+          "text": "The Polish Defense. Black will put a bishop on b7."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "Black guards b5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the way for the f8 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. We have a big center.",
+          "hint": "Castle kingside."
+        }
+      ],
+      "plans": {
+        "us": "Play c3, Re1 and Nbd2, then a4 to hit b5.",
+        "them": "Black will play ...c5 and ...Nf6."
+      }
+    },
+    {
+      "id": "polish",
+      "title": "1...b5 2.e4 Bb7 3.Bxb5 Bxe4 4.Nf3 (Spassky Gambit Accepted)",
+      "kind": "variation",
+      "opening": "Polish Defense: Spassky Gambit Accepted",
+      "intro": "Black plays 1...b5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "b5",
+          "text": "The Polish Defense. Black's b-pawn comes forward."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center and hit b5 with the bishop.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Bb7",
+          "text": "Black hits e4. This is the Spassky Gambit."
+        },
+        {
+          "san": "Bxb5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on b5."
+        },
+        {
+          "san": "Bxe4",
+          "text": "Black takes back a pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "c6",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Ba4",
+          "text": "The idea: keep the bishop on a good diagonal.",
+          "hint": "Move your bishop to a4."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Nc3 and Re1. We lead in development.",
+        "them": "Black will play ...e6 and ...Nf6."
+      }
+    }
+  ]
+}

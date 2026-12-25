@@ -1,0 +1,224 @@
+{
+  "id": "mexican-defense-white",
+  "title": "Mexican Defense: 1.d4 Nf6 2.c4 Nc6 (as White)",
+  "opening": "Mexican Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black brings the knight to c6 before the c-pawn. We can push d5 to chase it, or develop with Nf3 and Nc3. Watch out for ...Ne5 hitting c4.",
+    "suits": "Players who play 1.d4 and 2.c4.",
+    "keyIdeas": [
+      "Chase the knight with d5 when it gains space.",
+      "Take the center with e4.",
+      "Guard c4 against ...Ne5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "mexican",
+      "title": "2...Nc6 3.Nf3 e6 4.a3 (Mexican Defense)",
+      "kind": "main",
+      "opening": "Mexican Defense",
+      "intro": "Black plays 2...Nc6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mexican Defense. Black's knight hits d4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard d4 and develop.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: stop ...Bb4.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play e3, b4 and Bb2. We have more space.",
+        "them": "Black will play ...Ne4 or ...dxc4."
+      }
+    },
+    {
+      "id": "mexican-nc3-w",
+      "title": "3.Nc3 e5 4.d5 Ne7 5.e4",
+      "kind": "variation",
+      "opening": "Mexican Defense",
+      "intro": "Black hits d4 with ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take more space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mexican Defense."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c3."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and chase the knight.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ne7",
+          "text": "The knight goes to e7."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the whole center. We have lots of space.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and O-O, then push c5.",
+        "them": "Black will play ...Ng6 and ...Bc5 or ...d6."
+      }
+    },
+    {
+      "id": "z-horsefly",
+      "title": "1.d4 Nf6 2.c4 Nc6 3.d5 Ne5 4.f4 (Horsefly Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Mexican Defense: Horsefly Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d5",
+          "text": "Chase the knight.",
+          "hint": "Push at the knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "Black hits c4."
+        },
+        {
+          "san": "f4",
+          "text": "Kick it again and let c4 go.",
+          "hint": "Kick the knight with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nxc4",
+          "text": "Black takes."
+        },
+        {
+          "san": "e4",
+          "text": "Take the whole center and hit the knight.",
+          "hint": "Put a second pawn in the center.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nb6",
+          "text": "Black steps back."
+        },
+        {
+          "san": "a4",
+          "text": "Chase it once more.",
+          "hint": "Push the a-pawn at the knight.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "a5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the big center for an attack.",
+        "them": "Black hits the center with ...e6."
+      }
+    }
+  ]
+}

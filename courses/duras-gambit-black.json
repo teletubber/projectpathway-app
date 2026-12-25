@@ -1,0 +1,202 @@
+{
+  "id": "duras-gambit-black",
+  "title": "Duras Gambit: 1...f5 (as Black)",
+  "opening": "Duras Gambit",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "We give a pawn on move one to hit the center with ...Nf6 and ...d5. Honest warning: this is worse than most gambits. White is clearly better with good play.",
+    "suits": "Gambit players in fast games.",
+    "keyIdeas": [
+      "After exf5 play ...Nf6 at once. It stops Qh5+.",
+      "Then ...d5 and ...Bxf5 to win the pawn back.",
+      "Develop fast and castle.",
+      "Watch the h5-e8 diagonal at all times."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.exf5 Nf6 3.Nf3 d5 4.d4 Bxf5",
+      "kind": "main",
+      "opening": "Duras Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: hit e4 and offer a pawn.",
+          "hint": "Hit e4 from the side.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "exf5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop Qh5+.",
+          "hint": "Develop and cover h5.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and lets the pawn go."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center and hit f5 with the bishop.",
+          "hint": "Take the center and open your bishop.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes center space."
+        },
+        {
+          "san": "Bxf5",
+          "text": "We have the pawn back.",
+          "hint": "Win the pawn back."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6, ...Bd6 and castle.",
+        "them": "White uses the e5 square."
+      }
+    },
+    {
+      "id": "d4",
+      "title": "3.d4 d5 4.Bd3 c5",
+      "kind": "variation",
+      "group": "White keeps the pawn",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "f5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "exf5"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "d4",
+          "text": "White opens the bishop to guard f5."
+        },
+        {
+          "san": "d5",
+          "text": "Take center space.",
+          "hint": "Take your share of the center."
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards f5."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 before White settles.",
+          "hint": "Hit d4 from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: build a center and open lines.",
+          "hint": "Push in the center with both pawns side by side.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on c5 and castle.",
+        "them": "White takes on e6 and keeps an extra pawn."
+      }
+    },
+    {
+      "id": "g4",
+      "title": "3.g4 h6 4.d4 d5",
+      "kind": "variation",
+      "group": "White keeps the pawn",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "f5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "exf5"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "g4",
+          "text": "White holds f5 the greedy way."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: stop g5.",
+          "hint": "Stop the next push.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "Take our share.",
+          "hint": "Take your share of the center."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6 to break the pawns up, and use White's open king side.",
+        "them": "White keeps a pawn and more space."
+      }
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "id": "mid-opposite-castling",
+  "title": "Castling on Opposite Sides",
+  "opening": "",
+  "section": "midgame",
+  "topic": "Attacking the king",
+  "order": 3,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "When the kings castle on different sides, the game turns into a race. Each side throws pawns at the other king, and the faster attack wins. This course shows how to open the h-file, why the \"hook\" on h6 matters, and what a full attack looks like.",
+    "suits": "Players who like sharp games, and anyone who plays the Yugoslav Attack or castles queenside.",
+    "keyIdeas": [
+      "You may push the pawns in front of the enemy king, because your own king isn't behind them.",
+      "The goal of a pawn storm is an open file for your rooks, not winning a pawn.",
+      "Speed is everything. Every slow move is a gift to your opponent.",
+      "A pawn on h6 or g6 is a hook: your pawn can bite on it and open a file.",
+      "Trade the bishop that defends the king. In front of a king with ...g6, that's the bishop on g7."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Opening the h-file",
+      "kind": "main",
+      "start": "rnbq1rk1/1p2ppbp/p2p1np1/8/3NP3/2N1BP2/PPPQ2PP/R3KB1R w KQ - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "O-O-O",
+          "text": "The idea: put our king on the other side, so the kingside pawns are free to attack. The rook also lands on the d-file.",
+          "hint": "Castle to the side where your pawns are not needed for the attack."
+        },
+        {
+          "san": "b5",
+          "text": "Black starts an attack on our king too. The race is on."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: start the pawn storm. The pawn goes to h5 to bite on g6 and open the h-file for our rook.",
+          "hint": "Start pushing the pawn that has a rook behind it.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "h5",
+              "color": "blue"
+            },
+            {
+              "from": "h1",
+              "to": "h4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops, but toward the center, not toward the defense of the king."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: make contact. Now we threaten to take on g6 and open the file.",
+          "hint": "Push on until your pawn touches Black's.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "g6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Another natural move that comes too late."
+        },
+        {
+          "san": "hxg6",
+          "text": "The idea: open the h-file. Our rook on h1 now looks straight at h7 and h8.",
+          "hint": "Open the file for your rook.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "hxg6",
+          "text": "Black takes back, and the h-file is completely open."
+        },
+        {
+          "san": "Bh6",
+          "text": "The idea: trade the best defender. Without the g7 bishop, the dark squares around the king (h6, g7, f6) fall apart, and h8 is ours.",
+          "hint": "Offer to trade the bishop that guards Black's king. Your queen is lined up behind yours.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g7",
+              "color": "red"
+            },
+            {
+              "from": "d2",
+              "to": "h6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Rc8",
+          "text": "Black continues on the queenside, one move too slow."
+        },
+        {
+          "san": "Bxg7",
+          "text": "The idea: remove the defender, and pull the king onto g7.",
+          "hint": "Take the bishop.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kxg7",
+          "text": "The king takes back, and now it stands in front of our queen and rook."
+        },
+        {
+          "san": "Qh6+",
+          "text": "The idea: the queen comes in with check. The rook on h1 protects her along the open file.",
+          "hint": "Give check with the queen on the open file, protected by your rook.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "h6",
+              "color": "red"
+            },
+            {
+              "from": "h1",
+              "to": "h6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "The only square."
+        },
+        {
+          "san": "Qh8#",
+          "text": "Checkmate. The rook protects the queen all the way from h1. That is why we opened the h-file.",
+          "hint": "Go one step further, still protected by the rook.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "h8",
+              "color": "red"
+            },
+            {
+              "from": "h1",
+              "to": "h8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Remember the order: h4, h5, hxg6, Bh6, Bxg7, Qh6. Bobby Fischer made this plan famous: open the h-file, then \"sac, sac, mate\".",
+        "them": "Black must be faster on the queenside, or slow us down with ...h5 or with pieces that defend the king."
+      },
+      "intro": "A Sicilian Dragon where Black plays a little slowly. Our plan is simple and very strong: castle long, push the h-pawn, open the h-file, trade the g7 bishop, and mate on the h-file."
+    },
+    {
+      "id": "hook",
+      "title": "The hook on h6",
+      "kind": "variation",
+      "start": "r2q1rk1/ppp1bpp1/2npbn1p/8/4P3/2N1BP2/PPPQN1PP/2KR1B1R w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "g4",
+          "text": "The idea: head for g5. The pawn on h6 can't avoid the contact, so the g-file or h-file will open.",
+          "hint": "Which pawn can attack the h6 pawn in two moves?",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "g5",
+              "color": "blue"
+            },
+            {
+              "from": "g5",
+              "to": "h6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "Black prepares ...b5, but this attack hasn't even started."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: support g5. If Black takes on g5, we take back with the h-pawn, and the h-file opens.",
+          "hint": "Back up the coming push so you can recapture with a pawn.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "g5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "b5",
+          "text": "Black pushes too, but no line near our king is open yet."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: contact. The pawn hits the h6 pawn and the f6 knight at the same time.",
+          "hint": "Strike the hook.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "h6",
+              "color": "red"
+            },
+            {
+              "from": "g5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "hxg5",
+          "text": "Black takes, which opens the h-file for us."
+        },
+        {
+          "san": "hxg5",
+          "text": "The idea: take back toward the open file. Our h1 rook now sees all the way to h8.",
+          "hint": "Recapture with the pawn so the rook's file opens.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "The knight must leave f6, so h7 loses its defender."
+        },
+        {
+          "san": "Ng3",
+          "text": "The idea: clear the second rank. With the knight gone from e2, the queen can slide to h2, in front of the rook on the open file.",
+          "hint": "Your queen wants to reach the h-file along the second rank. What's in the way?",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "h2",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Re8",
+          "text": "Black makes room for the king to run to f8."
+        },
+        {
+          "san": "Qh2",
+          "text": "The idea: queen and rook together on the open file. The threat is mate on h7 or h8.",
+          "hint": "Slide the queen over to the open file.",
+          "arrows": [
+            {
+              "from": "h2",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kf8",
+          "text": "The king runs, but not far enough."
+        },
+        {
+          "san": "Qh8#",
+          "text": "Checkmate. The queen covers g8, and Black's own pieces and pawns block the other squares.",
+          "hint": "Follow the king down the file.",
+          "arrows": [
+            {
+              "from": "h8",
+              "to": "f8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "When you see a pawn on h6 (or g6) in front of a king and you castled on the other side, look for the pawn that can bite on it.",
+        "them": "With opposite castling Black should avoid moving the pawns in front of the king, and attack faster instead."
+      },
+      "intro": "Black has played ...h6. In a race, that pawn is a gift: it's a hook. Our g-pawn can go to g5 and force a file open."
+    },
+    {
+      "id": "dragon-best",
+      "title": "When Black defends well",
+      "kind": "variation",
+      "start": "2rq1rk1/pp1bppbp/3p1np1/4n3/3NP3/1BN1BP2/PPPQ2PP/2KR3R w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "h4",
+          "text": "The idea: start the race right away. Every move counts.",
+          "hint": "Start with the pawn in front of your rook.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "h5",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Nc4",
+          "text": "Black attacks our queen and our bishop on e3."
+        },
+        {
+          "san": "Bxc4",
+          "text": "The idea: remove the knight before it does harm. The e3 bishop is more important, because it will trade off the g7 bishop.",
+          "hint": "Get rid of the annoying knight.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rxc4",
+          "text": "Black gets strong pressure on the half-open c-file. Our king feels it."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: offer a pawn to open the file faster. In a race, time is worth more than a pawn.",
+          "hint": "Don't prepare any longer. Push, even though the pawn can be taken.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "g6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxh5",
+          "text": "Black takes the pawn, but the knight now stands in front of our rook."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: chase the knight away with a free move. When it goes, the h-file is open.",
+          "hint": "Kick the knight and gain time.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "h5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "The knight returns to guard h7."
+        },
+        {
+          "san": "Kb1",
+          "text": "The idea: a calm move with a purpose. The king leaves the c-file, where Black's rook is looking at it, and protects the a2 pawn.",
+          "hint": "Before you attack, make your own king safer with one quiet step.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "c1",
+              "color": "red"
+            },
+            {
+              "from": "b1",
+              "to": "a2",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Qa5",
+          "text": "Black brings the queen toward our king."
+        },
+        {
+          "san": "Nb3",
+          "text": "The idea: chase the queen with a free move. The knight also becomes one more guard in front of our king.",
+          "hint": "Move a piece closer to your king and attack the queen at the same time.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "a5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qa6",
+          "text": "The queen steps aside but keeps an eye on our side."
+        },
+        {
+          "san": "Bh6",
+          "text": "The idea: trade the g7 bishop, the king's best defender and Black's best attacker on the long diagonal.",
+          "hint": "Offer the trade that weakens the king most.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Trade on g7, bring the queen to h6 and push g5 to chase the f6 knight, the last guard of h7.",
+        "them": "Black looks for ...Rxc3, giving a rook for a knight to open our king. It's a real race, so check that threat on every move."
+      },
+      "intro": "The real Dragon. Black counterattacks on the c-file, so we have to be quick and may even give up a pawn to open the h-file."
+    }
+  ]
+}

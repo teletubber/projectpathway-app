@@ -1,0 +1,1584 @@
+{
+  "id": "anglo-indian-black",
+  "title": "Anglo-Indian: 1.c4 Nf6 (as Black)",
+  "opening": "English Opening: Anglo-Indian Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "Against 1.c4 we play 1...Nf6. If White plays 2.Nc3, we hit back with 2...d5, the Anglo-Grünfeld. Otherwise we put our bishop on g7 and castle.",
+    "suits": "Players who play the Grünfeld or King's Indian against 1.d4.",
+    "keyIdeas": [
+      "Play ...d5 after 2.Nc3, and take back on d5 with the knight.",
+      "Fianchetto with ...g6 and ...Bg7 to fight White's g2 bishop.",
+      "Step back with ...Nb6 when White's bishop hits d5.",
+      "If White builds a center with e4 and d4, hit it with ...c5.",
+      "Take gambit pawns when it is safe."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "4.g3 g6 5.Bg2 Nb6 6.Nf3 Bg7 7.O-O Nc6 8.d3 O-O",
+      "kind": "main",
+      "group": "Anglo-Grünfeld: 2.Nc3 d5",
+      "opening": "English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation",
+      "intro": "This is the main line. Both sides fianchetto.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The English Opening."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and keep our options open. This is the Anglo-Indian.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: the Anglo-Grünfeld. Take the center at once.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back. Our knight sits in the middle.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "g3",
+          "text": "White will put a bishop on g2 to hit our d5 knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put our bishop on g7 to fight White's g2 bishop.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "Nb6",
+          "text": "The idea: step back to safety.",
+          "hint": "Move your knight back to b6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and watch d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White opens the c1 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nd4 to hit f3, then ...c6 and ...Be6.",
+        "them": "White will play Qd2 and Bh6 to swap our bishop."
+      }
+    },
+    {
+      "id": "nf3-e4",
+      "title": "4.Nf3 g6 5.e4 Nxc3 6.bxc3 Bg7 7.d4 c5",
+      "kind": "variation",
+      "group": "Anglo-Grünfeld: 2.Nc3 d5",
+      "opening": "English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation",
+      "intro": "White plays 4.Nf3 and 5.e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The English Opening."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and keep our options open. This is the Anglo-Indian.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: the Anglo-Grünfeld. Take the center at once.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back. Our knight sits in the middle.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put our bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap knights.",
+          "hint": "Take on c3."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop. The bishop hits c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit the center. This is like a Grünfeld.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play ...Bg4 and ...cxd4. Hit d4.",
+        "them": "White will play Rb1 and Be2."
+      }
+    },
+    {
+      "id": "e4",
+      "title": "4.e4 Nxc3 5.bxc3 e5",
+      "kind": "variation",
+      "group": "Anglo-Grünfeld: 2.Nc3 d5",
+      "opening": "English Opening: Anglo-Grünfeld Defense",
+      "intro": "White plays 4.e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The English Opening."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and keep our options open. This is the Anglo-Indian.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: the Anglo-Grünfeld. Take the center at once.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back. Our knight sits in the middle.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "e4",
+          "text": "White hits our knight at once."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap knights.",
+          "hint": "Take on c3."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: guard e5 and develop.",
+          "hint": "Develop your bishop to d6.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play ...Nc6 and ...Qe7.",
+        "them": "White will play d4 and Be2."
+      }
+    },
+    {
+      "id": "qb3",
+      "title": "4.Qb3 Nxc3 5.dxc3 e5",
+      "kind": "variation",
+      "group": "Anglo-Grünfeld: 2.Nc3 d5",
+      "opening": "English Opening: Anglo-Grünfeld Defense",
+      "intro": "White plays 4.Qb3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The English Opening."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and keep our options open. This is the Anglo-Indian.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: the Anglo-Grünfeld. Take the center at once.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back. Our knight sits in the middle.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Qb3",
+          "text": "White's queen comes out."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap knights.",
+          "hint": "Take on c3."
+        },
+        {
+          "san": "dxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: guard e5.",
+          "hint": "Develop your bishop to d6."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Nc6 and ...a5.",
+        "them": "White will play Ng5 or e4."
+      }
+    },
+    {
+      "id": "d4",
+      "title": "3.d4 g6 (Grünfeld)",
+      "kind": "variation",
+      "group": "Anglo-Grünfeld: 2.Nc3 d5",
+      "opening": "English Opening: Anglo-Grünfeld Defense",
+      "intro": "White plays 3.d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The English Opening."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and keep our options open. This is the Anglo-Indian.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d4",
+          "text": "White plays d4. This is now a Grünfeld."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put our bishop on g7. See the Grünfeld course.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Swap on c3, then play ...Bg7 and ...c5.",
+        "them": "White will play e4 and build a big center."
+      }
+    },
+    {
+      "id": "nf3",
+      "title": "2.Nf3 g6 3.g3 Bg7 4.Bg2 O-O 5.O-O d6 6.Nc3 e5",
+      "kind": "variation",
+      "group": "White's other second moves",
+      "opening": "English Opening: Anglo-Indian Defense, King's Indian Formation",
+      "intro": "White plays 2.Nf3 and g3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The English Opening."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and keep our options open. This is the Anglo-Indian.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put our bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White will put a bishop on g2."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: open the c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Re8, or ...a5 and ...Na6.",
+        "them": "White will play d4 or d3 and Rb1."
+      }
+    },
+    {
+      "id": "g3",
+      "title": "2.g3 g6 3.Bg2 Bg7 4.Nc3 O-O",
+      "kind": "variation",
+      "group": "White's other second moves",
+      "opening": "English Opening: Anglo-Indian Defense",
+      "intro": "White plays 2.g3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The English Opening."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and keep our options open. This is the Anglo-Indian.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "g3",
+          "text": "White plays 2.g3."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put our bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6 and ...e5, or ...c5.",
+        "them": "White will play d4 and Nf3."
+      }
+    },
+    {
+      "id": "achilles",
+      "title": "2.e4 Nxe4 (Achilles-Omega Gambit)",
+      "kind": "variation",
+      "group": "White's other second moves",
+      "opening": "English Opening: Achilles-Omega Gambit",
+      "intro": "White plays 2.e4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The English Opening."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and keep our options open. This is the Anglo-Indian.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e4",
+          "text": "The Achilles-Omega Gambit. White offers the e-pawn."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the free pawn.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4 and open our bishop.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check first. White's king must move.",
+          "hint": "Give a check with your bishop on b4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 and ...O-O. We are a pawn up.",
+        "them": "White will play Kf1 and Qe2."
+      }
+    },
+    {
+      "id": "orangutan",
+      "title": "2.b4 e5 3.a3 c5",
+      "kind": "variation",
+      "group": "White's other second moves",
+      "opening": "English Orangutan",
+      "intro": "White plays 2.b4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The English Opening."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and keep our options open. This is the Anglo-Indian.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "b4",
+          "text": "The English Orangutan."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center. Our f8 bishop eyes b4.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White guards b4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit b4 again.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "b5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: hit the b5 pawn.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Open the a-file and develop with ...d6 and ...Be7.",
+        "them": "White will play Bb2 and e3."
+      }
+    },
+    {
+      "id": "n-aikor",
+      "title": "2.Nc3 d5 3.cxd5 Nxd5 4.Nf3 g6 5.g3 Bg7 6.Bg2 e5 (Korchnoi)",
+      "kind": "variation",
+      "group": "Anglo-Grünfeld: 2.Nc3 d5",
+      "opening": "English Opening: Anglo-Grünfeld Defense, Korchnoi Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "cxd5"
+        },
+        {
+          "san": "Nxd5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "g3",
+          "text": "White plans Bg2."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "e5",
+          "text": "Take the center.",
+          "hint": "Put a pawn in the center.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Ne7",
+          "text": "Avoid trades and guard c6.",
+          "hint": "Step back with the knight.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White plays quietly."
+        },
+        {
+          "san": "Nbc6",
+          "text": "Develop.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and use the space with ...h6 and ...Be6.",
+        "them": "White plays Be3 and Rc1."
+      }
+    },
+    {
+      "id": "n-aiaag",
+      "title": "2.Nc3 g6 3.Nf3 Bg7 4.e4 (Anti-Anti-Grünfeld)",
+      "kind": "variation",
+      "group": "Our other setups after 1...Nf6",
+      "opening": "English Opening: Anglo-Indian Defense, Anti-Anti-Grünfeld",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White stops ...d5."
+        },
+        {
+          "san": "d6",
+          "text": "Set up a King's Indian.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "Strike in the center.",
+          "hint": "Hit d4 with the e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play it like a King's Indian.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "n-aigru",
+      "title": "2.Nf3 g6 3.g3 d5 (Grünfeld setup)",
+      "kind": "variation",
+      "group": "Our other setups after 1...Nf6",
+      "opening": "English Opening: Anglo-Indian Defense, Grünfeld Formation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "g3"
+        },
+        {
+          "san": "d5",
+          "text": "Strike at once.",
+          "hint": "Strike with the d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Take back.",
+          "hint": "Take back with the knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "Bg7",
+          "text": "So do we.",
+          "hint": "Finish your fianchetto.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "So do we.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 or ...Nb6 and ...Nc6.",
+        "them": "White takes the center with d4 or Nc3."
+      }
+    },
+    {
+      "id": "n-aidf",
+      "title": "2.Nf3 g6 3.g3 b6 4.Bg2 Bb7 (Double Fianchetto)",
+      "kind": "variation",
+      "group": "Our other setups after 1...Nf6",
+      "opening": "English Opening: Anglo-Indian Defense, King's Indian Formation, Double Fianchetto",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "g3"
+        },
+        {
+          "san": "b6",
+          "text": "Put both bishops on long diagonals.",
+          "hint": "Prepare to fianchetto on the queenside too.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "Bb7",
+          "text": "Meet the bishop.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the other one.",
+          "hint": "Put the other bishop on its diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 or ...Ne4.",
+        "them": "White takes the center with d4."
+      }
+    },
+    {
+      "id": "n-ainim",
+      "title": "2.Nc3 e6 3.Nf3 Bb4 (Nimzo-English)",
+      "kind": "variation",
+      "group": "Our other setups after 1...Nf6",
+      "opening": "English Opening: Anglo-Indian Defense, Nimzo-English",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "e6",
+          "text": "Open the bishop.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb4",
+          "text": "Put pressure on c3.",
+          "hint": "Bring the bishop out toward c3.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qc2",
+          "text": "White guards c3."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bxc3",
+          "text": "Trade.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "b6",
+          "text": "Plan ...Bb7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and ...d6, and control e4.",
+        "them": "White has two bishops."
+      }
+    },
+    {
+      "id": "n-aizvj",
+      "title": "2.Nc3 e6 3.Nf3 Bb4 4.g4 (Zvjaginsev-Krasenkow)",
+      "kind": "variation",
+      "group": "Our other setups after 1...Nf6",
+      "opening": "English Opening: Anglo-Indian Defense, Zvjaginsev-Krasenkow Attack",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bb4"
+        },
+        {
+          "san": "g4",
+          "text": "White lunges at our knight."
+        },
+        {
+          "san": "h6",
+          "text": "Hold up g5.",
+          "hint": "Slow down the g-pawn.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Rg1",
+          "text": "White prepares g5 again."
+        },
+        {
+          "san": "d6",
+          "text": "Open the other bishop.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 or ...b6 and stay calm.",
+        "them": "White pushes g5 and h4."
+      }
+    },
+    {
+      "id": "n-aiold",
+      "title": "2.Nf3 d6 (Old Indian setup)",
+      "kind": "variation",
+      "group": "Our other setups after 1...Nf6",
+      "opening": "English Opening: Anglo-Indian Defense, Old Indian Formation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d6",
+          "text": "Prepare ...e5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "Head for a King's Indian.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Strike with ...e5 or ...c5.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "n-aiqid",
+      "title": "2.Nf3 b6 (Queen's Indian setup)",
+      "kind": "variation",
+      "group": "Our other setups after 1...Nf6",
+      "opening": "English Opening: Anglo-Indian Defense, Queen's Indian Formation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "b6",
+          "text": "Plan ...Bb7 to watch e4.",
+          "hint": "Prepare to fianchetto on the queenside.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White plans Bg2."
+        },
+        {
+          "san": "Bb7",
+          "text": "Take the long diagonal.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White does the same."
+        },
+        {
+          "san": "e6",
+          "text": "Open the other bishop.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "e7"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Be7",
+          "text": "Get ready to castle.",
+          "hint": "Develop your bishop quietly.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "g8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...d5 or ...c5.",
+        "them": "White takes the center with d4."
+      }
+    },
+    {
+      "id": "n-aiqiv",
+      "title": "2.Nc3 e6 3.Nf3 b6 4.e4 Bb7 5.Bd3",
+      "kind": "variation",
+      "group": "Our other setups after 1...Nf6",
+      "opening": "English Opening: Anglo-Indian Defense, Queen's Indian Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "b6",
+          "text": "Plan ...Bb7.",
+          "hint": "Prepare to fianchetto on the queenside.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bb7",
+          "text": "Hit e4.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards it in an odd way."
+        },
+        {
+          "san": "c5",
+          "text": "Hold back d4.",
+          "hint": "Take control of d4.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nc6",
+          "text": "Take hold of d4.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the d4 square.",
+        "them": "White plays e5 or Re1."
+      }
+    },
+    {
+      "id": "n-aisca",
+      "title": "2.Nf3 d5 3.cxd5 Nxd5 (Scandinavian, Exchange)",
+      "kind": "variation",
+      "group": "Our other setups after 1...Nf6",
+      "opening": "English Opening: Anglo-Indian Defense, Scandinavian Defense, Exchange Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5",
+          "text": "Strike at once.",
+          "hint": "Strike with the d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Take back.",
+          "hint": "Take back with the knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White gains time and space."
+        },
+        {
+          "san": "Nb6",
+          "text": "Step back.",
+          "hint": "Retreat the knight.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White has a big center."
+        },
+        {
+          "san": "Bg4",
+          "text": "Hit a guard of d4.",
+          "hint": "Pin the knight on f3.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hit d4 with ...Nc6 and ...e5.",
+        "them": "White holds the big center."
+      }
+    },
+    {
+      "id": "n-aisla",
+      "title": "2.Nf3 g6 3.g3 c6 (Slav setup)",
+      "kind": "variation",
+      "group": "Our other setups after 1...Nf6",
+      "opening": "English Opening: Anglo-Indian Defense, Slav Formation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "g3"
+        },
+        {
+          "san": "c6",
+          "text": "Support ...d5.",
+          "hint": "Support ...d5 with a small move.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Strike with the d-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White supports c4."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Bb2",
+          "text": "White does the same."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...a5 or ...Bf5 with a rock-solid center.",
+        "them": "White plays d3 or d4."
+      }
+    }
+  ]
+}

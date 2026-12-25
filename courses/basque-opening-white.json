@@ -1,0 +1,393 @@
+{
+  "id": "basque-opening-white",
+  "title": "Basque Opening: 1.d4 Nf6 2.b3 (as White)",
+  "opening": "Basque Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "2.b3 puts a bishop on b2 at once. Then we play Nf3, e3, a bishop to d3 or e2, and castle. It is quiet but healthy, and we get nearly the same position every time.",
+    "suits": "Players who like simple development and little theory.",
+    "keyIdeas": [
+      "Bishop to b2, controlling e5.",
+      "Nf3 and e3, then develop the f1 bishop and castle.",
+      "A knight on e5 is our dream.",
+      "Against ...g6, take space with c4.",
+      "Nobody is better yet. Aim for a position you know well."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2...e6 3.Bb2 Be7 4.Nf3 O-O 5.e3 d5 6.Bd3",
+      "kind": "main",
+      "group": "Black plays ...e6 or ...d5",
+      "opening": "Basque Opening",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with a pawn the queen guards.",
+          "hint": "Take the center with a pawn your queen guards."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black stops e4."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: a bishop on b2 that controls e5.",
+          "hint": "Prepare the long diagonal for a bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: control e5.",
+          "hint": "Finish the fianchetto."
+        },
+        {
+          "san": "Be7",
+          "text": "Black prepares to castle."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and control e5 again.",
+          "hint": "Develop your king's knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the other bishop.",
+          "hint": "Open your other bishop."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: aim at h7.",
+          "hint": "Aim at Black's king.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black presses d4."
+        },
+        {
+          "san": "Nbd2",
+          "text": "Develop and support Ne5.",
+          "hint": "Develop the last knight."
+        },
+        {
+          "san": "b6",
+          "text": "Black prepares ...Bb7."
+        },
+        {
+          "san": "Ne5",
+          "text": "The idea: take the dream square that our bishop supports.",
+          "hint": "Jump to the square your bishop supports.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Support the knight with f4 and attack the king.",
+        "them": "Black chases the d3 bishop with ...Nb4."
+      }
+    },
+    {
+      "id": "d5",
+      "title": "2...d5 3.Bb2 Bf5 4.Nf3 e6 5.e3",
+      "kind": "variation",
+      "group": "Black plays ...e6 or ...d5",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "b3"
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "Finish the fianchetto.",
+          "hint": "Finish the fianchetto.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "Black brings the bishop out first."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop and look at e5.",
+          "hint": "Develop your king's knight."
+        },
+        {
+          "san": "e6",
+          "text": "Black closes the door behind the bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open our other bishop.",
+          "hint": "Open your other bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "Black prepares to castle."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5 from the side.",
+          "hint": "Attack d5 from the side.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: attack d5 again.",
+          "hint": "Add an attacker on d5.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black supports d5."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: get ready to castle.",
+          "hint": "Clear the way to castle."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Ne5 or Nh4 to hunt the f5 bishop.",
+        "them": "Black swaps on e4 and stays solid."
+      }
+    },
+    {
+      "id": "g6",
+      "title": "2...g6 3.Bb2 Bg7 4.Nf3 O-O 5.e3 d6 6.c4",
+      "kind": "variation",
+      "group": "Black plays ...g6",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "b3"
+        },
+        {
+          "san": "g6",
+          "text": "Black copies the idea."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: oppose the bishop that is coming to g7.",
+          "hint": "Finish the fianchetto."
+        },
+        {
+          "san": "Bg7",
+          "text": "Both bishops look at the same diagonal."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop.",
+          "hint": "Develop your king's knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 firmly.",
+          "hint": "Support d4 and open a bishop.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black prepares ...e5."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Take more space.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black supports ...e5."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: get ready to castle.",
+          "hint": "Clear the way to castle."
+        },
+        {
+          "san": "e5",
+          "text": "Black pushes."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle, and let Black push on.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play Nfd2 and Nc3, and expand with b4.",
+        "them": "Black pushes ...e4 and plays on the king side."
+      }
+    },
+    {
+      "id": "e5",
+      "title": "2...e5 3.dxe5 Ng4 4.Bb2 (Black's gambit)",
+      "kind": "variation",
+      "group": "Black gives a pawn",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "b3"
+        },
+        {
+          "san": "e5",
+          "text": "Black offers a pawn, as in the Budapest Gambit."
+        },
+        {
+          "san": "dxe5",
+          "text": "Take it.",
+          "hint": "Take the pawn."
+        },
+        {
+          "san": "Ng4",
+          "text": "Black attacks e5."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: guard it with the bishop that belongs there anyway.",
+          "hint": "Guard e5 with the move you wanted to play.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks e5 again."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard it again.",
+          "hint": "Guard e5 again while developing.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "Black aims at f2."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: block the bishop.",
+          "hint": "Shut the bishop on c5 out.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "f2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with Nc3 and Be2, and castle a pawn up.",
+        "them": "Black wins the pawn back only if we are careless."
+      }
+    }
+  ]
+}

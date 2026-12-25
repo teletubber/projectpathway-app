@@ -1,0 +1,462 @@
+{
+  "id": "mid-defending",
+  "title": "Defending Against an Attack",
+  "opening": "",
+  "section": "midgame",
+  "topic": "Winning and defending",
+  "order": 9,
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "Sooner or later someone will throw everything at your king. Most attacks at your level aren't really sound: they work because the defender panics. This course is played from Black's side and teaches calm defense: hit back in the center, block the line, and don't castle into danger.",
+    "suits": "Everyone who gets mated around move 20 and wonders what went wrong.",
+    "keyIdeas": [
+      "First find the threat. What exactly does your opponent want to do next move?",
+      "The best answer to an attack on the wing is a break in the center.",
+      "Move the pawns in front of your king only when you have to, because every move leaves holes.",
+      "Check whether it's safe before you castle. Castling into an attack is worse than waiting."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Hit back in the center",
+      "kind": "main",
+      "start": "r1bq1rk1/ppppbppp/2n2n2/4p3/2B1P1P1/3P1N1P/PPP2P2/RNBQK2R b KQ - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d5",
+          "text": "The idea: answer the attack on the side with a break in the center. Lines open toward White's king, not ours.",
+          "hint": "White is playing on the edge with the king in the middle. Open the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back with a piece in the center. The knight also gets away from the g-pawn, so White's g4 has lost its point.",
+          "hint": "Take back with the knight White wanted to chase.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "f4",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White makes a useful but slow move."
+        },
+        {
+          "san": "Be6",
+          "text": "The idea: develop and protect the knight. The bishop also faces White's c4 bishop.",
+          "hint": "Bring out your last minor piece and protect your centralized knight.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "green"
+            },
+            {
+              "from": "e6",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rg1",
+          "text": "White still dreams of an attack on the g-file, but gives up castling on that side."
+        },
+        {
+          "san": "Kh8",
+          "text": "The idea: a calm step out of the way. White's rook stands on the same file as our king, so we leave that file before anything can open there. Now nothing White does on the g-file comes with check.",
+          "hint": "White's rook faces your king along the g-file. Take a quiet step to safety first.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "g8",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "h8": "green"
+          }
+        },
+        {
+          "san": "Bd2",
+          "text": "White develops and still hopes to castle long."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: now we attack. The f-pawn opens the file for our rook, and White's king is still in the center.",
+          "hint": "Your king is safe, theirs isn't. Use a pawn to open a file for your f8 rook.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "g4",
+              "color": "red"
+            },
+            {
+              "from": "f8",
+              "to": "f3",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Qe2",
+          "text": "White brings the queen out and gets ready to castle long."
+        },
+        {
+          "san": "fxg4",
+          "text": "The idea: open the f-file. Our rook now looks straight at the f3 knight.",
+          "hint": "Take, and look at what your rook on f8 can see.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "f3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "hxg4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Rxf3",
+          "text": "The idea: give a rook for the knight on f3 (chess players call this an exchange sacrifice). That knight was the only piece guarding d4, and we need that square.",
+          "hint": "Your rook sees a knight. What happens to the d4 square if that knight disappears?",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qxf3",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "Nd4",
+          "text": "The idea: the point. The knight attacks the queen and also threatens to take on c2 with a fork of king and rook. White can't stop everything.",
+          "hint": "Jump into the center and attack two things at once.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "f3",
+              "color": "red"
+            },
+            {
+              "from": "d4",
+              "to": "c2",
+              "color": "red"
+            },
+            {
+              "from": "c2",
+              "to": "a1",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "White's queen has to guard c2. Bring more pieces while White's king is stuck: ...Bc5 or ...Bh4 and the queen to the kingside. White started the attack, but now we have it.",
+        "them": "White tries to castle long and get the king out of trouble."
+      },
+      "intro": "White has castled nowhere and pushes the g-pawn at us. It looks scary. But White's king is in the center, and it's our move."
+    },
+    {
+      "id": "block-diagonal",
+      "title": "Stop the mate on h7",
+      "kind": "variation",
+      "start": "r2q1rk1/pb2bppp/1pn1pn2/8/3P4/P1NQ1N2/1PB2PPP/R1BR2K1 b - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g6",
+          "text": "The idea: close the diagonal for good. The pawn on g6 makes the queen and bishop bite on stone. It leaves dark-square holes, so we need to look after those next.",
+          "hint": "Put a pawn in the way of the queen and bishop.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "h7",
+              "color": "green"
+            },
+            {
+              "from": "d3",
+              "to": "g6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bh6",
+          "text": "White uses the hole on h6 right away and attacks our rook."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: move the rook to a useful square, and free f8 for our bishop.",
+          "hint": "Save the rook and make room for your bishop to defend the dark squares.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f8",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Rac1",
+          "text": "White brings the last piece into play."
+        },
+        {
+          "san": "Bf8",
+          "text": "The idea: offer to trade the attacker. A defender loves trades, because every attacker that leaves the board makes the king safer.",
+          "hint": "Offer to trade the bishop that sits next to your king.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "h6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White avoids the trade and pins our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop what it wants. It has to leave h6 and g5 for good, and the pawn is protected by our bishop on f8.",
+          "hint": "Chase the bishop with a pawn that your bishop on f8 protects.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5",
+              "color": "red"
+            },
+            {
+              "from": "f8",
+              "to": "h6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Bh4",
+          "text": "White keeps the pin."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: the bishop protects the pinned knight. King, pawns and bishop form a solid shelter.",
+          "hint": "Protect the pinned knight and fill the hole next to your king.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "f6",
+              "color": "green"
+            },
+            {
+              "from": "g7",
+              "to": "h6",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "The king is safe. Next, put pressure on the isolated d4 pawn with ...Rc8 and ...Na5 or ...Ne7.",
+        "them": "White looks for the push d5 or an h-pawn advance to loosen our shelter."
+      },
+      "intro": "White's queen and bishop are lined up against h7. The knight on f6 guards it, but White wants to play Bg5 and remove that knight. Let's fix this before it becomes serious."
+    },
+    {
+      "id": "dont-castle",
+      "title": "Strike first, castle later",
+      "kind": "variation",
+      "start": "rnbqk2r/pppn1ppp/4p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R b KQkq - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "c5",
+          "text": "The idea: attack White's center first. If the d4 and e5 pawns come under pressure, White has less time for our king.",
+          "hint": "Don't castle yet. Attack the base of White's pawn chain.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take in the center, so the pawn on e5 loses its support.",
+          "hint": "Remove the pawn that supports e5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back with the knight, which has left f3. That matters: from d4 it can't jump to g5."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: collect the center pawn. White's knight left f3, so nothing protects e5 anymore. We also attack the dangerous bishop on d3.",
+          "hint": "White's knight moved to the center. Which pawn did it protect before?",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Re1",
+          "text": "White attacks our knight."
+        },
+        {
+          "san": "Nxd3",
+          "text": "The idea: take the bishop that was aiming at h7. Without it, there's no Greek gift.",
+          "hint": "Trade off White's best attacking piece.",
+          "highlights": {
+            "d3": "green"
+          }
+        },
+        {
+          "san": "Qxd3",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: NOW castle. The bishop is gone and we have an extra pawn.",
+          "hint": "The attacker is gone. What did you put off earlier?",
+          "highlights": {
+            "g8": "green"
+          }
+        }
+      ],
+      "plans": {
+        "us": "We're a pawn up with a safe king. Play ...Nc6 and develop the queenside.",
+        "them": "White has faster development and will try to use it with moves like Qg3 and Bh6."
+      },
+      "intro": "From the French Defense. White's bishop looks at h7, and our knight has left f6. If we castle now, the Greek gift sacrifice wins for White. So we wait with castling."
+    },
+    {
+      "id": "castle-into-it",
+      "title": "Castling into the attack",
+      "kind": "trap",
+      "start": "rnbqk2r/pppn1ppp/4p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R b KQkq - 0 1",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "O-O",
+          "text": "\"Castle early\" is good advice, but not when three enemy pieces are aimed at that corner and our f6 knight is gone.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7",
+              "color": "red"
+            }
+          ],
+          "mistake": true
+        },
+        {
+          "san": "Bxh7+",
+          "text": "White gives a bishop to drag our king out."
+        },
+        {
+          "san": "Kxh7",
+          "text": "We take."
+        },
+        {
+          "san": "Ng5+",
+          "text": "The knight comes with check, and the road to h5 is open for the queen."
+        },
+        {
+          "san": "Kg8",
+          "text": "We go home, but h7 is a hole."
+        },
+        {
+          "san": "Qh5",
+          "text": "White threatens mate on h7, and we have no knight to defend it."
+        },
+        {
+          "san": "Re8",
+          "text": "We make a way out through f8."
+        },
+        {
+          "san": "Qxf7+",
+          "text": "White takes the pawn that the rook left."
+        },
+        {
+          "san": "Kh8",
+          "text": "Forced."
+        },
+        {
+          "san": "Qh5+",
+          "text": "Back to the h-file."
+        },
+        {
+          "san": "Kg8",
+          "text": "Forced."
+        },
+        {
+          "san": "Qh7+",
+          "text": "The queen comes closer, protected by the knight."
+        },
+        {
+          "san": "Kf8",
+          "text": "Forced."
+        },
+        {
+          "san": "Qh8+",
+          "text": "And again."
+        },
+        {
+          "san": "Ke7",
+          "text": "Forced."
+        },
+        {
+          "san": "Qxg7#",
+          "text": "Checkmate."
+        }
+      ],
+      "plans": {
+        "us": "Before you castle, count the enemy pieces that point at your new home. Bishop on d3, knight on f3, queen free to reach h5, and no knight of ours on f6: don't castle there yet.",
+        "them": "White needs exactly these pieces. If you take one of them away, the attack fails."
+      },
+      "trapFor": "them",
+      "intro": "The same position, but now we castle without checking. This is the Greek gift from the other side of the board."
+    }
+  ]
+}

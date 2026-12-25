@@ -1,0 +1,343 @@
+{
+  "id": "rare-first-moves-white",
+  "title": "Van't Kruijs Opening: 1.e3 (as White)",
+  "opening": "Van't Kruijs Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.e3 opens lines for the queen and the f1 bishop. We follow up with d4 and play normal, central chess. The named gambits after 1.e3 are mostly about f4 and quick attacks.",
+    "suits": "Players who like a quiet start and normal development.",
+    "keyIdeas": [
+      "A quiet first move is fine if we take the center next with d4 or e4.",
+      "Develop knights and bishops before pushing more pawns.",
+      "Castle early.",
+      "If Black takes on d4, take back with the e-pawn and develop fast."
+    ]
+  },
+  "lines": [
+    {
+      "id": "vant-kruijs",
+      "title": "1.e3 e5 2.d4",
+      "kind": "main",
+      "group": "1.e3: Van't Kruijs",
+      "opening": "Van't Kruijs Opening",
+      "intro": "1.e3 is a quiet move. Against 1...e5 we hit the center with d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop and the queen. This is the Van't Kruijs Opening.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 at once.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take back. Now it's like a French Exchange with an extra move for us.",
+          "hint": "Take back with your e-pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle, play Re1 and c3.",
+        "them": "Black will play ...Bd6 and ...O-O."
+      }
+    },
+    {
+      "id": "bouncing-bishop",
+      "title": "1...e5 2.Bc4 b5 3.Bb3 (Bouncing Bishop)",
+      "kind": "variation",
+      "group": "1.e3: Van't Kruijs",
+      "opening": "Van't Kruijs Opening: Bouncing Bishop Variation",
+      "intro": "Our bishop goes to c4 and Black kicks it.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop and the queen. This is the Van't Kruijs Opening.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and aim at f7.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "The engine prefers 2.d4 here."
+        },
+        {
+          "san": "b5",
+          "text": "Black offers a pawn to kick the bishop."
+        },
+        {
+          "san": "Bb3",
+          "text": "The idea: keep the bishop on the diagonal. This is the Bouncing Bishop.",
+          "hint": "Move your bishop to b3.",
+          "engineNote": "The engine prefers 3.Bxb5, just taking the pawn. 3.Bb3 is the named Bouncing Bishop line."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: guard e4.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle and push e4.",
+        "them": "Black will play ...Bd6 and ...O-O."
+      }
+    },
+    {
+      "id": "keoni-hiva-akahi",
+      "title": "2.Nc3 Nf6 3.f4 exf4 4.Nf3 (Akahi Variation)",
+      "kind": "variation",
+      "group": "1.e3: Van't Kruijs",
+      "opening": "Van't Kruijs Opening: Keoni-Hiva Gambit, Akahi Variation",
+      "intro": "A King's Gambit idea after 1.e3 e5 2.Nc3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop and the queen. This is the Van't Kruijs Opening.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: offer a pawn, like a King's Gambit. This is the Keoni-Hiva Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "engineNote": "The engine rates this gambit as dubious. Learn it to know the name."
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Black can take on e3 too.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "fxe3",
+          "text": "Black takes another pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center. We will win e3 back.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle and take on e3.",
+        "them": "Black will castle and play ...Re8."
+      }
+    },
+    {
+      "id": "keoni-hiva-alua",
+      "title": "2...Nc6 3.f4 exf4 4.Nf3 (Alua Variation)",
+      "kind": "variation",
+      "group": "1.e3: Van't Kruijs",
+      "opening": "Van't Kruijs Opening: Keoni-Hiva Gambit, Alua Variation",
+      "intro": "Black plays 2...Nc6.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop and the queen. This is the Van't Kruijs Opening.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: offer a pawn, like a King's Gambit. This is the Keoni-Hiva Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "engineNote": "The engine rates this gambit as dubious. Learn it to know the name."
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Black can take on e3 too.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "fxe3",
+          "text": "Black takes another pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bxe3",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take on e3 with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, Qd2 and O-O-O.",
+        "them": "Black will play ...Nf6 and ...Bd6."
+      }
+    },
+    {
+      "id": "keoni-hiva-ekolu",
+      "title": "2...d5 3.f4 exf4 4.Nf3 (Ekolu Variation)",
+      "kind": "variation",
+      "group": "1.e3: Van't Kruijs",
+      "opening": "Van't Kruijs Opening: Keoni-Hiva Gambit, Ekolu Variation",
+      "intro": "Black plays 2...d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop and the queen. This is the Van't Kruijs Opening.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: offer a pawn, like a King's Gambit. This is the Keoni-Hiva Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "engineNote": "The engine rates this gambit as dubious. Learn it to know the name."
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Black can take on e3 too.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Take on f4, castle and play Ne5.",
+        "them": "Black will play ...c5 and ...Ne4."
+      }
+    }
+  ]
+}

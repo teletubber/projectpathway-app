@@ -1,0 +1,827 @@
+{
+  "id": "jobava-london",
+  "title": "Jobava London",
+  "opening": "Rapport-Jobava System",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Jobava London is 1.d4, 2.Nc3 and 3.Bf4. It's a sharper cousin of the London: the knight on c3 can jump to b5 to hit c7 with the bishop, and we often push h4 to attack.",
+    "suits": "Players who like the London but want more attacking chances.",
+    "keyIdeas": [
+      "Play d4, Nc3 and Bf4.",
+      "Use Nb5 to hit c7 when Black can't hit the knight back.",
+      "Push h4 and h5 against a fianchetto.",
+      "Against ...Bf5, play f3 and g4 to chase it.",
+      "Watch out for ...Qa5+ when the knight is on b5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3...e6 4.Nb5 Na6 5.e3",
+      "kind": "main",
+      "group": "Main line: 2...Nf6 3.Bf4",
+      "opening": "Rapport-Jobava System",
+      "intro": "This is the main line of the Jobava London.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Rapport-Jobava System. The idea: the bishop eyes c7, and Nb5 can join in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nb5",
+          "text": "The idea: jump at c7 together with the bishop. Black must guard it.",
+          "hint": "Jump your knight to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "Na6",
+          "text": "Black guards c7 with the knight."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play h4 or c4, then Bd3. Bring the b5 knight back to c3 when it's done its job.",
+        "them": "Black will castle and play ...c6 to chase the knight."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "3...c5 4.e3 cxd4 5.exd4 a6",
+      "kind": "variation",
+      "group": "Main line: 2...Nf6 3.Bf4",
+      "opening": "Rapport-Jobava System",
+      "intro": "Black hits d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Rapport-Jobava System. The idea: the bishop eyes c7, and Nb5 can join in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4. Don't jump to b5 yet: ...Qa5+ would win the knight.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take back. Our bishop on f4 is outside the pawn chain.",
+          "hint": "Take back on d4."
+        },
+        {
+          "san": "a6",
+          "text": "Black stops Nb5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, Ne5 and castle.",
+        "them": "Black will play ...Nc6 and ...Bg4."
+      }
+    },
+    {
+      "id": "c5-trap",
+      "title": "Trap to avoid: 3...c5 4.Nb5?? Qa5+",
+      "kind": "trap",
+      "group": "Main line: 2...Nf6 3.Bf4",
+      "trapFor": "them",
+      "opening": "Rapport-Jobava System",
+      "intro": "A trap to avoid. A loose knight on b5 can be hit by ...Qa5+.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Rapport-Jobava System. The idea: the bishop eyes c7, and Nb5 can join in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Nb5",
+          "text": "The mistake: the knight jumps at c7, but nothing guards it on b5.",
+          "mistake": true
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black's queen checks and hits the knight on b5. We lose the knight."
+        }
+      ],
+      "plans": {
+        "us": "After 3...c5, play 4.e3 first.",
+        "them": "Black wins a piece."
+      }
+    },
+    {
+      "id": "g6",
+      "title": "3...g6 4.e3 Bg7 5.h4",
+      "kind": "variation",
+      "group": "Main line: 2...Nf6 3.Bf4",
+      "opening": "Rapport-Jobava System",
+      "intro": "Black fianchettoes.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Rapport-Jobava System. The idea: the bishop eyes c7, and Nb5 can join in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn at Black's king. This is the typical Jobava attack.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "h7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push h5, then play Nf3, Be2 and Qd2.",
+        "them": "Black will play ...c5 or ...h5 to stop us."
+      }
+    },
+    {
+      "id": "bf5",
+      "title": "3...Bf5 4.f3 e6 5.g4",
+      "kind": "variation",
+      "group": "Main line: 2...Nf6 3.Bf4",
+      "opening": "Rapport-Jobava System",
+      "intro": "Black's bishop comes to f5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Rapport-Jobava System. The idea: the bishop eyes c7, and Nb5 can join in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "Black's bishop comes out."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: get ready for g4 to chase the bishop.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: chase the bishop and grab space on the kingside.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "Bg6",
+          "text": "Black's bishop steps back."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: threaten h5 to trap the bishop.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "h5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play e4 or Qd2 and castle long.",
+        "them": "Black will play ...h5 to stop h5."
+      }
+    },
+    {
+      "id": "e6",
+      "title": "2...e6 3.Bf4 Nf6 4.Nb5 (with e6)",
+      "kind": "variation",
+      "group": "Black's other 2nd moves",
+      "opening": "Rapport-Jobava System, with e6",
+      "intro": "Black plays ...e6 first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop first."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: the Jobava bishop.",
+          "hint": "Develop your bishop to f4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nb5",
+          "text": "The idea: hit c7.",
+          "hint": "Jump your knight to b5."
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: block with a pawn and hit the bishop.",
+          "hint": "Block with your c-pawn."
+        },
+        {
+          "san": "Ba5",
+          "text": "Black's bishop steps back but still guards c7."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Qa4 and Bd3.",
+        "them": "Black will castle and play ...a6 to chase the knight."
+      }
+    },
+    {
+      "id": "alburt",
+      "title": "2...Bf5 3.Bf4 e6 4.e3 (Alburt Defense)",
+      "kind": "variation",
+      "group": "Black's other 2nd moves",
+      "opening": "Queen's Pawn Game: Chigorin Variation, Alburt Defense",
+      "intro": "Black's bishop comes out first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "The Alburt Defense. Black's bishop comes out first."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: our bishop too.",
+          "hint": "Develop your bishop to f4."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black offers a swap."
+        },
+        {
+          "san": "Bxd6",
+          "text": "The idea: swap.",
+          "hint": "Take on d6."
+        },
+        {
+          "san": "Qxd6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: offer to swap the other bishops.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Qd2 and castle.",
+        "them": "Black will play ...Nf6 and ...Nbd7."
+      }
+    },
+    {
+      "id": "anti-veresov",
+      "title": "2...Bg4 3.f3 Bh5 4.Nh3 (Anti-Veresov)",
+      "kind": "variation",
+      "group": "Black's other 2nd moves",
+      "opening": "Queen's Pawn Game: Chigorin Variation, Anti-Veresov",
+      "intro": "Black's bishop comes to g4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "The Anti-Veresov. Black's bishop hits e2."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: chase the bishop and get ready for e4.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Bh5",
+          "text": "Black's bishop steps back."
+        },
+        {
+          "san": "Nh3",
+          "text": "The idea: the knight heads to f4 to hunt the bishop.",
+          "hint": "Develop your kingside knight to h3.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf4",
+          "text": "The idea: hit the bishop on h5.",
+          "hint": "Move your knight to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "Bg6",
+          "text": "Black's bishop steps back."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: threaten h5 to trap the bishop, or Nxg6 to win the bishop pair.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "h5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push h5 or take on g6, then play e3 and Bd3.",
+        "them": "Black will play ...c5 or ...h6."
+      }
+    },
+    {
+      "id": "irish",
+      "title": "2...c5 3.e4 (Irish Gambit)",
+      "kind": "variation",
+      "group": "Black's other 2nd moves",
+      "opening": "Queen's Pawn Game: Chigorin Variation, Irish Gambit",
+      "intro": "Black hits d4 with ...c5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Irish Gambit. Black hits d4."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: hit back in the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and gain space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: open lines for our pieces.",
+          "hint": "Push your f-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Take back on f3 with the knight, then Bf4 and Qd2.",
+        "them": "Black will take on f3 and play ...g6."
+      }
+    },
+    {
+      "id": "shaviliuk",
+      "title": "2...e5 3.dxe5 d4 4.Ne4 (Shaviliuk Gambit)",
+      "kind": "variation",
+      "group": "Black's other 2nd moves",
+      "opening": "Queen's Pawn Game: Chigorin Variation, Shaviliuk Gambit",
+      "intro": "Black gives a pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "The Shaviliuk Gambit. Black gives a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "d4",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: step to the center.",
+          "hint": "Move your knight to e4."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play g3 and Bg2, or Bf4.",
+        "them": "Black will play ...Qd5 and ...Bg4."
+      }
+    },
+    {
+      "id": "shropshire",
+      "title": "2...h5 3.Bf4 (Shropshire Defense)",
+      "kind": "variation",
+      "group": "Black's other 2nd moves",
+      "opening": "Queen's Pawn Game: Chigorin Variation, Shropshire Defense",
+      "intro": "Black pushes ...h5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the knight to c3. With Bf4 next, this is the Jobava London: a sharper cousin of the London where the knight can jump to b5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "h5",
+          "text": "The Shropshire Defense. Black pushes the h-pawn."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop calmly.",
+          "hint": "Develop your bishop to f4."
+        },
+        {
+          "san": "Bf5",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Bd3 and castle.",
+        "them": "Black will play ...e6 and ...Bd6."
+      }
+    }
+  ]
+}

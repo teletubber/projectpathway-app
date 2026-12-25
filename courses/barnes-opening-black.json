@@ -1,0 +1,349 @@
+{
+  "id": "barnes-opening-black",
+  "title": "Barnes Opening: 1.f3 (as Black)",
+  "opening": "Barnes Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1.f3 weakens White's king and takes the best square from the g1 knight. We take the center with ...e5 and develop fast. If White also plays g4, ...Qh4 is mate.",
+    "suits": "Players who want to punish 1.f3.",
+    "keyIdeas": [
+      "Take the center with ...e5 and ...d5.",
+      "The diagonal from d8 to h4 to e1 is weak: watch for ...Qh4+.",
+      "Develop fast and castle; White's kingside is loose."
+    ]
+  },
+  "lines": [
+    {
+      "id": "barnes",
+      "title": "1.f3 e5 2.e4 Nc6 3.Bc4 Bc5",
+      "kind": "main",
+      "opening": "Barnes Opening",
+      "intro": "Against 1.f3 we take the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f3",
+          "text": "The Barnes Opening. It weakens White's king."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center and open the queen's path to h4.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center too."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "Bc4",
+          "text": "White develops."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: develop. White's king can't castle safely soon: the g1-a7 diagonal is weak.",
+          "hint": "Develop your bishop to c5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "g1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...d6 and castle.",
+        "them": "White will play Ne2 and d3."
+      }
+    },
+    {
+      "id": "fools-mate",
+      "title": "1.f3 e5 2.g4?? Qh4# (Fool's Mate)",
+      "kind": "variation",
+      "trapFor": "us",
+      "opening": "Barnes Opening: Fool's Mate",
+      "intro": "The Fool's Mate. If White pushes f3 and g4, mate in one.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f3",
+          "text": "The Barnes Opening. It weakens White's king."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center and open the queen's path to h4.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "g4",
+          "text": "White blunders: the e1-h4 diagonal is wide open."
+        },
+        {
+          "san": "Qh4#",
+          "text": "The idea: checkmate! This is the Fool's Mate, the fastest mate in chess.",
+          "hint": "Move your queen to h4."
+        }
+      ],
+      "plans": {
+        "us": "Game over.",
+        "them": "White lost."
+      }
+    },
+    {
+      "id": "bishops-opening-f3-3",
+      "title": "3.f3?",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Bishop's Opening: Berlin Defense",
+      "intro": "White guards e4 with f3. We strike with ...d5 at once.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "The Bishop's Opening. White's bishop aims at f7, the weak square next to our king."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Berlin Defense. The idea: develop with an attack on e4, which White has not guarded yet.",
+          "hint": "Develop your kingside knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with the f-pawn. It weakens White's king."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: strike at once. The f3 pawn takes the knight's best square.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take the bishop.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: take the pawn. Our queen is strong in the middle.",
+          "hint": "Take the d5 pawn with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bc5, ...Nc6 and ...Be6. White can't castle short easily.",
+        "them": "White has weak squares around the king."
+      }
+    },
+    {
+      "id": "z-gedult",
+      "title": "1.f3 f5 2.e4 fxe4 3.Nc3 (Gedult Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Barnes Opening: Gedult Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f3"
+        },
+        {
+          "san": "f5",
+          "text": "Stop e4.",
+          "hint": "Push the f-pawn to control e4.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "e4",
+          "text": "White plays it anyway."
+        },
+        {
+          "san": "fxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White wants quick play."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Put a pawn in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "fxe4",
+          "text": "White takes."
+        },
+        {
+          "san": "dxe4",
+          "text": "Take again.",
+          "hint": "Take the e-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White opens the bishops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Block with ...Bf5 and ...e6.",
+        "them": "White has open lines for a pawn."
+      }
+    },
+    {
+      "id": "n-bahs",
+      "title": "1.f3 e5 2.Kf2 (Hammerschlag)",
+      "kind": "variation",
+      "group": "Other ways for White",
+      "opening": "Barnes Opening: Hammerschlag",
+      "intro": "A joke opening, also called the Pork Chop. Take the center and develop: you do not need anything clever.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Kf2",
+          "text": "White walks the king out on move two."
+        },
+        {
+          "san": "d5",
+          "text": "Take the whole center.",
+          "hint": "Take the center with a second pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White opens a small path."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White tries to block."
+        },
+        {
+          "san": "Nc6",
+          "text": "Hit d4.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop fast and open lines near the king.",
+        "them": "White tries to hide the king again."
+      }
+    }
+  ]
+}

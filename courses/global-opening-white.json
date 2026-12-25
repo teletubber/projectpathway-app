@@ -1,0 +1,122 @@
+{
+  "id": "global-opening-white",
+  "title": "Global Opening: 1.h3 and a3 (as White)",
+  "opening": "Global Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "We play h3 and a3 against ...e5, then take the center with e3 and d4. It is a joke opening, but the plan of taking the center late still works.",
+    "suits": "Curious players who want to know the names.",
+    "keyIdeas": [
+      "A quiet first move is fine if we take the center next with d4 or e4.",
+      "Develop knights and bishops before pushing more pawns.",
+      "Castle early."
+    ]
+  },
+  "lines": [
+    {
+      "id": "global",
+      "title": "1...e5 2.a3 (Global Opening)",
+      "kind": "main",
+      "opening": "Global Opening",
+      "intro": "1.h3 and 2.a3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h3",
+          "text": "The idea: a small waiting move. This is the Clemenz Opening.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: another waiting move. This is the Global Opening.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play c4 and Nc3.",
+        "them": "Black will play ...e4 and ...c6."
+      }
+    },
+    {
+      "id": "global-d5",
+      "title": "1.h3 e5 2.a3 d5 3.e3 Nf6 4.c4",
+      "kind": "variation",
+      "opening": "Global Opening",
+      "intro": "Black takes the whole center. We hit it from the side with c4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h3",
+          "text": "The idea: a waiting move.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: another waiting move. This is the Global Opening.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes more of the center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open lines for the queen and the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5. We play a reversed Sicilian, with a3 and h3 as useful extras.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, d3 or d4, and Nf3.",
+        "them": "Black will play ...d4 or ...c6 and ...Bd6."
+      }
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "id": "wade-defense-black",
+  "title": "Wade Defense: 1.d4 d6 2.Nf3 Bg4 (as Black)",
+  "opening": "Wade Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "We bring the bishop out to g4 on move two, before ...e6 or ...e5. The plan is simple: pin or swap the f3 knight, then build a solid center with ...e6 or ...e5. White has a bit more space, but there is little theory to learn.",
+    "suits": "Players who want an easy, solid set-up against 1.d4 and 2.Nf3.",
+    "keyIdeas": [
+      "Bishop out first, pawns later.",
+      "With e4 on the board, play ...Nf6 and ...e6.",
+      "With c4 on the board, play ...Nd7 and ...e5.",
+      "When White asks with h3, go back to h5 and keep the pin.",
+      "Watch b7 and f7 when the bishop has left."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3.e4 Nf6 4.Nc3 e6 5.h3 Bh5",
+      "kind": "main",
+      "group": "White plays e4",
+      "opening": "Wade Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: control e5 and open the bishop.",
+          "hint": "Open your light-squared bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "White stops ...e5 for now."
+        },
+        {
+          "san": "Bg4",
+          "text": "The Wade. The idea: put pressure on the knight that guards d4 and e5.",
+          "hint": "Bother the knight that guards e5.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and attack e4.",
+          "hint": "Develop with an attack on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: a solid wall, with our bishop already outside.",
+          "hint": "Your bishop is out, so you can close the door."
+        },
+        {
+          "san": "h3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bh5",
+          "text": "The idea: keep the pin.",
+          "hint": "Keep the bishop on the same line.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: get ready to castle.",
+          "hint": "Clear the way to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c6, ...Nbd7 and ...d5 or ...e5.",
+        "them": "White uses the space and may push d5."
+      }
+    },
+    {
+      "id": "bd3",
+      "title": "3.e4 Nf6 4.Bd3 e5 5.c3 Be7",
+      "kind": "variation",
+      "group": "White plays e4",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg4"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4 with the bishop."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4. The pin on the f3 knight makes this strong.",
+          "hint": "The f3 knight is pinned. Hit what it guards.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Clear the way to castle."
+        }
+      ],
+      "plans": {
+        "us": "Castle, play ...Nbd7 and ...c6.",
+        "them": "White plays Nbd2 and h3."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "3.c4 Nd7 4.Nc3 e5",
+      "kind": "variation",
+      "group": "White plays c4",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg4"
+        },
+        {
+          "san": "c4",
+          "text": "White takes queen-side space."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: support ...e5.",
+          "hint": "Which knight move supports ...e5?",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the center.",
+          "hint": "Now push.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White holds d4."
+        },
+        {
+          "san": "Ngf6",
+          "text": "Develop.",
+          "hint": "Develop your other knight."
+        },
+        {
+          "san": "Be2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: get ready to castle.",
+          "hint": "Clear the way to castle."
+        }
+      ],
+      "plans": {
+        "us": "Castle, play ...c6 and ...Re8.",
+        "them": "White may chase the bishop with h3 and g4."
+      }
+    },
+    {
+      "id": "e3",
+      "title": "3.e3 Nf6 4.h3 Bh5 5.Be2 e6",
+      "kind": "variation",
+      "group": "White plays quietly",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg4"
+        },
+        {
+          "san": "e3",
+          "text": "White plays quietly."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your knight."
+        },
+        {
+          "san": "h3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bh5",
+          "text": "The idea: keep the pin.",
+          "hint": "Stay on the same line."
+        },
+        {
+          "san": "Be2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: a solid wall behind the bishop.",
+          "hint": "Close the door behind your bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: get ready to castle.",
+          "hint": "Clear the way to castle."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play ...c6 and ...d5 or ...Nbd7 and ...e5.",
+        "them": "White takes space with c4."
+      }
+    },
+    {
+      "id": "bf4",
+      "title": "3.Bf4 Nf6 4.Nbd2 e6 (a London)",
+      "kind": "variation",
+      "group": "White plays quietly",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg4"
+        },
+        {
+          "san": "Bf4",
+          "text": "White plays a London set-up."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your knight."
+        },
+        {
+          "san": "Nbd2",
+          "text": "White guards f3 again."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: a solid wall behind the bishop.",
+          "hint": "Close the door behind your bishop."
+        },
+        {
+          "san": "h3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bh5",
+          "text": "The idea: keep the bishop outside.",
+          "hint": "Stay on the same line."
+        },
+        {
+          "san": "e3",
+          "text": "White opens the bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: get ready to castle.",
+          "hint": "Clear the way to castle."
+        }
+      ],
+      "plans": {
+        "us": "Castle, play ...c5 or ...c6 with ...Nbd7.",
+        "them": "White may win the bishop with g4 and Nh4."
+      }
+    },
+    {
+      "id": "bxf7",
+      "title": "Trap to avoid: 3.e4 Nd7 4.Bc4 g6? 5.Bxf7+",
+      "kind": "trap",
+      "trapFor": "them",
+      "intro": "The bishop on g4 has no guard. That is why we play ...Nf6 first against e4.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg4"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "Nd7",
+          "text": "A slightly careless order. The bishop on g4 now has no guard."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "g6",
+          "text": "This looks natural, but it walks into a sacrifice. 4...e6 was needed.",
+          "mistake": true
+        },
+        {
+          "san": "Bxf7+",
+          "text": "White gives the bishop."
+        },
+        {
+          "san": "Kxf7",
+          "text": "We must take."
+        },
+        {
+          "san": "Ng5+",
+          "text": "A check, and White's queen now attacks our bishop on g4."
+        },
+        {
+          "san": "Ke8",
+          "text": "The king runs."
+        },
+        {
+          "san": "Qxg4",
+          "text": "White has won the piece back with an extra pawn, and our king can't castle."
+        }
+      ],
+      "plans": {
+        "us": "Remember: play ...Nf6 or ...e6 before White can do this.",
+        "them": "White jumps to e6 with a big attack."
+      }
+    },
+    {
+      "id": "n-wdch",
+      "title": "4.c4 Nd7 5.Qb3 Rb8 (Chigorin Plan)",
+      "kind": "variation",
+      "group": "White plays c4",
+      "opening": "Zukertort Opening: Wade Defense, Chigorin Plan",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg4"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nd7"
+        },
+        {
+          "san": "Qb3",
+          "text": "White hits b7."
+        },
+        {
+          "san": "Rb8",
+          "text": "Guard it.",
+          "hint": "Guard the b-pawn with the rook.",
+          "arrows": [
+            {
+              "from": "b8",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "Plan a fianchetto.",
+          "hint": "Get ready to fianchetto.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes a big center."
+        },
+        {
+          "san": "Bxf3",
+          "text": "Damage the pawns.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "gxf3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bg7",
+          "text": "Hit d4.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White holds d4."
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4 from the side.",
+          "hint": "Hit the center from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxc5",
+          "text": "Take back and hit the queen.",
+          "hint": "Take with gain of time.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Qa3",
+          "text": "White hits a7 and c5."
+        },
+        {
+          "san": "b6",
+          "text": "Hold both.",
+          "hint": "Guard the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and castle. White's pawns are broken.",
+        "them": "White has two bishops and more space."
+      }
+    }
+  ]
+}

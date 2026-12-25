@@ -1,0 +1,134 @@
+{
+  "id": "slav-indian-white",
+  "title": "Slav Indian: 1.d4 Nf6 2.c4 c6 (as White)",
+  "opening": "Slav Indian",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black plays ...c6 before ...d5. We develop with Nc3 and Nf3 and take the center; if Black gambits with ...b5, we take and keep the pawn.",
+    "suits": "Players who play 1.d4 and 2.c4.",
+    "keyIdeas": [
+      "Develop knights to c3 and f3.",
+      "Take the center with e4 when Black doesn't stop it.",
+      "Take the ...b5 gambit pawn and guard c4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "kudischewitsch",
+      "title": "1...c6 2.Nf3 Nf6 3.c4 b5 (Kudischewitsch Gambit)",
+      "kind": "main",
+      "opening": "Slav Indian: Kudischewitsch Gambit",
+      "intro": "Black plays 3...b5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...d5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "b5",
+          "text": "The Kudischewitsch Gambit. Black offers a pawn."
+        },
+        {
+          "san": "cxb5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on b5."
+        },
+        {
+          "san": "cxb5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop. It hits b5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "b5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, castle and a4 to hit the b5 pawn.",
+        "them": "Black will play ...a6 and ...Bb7."
+      }
+    },
+    {
+      "id": "slav-indian",
+      "title": "2...c6 3.e3 d5 4.Nf3 (Slav Indian)",
+      "kind": "variation",
+      "opening": "Slav Indian",
+      "intro": "Black plays 2...c6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "c6",
+          "text": "The Slav Indian. Black gets ready for ...d5."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard c4 and d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e6",
+          "text": "Black guards d5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3 and castle, or Qc2 and b3.",
+        "them": "Black will play ...Nbd7 and ...Bd6."
+      }
+    }
+  ]
+}

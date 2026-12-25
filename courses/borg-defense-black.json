@@ -1,0 +1,501 @@
+{
+  "id": "borg-defense-black",
+  "title": "Borg Defense: 1...g5 (as Black)",
+  "opening": "Borg Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1...g5 gives the g7 bishop a long diagonal and grabs space, but it weakens our king for good. Honest warning: White is clearly better. Play it only as a surprise in fast games.",
+    "suits": "Players who want to take White out of the book at move one and don't mind being worse.",
+    "keyIdeas": [
+      "Play ...h6 to hold the g5 pawn.",
+      "Put the bishop on g7 and hit d4.",
+      "Keep the center closed. Open lines hurt our king.",
+      "Never move the f-pawn early: Qh5 can be mate."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.d4 h6 3.Bd3 d6 4.Be3 e5",
+      "kind": "main",
+      "opening": "Borg Defense",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: gain space and prepare ...Bg7. It also weakens our king.",
+          "hint": "Push a pawn on the king side by two.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the full center and attacks g5."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: guard g5.",
+          "hint": "Guard your g-pawn.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: open the c8 bishop and stop e5.",
+          "hint": "Open a path for your other bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Hit d4 with a pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and hit d4 again.",
+          "hint": "Attack d4 once more.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7 and ...Nge7. Keep the f5 square in mind.",
+        "them": "White plays Nge2 and h4 to open our king side."
+      }
+    },
+    {
+      "id": "h4",
+      "title": "3.h4 gxh4 4.Rxh4 e6",
+      "kind": "variation",
+      "group": "White attacks g5",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "h6"
+        },
+        {
+          "san": "h4",
+          "text": "White hits the pawn at once. This is the best plan."
+        },
+        {
+          "san": "gxh4",
+          "text": "Pushing on to g4 loses the pawn, so take.",
+          "hint": "Take the pawn that attacks you.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Rxh4",
+          "text": "White takes back with the rook."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the queen's line to h4.",
+          "hint": "Uncover an attack on the rook.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards the rook."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take some center.",
+          "hint": "Now claim some center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Nc6 and ...Bd7 and castle queen side.",
+        "them": "White has more space and attacks h6."
+      }
+    },
+    {
+      "id": "gambit",
+      "title": "2...Bg7 3.Bxg5 c5: giving up the pawn",
+      "kind": "variation",
+      "group": "White attacks g5",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: let g5 go and hit d4.",
+          "hint": "Ignore the g-pawn and develop.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Bxg5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: attack d4 and open b6 for the queen.",
+          "hint": "Hit d4 from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "cxd4",
+          "text": "Open the long diagonal.",
+          "hint": "Open your bishop's diagonal.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: attack b2 and d4 together.",
+          "hint": "One queen move, two targets.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            },
+            {
+              "from": "b6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Look for tricks on d4 and b2.",
+        "them": "White plays Nb5 or Be3 and keeps the pawn."
+      }
+    },
+    {
+      "id": "mate",
+      "title": "Trap to avoid: 2...f6?? 3.Qh5 mate",
+      "kind": "trap",
+      "trapFor": "them",
+      "intro": "Guarding g5 with the f-pawn is the worst mistake here.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "f6",
+          "text": "It opens the diagonal to our king.",
+          "mistake": true
+        },
+        {
+          "san": "Qh5#",
+          "text": "Checkmate. Nothing can block on f7 or g6."
+        }
+      ],
+      "plans": {
+        "us": "Guard g5 with ...h6, never with ...f6.",
+        "them": "White is always looking at the h5 square."
+      }
+    },
+    {
+      "id": "z-borgg",
+      "title": "1.d4 g5 (Borg Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Borg Defense: Borg Gambit",
+      "intro": "This just loses a pawn. Fun only.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g5",
+          "text": "Offer a pawn right away.",
+          "hint": "Push the g-pawn two steps.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "g4"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Bxg5",
+          "text": "White takes."
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4 while the bishop is away.",
+          "hint": "Attack the d-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Add pressure.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the long diagonal and ...Qb6.",
+        "them": "White is a clean pawn up."
+      }
+    },
+    {
+      "id": "z-troon",
+      "title": "1.e4 g5 2.d4 h6 3.h4 g4 (Troon Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Borg Defense: Troon Gambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "h6"
+        },
+        {
+          "san": "h4",
+          "text": "White hits the g-pawn."
+        },
+        {
+          "san": "g4",
+          "text": "Push past.",
+          "hint": "Push the g-pawn out of danger.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops instead of taking."
+        },
+        {
+          "san": "d6",
+          "text": "Guard g4.",
+          "hint": "Let the bishop guard g4.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White builds up."
+        },
+        {
+          "san": "c6",
+          "text": "Stay solid.",
+          "hint": "Make a small, solid move.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold g4 and develop with ...Bg7.",
+        "them": "White has the whole center."
+      }
+    },
+    {
+      "id": "z-borgz",
+      "title": "1.e4 g5 2.d4 e5 (Zilbermints Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Borg Defense: Zilbermints Gambit",
+      "intro": "This is very bad if White knows what to do.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5",
+          "text": "Hit d4 with everything hanging.",
+          "hint": "Push the e-pawn too.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops with threats."
+        },
+        {
+          "san": "h6",
+          "text": "Guard g5.",
+          "hint": "Support the g-pawn.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d6",
+          "text": "Kick the knight.",
+          "hint": "Hit the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White steps back."
+        },
+        {
+          "san": "Bg7",
+          "text": "Hit d4.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the long diagonal and castle.",
+        "them": "White is a clean pawn up."
+      }
+    }
+  ]
+}

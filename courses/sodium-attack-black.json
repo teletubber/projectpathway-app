@@ -1,0 +1,374 @@
+{
+  "id": "sodium-attack-black",
+  "title": "Sodium Attack: 1.Na3 (as Black)",
+  "opening": "Sodium Attack",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1.Na3 puts a knight on the edge. We take the center with ...e5 and ...d5 and develop. White's knight usually goes to c4 or c2, which is slow.",
+    "suits": "Players who want a simple answer to 1.Na3.",
+    "keyIdeas": [
+      "Answer a rare first move by taking the center with ...d5 or ...e5.",
+      "Develop knights and bishops, then castle.",
+      "Don't copy odd moves: play normal chess and you get a good game.",
+      "Hit a knight on c4 with ...d5 to gain time."
+    ]
+  },
+  "lines": [
+    {
+      "id": "sodium",
+      "title": "1.Na3 e5 2.Nc4 Nc6 3.e4 d5",
+      "kind": "main",
+      "opening": "Sodium Attack",
+      "intro": "Against 1.Na3 we take the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Na3",
+          "text": "The Sodium Attack. A knight on the edge."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center with a pawn.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nc4",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: guard e5.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4 and the knight's spot.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "exd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: take back.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Ne3",
+          "text": "White hits our queen."
+        },
+        {
+          "san": "Qd6",
+          "text": "The idea: step back.",
+          "hint": "Move your queen to d6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...Be6 and castle long.",
+        "them": "White will play c3 and Nf3."
+      }
+    },
+    {
+      "id": "sodium-c4",
+      "title": "1.Na3 e5 2.c4 Nf6 3.Nc2 d5",
+      "kind": "variation",
+      "opening": "Sodium Attack",
+      "intro": "White plays 2.c4 and brings the knight to c2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Na3",
+          "text": "The Sodium Attack."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space on the queenside."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc2",
+          "text": "The knight comes back towards the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center with both pawns.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Be7 and ...O-O. We have more of the center.",
+        "them": "White will play e3 and d4 to fight back."
+      }
+    },
+    {
+      "id": "z-durkin",
+      "title": "1.Na3 e5 2.Nc4 Nc6 3.e4 f5 (Durkin Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Sodium Attack: Durkin Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Na3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc4"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "f5",
+          "text": "Strike from the side.",
+          "hint": "Hit e4 with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Hit e4 too.",
+          "hint": "Develop and hit e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf5",
+          "text": "White takes."
+        },
+        {
+          "san": "e4",
+          "text": "Push past.",
+          "hint": "Kick the knight with the e-pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Nfe5",
+          "text": "White jumps in."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center with tempo.",
+          "hint": "Hit the knight on c4.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the big center and win f5 back.",
+        "them": "White trades knights and hits the center."
+      }
+    },
+    {
+      "id": "n-soce",
+      "title": "1...e5 2.d3 Bxa3 3.bxa3 d5 4.e3 c5 5.Rb1 (Celadon)",
+      "kind": "variation",
+      "group": "White's other tries",
+      "opening": "Sodium Attack: Celadon Variation",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Na3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "d3",
+          "text": "White opens the bishop toward a3."
+        },
+        {
+          "san": "Bxa3",
+          "text": "Take and break the pawns.",
+          "hint": "Take the knight on the edge.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "a3"
+            }
+          ]
+        },
+        {
+          "san": "bxa3",
+          "text": "White takes back."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Take the center with a second pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White makes a small move."
+        },
+        {
+          "san": "c5",
+          "text": "Take more space.",
+          "hint": "Put a third pawn in the center.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Rb1",
+          "text": "White uses the open b-file."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Bring out a knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Ne2",
+          "text": "White develops."
+        },
+        {
+          "san": "Nge7",
+          "text": "Develop.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and use the big center.",
+        "them": "White has two bishops and the b-file."
+      }
+    },
+    {
+      "id": "n-soch",
+      "title": "1...g6 2.g4 (Chenoboskion)",
+      "kind": "variation",
+      "group": "White's other tries",
+      "opening": "Sodium Attack: Chenoboskion Variation",
+      "intro": "A Greek word for a goose farm. The opening is about as serious as the name.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Na3"
+        },
+        {
+          "san": "g6",
+          "text": "Plan a fianchetto.",
+          "hint": "Get ready to fianchetto.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "g4",
+          "text": "White pushes on the wing."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center and hit g4.",
+          "hint": "Take the center with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White guards g4."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White takes the other diagonal."
+        },
+        {
+          "san": "e5",
+          "text": "Take the whole center.",
+          "hint": "Take the center with a second pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Ne7 and castle.",
+        "them": "White hits the center with c4."
+      }
+    }
+  ]
+}

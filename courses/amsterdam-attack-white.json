@@ -1,0 +1,132 @@
+{
+  "id": "amsterdam-attack-white",
+  "title": "Amsterdam Attack: 1.e3 and c4 (as White)",
+  "opening": "Amsterdam Attack",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "We start with 1.e3 and play c4, Nc3, b3 and Bb2: a reversed set-up where our pieces aim at the center from the side. It is quiet but sound.",
+    "suits": "Players who like the English Opening and calm positions.",
+    "keyIdeas": [
+      "Control d5 with c4 and Nc3.",
+      "Put the bishop on b2 to aim at e5 and the long diagonal.",
+      "Castle and then break with d4 or f4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "amsterdam",
+      "title": "1...e5 2.c4 d6 3.Nc3 Nc6 4.b3 Nf6 (Amsterdam Attack)",
+      "kind": "main",
+      "opening": "Amsterdam Attack",
+      "intro": "An English-style set-up with e3 and b3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop and the queen. This is the Van't Kruijs Opening.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: get ready for Bb2. This is the Amsterdam Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, d4 and Be2.",
+        "them": "Black will play ...g6 and ...Bg7."
+      }
+    },
+    {
+      "id": "amsterdam-d5",
+      "title": "1.e3 e5 2.c4 d5 3.cxd5 Qxd5 4.Nc3",
+      "kind": "variation",
+      "opening": "Van't Kruijs Opening",
+      "intro": "Black hits the center at once with ...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e3",
+          "text": "The idea: start quietly and open lines for the queen and bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: fight for d5 from the side, like in the English.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center with both pawns."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns so Black's queen has to come out.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop with a threat to the queen.",
+          "hint": "Develop your knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2, d4 and O-O.",
+        "them": "Black will play ...Qd8 and ...Nf6."
+      }
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "id": "mikenas-defense",
+  "title": "Mikenas Defense (as Black)",
+  "opening": "Mikenas Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Mikenas Defense is 1.d4 Nc6. Our knight hits d4 and we follow with ...e5. It takes White out of normal theory.",
+    "suits": "Players who want something unusual and active against 1.d4.",
+    "keyIdeas": [
+      "Hit d4 with ...Nc6 and ...e5.",
+      "If White pushes d5, put the knight on g6 or d4.",
+      "If White takes on e5, take back with the knight. It hits c4.",
+      "Against 2.Nf3, play ...d5 and ...e6.",
+      "Develop fast and castle."
+    ]
+  },
+  "lines": [
+    {
+      "id": "lithuanian",
+      "title": "3.d5 Nce7 4.Nf3 Ng6 (Lithuanian Variation)",
+      "kind": "main",
+      "group": "Main line: 2.c4 e5",
+      "opening": "Mikenas Defense: Lithuanian Variation",
+      "intro": "This is the main line. White pushes d5 and our knight goes to g6.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. The idea: hit d4 with the knight and get ready for ...e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...Nc6 is the named Mikenas Defense: White keeps a small edge, but the game is rich."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4 again with a pawn.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and hits our knight."
+        },
+        {
+          "san": "Nce7",
+          "text": "The Lithuanian Variation. The idea: the knight goes to g6 to guard e5.",
+          "hint": "Move your knight to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g6"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Ng6",
+          "text": "The idea: guard e5.",
+          "hint": "Move your knight to g6.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "h4",
+          "text": "White wants to chase the knight with h5."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: stop h5. Our knight stays on g6.",
+          "hint": "Push your h-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bc5 or ...Be7, then ...d6 and ...Nf6.",
+        "them": "White will play Nc3, e4 and g3."
+      }
+    },
+    {
+      "id": "cannstatter",
+      "title": "3.d5 Nd4 4.Nc3 d6 (Cannstatter Variation)",
+      "kind": "variation",
+      "group": "Main line: 2.c4 e5",
+      "opening": "Mikenas Defense: Cannstatter Variation",
+      "intro": "Another way: jump to d4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. The idea: hit d4 with the knight and get ready for ...e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...Nc6 is the named Mikenas Defense: White keeps a small edge, but the game is rich."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4 again with a pawn.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and hits our knight."
+        },
+        {
+          "san": "Nd4",
+          "text": "The Cannstatter. The idea: jump forward to a strong square.",
+          "hint": "Jump your knight to d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard e5 and open the c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e3",
+          "text": "White chases the d4 knight."
+        },
+        {
+          "san": "Nf5",
+          "text": "The idea: step back to a good square.",
+          "hint": "Move your knight to f5."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nh4",
+          "text": "The idea: swap White's f3 knight, which hits e5.",
+          "hint": "Move your knight to h4.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...g6 and ...Bg7, then castle.",
+        "them": "White will play Nd2, g3 and e4."
+      }
+    },
+    {
+      "id": "pozarek",
+      "title": "3.dxe5 Nxe5 4.Nc3 Nxc4 (Pozarek Gambit)",
+      "kind": "variation",
+      "group": "Main line: 2.c4 e5",
+      "opening": "Mikenas Defense: Pozarek Gambit",
+      "intro": "White takes on e5 and gives the c4 pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. The idea: hit d4 with the knight and get ready for ...e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...Nc6 is the named Mikenas Defense: White keeps a small edge, but the game is rich."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4 again with a pawn.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take back. Our knight sits in the middle and hits c4.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "The Pozarek Gambit. White gives the c4 pawn."
+        },
+        {
+          "san": "Nxc4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "e4",
+          "text": "White builds the center."
+        },
+        {
+          "san": "Nb6",
+          "text": "The idea: step back to safety. We are a pawn up.",
+          "hint": "Move your knight back to b6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb4, ...Nf6 and castle.",
+        "them": "White will play a4 and Be3 to chase the knight."
+      }
+    },
+    {
+      "id": "dxe5-e4",
+      "title": "3.dxe5 Nxe5 4.e4 Bb4+",
+      "kind": "variation",
+      "group": "Main line: 2.c4 e5",
+      "opening": "Mikenas Defense",
+      "intro": "White takes on e5 and plays 4.e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. The idea: hit d4 with the knight and get ready for ...e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...Nc6 is the named Mikenas Defense: White keeps a small edge, but the game is rich."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4 again with a pawn.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take back. Material is level.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "e4",
+          "text": "White builds the center."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check and develop.",
+          "hint": "Give a check with your bishop on b4."
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks."
+        },
+        {
+          "san": "a5",
+          "text": "The idea: keep our bishop safe on b4.",
+          "hint": "Push your a-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...d6 and castle.",
+        "them": "White will play f4 to chase our knight."
+      }
+    },
+    {
+      "id": "nf3",
+      "title": "2.Nf3 d5 3.c4 e6",
+      "kind": "variation",
+      "group": "White's other second moves",
+      "opening": "Mikenas Defense",
+      "intro": "White stops ...e5 with 2.Nf3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. The idea: hit d4 with the knight and get ready for ...e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...Nc6 is the named Mikenas Defense: White keeps a small edge, but the game is rich."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and stops ...e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 and open the f8 bishop.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7 or ...Bd6, then castle.",
+        "them": "White will play Nc3 and a3."
+      }
+    },
+    {
+      "id": "e4",
+      "title": "2.e4 d5 3.e5 Bf5",
+      "kind": "variation",
+      "group": "White's other second moves",
+      "opening": "Mikenas Defense",
+      "intro": "White plays 2.e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. The idea: hit d4 with the knight and get ready for ...e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...Nc6 is the named Mikenas Defense: White keeps a small edge, but the game is rich."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4 at once.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: develop the bishop before ...e6.",
+          "hint": "Develop your bishop to f5."
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 and open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...f6 to hit e5, then ...Qd7 and castle long.",
+        "them": "White will play Nf3 and Bd3."
+      }
+    },
+    {
+      "id": "d5",
+      "title": "2.d5 Ne5 3.e4 e6",
+      "kind": "variation",
+      "group": "White's other second moves",
+      "opening": "Mikenas Defense",
+      "intro": "White chases the knight with 2.d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. The idea: hit d4 with the knight and get ready for ...e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...Nc6 is the named Mikenas Defense: White keeps a small edge, but the game is rich."
+        },
+        {
+          "san": "d5",
+          "text": "White chases the knight."
+        },
+        {
+          "san": "Ne5",
+          "text": "The idea: jump to the middle.",
+          "hint": "Jump your knight to e5."
+        },
+        {
+          "san": "e4",
+          "text": "White builds the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: hit d5 and open the f8 bishop.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb4 and castle. Swap on d5 when it helps.",
+        "them": "White will play f4 to chase our knight."
+      }
+    },
+    {
+      "id": "montevideo",
+      "title": "2.d5 Nb8 3.e4 e5 (Montevideo Defense)",
+      "kind": "variation",
+      "group": "White's other second moves",
+      "opening": "Montevideo Defense",
+      "intro": "Another way against 2.d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Mikenas Defense. The idea: hit d4 with the knight and get ready for ...e5.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...Nc6 is the named Mikenas Defense: White keeps a small edge, but the game is rich."
+        },
+        {
+          "san": "d5",
+          "text": "White chases the knight."
+        },
+        {
+          "san": "Nb8",
+          "text": "The Montevideo Defense. The idea: go home and play ...e5 next.",
+          "hint": "Move your knight back to b8."
+        },
+        {
+          "san": "e4",
+          "text": "White builds the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: claim our share of the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard e5.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...g6, ...Bg7 and ...Nf6, like a King's Indian.",
+        "them": "White will play Bd3 and c4."
+      }
+    }
+  ]
+}

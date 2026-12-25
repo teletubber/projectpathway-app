@@ -1,0 +1,405 @@
+{
+  "id": "end-bishop-knight",
+  "title": "King, Bishop and Knight: The Hardest Checkmate",
+  "opening": "",
+  "section": "endgame",
+  "topic": "Harder checkmates",
+  "order": 9,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The most difficult of the basic checkmates. It only works in a corner of your bishop's color, and the king has to be brought there from the wrong corner. The famous route is called the W, because the knight draws that letter on the board.",
+    "suits": "A challenge for curious players. It almost never comes up, so learn the other endgames first.",
+    "keyIdeas": [
+      "You can only force mate in a corner that your bishop can attack. With a light-squared bishop that's a8 or h1.",
+      "The bishop covers squares of its own color, and the knight covers squares of the other color. Together they build a fence.",
+      "The knight's route f7, e5, d7, c5, b7 makes a W and drives the king from the wrong corner to the right one.",
+      "You have 50 moves. With best play, 33 are enough, so there's time but not for wandering around."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "The mate in the right corner",
+      "kind": "main",
+      "start": "2k5/3N1B2/3K4/8/8/8/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Nc5",
+          "text": "The idea: the knight covers b7 and d7. The king can only step to b8 or d8.",
+          "hint": "Put the knight where it covers the two light squares in front of the king.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "b7",
+              "color": "green"
+            },
+            {
+              "from": "c5",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "The king tries to escape to the kingside, but our bishop on f7 covers e8."
+        },
+        {
+          "san": "Nb7+",
+          "text": "The idea: the last step of the W. The check sends the king back toward the corner.",
+          "hint": "Check with the knight, so the king has to go back toward a8.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kc8",
+          "text": "The only square."
+        },
+        {
+          "san": "Kc6",
+          "text": "The idea: our king comes closer and covers c7, d7 and b6.",
+          "hint": "Bring your king closer to the corner.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "c7",
+              "color": "green"
+            },
+            {
+              "from": "c6",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "One step closer to the corner."
+        },
+        {
+          "san": "Kb6",
+          "text": "The idea: a knight's move away from the corner. Our king covers a7 and b7.",
+          "hint": "Put your king a knight's move away from the corner.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "a7",
+              "color": "green"
+            },
+            {
+              "from": "b6",
+              "to": "b7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc8",
+          "text": "Black tries to slip out one last time."
+        },
+        {
+          "san": "Be6+",
+          "text": "The idea: the bishop closes the way out and drives the king back.",
+          "hint": "Check with the bishop so the king can't leave.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "c8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "The only move."
+        },
+        {
+          "san": "Nc5",
+          "text": "The idea: a quiet move. The knight gets ready to check on a6.",
+          "hint": "The knight is needed on a6 soon. Prepare that.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "a6",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Ka8",
+          "text": "The only move."
+        },
+        {
+          "san": "Bd7",
+          "text": "The idea: a waiting move. The king has to step to b8 so that our knight can check it there.",
+          "hint": "Black is in the corner, but you need the king on b8 first. Wait with the bishop.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "The only move."
+        },
+        {
+          "san": "Na6+",
+          "text": "The idea: the knight covers b8, so the king can't come back.",
+          "hint": "Now the knight check.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ka8",
+          "text": "The corner again, this time for good."
+        },
+        {
+          "san": "Bc6#",
+          "text": "Checkmate. Bishop, knight and king all work together.",
+          "hint": "The bishop ends it on the long diagonal.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "a8",
+              "color": "red"
+            },
+            {
+              "from": "a6",
+              "to": "b8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Knight covers b8, bishop checks on the long diagonal, king on b6.",
+        "them": "None. The game is over."
+      },
+      "intro": "We have a light-squared bishop, so we need a light corner: a8. Black's king is already on its way there. This is the last part, and you should know it first."
+    },
+    {
+      "id": "w-route",
+      "title": "The W: out of the wrong corner",
+      "kind": "variation",
+      "start": "6k1/5N2/5K2/8/4B3/8/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bf5",
+          "text": "The idea: a waiting move that keeps h7 covered, so the king has to leave the safe corner.",
+          "hint": "Black's king must move toward the center. Just wait with the bishop on the same diagonal.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "h7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf8",
+          "text": "The only move."
+        },
+        {
+          "san": "Bh7",
+          "text": "The idea: take g8 away. The king can't go back to the safe corner.",
+          "hint": "Close the door behind the king.",
+          "arrows": [
+            {
+              "from": "h7",
+              "to": "g8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "The king has to go on."
+        },
+        {
+          "san": "Ne5",
+          "text": "The idea: the second point of the W. The knight covers d7 and f7.",
+          "hint": "The knight starts its W. From where does it cover d7 and f7?",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d7",
+              "color": "green"
+            },
+            {
+              "from": "e5",
+              "to": "f7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf8",
+          "text": "Black tries to go back. If the king runs with ...Kd8 instead, we answer Ke6 and catch it, which takes a few moves longer."
+        },
+        {
+          "san": "Nd7+",
+          "text": "The idea: the third point of the W. The check sends the king away from the wrong corner.",
+          "hint": "The next point of the W, with check.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "f8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "The only square."
+        },
+        {
+          "san": "Ke6",
+          "text": "The idea: our king follows on the row in front. It covers e7 and f7.",
+          "hint": "Follow with your king.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "e7",
+              "color": "green"
+            },
+            {
+              "from": "e6",
+              "to": "f7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "The king keeps running."
+        },
+        {
+          "san": "Kd6",
+          "text": "The idea: and follow again. It covers c7 and e7.",
+          "hint": "Follow again.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "c7",
+              "color": "green"
+            },
+            {
+              "from": "d6",
+              "to": "e7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "Black tries to go back once more."
+        },
+        {
+          "san": "Bg6+",
+          "text": "The idea: the bishop closes e8 and f7. The king can only go toward the right corner.",
+          "hint": "Check with the bishop to stop the king from going back.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "The king has to go back."
+        },
+        {
+          "san": "Nc5",
+          "text": "The idea: the fourth point of the W. The knight covers b7 and d7.",
+          "hint": "The next point of the W.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "b7",
+              "color": "green"
+            },
+            {
+              "from": "c5",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc8",
+          "text": "One step closer to a8."
+        }
+      ],
+      "plans": {
+        "us": "The bishop and king close in, and the finish is the one from the main lesson.",
+        "them": "Black tries to get back to a dark corner at every chance."
+      },
+      "intro": "Black has run toward h8, a dark corner, because our light-squared bishop can't give mate there. Now we need the W. The knight goes f7, e5, d7, c5 and b7."
+    },
+    {
+      "id": "quick-finish",
+      "title": "The last two moves",
+      "kind": "variation",
+      "start": "1k6/8/1K6/2N5/8/7B/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Na6+",
+          "text": "The idea: the knight takes b8 away with check. The king has to go into the corner.",
+          "hint": "Which check forces the king into the corner?",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ka8",
+          "text": "The only square. c8 is covered by the bishop."
+        },
+        {
+          "san": "Bg2#",
+          "text": "Checkmate on the long light diagonal.",
+          "hint": "Your bishop needs the long diagonal.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "a8",
+              "color": "red"
+            },
+            {
+              "from": "a6",
+              "to": "b8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Learn this picture first and work backward from it.",
+        "them": "None. The game is over."
+      },
+      "intro": "The picture to remember. King on b6, Black's king on b8, and our knight one jump from a6."
+    }
+  ]
+}

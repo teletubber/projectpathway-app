@@ -1,0 +1,611 @@
+{
+  "id": "mid-castled-king",
+  "title": "Attacking the Castled King",
+  "opening": "",
+  "section": "midgame",
+  "topic": "Attacking the king",
+  "order": 1,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Your opponent has castled, and you want to know how to get at the king anyway. This course teaches the classic attacking patterns against a king on g8: the bishop sacrifice on h7, the queen aimed at h7, and bringing a rook into the attack. Each one starts from a position where the attack is ready, so you learn to recognize the moment.",
+    "suits": "Players who like to attack, and anyone who reaches good positions but doesn't know how to finish. Every pattern here turns up often at club level.",
+    "keyIdeas": [
+      "Count attackers and defenders near the king. You usually need at least three pieces in the attack.",
+      "The knight on f6 is the castled king's best defender. When it is gone or can be driven away, look at h7.",
+      "Checks come first: they leave your opponent the fewest choices.",
+      "Before you sacrifice, check where the king can run. A sacrifice is a calculation, not a hope."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "The Greek gift: Bxh7+",
+      "kind": "main",
+      "start": "rnbq1rk1/pppn1ppp/4p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bxh7+",
+          "text": "The idea: rip open the king's shelter. We give up a bishop (a sacrifice: giving material on purpose to get something bigger) so the king is dragged out to h7, where our knight and queen can reach it with checks.",
+          "hint": "No black piece guards h7 except the king. Use the bishop that already points there.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "h7": "red"
+          }
+        },
+        {
+          "san": "Kxh7",
+          "text": "Black takes the bishop. Staying away with ...Kh8 just leaves Black a pawn down with a broken shelter."
+        },
+        {
+          "san": "Ng5+",
+          "text": "The idea: bring the next attacker with check, so Black has no time to organize. The knight also opens the way for our queen to reach h5.",
+          "hint": "Bring your knight into the attack with check. It also clears a path for your queen.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "h7",
+              "color": "red"
+            },
+            {
+              "from": "d1",
+              "to": "h5",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "Black goes back home. It looks safe, but the shelter has a hole on h7 now."
+        },
+        {
+          "san": "Qh5",
+          "text": "The idea: threaten mate on h7. The queen and knight both aim at that square, and Black has no knight on f6 to protect it.",
+          "hint": "Bring your strongest piece to the h-file, where it teams up with your knight against h7.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h7",
+              "color": "red"
+            },
+            {
+              "from": "g5",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Re8",
+          "text": "Black makes an escape square on f8 for the king. This is the natural defense, but it takes the rook away from f7."
+        },
+        {
+          "san": "Qxf7+",
+          "text": "The idea: take the pawn the rook just stopped guarding, and do it with check. The king must go into the corner.",
+          "hint": "The rook has left a pawn beside the king undefended. Take it with check.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kh8",
+          "text": "The only legal move."
+        },
+        {
+          "san": "Qh5+",
+          "text": "The idea: check from the h-file again. Now that the f7 pawn is gone, the king will have fewer places to hide.",
+          "hint": "Go back to the h-file with check.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "Again the only move."
+        },
+        {
+          "san": "Qh7+",
+          "text": "The idea: drive the king out toward the middle, away from its defenders. Our knight protects the queen.",
+          "hint": "Check from right next to the king, on the square your knight protects.",
+          "arrows": [
+            {
+              "from": "h7",
+              "to": "g8",
+              "color": "red"
+            },
+            {
+              "from": "g5",
+              "to": "h7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf8",
+          "text": "The king runs, and it is the only move."
+        },
+        {
+          "san": "Qh8+",
+          "text": "The idea: keep checking so the king has to step onto e7, right between our pieces.",
+          "hint": "Follow the king with a check along the back rank.",
+          "arrows": [
+            {
+              "from": "h8",
+              "to": "f8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke7",
+          "text": "The only square left. Black's own queen, rook and knight are standing in the king's way."
+        },
+        {
+          "san": "Qxg7#",
+          "text": "Checkmate. The queen covers f8, f7 and f6, the e5 pawn covers d6, and Black's own pieces block the rest.",
+          "hint": "One capture ends the game. Look at the last pawn of the king's shelter.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "e7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "The checklist to remember: bishop aimed at h7, knight able to reach g5 with check, queen able to reach h5, and no black knight on f6. If one of them is missing, calculate twice.",
+        "them": "Black should have kept a knight on f6, or played ...h6 early enough to keep our knight off g5."
+      },
+      "intro": "The most famous attack in chess. Our e5 pawn has chased the knight away from f6, so nothing guards h7 except the king. Our bishop, knight and queen are all ready to jump in."
+    },
+    {
+      "id": "kg6",
+      "title": "Greek gift: the king walks out with ...Kg6",
+      "kind": "variation",
+      "start": "rnbq1rk1/pppn1ppp/4p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bxh7+"
+        },
+        {
+          "san": "Kxh7"
+        },
+        {
+          "san": "Ng5+"
+        },
+        {
+          "san": "Kg6",
+          "text": "Black avoids the mate on h7 by walking forward. The king attacks our knight, but it has no shelter at all."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: bring one more attacker with a threat. The pawn protects the knight and is about to give check on h5.",
+          "hint": "Don't rush a queen check. Protect your knight with a pawn that also wants to give check next move.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "h5",
+              "color": "blue"
+            },
+            {
+              "from": "h4",
+              "to": "g5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "Black makes a little room for the king and blocks lines toward it."
+        },
+        {
+          "san": "h5+",
+          "text": "The idea: push the king to a worse square. On h6 it stands on the same diagonal as our c1 bishop, with only our knight in between.",
+          "hint": "Keep checking, this time with a pawn.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "g6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kh6",
+          "text": "The king steps onto the diagonal of our dark-squared bishop."
+        },
+        {
+          "san": "Nxe6+",
+          "text": "A discovered check: the knight moves away and our c1 bishop gives the check. That means the knight can attack anything it likes, and it picks the queen.",
+          "hint": "Your knight stands between your bishop and the king. Move it away so it attacks something big.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "h6",
+              "color": "red"
+            },
+            {
+              "from": "e6",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kh7",
+          "text": "The king escapes the check, but there was no time to save the queen."
+        },
+        {
+          "san": "Nxd8",
+          "text": "We win the queen. The attack didn't end in mate, but it didn't have to: we are far ahead in material.",
+          "hint": "Collect the prize your knight is attacking.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We have won the queen. Bring the knight back, trade pieces and win with the extra material. The h5 pawn still bothers the king.",
+        "them": "Black takes the knight on d8 and hopes for activity, but there isn't enough for a queen."
+      },
+      "group": "The Greek gift: other king moves",
+      "intro": "After the knight check, the king can step forward instead of back. It looks brave, but the king in the open runs into more checks."
+    },
+    {
+      "id": "kh6",
+      "title": "Greek gift: the king goes to h6",
+      "kind": "variation",
+      "start": "rnbq1rk1/pppn1ppp/4p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bxh7+"
+        },
+        {
+          "san": "Kxh7"
+        },
+        {
+          "san": "Ng5+"
+        },
+        {
+          "san": "Kh6",
+          "text": "The king attacks our knight, but it steps onto the diagonal of our c1 bishop."
+        },
+        {
+          "san": "Nxf7+",
+          "text": "A discovered check that is also a fork. The knight leaves the diagonal, so the c1 bishop gives check, and the knight itself gives check too while it attacks the queen on d8.",
+          "hint": "Move the knight out of the way of your bishop, and take something that also attacks the queen.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "h6",
+              "color": "red"
+            },
+            {
+              "from": "f7",
+              "to": "h6",
+              "color": "red"
+            },
+            {
+              "from": "f7",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kg6",
+          "text": "Two pieces give check at once (a double check), so the king has to move. The queen is lost."
+        },
+        {
+          "san": "Nxd8",
+          "text": "We take the queen. When a king comes out like this, look for discovered checks first.",
+          "hint": "Take the most valuable piece on the board.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We are far ahead. Get the knight out, castle and trade pieces.",
+        "them": "Black takes the knight on d8 and plays on with fewer pieces. A rook and some hope aren't enough against a queen."
+      },
+      "group": "The Greek gift: other king moves",
+      "intro": "Sometimes a surprised opponent goes to h6 to attack the knight. Then our bishop on c1 decides the game."
+    },
+    {
+      "id": "double-threat",
+      "title": "One queen move, two threats",
+      "kind": "variation",
+      "start": "r1bq1rk1/p3bppp/1pn1p3/8/8/2P2N2/PPB1QPPP/R1B2RK1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qe4",
+          "text": "The idea: a double attack. The queen lines up with the c2 bishop against h7 (threatening mate) and also attacks the undefended knight on c6. Black can't stop both.",
+          "hint": "Find one square where your queen threatens mate on h7 and also attacks an undefended knight.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "h7",
+              "color": "red"
+            },
+            {
+              "from": "e4",
+              "to": "c6",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "h7": "red",
+            "c6": "red"
+          }
+        },
+        {
+          "san": "g6",
+          "text": "Black has to stop the mate first. The pawn blocks the diagonal."
+        },
+        {
+          "san": "Qxc6",
+          "text": "The idea: collect the second target. The mate threat did its job: it cost Black the move needed to save the knight.",
+          "hint": "The mate is stopped. What else was your queen attacking?",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd7",
+          "text": "Black attacks our queen while developing. We should not let it get trapped behind enemy lines."
+        },
+        {
+          "san": "Qe4",
+          "text": "The idea: bring the queen back to the center with our extra knight in the bag. It's safe there, and it still eyes the kingside.",
+          "hint": "Bring your queen back to a safe, central square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e4",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We're a whole knight up. Develop the c1 bishop, put rooks in the center and trade pieces.",
+        "them": "Black develops quickly and hopes for tricks. The weak dark squares around the king (...g6 left holes on f6 and h6) make that harder."
+      },
+      "group": "Queen and rook attacks",
+      "intro": "You don't always need a sacrifice. The threat of mate on h7 can win a piece somewhere else on the board."
+    },
+    {
+      "id": "rook-lift",
+      "title": "The rook joins the attack",
+      "kind": "variation",
+      "start": "r1b2rk1/pp1nqpp1/2p1p2p/3pN3/3P1P2/3BP2Q/PPP3PP/R4RK1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Rf3",
+          "text": "The idea: a rook lift (moving a rook up the board so it can swing sideways). From f3 it can go to g3, straight at the king.",
+          "hint": "One of your rooks can step up two squares and later slide across in front of your pawns.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "g3",
+              "color": "blue"
+            },
+            {
+              "from": "g3",
+              "to": "g7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black removes our strong knight, which is a good defensive habit: trade off attackers."
+        },
+        {
+          "san": "fxe5",
+          "text": "The idea: take back with the f-pawn, because that opens the f-file for our rooks. Now f7 is a target too.",
+          "hint": "Recapture in the way that opens a file for your rooks.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd7",
+          "text": "Black finishes development, but it's slow. We get one more free move for the attack."
+        },
+        {
+          "san": "Raf1",
+          "text": "The idea: use every piece. Both rooks now stand on the open f-file, aimed at f7, while the queen and bishop aim at h6 and h7.",
+          "hint": "Your last piece is still at home. Put it behind its colleague on the open file.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "f7",
+              "color": "red"
+            },
+            {
+              "from": "h3",
+              "to": "h6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Every piece attacks. Next comes a rook to g3 or f6, and the queen takes on h6 when it can.",
+        "them": "Black must try ...f5 or ...f6 to block the file and trade rooks before the attack breaks through."
+      },
+      "group": "Queen and rook attacks",
+      "intro": "Queen, bishop and knight already point at the king, but it isn't enough yet. When an attack is stuck, bring one more piece. Often that's a rook."
+    },
+    {
+      "id": "anastasia",
+      "title": "Anastasia's mate",
+      "kind": "variation",
+      "start": "r4rk1/pb3ppp/1p6/q2N3Q/8/4R3/PP3PPP/6K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Ne7+",
+          "text": "The idea: drive the king into the corner. From e7 the knight also covers g8 and g6, so the king won't get out again.",
+          "hint": "Use your knight to check, on a square where it also covers g8 and g6.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g8",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "g8": "red",
+            "g6": "red"
+          }
+        },
+        {
+          "san": "Kh8",
+          "text": "The only move. Now the king has just one square near it, h7, with a pawn on it."
+        },
+        {
+          "san": "Qxh7+",
+          "text": "The idea: give up the queen to pull the king onto the h-file, where our rook is waiting to swing over. The knight keeps the king from going back.",
+          "hint": "Sacrifice your biggest piece to open the h-file.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kxh7",
+          "text": "Forced. The king is now on an open file."
+        },
+        {
+          "san": "Rh3+",
+          "text": "The idea: the rook swings across to the h-file with check. The knight still guards g8 and g6.",
+          "hint": "Swing the rook along the third rank.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qh5",
+          "text": "Black can only throw the queen in the way."
+        },
+        {
+          "san": "Rxh5#",
+          "text": "Checkmate. The rook controls the h-file, the knight covers g6 and g8.",
+          "hint": "Take the piece that blocks your rook.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h7",
+              "color": "red"
+            },
+            {
+              "from": "e7",
+              "to": "g8",
+              "color": "green"
+            },
+            {
+              "from": "e7",
+              "to": "g6",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Remember the picture: knight on e7, king in the corner, rook to the h-file.",
+        "them": "Black needed to give the king air or keep the knight out of e7."
+      },
+      "group": "Queen and rook attacks",
+      "intro": "A famous pattern with a knight and a rook. The knight takes away the king's escape squares, and the rook gives mate on the h-file."
+    },
+    {
+      "id": "gift-fails",
+      "title": "When the sacrifice doesn't work",
+      "kind": "trap",
+      "start": "r1bq1rk1/pppnbppp/4pn2/3p4/3P4/3BPN2/PPP2PPP/RNBQ1RK1 w - - 0 1",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "Bxh7+",
+          "text": "Tempting, but wrong here. There is a knight on f6, so Black doesn't have to take with the king.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "h7",
+              "color": "red"
+            }
+          ],
+          "mistake": true
+        },
+        {
+          "san": "Nxh7",
+          "text": "The knight simply takes the bishop. The king never leaves its shelter, and our knight can't give a check on g5."
+        },
+        {
+          "san": "Ne5",
+          "text": "We try to keep something going, but one knight isn't an attack."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black happily trades. When you're ahead in material, every trade helps."
+        },
+        {
+          "san": "dxe5",
+          "text": "We are a bishop down for one pawn, with no attack."
+        }
+      ],
+      "plans": {
+        "us": "Before Bxh7+, always ask: can a knight take back? If there is a knight on f6, first chase it away (often with e4-e5) or trade it.",
+        "them": "Black is simply a piece up and will trade everything."
+      },
+      "trapFor": "them",
+      "intro": "The same bishop, the same target, but look at f6: the black knight is still there. This is the most common way to throw away a bishop."
+    }
+  ]
+}

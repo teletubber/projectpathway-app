@@ -1,0 +1,1979 @@
+{
+  "id": "symmetrical-white",
+  "title": "Symmetrical English: 1.c4 c5 (as White)",
+  "opening": "English Opening: Symmetrical Variation",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "After 1.c4 c5 Black copies us. We play Nc3, g3 and Bg2, then break the symmetry with d4 or play on the queenside with a3 and b4.",
+    "suits": "Players who like calm, flexible positions.",
+    "keyIdeas": [
+      "Put the bishop on g2 to hit the long diagonal.",
+      "Break the symmetry with d4 when we are castled.",
+      "If Black plays ...e5, play on the queenside with a3, Rb1 and b4.",
+      "Take free pawns when Black plays ...e5 too early.",
+      "The b4 gambits are surprises: the engine prefers normal moves."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "5.Nf3 Nf6 6.O-O O-O 7.d4 (Symmetrical main line)",
+      "kind": "main",
+      "group": "Main line: 2.Nc3 Nc6 3.g3",
+      "opening": "English Opening: Symmetrical Variation, Two Knights Variation",
+      "intro": "This is the main line. We break the symmetry with d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: break the symmetry and open the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back. Our knight hits c6 and our g2 bishop hits b7.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Nxd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back. Our queen sits in the middle.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd3 or Qh4, Bg5 and Rad1. Hit b7 and d7.",
+        "them": "Black will play ...d6 and ...Be6."
+      }
+    },
+    {
+      "id": "double-fianchetto",
+      "title": "7.b3 d5 8.Na4 (Double Fianchetto)",
+      "kind": "variation",
+      "group": "Main line: 2.Nc3 Nc6 3.g3",
+      "opening": "English Opening: Symmetrical Variation, Double Fianchetto",
+      "intro": "A quieter way: 7.b3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: a quiet set-up. Our other bishop goes to b2.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black hits c4 and opens the long diagonal toward our c3 knight and a1 rook."
+        },
+        {
+          "san": "Na4",
+          "text": "The idea: step off the long diagonal. Careful: after cxd5 Nxd5, our c3 knight and a1 rook would be in the g7 bishop's line.",
+          "hint": "Move your knight to a4."
+        },
+        {
+          "san": "e5",
+          "text": "Black grabs the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "Black chases our knight."
+        },
+        {
+          "san": "Ne1",
+          "text": "The idea: step back. The knight can go to c2.",
+          "hint": "Move your knight back to e1."
+        }
+      ],
+      "plans": {
+        "us": "Play d3 to hit e4, and Nxc5 if Black takes on c4.",
+        "them": "Black will play ...dxc4 and ...Qe7."
+      }
+    },
+    {
+      "id": "botvinnik",
+      "title": "5...e5 6.O-O Nge7 7.d3 d6 8.a3",
+      "kind": "variation",
+      "group": "Main line: 2.Nc3 Nc6 3.g3",
+      "opening": "English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3",
+      "intro": "Black plays the Botvinnik set-up with ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e5",
+          "text": "Black plays ...e5. This is the Botvinnik System with colors reversed."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: open the c1 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: get ready for b4.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Rb1",
+          "text": "The idea: support b4.",
+          "hint": "Move your rook to b1."
+        }
+      ],
+      "plans": {
+        "us": "Push b4 and b5. Play on the queenside.",
+        "them": "Black will play ...a5 and ...Be6."
+      }
+    },
+    {
+      "id": "botvinnik-a3",
+      "title": "6...Nge7 7.a3",
+      "kind": "variation",
+      "group": "Main line: 2.Nc3 Nc6 3.g3",
+      "opening": "English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3",
+      "intro": "We play 7.a3 first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e5",
+          "text": "Black plays ...e5. This is the Botvinnik System with colors reversed."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: get ready for b4 at once.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: open the c1 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "b6",
+          "text": "Black guards c5."
+        },
+        {
+          "san": "Rb1",
+          "text": "The idea: support b4.",
+          "hint": "Move your rook to b1."
+        }
+      ],
+      "plans": {
+        "us": "Push b4 and b5.",
+        "them": "Black will play ...d6 and ...Bb7."
+      }
+    },
+    {
+      "id": "botvinnik-d6",
+      "title": "6...d6 7.a3",
+      "kind": "variation",
+      "group": "Main line: 2.Nc3 Nc6 3.g3",
+      "opening": "English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3",
+      "intro": "Black plays 6...d6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e5",
+          "text": "Black plays ...e5. This is the Botvinnik System with colors reversed."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: get ready for b4.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "a5",
+          "text": "Black stops b4."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: open the c1 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Ne1",
+          "text": "The idea: the knight heads for c2 to support b4.",
+          "hint": "Move your knight back to e1.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "c2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc2 and Rb1, then b4.",
+        "them": "Black will castle and play ...Be6."
+      }
+    },
+    {
+      "id": "botvinnik-e3",
+      "title": "5.e3 e5 (Botvinnik with e3)",
+      "kind": "variation",
+      "group": "Main line: 2.Nc3 Nc6 3.g3",
+      "opening": "English Opening: Symmetrical Variation, Botvinnik System Reversed, with e3",
+      "intro": "We play 5.e3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black copies again."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black does the same."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: get ready for Nge2 and d4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black stops d4."
+        },
+        {
+          "san": "Nge2",
+          "text": "The idea: develop. The knight keeps f-pawn free.",
+          "hint": "Develop your knight to e2."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play d3, Rb1 and a3, then b4.",
+        "them": "Black will castle and play ...d6."
+      }
+    },
+    {
+      "id": "four-knights",
+      "title": "2.Nf3 Nf6 3.Nc3 Nc6 4.d4 (Four Knights)",
+      "kind": "variation",
+      "group": "2.Nf3 lines",
+      "opening": "English Opening: Symmetrical Variation, Four Knights Variation",
+      "intro": "The Four Knights.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops. This is the Four Knights."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: open the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Bg2 and castle. Our g2 bishop is strong.",
+        "them": "Black will play ...Qb6 or ...Bb4."
+      }
+    },
+    {
+      "id": "keres-parma",
+      "title": "4.g3 e6 5.Bg2 d5 (Keres-Parma)",
+      "kind": "variation",
+      "group": "2.Nf3 lines",
+      "opening": "English Opening: Symmetrical Variation, Four Knights Variation, Keres-Parma System",
+      "intro": "Black plays 4...e6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops. This is the Four Knights."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "e6",
+          "text": "The Keres-Parma System. Black gets ready for ...d5."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g2."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit c5 and open the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Be3 or dxc5. Black's d5 pawn can become weak.",
+        "them": "Black will play ...Be7 and castle."
+      }
+    },
+    {
+      "id": "semi-tarrasch",
+      "title": "4.g3 d5 5.d4 e6 (Semi-Tarrasch)",
+      "kind": "variation",
+      "group": "2.Nf3 lines",
+      "opening": "Queen's Gambit Declined: Semi-Tarrasch Defense",
+      "intro": "Black plays 5...e6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops. This is the Four Knights."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: open the center too.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black guards d5. This is like a Semi-Tarrasch."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g2."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Be3 or Bg5. Aim at d5.",
+        "them": "Black will play ...Be7 and ...O-O."
+      }
+    },
+    {
+      "id": "cxd4",
+      "title": "4.g3 d5 5.d4 cxd4 6.Nxd4",
+      "kind": "variation",
+      "group": "2.Nf3 lines",
+      "opening": "English Opening: Symmetrical Variation",
+      "intro": "Black plays 5...cxd4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops. This is the Four Knights."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: open the center too.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "e5",
+          "text": "Black chases the knight."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: swap knights.",
+          "hint": "Take on c6."
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop. The bishop hits c6.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Bg5 and Qa4. Hit the c6 pawn.",
+        "them": "Black will play ...d4 and ...Bd7."
+      }
+    },
+    {
+      "id": "rubinstein",
+      "title": "3...d5 4.cxd5 Nxd5 5.g3 Nc6 6.Bg2 Nc7 (Rubinstein)",
+      "kind": "variation",
+      "group": "2.Nf3 lines",
+      "opening": "English Opening: Symmetrical Variation, Rubinstein Variation",
+      "intro": "Black plays 3...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put the bishop on g2 to hit d5.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop. The bishop hits d5 and c6.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc7",
+          "text": "The Rubinstein Variation. The knight steps back to guard e6 and b5."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: open the c1 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Be3 or Nd2-c4.",
+        "them": "Black will play ...e5 and ...Be7."
+      }
+    },
+    {
+      "id": "tarrasch",
+      "title": "2.Nf3 Nc6 3.Nc3 Nf6 4.e3 e6 5.d4 d5 6.cxd5 exd5 (Tarrasch)",
+      "kind": "variation",
+      "group": "2.Nf3 lines",
+      "opening": "Tarrasch Defense: Symmetrical Variation",
+      "intro": "A Tarrasch-style position.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: get ready for d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the knight and develop.",
+          "hint": "Develop your bishop to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play dxc5 to give Black a weak d5 pawn.",
+        "them": "Black will play ...Bd6 and castle."
+      }
+    },
+    {
+      "id": "three-knights-d6",
+      "title": "5.O-O d6 6.Nc3 (Three Knights Fianchetto)",
+      "kind": "variation",
+      "group": "2.Nf3 lines",
+      "opening": "English Opening: Symmetrical Variation, Three Knights, Fianchetto Variation",
+      "intro": "Black plays 5...d6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g6",
+          "text": "Black copies."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g2."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black copies."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays ...d6."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nh6",
+          "text": "Black's knight heads for f5."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: get ready for b4.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Push b4 and play Rb1.",
+        "them": "Black will play ...Nf5 and ...O-O."
+      }
+    },
+    {
+      "id": "three-knights-e6",
+      "title": "5.O-O e6 6.Nc3",
+      "kind": "variation",
+      "group": "2.Nf3 lines",
+      "opening": "English Opening: Symmetrical Variation, Three Knights, Fianchetto Variation",
+      "intro": "Black plays 5...e6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g6",
+          "text": "Black copies."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g2."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black copies."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "e6",
+          "text": "Black plays ...e6."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: get ready for d4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push d4 and open the center.",
+        "them": "Black will play ...d5 and ...O-O."
+      }
+    },
+    {
+      "id": "three-knights-e5",
+      "title": "2.Nc3 Nf6 3.Nf3 e5? 4.Nxe5",
+      "kind": "variation",
+      "group": "2.Nf3 lines",
+      "opening": "English Opening: Symmetrical Variation",
+      "intro": "Black plays 3...e5 too early.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops. This is the Three Knights."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e5",
+          "text": "Black pushes ...e5, but the pawn is not guarded."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the free pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: swap knights.",
+          "hint": "Take on c6."
+        },
+        {
+          "san": "dxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center. We are a pawn up.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play d3 and Be2, then castle.",
+        "them": "Black will play ...Bd6 and ...O-O."
+      }
+    },
+    {
+      "id": "wing",
+      "title": "2.b4 (Wing Gambit)",
+      "kind": "variation",
+      "group": "Gambits",
+      "opening": "English Opening: Wing Gambit",
+      "intro": "A gambit: 2.b4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: the Wing Gambit. Offer the b-pawn to grab the center later.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine prefers 2.Nf3 or 2.Nc3. The Wing Gambit is a named surprise: Black can take and keep an edge."
+        },
+        {
+          "san": "cxb4",
+          "text": "Black takes."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: offer another pawn to open lines.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open our bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Take back on b4 and play Bb2, Nf3 and d4.",
+        "them": "Black will play ...b6 and ...Bb7."
+      }
+    },
+    {
+      "id": "napolitano",
+      "title": "2.Nf3 Nf6 3.b4 (Napolitano Gambit)",
+      "kind": "variation",
+      "group": "Gambits",
+      "opening": "English Opening: Symmetrical Variation, Napolitano Gambit",
+      "intro": "A gambit after 2.Nf3 Nf6.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Symmetrical English. Black copies us."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: the Napolitano Gambit. Offer the b-pawn.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine prefers 3.Nc3. The Napolitano is a named gambit: Black keeps an edge with good play."
+        },
+        {
+          "san": "cxb4",
+          "text": "Black takes."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open our bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3 and castle. Win b4 back later with a3.",
+        "them": "Black will play ...e6 and ...Nc6."
+      }
+    },
+    {
+      "id": "agincourt-geller",
+      "title": "3.Nc3 c5 4.d4 Nc6 5.g3 cxd4 6.Nxd4 Qb6 (Geller)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "English Opening: Symmetrical Variation, Anti-Benoni Variation, Geller Variation",
+      "intro": "Black plays 6...Qb6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black gets ready for ...d5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: open the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square.",
+          "engineNote": "The engine prefers 5.d5, grabbing space. 5.g3 leads to the named Geller Variation."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Qb6",
+          "text": "The Geller Variation. Black hits our d4 knight."
+        },
+        {
+          "san": "Ndb5",
+          "text": "The idea: jump away and hit d6 and c7.",
+          "hint": "Move your knight to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Be3 to chase the queen, then Bg2.",
+        "them": "Black will play ...d5 and ...Bc5."
+      }
+    },
+    {
+      "id": "anglo-indian-rubinstein",
+      "title": "2...c5 3.g3 d5 4.cxd5 Nxd5 5.Bg2 Nc7",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "English Opening: Symmetrical Variation, Rubinstein Variation",
+      "intro": "Black plays 2...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "The Anglo-Indian. Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard d5 and e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black copies with ...c5."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop. The bishop hits d5.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc7",
+          "text": "Black's knight steps back to c7."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: open the c1 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Be3 and Qb3, or Nf3 and castle.",
+        "them": "Black will play ...e5 and ...Nc6."
+      }
+    },
+    {
+      "id": "agincourt-hedgehog",
+      "title": "3.Nf3 c5 4.g3 b6 5.Bg2 Bb7 6.O-O Be7 (Hedgehog)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "English Opening: Symmetrical Variation, Hedgehog Defense",
+      "intro": "Black plays the Hedgehog.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black gets ready for ...d5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "b6",
+          "text": "The Hedgehog. Black's bishop goes to b7."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g2."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: open the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It eyes the d-file.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play Rd1, b3 and Bb2 or Ba3. Black's d6 pawn is a target.",
+        "them": "Black will play ...d6, ...a6 and ...Nbd7."
+      }
+    },
+    {
+      "id": "anglo-indian-nf3-duchamp",
+      "title": "2...g6 3.g3 Bg7 4.Bg2 O-O 5.O-O c5 6.Nc3 Nc6 7.d3 (Duchamp)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "English Opening: Symmetrical Variation, Duchamp Variation",
+      "intro": "This is our main set-up: both sides fianchetto and we play on the queenside.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and keep our options open. This is the King's Knight Variation.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2 too.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "c5",
+          "text": "Black copies with ...c5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: open the c1 bishop and get ready for Rb1, a3 and b4.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "d6",
+          "text": "Black opens the c8 bishop."
+        },
+        {
+          "san": "Rb1",
+          "text": "The idea: get ready for b4.",
+          "hint": "Move your rook to b1.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push a3 and b4, then b5. Play on the queenside.",
+        "them": "Black will play ...Rb8 and ...a6, or ...e5."
+      }
+    }
+  ]
+}

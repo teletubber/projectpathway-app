@@ -1,0 +1,395 @@
+{
+  "id": "carr-defense-black",
+  "title": "Carr Defense: 1...h6 (as Black)",
+  "opening": "Carr Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1...h6 is a waiting move. We follow up with ...e6 and ...d5, so we get a French Defense with a small extra pawn move. White is a little better, but our position is sound.",
+    "suits": "French Defense players who like to surprise people.",
+    "keyIdeas": [
+      "Play ...e6 and ...d5: a French Defense with ...h6 added.",
+      "The h6 pawn stops Bg5 for the whole game.",
+      "Hit d4 with ...c5 when White pushes e5.",
+      "If White swaps on d5, develop simply and castle."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.d4 e6 3.Nf3 d5 4.Nc3 Nf6 5.e5 Nfd7",
+      "kind": "main",
+      "opening": "Carr Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: a waiting move that also keeps pieces off g5.",
+          "hint": "A small move at the edge.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the full center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: prepare ...d5.",
+          "hint": "Support a push in the center.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4.",
+          "hint": "Hit White's e-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Attack e4 again.",
+          "hint": "Develop and attack e4 again.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "White pushes and hits the knight."
+        },
+        {
+          "san": "Nfd7",
+          "text": "The idea: get ready to hit back with ...c5.",
+          "hint": "Step back so your c-pawn can work.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: attack the bottom of White's pawn chain.",
+          "hint": "Attack d4.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and take on d4 when it helps.",
+        "them": "White castles and attacks on the king side. Our ...h6 stops Bg5."
+      }
+    },
+    {
+      "id": "exch",
+      "title": "4.exd5 exd5 5.Bd3 Bd6",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "h6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "exd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "exd5",
+          "text": "The c8 bishop is free now.",
+          "hint": "Take back with the pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "h3"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "text": "Match White's bishop.",
+          "hint": "Develop your bishop to an active square.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "h2"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Ne7",
+          "text": "The idea: castle next and allow ...Bf5.",
+          "hint": "Develop without blocking the f5 square.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White wants open lines."
+        },
+        {
+          "san": "dxc4",
+          "text": "Leave White with a lone d-pawn.",
+          "hint": "Take and give White a lone pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "Our king is safe.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Put a knight on d5 in front of the lone pawn.",
+        "them": "White uses the open lines and quick development."
+      }
+    },
+    {
+      "id": "adv",
+      "title": "4.e5 c5 5.c3 Nc6 6.Bd3 cxd4 7.cxd4 Qb6",
+      "kind": "variation",
+      "group": "White's other 4th moves",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "h6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e5",
+          "text": "White gains space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: attack the bottom of the chain.",
+          "hint": "Attack d4 at once.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "Attack d4 again.",
+          "hint": "Add a piece to the attack on d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops, and d4 is short of guards."
+        },
+        {
+          "san": "cxd4",
+          "text": "Open the c-file.",
+          "hint": "Take in the center.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: attack d4 and b2.",
+          "hint": "Your queen can hit two pawns.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "d4"
+            },
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd7 before taking on d4, because of the check on b5.",
+        "them": "White castles and offers the d4 pawn for an attack."
+      }
+    },
+    {
+      "id": "z-carrz",
+      "title": "1.e4 h6 2.d4 e5 (Zilbermints Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Carr Defense: Zilbermints Gambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "h6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5",
+          "text": "Offer a center pawn.",
+          "hint": "Push the e-pawn into White's control.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d6",
+          "text": "Offer to open lines.",
+          "hint": "Challenge the e5 pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and hit e5.",
+          "hint": "Develop and hit e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd6",
+          "text": "White takes again."
+        },
+        {
+          "san": "Bxd6",
+          "text": "Take back and develop.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "d6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle long and use open lines.",
+        "them": "White is a clean pawn up."
+      }
+    }
+  ]
+}

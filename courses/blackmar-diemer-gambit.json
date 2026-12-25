@@ -1,0 +1,3907 @@
+{
+  "id": "blackmar-diemer-gambit",
+  "title": "Blackmar-Diemer Gambit",
+  "opening": "Blackmar-Diemer Gambit",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Blackmar-Diemer Gambit is 1.d4 d5 2.e4. We give one or two pawns to open lines and develop fast, then attack Black's king along the open f-file. The engine prefers Black with best play, but the BDG is very hard to face at club level.",
+    "suits": "Attacking players who want sharp games and don't mind being a pawn down.",
+    "keyIdeas": [
+      "Play 2.e4, 3.Nc3 and 4.f3 to open the f-file.",
+      "After ...exf3, take back with the knight and develop fast.",
+      "Castle short or long, then bring the queen to h4 or e2.",
+      "Aim the bishops at h7 and f7 and attack the king.",
+      "If Black declines, take back on e4 and enjoy the big center."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 6.Bg5 Be7 7.Bd3 O-O 8.Qe2",
+      "kind": "main",
+      "group": "Main line: 5...e6 (Euwe Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Euwe Defense",
+      "intro": "This is the main line of the Blackmar-Diemer. We are a pawn down but ahead in development.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "The Euwe Defense. Black opens the f8 bishop and plays solidly."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the knight that guards Black's king.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: aim the bishop at h7.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: connect the rooks and get ready to castle long. Then we attack on the kingside.",
+          "hint": "Move your queen to e2."
+        }
+      ],
+      "plans": {
+        "us": "Castle long, then push h4 and Ne5. Aim everything at Black's king.",
+        "them": "Black will play ...Nc6, ...Nb4 and ...c5 to hit our center."
+      }
+    },
+    {
+      "id": "zilbermints",
+      "title": "7...Nc6 8.O-O Nxd4 9.Kh1 (Zilbermints Gambit)",
+      "kind": "variation",
+      "group": "Main line: 5...e6 (Euwe Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Euwe Defense, Zilbermints Gambit",
+      "intro": "A wild gambit line. Only for players who love to attack.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "The Euwe Defense. Black opens the f8 bishop and plays solidly."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the knight that guards Black's king.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: aim the bishop at h7.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops the knight."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle and offer the d4 pawn too.",
+          "hint": "Castle.",
+          "engineNote": "Stockfish prefers 8.Qd2 or 8.a3 here. Castling and giving d4 is the named Zilbermints Gambit."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Black takes a third pawn."
+        },
+        {
+          "san": "Kh1",
+          "text": "The Zilbermints Gambit. The idea: step the king off the g1-a7 diagonal, so our knight can move without a check.",
+          "hint": "Move your king to h1."
+        }
+      ],
+      "plans": {
+        "us": "Play Ne5, Qe1-h4 and Rf1-f3. Throw everything at the kingside.",
+        "them": "Black will play ...c5 and ...h6, and try to swap pieces."
+      }
+    },
+    {
+      "id": "duthilleul",
+      "title": "6.Bd3 (Duthilleul Gambit)",
+      "kind": "variation",
+      "group": "Main line: 5...e6 (Euwe Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Euwe Defense, Duthilleul Gambit",
+      "intro": "The bishop goes to d3 first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "The Euwe Defense."
+        },
+        {
+          "san": "Bd3",
+          "text": "The Duthilleul Gambit. The idea: aim at h7 at once.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to f4."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Qe2 and dxc5.",
+        "them": "Black will play ...Bd6 and ...Nc6."
+      }
+    },
+    {
+      "id": "teichmann",
+      "title": "5...Bg4 6.h3 Bxf3 7.Qxf3 c6 8.Be3 (Classical)",
+      "kind": "variation",
+      "group": "5...Bg4 (Teichmann Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Teichmann Defense, Classical Variation",
+      "intro": "Black pins our knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "The Teichmann Defense. Black pins our knight."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black takes our knight."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: take back with the queen. It eyes b7 and f7.",
+          "hint": "Take back with your queen.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards b7."
+        },
+        {
+          "san": "Be3",
+          "text": "The Classical Variation. The idea: develop and get ready to castle long.",
+          "hint": "Develop your bishop to e3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, O-O-O and g4-g5. We have the two bishops.",
+        "them": "Black will play ...e6, ...Nbd7 and ...Qb6 or ...Bb4."
+      }
+    },
+    {
+      "id": "teichmann-qf2",
+      "title": "8.Qf2 (Ciesielski Variation)",
+      "kind": "variation",
+      "group": "5...Bg4 (Teichmann Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Teichmann Defense, Ciesielski Variation",
+      "intro": "Another way: Qf2.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "The Teichmann Defense. Black pins our knight."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black takes our knight."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: take back with the queen. It eyes b7 and f7.",
+          "hint": "Take back with your queen.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards b7."
+        },
+        {
+          "san": "Qf2",
+          "text": "The Ciesielski Variation. The idea: the queen guards d4 and eyes f7.",
+          "hint": "Move your queen to f2."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, Be3 and castle long.",
+        "them": "Black will play ...e6 and ...Bb4."
+      }
+    },
+    {
+      "id": "teichmann-g4",
+      "title": "8.g4 (Seidel-Hall Attack)",
+      "kind": "variation",
+      "group": "5...Bg4 (Teichmann Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Teichmann Defense, Seidel-Hall Attack",
+      "intro": "Another way: push g4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "The Teichmann Defense. Black pins our knight."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black takes our knight."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: take back with the queen. It eyes b7 and f7.",
+          "hint": "Take back with your queen.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards b7."
+        },
+        {
+          "san": "g4",
+          "text": "The Seidel-Hall Attack. The idea: push g5 to chase the f6 knight.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "g5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push g5, then play Bd2 and castle long.",
+        "them": "Black will play ...e6 and ...Nd5."
+      }
+    },
+    {
+      "id": "bogo",
+      "title": "5...g6 6.Bc4 Bg7 7.O-O O-O 8.Qe1 (Studier Attack)",
+      "kind": "variation",
+      "group": "5...g6 (Bogoljubow Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Bogoljubow Defense, Studier Attack",
+      "intro": "Black fianchettoes.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "The Bogoljubow Defense. Black fianchettoes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. The f-file is ours.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Qe1",
+          "text": "The Studier Attack. The idea: the queen goes to h4 to attack Black's king.",
+          "hint": "Move your queen to e1.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "h4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qh4, Bh6 and Ng5. Swap Black's g7 bishop.",
+        "them": "Black will play ...Nc6 and ...Bg4."
+      }
+    },
+    {
+      "id": "bogo-kh1",
+      "title": "8.Kh1 (Kloss Attack)",
+      "kind": "variation",
+      "group": "5...g6 (Bogoljubow Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Bogoljubow Defense, Kloss Attack",
+      "intro": "Another way: Kh1.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "The Bogoljubow Defense. Black fianchettoes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Kh1",
+          "text": "The Kloss Attack. The idea: step the king into the corner, away from checks.",
+          "hint": "Move your king to h1."
+        }
+      ],
+      "plans": {
+        "us": "Play Qe1-h4 and Bh6.",
+        "them": "Black will play ...Bg4 and ...Nh5."
+      }
+    },
+    {
+      "id": "bogo-ne5",
+      "title": "7.Ne5 (Nimzowitsch Attack)",
+      "kind": "variation",
+      "group": "5...g6 (Bogoljubow Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Bogoljubow Defense, Nimzowitsch Attack",
+      "intro": "Another way: Ne5 at once.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "The Bogoljubow Defense. Black fianchettoes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Ne5",
+          "text": "The Nimzowitsch Attack. The idea: jump in and hit f7.",
+          "hint": "Jump your knight to e5.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bf4, Qd2 and castle long.",
+        "them": "Black will castle and play ...Nc6."
+      }
+    },
+    {
+      "id": "bogo-h4",
+      "title": "7.h4 (Mad Dog Attack)",
+      "kind": "variation",
+      "group": "5...g6 (Bogoljubow Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Bogoljubow Defense, Mad Dog Attack",
+      "intro": "Another way: a wild h-pawn push.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "The Bogoljubow Defense. Black fianchettoes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "h4",
+          "text": "The Mad Dog Attack. The idea: push the h-pawn at Black's king before Black castles.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "h7"
+            }
+          ],
+          "engineNote": "Stockfish dislikes 7.h4: Black is clearly better. It is a named attacking idea, so know it, but 7.O-O is safer."
+        }
+      ],
+      "plans": {
+        "us": "Push h5 and open the h-file.",
+        "them": "Black will castle and hit our center with ...c5."
+      }
+    },
+    {
+      "id": "gunderam",
+      "title": "5...Bf5 6.Ne5 e6 7.g4 Be4 (Stader Variation)",
+      "kind": "variation",
+      "group": "5...Bf5 (Gunderam Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Gunderam Defense, Stader Variation",
+      "intro": "Black's bishop comes to f5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "The Gunderam Defense. Black's bishop comes out."
+        },
+        {
+          "san": "Ne5",
+          "text": "The idea: jump in and get ready for g4.",
+          "hint": "Jump your knight to e5.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: chase the bishop.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "Be4",
+          "text": "The Stader Variation. Black's bishop goes to e4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the bishop.",
+          "hint": "Take on e4 with your knight."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qf3",
+          "text": "The idea: hit the knight and f7 at once.",
+          "hint": "Move your queen to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "f7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on f7 if Black is careless, then play Bd3.",
+        "them": "Black will play ...Qxd4 and try to keep the pawns."
+      }
+    },
+    {
+      "id": "gunderam-bd3",
+      "title": "5...Bf5 6.Bd3",
+      "kind": "variation",
+      "group": "5...Bf5 (Gunderam Defense)",
+      "opening": "Blackmar-Diemer Gambit Accepted: Gunderam Defense",
+      "intro": "We offer a bishop swap.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "The Gunderam Defense."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: offer to swap bishops.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "Bxd3",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Qxd3",
+          "text": "The idea: take back. The queen is well placed.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play Bg5 and castle long.",
+        "them": "Black will play ...c6 and ...e6."
+      }
+    },
+    {
+      "id": "schlutter",
+      "title": "5...Nbd7 6.Bd3 (Schlutter Defense)",
+      "kind": "variation",
+      "group": "Black's other 5th moves",
+      "opening": "Blackmar-Diemer Gambit Accepted: Schlutter Defense",
+      "intro": "Black chooses another set-up.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "The Schlutter Defense. Black develops the knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: aim at h7.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Qe1-h4.",
+        "them": "Black will play ...g6 and ...Bg7."
+      }
+    },
+    {
+      "id": "pietrowsky",
+      "title": "5...Nc6 6.Bb5 (Pietrowsky Defense)",
+      "kind": "variation",
+      "group": "Black's other 5th moves",
+      "opening": "Blackmar-Diemer Gambit Accepted: Pietrowsky Defense",
+      "intro": "Black chooses another set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "The Pietrowsky Defense. Black's knight hits d4."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the knight.",
+          "hint": "Develop your bishop to b5."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then push d5.",
+        "them": "Black will play ...Bd7 and ...a6."
+      }
+    },
+    {
+      "id": "holwell",
+      "title": "5...Qd6 6.Bd3 (Holwell Defense)",
+      "kind": "variation",
+      "group": "Black's other 5th moves",
+      "opening": "Blackmar-Diemer Gambit Accepted: Holwell Defense",
+      "intro": "Black chooses another set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "Qd6",
+          "text": "The Holwell Defense. Black's queen hits d4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Nb5 or Ne4 to hit the queen.",
+        "them": "Black will play ...g6 and ...Bg7."
+      }
+    },
+    {
+      "id": "ritter",
+      "title": "5...b6 6.Bc4 (Ritter Defense)",
+      "kind": "variation",
+      "group": "Black's other 5th moves",
+      "opening": "Blackmar-Diemer Gambit Accepted: Ritter Defense",
+      "intro": "Black chooses another set-up.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "b6",
+          "text": "The Ritter Defense. Black will put the bishop on b7."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4."
+        }
+      ],
+      "plans": {
+        "us": "Play Ne5, castle and Qf3.",
+        "them": "Black will play ...e6 and ...Bb7."
+      }
+    },
+    {
+      "id": "kaulich",
+      "title": "5...c5 6.d5 (Kaulich Defense)",
+      "kind": "variation",
+      "group": "Black's other 5th moves",
+      "opening": "Blackmar-Diemer Gambit Accepted: Kaulich Defense",
+      "intro": "Black chooses another set-up.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Kaulich Defense. Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and cramp Black.",
+          "hint": "Push your d-pawn to d5."
+        }
+      ],
+      "plans": {
+        "us": "Play Bf4, Qd2 and castle long.",
+        "them": "Black will play ...g6 and ...Bg7."
+      }
+    },
+    {
+      "id": "ziegler",
+      "title": "5...c6 6.Bd3 (Ziegler Defense)",
+      "kind": "variation",
+      "group": "Black's other 5th moves",
+      "opening": "Blackmar-Diemer Gambit Accepted: Ziegler Defense",
+      "intro": "Black chooses another set-up.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes the second pawn."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back with the knight. We are a pawn down, but ahead in development, with the f-file open.",
+          "hint": "Take back with your knight.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "f1"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "The Ziegler Defense. Black plays solidly."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: aim at h7.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Qe1-h4.",
+        "them": "Black will play ...g6 and ...Bg7."
+      }
+    },
+    {
+      "id": "ryder",
+      "title": "5.Qxf3 (Ryder Gambit)",
+      "kind": "variation",
+      "group": "Black's other 5th moves",
+      "opening": "Blackmar-Diemer Gambit Accepted: Ryder Gambit",
+      "intro": "Another way: take back with the queen.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The Ryder Gambit. The idea: take back with the queen and offer d4 too.",
+          "hint": "Take back with your queen.",
+          "engineNote": "Stockfish dislikes the Ryder Gambit: after ...Qxd4 Black is clearly better. Learn it, but 5.Nxf3 is the main move."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Black grabs a third pawn."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: hit the queen and develop.",
+          "hint": "Develop your bishop to e3."
+        },
+        {
+          "san": "Qb4",
+          "text": "Black's queen steps away."
+        }
+      ],
+      "plans": {
+        "us": "Castle long, then play Qf2 and Bc4.",
+        "them": "Black will play ...c6 and ...g6."
+      }
+    },
+    {
+      "id": "vienna",
+      "title": "4...Bf5 5.fxe4 Nxe4 6.Qf3 (Vienna Defense)",
+      "kind": "variation",
+      "group": "Black declines: 4.f3 and Black doesn't take",
+      "opening": "Blackmar-Diemer Gambit Declined: Vienna Defense",
+      "intro": "Black doesn't take on f3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "The Vienna Defense. Black guards e4 with the bishop."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take back the pawn.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qf3",
+          "text": "The idea: hit the e4 knight and b7.",
+          "hint": "Move your queen to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "b7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on f5 or b7 when you can.",
+        "them": "Black will play ...Nxc3 and ...e6."
+      }
+    },
+    {
+      "id": "lamb",
+      "title": "4...Nc6 5.d5 (Lamb Defense)",
+      "kind": "variation",
+      "group": "Black declines: 4.f3 and Black doesn't take",
+      "opening": "Blackmar-Diemer Gambit Declined: Lamb Defense",
+      "intro": "Black doesn't take on f3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "The Lamb Defense. Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: chase the knight.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on e4, then develop with Bf4 and Qd2.",
+        "them": "Black will play ...Ne5 and ...e6."
+      }
+    },
+    {
+      "id": "gedult",
+      "title": "4...a6 5.fxe4 (Gedult Defense)",
+      "kind": "variation",
+      "group": "Black declines: 4.f3 and Black doesn't take",
+      "opening": "Blackmar-Diemer Gambit Declined: Gedult Defense",
+      "intro": "Black doesn't take on f3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "The Gedult Defense. A slow move."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take back the pawn. We have the big center.",
+          "hint": "Take on e4."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Bd3 and castle.",
+        "them": "Black will play ...e5 or ...Bg4."
+      }
+    },
+    {
+      "id": "brombacher",
+      "title": "4...c5 5.d5 (Brombacher Countergambit)",
+      "kind": "variation",
+      "group": "Black declines: 4.f3 and Black doesn't take",
+      "opening": "Blackmar-Diemer Gambit Declined: Brombacher Countergambit",
+      "intro": "Black doesn't take on f3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Brombacher Countergambit. Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past.",
+          "hint": "Push your d-pawn to d5."
+        }
+      ],
+      "plans": {
+        "us": "Take on e4 or f3, then play Bf4 and Qd2.",
+        "them": "Black will take on f3 and fianchetto."
+      }
+    },
+    {
+      "id": "okelly",
+      "title": "4...c6 5.fxe4 (O'Kelly Defense)",
+      "kind": "variation",
+      "group": "Black declines: 4.f3 and Black doesn't take",
+      "opening": "Blackmar-Diemer Gambit Declined: O'Kelly Defense",
+      "intro": "Black doesn't take on f3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "The O'Kelly Defense."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take back the pawn.",
+          "hint": "Take on e4."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3 and Bd3. If Black swaps queens, take back with the king.",
+        "them": "Black will play ...e5."
+      }
+    },
+    {
+      "id": "langeheinicke",
+      "title": "4...e3 5.Bxe3 (Langeheinicke Defense)",
+      "kind": "variation",
+      "group": "Black declines: 4.f3 and Black doesn't take",
+      "opening": "Blackmar-Diemer Gambit Declined: Langeheinicke Defense",
+      "intro": "Black doesn't take on f3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "The Langeheinicke Defense. Black gives the pawn back."
+        },
+        {
+          "san": "Bxe3",
+          "text": "The idea: take with the bishop. Material is level.",
+          "hint": "Take on e3."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2 and castle long.",
+        "them": "Black will play ...e6 and ...b5."
+      }
+    },
+    {
+      "id": "elbert",
+      "title": "4...e5 5.dxe5 (Elbert Countergambit)",
+      "kind": "variation",
+      "group": "Black declines: 4.f3 and Black doesn't take",
+      "opening": "Blackmar-Diemer Gambit Declined: Elbert Countergambit",
+      "intro": "Black doesn't take on f3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "The Elbert Countergambit. Black gives a pawn back."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take. If the queens come off, we win the e4 pawn too.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Qxd1+",
+          "text": "Black swaps queens."
+        },
+        {
+          "san": "Kxd1",
+          "text": "The idea: take back with the king.",
+          "hint": "Take back with your king."
+        }
+      ],
+      "plans": {
+        "us": "Chase the knight with exf6 or Nb5.",
+        "them": "Black will play ...Ng8 or ...Nfd7."
+      }
+    },
+    {
+      "id": "weinsbach",
+      "title": "4...e6 5.fxe4 (Weinsbach Defense)",
+      "kind": "variation",
+      "group": "Black declines: 4.f3 and Black doesn't take",
+      "opening": "Blackmar-Diemer Gambit Declined: Weinsbach Defense, Pfrang Gambit",
+      "intro": "Black doesn't take on f3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: offer a second pawn. If Black takes, the f-file opens for our rook and our pieces fly out.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "The Weinsbach Defense. Black plays solidly."
+        },
+        {
+          "san": "fxe4",
+          "text": "The Pfrang Gambit. The idea: take back and keep the big center.",
+          "hint": "Take on e4."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Bd3 and castle. Push e5 if it helps.",
+        "them": "Black will play ...e5 or ...c5."
+      }
+    },
+    {
+      "id": "zeller",
+      "title": "3...Bf5 4.f3 exf3 5.Nxf3 (Zeller Defense)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Blackmar-Diemer Gambit: Zeller Defense",
+      "intro": "Black guards e4 with the bishop.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "Bf5",
+          "text": "The Zeller Defense. Black guards e4 with the bishop."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: hit e4 again.",
+          "hint": "Push your f-pawn one square."
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxf3",
+          "text": "The idea: take back and develop.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "c6",
+          "text": "Black plays solidly."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: offer a bishop swap.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Qe1-h4 or Bg5.",
+        "them": "Black will play ...Bxd3 and ...e6."
+      }
+    },
+    {
+      "id": "soller",
+      "title": "3...Bf5 4.f3 Nf6 5.Bc4 (Soller Attack)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Blackmar-Diemer Gambit: Zeller Defense, Soller Attack",
+      "intro": "Another way against the Zeller.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "Bf5",
+          "text": "The Zeller Defense."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: hit e4.",
+          "hint": "Push your f-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "Bc4",
+          "text": "The Soller Attack. The idea: aim at f7.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 5.fxe4 here. The Soller Attack is a named try."
+        }
+      ],
+      "plans": {
+        "us": "Push g4 to chase the bishop, then take on e4.",
+        "them": "Black will play ...e6 and ...exf3."
+      }
+    },
+    {
+      "id": "albin",
+      "title": "3...c5 4.d5 (Reversed Albin)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Blackmar-Diemer Gambit: Reversed Albin Countergambit",
+      "intro": "Black hits d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "c5",
+          "text": "The Reversed Albin Countergambit. Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and cramp Black.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nge2",
+          "text": "The idea: the knight heads to g3 to win back e4.",
+          "hint": "Develop your kingside knight to e2.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "g3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Ng3 and take on e4.",
+        "them": "Black will play ...Na6-c7."
+      }
+    },
+    {
+      "id": "lemberger",
+      "title": "3...e5 4.Nge2 (Rasmussen Attack)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Blackmar-Diemer Gambit: Lemberger Countergambit, Rasmussen Attack",
+      "intro": "Black hits d4 with ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "e5",
+          "text": "The Lemberger Countergambit. Black hits d4."
+        },
+        {
+          "san": "Nge2",
+          "text": "The Rasmussen Attack. The idea: develop and guard d4.",
+          "hint": "Develop your kingside knight to e2."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: guard d4.",
+          "hint": "Develop your bishop to e3."
+        }
+      ],
+      "plans": {
+        "us": "Take back on d4 with the knight, then swap queens and win back e4.",
+        "them": "Black will play ...exd4 and ...Nf6."
+      }
+    },
+    {
+      "id": "lemberger-dxe5",
+      "title": "3...e5 4.dxe5 (Endgame Variation)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Blackmar-Diemer Gambit: Lemberger Countergambit, Endgame Variation",
+      "intro": "Another way: swap queens.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "e5",
+          "text": "The Lemberger Countergambit. Black hits d4."
+        },
+        {
+          "san": "dxe5",
+          "text": "The Endgame Variation. The idea: swap queens.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Qxd1+",
+          "text": "Black swaps queens."
+        },
+        {
+          "san": "Kxd1",
+          "text": "The idea: take back with the king.",
+          "hint": "Take back with your king."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: win back the pawn.",
+          "hint": "Take on e4 with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Ng3 and f4 to keep e5.",
+        "them": "Black will play ...Bf5 and castle long."
+      }
+    },
+    {
+      "id": "lemberger-nxe4",
+      "title": "3...e5 4.Nxe4 (Lange Gambit)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Blackmar-Diemer Gambit: Lemberger Countergambit, Lange Gambit",
+      "intro": "Another way: give d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "e5",
+          "text": "The Lemberger Countergambit. Black hits d4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The Lange Gambit. The idea: take back e4 and give d4.",
+          "hint": "Take on e4 with your knight."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Black takes d4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and guard the knight.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3 and castle. We are ahead in development.",
+        "them": "Black will play ...Nc6 and ...Bf5."
+      }
+    },
+    {
+      "id": "lemberger-be3",
+      "title": "3...e5 4.Be3 (Soller Attack)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Blackmar-Diemer Gambit: Lemberger Countergambit, Soller Attack",
+      "intro": "Another way: Be3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "e5",
+          "text": "The Lemberger Countergambit. Black hits d4."
+        },
+        {
+          "san": "Be3",
+          "text": "The Soller Attack. The idea: guard d4.",
+          "hint": "Develop your bishop to e3."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Swap queens and win back e4.",
+        "them": "Black will swap queens and play ...Nc6."
+      }
+    },
+    {
+      "id": "lemberger-qh5",
+      "title": "3...e5 4.Qh5 (Sneiders Attack)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Blackmar-Diemer Gambit: Lemberger Countergambit, Sneiders Attack",
+      "intro": "Another way: an early queen move.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "e5",
+          "text": "The Lemberger Countergambit. Black hits d4."
+        },
+        {
+          "san": "Qh5",
+          "text": "The Sneiders Attack. The idea: hit e5 and f7 with the queen.",
+          "hint": "Move your queen to h5.",
+          "engineNote": "Stockfish dislikes 4.Qh5: after ...Qxd4 Black is clearly better. Know it, but play 4.Nge2."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Black takes d4."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: hit the queen.",
+          "hint": "Develop your bishop to e3."
+        }
+      ],
+      "plans": {
+        "us": "Castle long and attack.",
+        "them": "Black will play ...Qd6 and ...Nc6."
+      }
+    },
+    {
+      "id": "netherlands",
+      "title": "3...f5 4.f3 (Netherlands Variation)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Blackmar-Diemer Gambit: Netherlands Variation",
+      "intro": "Black guards e4 with ...f5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "f5",
+          "text": "The Netherlands Variation. Black guards e4 with a pawn."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: break up the e4 pawn.",
+          "hint": "Push your f-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the knight.",
+          "hint": "Develop your bishop to g5."
+        }
+      ],
+      "plans": {
+        "us": "Take on e4, then play Bc4 and Qd2.",
+        "them": "Black will play ...Nc6 and ...e6."
+      }
+    },
+    {
+      "id": "blackmar",
+      "title": "3.f3 (Blackmar Gambit)",
+      "kind": "variation",
+      "group": "Other ways for White",
+      "opening": "Blackmar-Diemer Gambit: Blackmar Gambit",
+      "intro": "The old move order with f3 first.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "f3",
+          "text": "The Blackmar Gambit. The idea: hit e4 at once.",
+          "hint": "Push your f-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. We are back in the main line.",
+          "hint": "Develop your queenside knight to c3."
+        }
+      ],
+      "plans": {
+        "us": "Take on e4 or play Nxf3 after ...exf3.",
+        "them": "Black will take on f3."
+      }
+    },
+    {
+      "id": "paleface",
+      "title": "1...Nf6 2.f3 d5 3.e4 (Paleface move order)",
+      "kind": "variation",
+      "group": "Other ways for White",
+      "opening": "Indian Defense: Paleface Attack, Blackmar-Diemer Gambit Deferred",
+      "intro": "Against 1...Nf6 we can reach the gambit with 2.f3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f3",
+          "text": "The Paleface Attack. The idea: get ready for e4.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.c4 or 2.Nf3. The Paleface Attack is a named way to reach the gambit."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: the Blackmar-Diemer by another move order.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "Stockfish prefers quieter play. This is the Blackmar-Diemer Gambit by another move order."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4. We are back in the main line.",
+          "hint": "Develop your queenside knight to c3."
+        }
+      ],
+      "plans": {
+        "us": "Take on e4 or play Nxf3 after ...exf3.",
+        "them": "Black will take on f3."
+      }
+    },
+    {
+      "id": "fritz",
+      "title": "3.Bc4 (Fritz Attack)",
+      "kind": "variation",
+      "group": "Other ways for White",
+      "opening": "Blackmar-Diemer Gambit: Fritz Attack",
+      "intro": "The bishop comes out first.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Bc4",
+          "text": "The Fritz Attack. The idea: aim at f7 first.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight to c3."
+        }
+      ],
+      "plans": {
+        "us": "Play f3 or Nge2 and Ng3 to win back e4.",
+        "them": "Black will play ...Nc6 and ...Na5 to swap our bishop."
+      }
+    },
+    {
+      "id": "diemer-rosenberg",
+      "title": "3.Be3 (Diemer-Rosenberg Attack)",
+      "kind": "variation",
+      "group": "Other ways for White",
+      "opening": "Blackmar-Diemer Gambit: Diemer-Rosenberg Attack",
+      "intro": "The bishop guards d4 first.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Be3",
+          "text": "The Diemer-Rosenberg Attack. The idea: guard d4 first.",
+          "hint": "Develop your bishop to e3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "Bf5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: hit e4.",
+          "hint": "Push your f-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Take on e4, then play Nf3 and Bd3.",
+        "them": "Black will play ...e6 and ...exf3."
+      }
+    },
+    {
+      "id": "rasa-studier",
+      "title": "4.Be3 (Rasa-Studier Gambit)",
+      "kind": "variation",
+      "group": "Other ways for White",
+      "opening": "Blackmar-Diemer Gambit: Rasa-Studier Gambit",
+      "intro": "The bishop guards d4 first.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "Be3",
+          "text": "The Rasa-Studier Gambit. The idea: guard d4, then push f3.",
+          "hint": "Develop your bishop to e3."
+        },
+        {
+          "san": "Bf5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: hit e4.",
+          "hint": "Push your f-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Take on e4, then Nf3 and Bd3.",
+        "them": "Black will play ...e6."
+      }
+    },
+    {
+      "id": "von-popiel",
+      "title": "4.Bg5 (von Popiel Gambit)",
+      "kind": "variation",
+      "group": "Other ways for White",
+      "opening": "Blackmar-Diemer Gambit: von Popiel Gambit",
+      "intro": "We pin the knight first.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The von Popiel Gambit. The idea: pin the knight that guards e4.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: hit e4.",
+          "hint": "Push your f-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Take on e4 or play Qe2 and g4.",
+        "them": "Black will play ...Nbd7 and ...e6."
+      }
+    },
+    {
+      "id": "von-popiel-z",
+      "title": "4.Bg5 Bf5 5.Bxf6 (Zilbermints Variation)",
+      "kind": "variation",
+      "group": "Other ways for White",
+      "opening": "Blackmar-Diemer Gambit: von Popiel Gambit, Zilbermints Variation",
+      "intro": "A wild line after Bg5.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e4",
+          "text": "The Blackmar-Diemer Gambit. The idea: offer a pawn to open lines and develop fast.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "Stockfish prefers quieter moves like 2.c4. The Blackmar-Diemer is a named gambit: Black is fine with good play, but it is very tricky to face."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The von Popiel Gambit.",
+          "hint": "Develop your bishop to g5."
+        },
+        {
+          "san": "Bf5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take the knight that guards e4.",
+          "hint": "Take on f6.",
+          "engineNote": "Stockfish dislikes this line: Black is clearly better. It is the named Zilbermints Variation."
+        },
+        {
+          "san": "exf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: chase the bishop.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine prefers 6.Qe2. 6.g4 is the named Zilbermints idea: it wins time, but weakens our king."
+        },
+        {
+          "san": "Bg6",
+          "text": "Black's bishop steps back."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: hit e4 and get ready for Qb5+.",
+          "hint": "Move your queen to e2."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Qb5+",
+          "text": "The idea: check and hit the bishop on b4 and the b7 pawn.",
+          "hint": "Check with your queen on b5."
+        }
+      ],
+      "plans": {
+        "us": "Take on b7 if Black allows it.",
+        "them": "Black will play ...Nc6 and ...Bxc3+."
+      }
+    },
+    {
+      "id": "n-iwge",
+      "title": "1...Nf6 2.f3 d5 3.g4 (Gedult Attack)",
+      "kind": "variation",
+      "group": "Other ways for White",
+      "opening": "Indian Defense: Gedult Attack",
+      "intro": "A wild wing attack. Black strikes with ...c5 and stands better. For fun only.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f3",
+          "text": "Plan e4.",
+          "hint": "This line starts with a small pawn move.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.c4 or 2.Nf3. The Paleface Attack is a named way to reach the gambit."
+        },
+        {
+          "san": "d5",
+          "text": "Black stops e4."
+        },
+        {
+          "san": "g4",
+          "text": "Attack on the wing.",
+          "hint": "This line shows a wild pawn push.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "g5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "e3",
+          "text": "Hold d4.",
+          "hint": "Guard d4 with a pawn.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits d4 again."
+        },
+        {
+          "san": "c3",
+          "text": "Hold it once more.",
+          "hint": "Guard d4 with one more pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the whole center."
+        }
+      ],
+      "plans": {
+        "us": "Hold the center, then use the g-pawn to chase the knight.",
+        "them": "Black opens the center against our loose king."
+      }
+    },
+    {
+      "id": "n-qwri",
+      "title": "1...Nf6 2.f3 d5 3.Nc3 (Veresov, Richter Attack)",
+      "kind": "variation",
+      "group": "Other ways for White",
+      "opening": "Queen's Pawn Game: Veresov, Richter Attack",
+      "intro": "Another road to e4. Against 3...c5 Black is comfortable.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f3",
+          "engineNote": "Stockfish prefers 2.c4 or 2.Nf3. The Paleface Attack is a named way to reach the gambit."
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nc3",
+          "text": "Prepare e4 again.",
+          "hint": "Bring out a knight to back up e4.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits the center at once."
+        },
+        {
+          "san": "e4",
+          "text": "Push anyway.",
+          "hint": "Play the move you prepared.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "d5",
+          "text": "Push past.",
+          "hint": "Push the d-pawn past.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e6"
+            }
+          ]
+        },
+        {
+          "san": "exf3",
+          "text": "Black takes more."
+        },
+        {
+          "san": "Nxf3",
+          "text": "Develop with open lines.",
+          "hint": "Take with a developing move.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "This is like a Blackmar-Diemer with more space. Play Bc4 or Bg5 and castle.",
+        "them": "Black is a pawn up and plays ...g6."
+      }
+    }
+  ]
+}

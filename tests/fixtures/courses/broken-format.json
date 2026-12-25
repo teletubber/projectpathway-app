@@ -1,0 +1,112 @@
+{
+  "id": "broken-format",
+  "title": "Broken format (checker test)",
+  "opening": "Italian Game",
+  "side": "white",
+  "status": "draft",
+  "overview": {
+    "summary": "Test.",
+    "suits": "Nobody.",
+    "keyIdeas": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main",
+      "kind": "main",
+      "verdict": "good-for-us",
+      "plans": {
+        "us": "x",
+        "them": "y"
+      },
+      "moves": [
+        {
+          "san": "e4",
+          "text": "t",
+          "hint": "h"
+        },
+        {
+          "san": "e5",
+          "text": "t"
+        },
+        {
+          "san": "Nf3",
+          "text": "t",
+          "hint": "h"
+        },
+        {
+          "san": "Nc6",
+          "text": "t"
+        },
+        {
+          "san": "Bc4",
+          "text": "t",
+          "hint": "h"
+        },
+        {
+          "san": "Bc5",
+          "text": "t"
+        },
+        {
+          "san": "Bxf7+",
+          "text": "A bad sacrifice that should be flagged.",
+          "hint": "h"
+        },
+        {
+          "san": "Kxf7",
+          "text": "t"
+        }
+      ]
+    },
+    {
+      "id": "missing-text",
+      "title": "Missing text",
+      "kind": "variation",
+      "verdict": "equal",
+      "plans": {
+        "us": "x",
+        "them": "y"
+      },
+      "moves": [
+        {
+          "san": "e4",
+          "hint": "h"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3",
+          "hint": "h"
+        },
+        {
+          "san": "d6"
+        }
+      ]
+    },
+    {
+      "id": "illegal",
+      "title": "Illegal",
+      "kind": "variation",
+      "verdict": "equal",
+      "plans": {
+        "us": "x",
+        "them": "y"
+      },
+      "moves": [
+        {
+          "san": "e4",
+          "hint": "h"
+        },
+        {
+          "san": "e4",
+          "text": "t"
+        }
+      ]
+    }
+  ]
+}

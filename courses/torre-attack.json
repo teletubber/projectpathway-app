@@ -1,0 +1,1435 @@
+{
+  "id": "torre-attack",
+  "title": "Torre Attack",
+  "opening": "Torre Attack",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Torre Attack is 1.d4, 2.Nf3 and 3.Bg5. Our bishop pins the f6 knight, then we build with e3, c3 and Nbd2, castle, and push e4 or attack with Ne5.",
+    "suits": "Players who want a simple system with White that sets real problems.",
+    "keyIdeas": [
+      "Pin the f6 knight with Bg5.",
+      "Build with e3, c3, Nbd2 and Bd3, then castle.",
+      "Push e4 when it's ready, or put a knight on e5 and push f4.",
+      "If Black hits b2 with ...Qb6, guard it with Qb3, Qc1 or Rb1, or offer it for activity.",
+      "If Black plays ...h6, decide: Bh4 keeps the pin, Bxf6 lets us push e4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.e3 c5 5.c3 Nbd7 6.Nbd2 Be7 7.Bd3",
+      "kind": "main",
+      "group": "Main line: 1...d5 2.Nf3 Nf6 3.Bg5",
+      "opening": "Queen's Pawn Game: Torre Attack",
+      "intro": "This is the classic Torre set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the f6 knight. It guards d5 and e4, so the pin weakens Black's grip on the center.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with a pawn.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop the knight to d2. It backs up e4 and guards the f3 knight.",
+          "hint": "Develop your queenside knight to d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: aim the bishop at h7.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Ne5 and f4, or Qe2 and e4. Swap on e7 when it helps.",
+        "them": "Black will play ...b6 and ...Bb7, or ...h6 to ask the bishop."
+      }
+    },
+    {
+      "id": "bd6",
+      "title": "6...Bd6 7.Bd3 O-O 8.O-O",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Nf3 Nf6 3.Bg5",
+      "opening": "Queen's Pawn Game: Torre Attack",
+      "intro": "Black's bishop goes to d6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the f6 knight. It guards d5 and e4, so the pin weakens Black's grip on the center.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with a pawn.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black puts the bishop on d6."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: aim at h7.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Qe2 and e4. If Black plays ...Qb6, guard b2 with Rb1 or Qb3.",
+        "them": "Black will play ...Qb6 or ...e5."
+      }
+    },
+    {
+      "id": "nc6",
+      "title": "5...Nc6 6.Bd3 Be7 7.Nbd2",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Nf3 Nf6 3.Bg5",
+      "opening": "Queen's Pawn Game: Torre Attack",
+      "intro": "Black puts the knight on c6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the f6 knight. It guards d5 and e4, so the pin weakens Black's grip on the center.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with a pawn.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops the knight to c6."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d2."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Ne5 or e4.",
+        "them": "Black will play ...h6 and ...O-O, or ...c4."
+      }
+    },
+    {
+      "id": "nbd2-early",
+      "title": "4...c5 5.Nbd2 Nc6 6.c3",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Nf3 Nf6 3.Bg5",
+      "opening": "Queen's Pawn Game: Torre Attack",
+      "intro": "We play Nbd2 before c3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the f6 knight. It guards d5 and e4, so the pin weakens Black's grip on the center.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop the knight first.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then Ne5 and f4.",
+        "them": "Black will play ...b6 or ...O-O."
+      }
+    },
+    {
+      "id": "nbd7",
+      "title": "4...Nbd7 5.Bd3 c5 6.c3",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Nf3 Nf6 3.Bg5",
+      "opening": "Queen's Pawn Game: Torre Attack",
+      "intro": "Black develops the knight first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the f6 knight. It guards d5 and e4, so the pin weakens Black's grip on the center.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black develops first."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nbd2 and castle. If Black plays ...Qb6, answer Qc2 or Qb3.",
+        "them": "Black will play ...Qb6 and ...Bd6."
+      }
+    },
+    {
+      "id": "nbd2-be7",
+      "title": "4.Nbd2 Be7 5.c3 Nbd7 6.e3",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Nf3 Nf6 3.Bg5",
+      "opening": "Queen's Pawn Game: Torre Attack",
+      "intro": "Another move order.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the f6 knight. It guards d5 and e4, so the pin weakens Black's grip on the center.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: aim at h7.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Play Ne5 and Qh5 or f4 for a kingside attack.",
+        "them": "Black will play ...c5 and ...b6."
+      }
+    },
+    {
+      "id": "breyer",
+      "title": "5...Qb6 6.Qb3 (Breyer Variation)",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Nf3 Nf6 3.Bg5",
+      "opening": "Queen's Pawn Game: Torre Attack, Breyer Variation",
+      "intro": "Black's queen hits b2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the f6 knight. It guards d5 and e4, so the pin weakens Black's grip on the center.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with a pawn.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qb6",
+          "text": "The Breyer Variation. Black's queen hits b2. Our bishop left c1, so b2 is weak."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: guard b2 and offer a swap.",
+          "hint": "Move your queen to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b6"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "Black chases our queen."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: step back. The queen now eyes h7.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "h7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nbd2, Be2 and later b3 or e4 to break up c4.",
+        "them": "Black will play ...Ne4 and ...f5, or ...Nc6."
+      }
+    },
+    {
+      "id": "gossip",
+      "title": "3...Ne4 4.Bf4 (Gossip Variation)",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Nf3 Nf6 3.Bg5",
+      "opening": "Queen's Pawn Game: Torre Attack, Gossip Variation",
+      "intro": "Black's knight jumps to e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the f6 knight. It guards d5 and e4, so the pin weakens Black's grip on the center.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "The Gossip Variation. Black's knight jumps away from the pin and hits our bishop."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: step back to the London square.",
+          "hint": "Move your bishop to f4."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: challenge the e4 knight.",
+          "hint": "Develop your queenside knight to d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, c3 and castle. Swap off the e4 knight when you can.",
+        "them": "Black will play ...Bg4 or ...e6."
+      }
+    },
+    {
+      "id": "gruenfeld",
+      "title": "3...g6 4.e3 Bg7 5.Nbd2 O-O 6.Bd3",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Nf3 Nf6 3.Bg5",
+      "opening": "Queen's Pawn Game: Torre Attack, Grünfeld Variation, Main Line",
+      "intro": "Black plays a Grünfeld set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the f6 knight. It guards d5 and e4, so the pin weakens Black's grip on the center.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Play c3, O-O and later e4.",
+        "them": "Black will play ...c5 and ...Qb6, or ...Nbd7."
+      }
+    },
+    {
+      "id": "euwe",
+      "title": "2...c6 3.Bg5 h6 4.Bh4 Qb6 5.b3",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Nf3 Nf6 3.Bg5",
+      "opening": "Queen's Pawn Game: Levitsky Attack, Euwe Variation, Modern Line",
+      "intro": "Black hits b2 before ...Nf6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "c6",
+          "text": "Black plays ...c6 first."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: the bishop comes out anyway.",
+          "hint": "Develop your bishop to g5."
+        },
+        {
+          "san": "h6",
+          "text": "Black asks the bishop."
+        },
+        {
+          "san": "Bh4",
+          "text": "The idea: keep the bishop on the d8-h4 diagonal.",
+          "hint": "Move your bishop back to h4."
+        },
+        {
+          "san": "Qb6",
+          "text": "Black's queen hits b2."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: guard against ...Qxb2 and get ready for c4.",
+          "hint": "Push your b-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play e3, Bd3 and c4.",
+        "them": "Black will play ...Nf6 and ...Bf5 or ...Bg4."
+      }
+    },
+    {
+      "id": "classical-c5",
+      "title": "2...e6 3.Bg5 c5 4.e3 Qb6 5.Nbd2",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6 2.Nf3 e6",
+      "opening": "Torre Attack: Classical Defense",
+      "intro": "Black hits d4 and b2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the knight.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Qb6",
+          "text": "Black's queen hits b2."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop and offer the b2 pawn. If Black takes, our pieces get very active.",
+          "hint": "Develop your queenside knight to d2."
+        }
+      ],
+      "plans": {
+        "us": "Play c3 and Bd3. If Black takes b2, play Bd3 and Rb1.",
+        "them": "Black will play ...d5 or ...Qxb2."
+      }
+    },
+    {
+      "id": "petrosian",
+      "title": "3...c5 4.e3 b6 5.d5 (Petrosian Gambit)",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6 2.Nf3 e6",
+      "opening": "Torre Attack: Classical Defense, Petrosian Gambit",
+      "intro": "Black plays ...b6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the knight.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "b6",
+          "text": "Black wants ...Bb7."
+        },
+        {
+          "san": "d5",
+          "text": "The Petrosian Gambit. The idea: push past and cramp Black. If Black takes, we use the d5 square.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit d5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take back on d5 with the knight, then play Bxf6 and Nxf6+ if it helps.",
+        "them": "Black will play ...Bb7 and ...Be7."
+      }
+    },
+    {
+      "id": "wagner",
+      "title": "3...c5 4.e4 (Wagner Gambit)",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6 2.Nf3 e6",
+      "opening": "Torre Attack: Wagner Gambit",
+      "intro": "Another way: push e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the knight.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "e4",
+          "text": "The Wagner Gambit. The idea: take the center fast.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits our queen."
+        },
+        {
+          "san": "Qe3",
+          "text": "The idea: step back but keep e4 guarded.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nbd2 and Bd3, then castle long.",
+        "them": "Black will play ...d5."
+      }
+    },
+    {
+      "id": "nimzowitsch",
+      "title": "3...h6 4.Bxf6 Qxf6 5.e4 (Nimzowitsch Variation)",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6 2.Nf3 e6",
+      "opening": "Torre Attack: Classical Defense, Nimzowitsch Variation",
+      "intro": "Black asks the bishop at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the knight.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "h6",
+          "text": "The Nimzowitsch Variation. Black asks the bishop."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take, so we can push e4 at once.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "Qxf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the whole center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to c3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 or Bd3, then castle. Think about e5 to chase the queen.",
+        "them": "Black will play ...g6 and ...Bg7."
+      }
+    },
+    {
+      "id": "be7",
+      "title": "3...Be7 4.Nbd2 d5 5.e3",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6 2.Nf3 e6",
+      "opening": "Torre Attack: Classical Defense",
+      "intro": "Black breaks the pin at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack. The idea: pin the knight.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black breaks the pin."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play c3, Bd3 and castle.",
+        "them": "Black will play ...c5 and ...O-O."
+      }
+    },
+    {
+      "id": "fi-c5",
+      "title": "2...g6 3.Bg5 Bg7 4.Nbd2 c5 5.c3 (Euwe Variation)",
+      "kind": "variation",
+      "group": "Black plays 2...g6",
+      "opening": "Torre Attack: Fianchetto Defense, Euwe Variation",
+      "intro": "Black hits d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack against the fianchetto.",
+          "hint": "Develop your bishop to g5."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop and back up e4.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "c5",
+          "text": "The Euwe Variation. Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play e3 or e4, then Bd3 or Be2.",
+        "them": "Black will play ...cxd4 and ...Nc6."
+      }
+    },
+    {
+      "id": "fi-d5",
+      "title": "2...g6 3.Bg5 Bg7 4.Nbd2 d5 5.e3",
+      "kind": "variation",
+      "group": "Black plays 2...g6",
+      "opening": "Queen's Pawn Game: Torre Attack, Grünfeld Variation, Main Line",
+      "intro": "Black plays ...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack against the fianchetto.",
+          "hint": "Develop your bishop to g5."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop and back up e4.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Play c3, O-O and e4.",
+        "them": "Black will play ...c5 and ...Qb6."
+      }
+    },
+    {
+      "id": "fi-oo",
+      "title": "2...g6 3.Bg5 Bg7 4.Nbd2 O-O 5.e4",
+      "kind": "variation",
+      "group": "Black plays 2...g6",
+      "opening": "Torre Attack: Fianchetto Defense",
+      "intro": "Black castles early.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Torre Attack against the fianchetto.",
+          "hint": "Develop your bishop to g5."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop and back up e4.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the whole center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a King's Indian set-up."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3 or Be2, then castle.",
+        "them": "Black will play ...h6 and ...Nc6 or ...c5."
+      }
+    },
+    {
+      "id": "levitsky",
+      "title": "1...d5 2.Bg5 Bg4 3.f3 (Levitsky Attack)",
+      "kind": "variation",
+      "group": "Another way: 2.Bg5 (Levitsky)",
+      "opening": "Queen's Pawn Game: Levitsky Attack, Welling Variation",
+      "intro": "Another way: the bishop comes out at move two.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Levitsky Attack. The idea: the bishop comes out at once and stops ...e6 being easy.",
+          "hint": "Develop your bishop to g5."
+        },
+        {
+          "san": "Bg4",
+          "text": "The Welling Variation. Black copies us."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: chase the bishop and get ready for e4.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Bh5",
+          "text": "Black's bishop steps back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and back up e4.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2 and e4. Castle long.",
+        "them": "Black will play ...c6 and ...f6."
+      }
+    }
+  ]
+}

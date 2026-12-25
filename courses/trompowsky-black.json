@@ -1,0 +1,1350 @@
+{
+  "id": "trompowsky-black",
+  "title": "Trompowsky Attack (as Black)",
+  "opening": "Trompowsky Attack",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "How to face the Trompowsky (1.d4 Nf6 2.Bg5). We jump away with 2...Ne4, then hit d4 with ...c5. The bishop has left c1, so b2 is weak too.",
+    "suits": "Players who face 2.Bg5 and want a clear, active answer.",
+    "keyIdeas": [
+      "Jump the knight to e4 so White can't double our pawns.",
+      "Hit d4 with ...c5 and b2 with ...Qb6 or ...Qa5+.",
+      "If White plays f3, check on a5 first, then step back to f6.",
+      "If White's bishop goes to h4, trap it with ...g5.",
+      "Grab the two bishops when White lets us."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.f3 Qa5+ 5.c3 Nf6 6.d5 e6",
+      "kind": "main",
+      "group": "Main line: 3.Bf4 c5",
+      "opening": "Trompowsky Attack",
+      "intro": "This is the main line of the Trompowsky.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky. White's bishop hits our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump away from the bishop and hit it. Now White can't double our pawns.",
+          "hint": "Jump your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. White's bishop left c1, so b2 is weak too.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check first, so White must block with c3. That takes the c3 square from White's knight.",
+          "hint": "Check with your queen on a5."
+        },
+        {
+          "san": "c3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: the knight steps back to a safe square.",
+          "hint": "Move your knight back to f6."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: hit d5 right away.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard e5 and open the c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7, castle and ...Re8. Swap queens with ...Qb6 if it helps.",
+        "them": "White will play Qd2, c4 and Nc3."
+      }
+    },
+    {
+      "id": "nd2",
+      "title": "6.Nd2 cxd4 7.Nb3 Qd8",
+      "kind": "variation",
+      "group": "Main line: 3.Bf4 c5",
+      "opening": "Trompowsky Attack",
+      "intro": "White develops the knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky. White's bishop hits our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump away from the bishop and hit it. Now White can't double our pawns.",
+          "hint": "Jump your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. White's bishop left c1, so b2 is weak too.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check first, so White must block with c3. That takes the c3 square from White's knight.",
+          "hint": "Check with your queen on a5."
+        },
+        {
+          "san": "c3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: the knight steps back to a safe square.",
+          "hint": "Move your knight back to f6."
+        },
+        {
+          "san": "Nd2",
+          "text": "White develops."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take on d4.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nb3",
+          "text": "White's knight hits our queen."
+        },
+        {
+          "san": "Qd8",
+          "text": "The idea: step back.",
+          "hint": "Move your queen back to d8."
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6, ...Nc6 and ...Bd6.",
+        "them": "White will play e3 and Bd3."
+      }
+    },
+    {
+      "id": "d5",
+      "title": "4.d5 Qb6 5.Bc1 g6",
+      "kind": "variation",
+      "group": "Main line: 3.Bf4 c5",
+      "opening": "Trompowsky Attack",
+      "intro": "White pushes d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky. White's bishop hits our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump away from the bishop and hit it. Now White can't double our pawns.",
+          "hint": "Jump your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. White's bishop left c1, so b2 is weak too.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: hit b2.",
+          "hint": "Move your queen to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Bc1",
+          "text": "White's bishop goes back to guard b2."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: fianchetto. Our bishop on g7 will be strong.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "f3",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "Nd6",
+          "text": "The idea: the knight steps back to d6, where it hits c4 and e4.",
+          "hint": "Move your knight to d6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7 and castle.",
+        "them": "White will play e4 and a4."
+      }
+    },
+    {
+      "id": "nd2-4",
+      "title": "4.Nd2 Nxd2 5.Qxd2 cxd4",
+      "kind": "variation",
+      "group": "Main line: 3.Bf4 c5",
+      "opening": "Trompowsky Attack",
+      "intro": "White hits our knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky. White's bishop hits our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump away from the bishop and hit it. Now White can't double our pawns.",
+          "hint": "Jump your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. White's bishop left c1, so b2 is weak too.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nd2",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "Nxd2",
+          "text": "The idea: swap.",
+          "hint": "Take the d2 knight."
+        },
+        {
+          "san": "Qxd2",
+          "text": "White takes back."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take a pawn. White must spend time winning it back.",
+          "hint": "Take on d4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...g6.",
+        "them": "White will play Bxb8 and Nf3 to win back d4."
+      }
+    },
+    {
+      "id": "e3",
+      "title": "4.e3 Qb6 5.Nc3 Nxc3 6.bxc3 Qa5",
+      "kind": "variation",
+      "group": "Main line: 3.Bf4 c5",
+      "opening": "Trompowsky Attack",
+      "intro": "White guards d4 with e3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky. White's bishop hits our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump away from the bishop and hit it. Now White can't double our pawns.",
+          "hint": "Jump your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. White's bishop left c1, so b2 is weak too.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: hit b2.",
+          "hint": "Move your queen to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards b2 with a trick."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: swap.",
+          "hint": "Take on c3."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: hit the weak c3 pawn.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...g6 and ...Bg7.",
+        "them": "White will play Qd2 and h4."
+      }
+    },
+    {
+      "id": "c3",
+      "title": "4.c3 Qb6 5.Qb3 Qxb3 6.axb3 cxd4",
+      "kind": "variation",
+      "group": "Main line: 3.Bf4 c5",
+      "opening": "Trompowsky Attack",
+      "intro": "White guards d4 with c3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky. White's bishop hits our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump away from the bishop and hit it. Now White can't double our pawns.",
+          "hint": "Jump your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. White's bishop left c1, so b2 is weak too.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: hit b2.",
+          "hint": "Move your queen to b6."
+        },
+        {
+          "san": "Qb3",
+          "text": "White offers a swap."
+        },
+        {
+          "san": "Qxb3",
+          "text": "The idea: swap queens.",
+          "hint": "Take the queen."
+        },
+        {
+          "san": "axb3",
+          "text": "White takes back."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take a pawn.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Bxb8",
+          "text": "White takes our knight."
+        },
+        {
+          "san": "Rxb8",
+          "text": "The idea: take back.",
+          "hint": "Take back with your rook."
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes back."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5, ...e6 and ...Bd6. White's b-pawns are doubled.",
+        "them": "White will play f3 to chase the knight."
+      }
+    },
+    {
+      "id": "edge",
+      "title": "3.Bh4 g5 4.f3 gxh4 5.fxe4 c5 (Edge Variation)",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Trompowsky Attack: Edge Variation",
+      "intro": "White keeps the bishop on h4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky. White's bishop hits our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump away from the bishop and hit it. Now White can't double our pawns.",
+          "hint": "Jump your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bh4",
+          "text": "The Edge Variation. White keeps the bishop on the long diagonal."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: trap the bishop. White can only save it by giving up the knight.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "gxh4",
+          "text": "The idea: take the bishop.",
+          "hint": "Take on h4."
+        },
+        {
+          "san": "fxe4",
+          "text": "White takes our knight."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. Our h-pawns look odd, but we have the two bishops.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bh6, ...d6 and ...Nc6.",
+        "them": "White will play e3 and Bd3."
+      }
+    },
+    {
+      "id": "raptor",
+      "title": "3.h4 d5 4.Nd2 c5 (Raptor Variation)",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Trompowsky Attack: Raptor Variation",
+      "intro": "White pushes h4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky. White's bishop hits our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump away from the bishop and hit it. Now White can't double our pawns.",
+          "hint": "Jump your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "h4",
+          "text": "The Raptor Variation. White guards g5 with a pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nd2",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qb6 and ...Nc6.",
+        "them": "White will play Nxe4 and e3."
+      }
+    },
+    {
+      "id": "nf3",
+      "title": "3.Nf3 Nxg5 4.Nxg5 e5",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Trompowsky Attack",
+      "intro": "White develops the knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Trompowsky. White's bishop hits our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump away from the bishop and hit it. Now White can't double our pawns.",
+          "hint": "Jump your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nxg5",
+          "text": "The idea: take the bishop. We get the two bishops.",
+          "hint": "Take the bishop on g5."
+        },
+        {
+          "san": "Nxg5",
+          "text": "White takes back."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4 and the knight's support.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e4 to chase the knight back, then ...d5.",
+        "them": "White will play Nf3 or dxe5."
+      }
+    },
+    {
+      "id": "z-herged",
+      "title": "2...Ne4 3.Bh4 d5 4.f3 Nf6 5.Nc3 Bf5 6.e4 (Hergert Gambit, Edge)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Trompowsky Attack: Edge Variation, Hergert Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bg5"
+        },
+        {
+          "san": "Ne4"
+        },
+        {
+          "san": "Bh4",
+          "text": "White steps to the edge."
+        },
+        {
+          "san": "d5",
+          "text": "Hold the knight.",
+          "hint": "Support the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White kicks it."
+        },
+        {
+          "san": "Nf6",
+          "text": "Step back.",
+          "hint": "Retreat the knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White wants e4."
+        },
+        {
+          "san": "Bf5",
+          "text": "Stop it.",
+          "hint": "Develop and cover e4.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White plays it as a gambit."
+        },
+        {
+          "san": "dxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qe2",
+          "text": "White is not in a hurry."
+        },
+        {
+          "san": "exf3",
+          "text": "Take again.",
+          "hint": "Take the second pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Nxf3",
+          "text": "White has quick pieces."
+        },
+        {
+          "san": "e6",
+          "text": "Make room for the king to castle.",
+          "hint": "Open the way for your other bishop.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7 or ...Bb4 and castle. We are a pawn up.",
+        "them": "White castles long and attacks."
+      }
+    },
+    {
+      "id": "z-hergr",
+      "title": "2...Ne4 3.h4 Nxg5 4.hxg5 e5 (Hergert Gambit, Raptor)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Trompowsky Attack: Raptor Variation, Hergert Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bg5"
+        },
+        {
+          "san": "Ne4"
+        },
+        {
+          "san": "h4",
+          "text": "White lets us take the bishop."
+        },
+        {
+          "san": "Nxg5",
+          "text": "Take it.",
+          "hint": "Take the bishop.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "hxg5",
+          "text": "White opens the h-file."
+        },
+        {
+          "san": "e5",
+          "text": "Hit d4 and open the queen onto g5.",
+          "hint": "Strike in the center and uncover the queen.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "d8",
+              "to": "g5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxg5",
+          "text": "Take the pawn back.",
+          "hint": "Take the g-pawn.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White gains time."
+        },
+        {
+          "san": "Qe7",
+          "text": "Step back and hit e5.",
+          "hint": "Retreat and hit e5.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and use the two bishops.",
+        "them": "White has the open h-file."
+      }
+    },
+    {
+      "id": "n-trbo",
+      "title": "2...Ne4 3.Bf4 g5 (Borg)",
+      "kind": "variation",
+      "group": "Our sharp tries",
+      "opening": "Trompowsky Attack: Borg Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bg5"
+        },
+        {
+          "san": "Ne4"
+        },
+        {
+          "san": "Bf4"
+        },
+        {
+          "san": "g5",
+          "text": "Chase the bishop with the g-pawn.",
+          "hint": "This line shows a wild pawn move.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Be5",
+          "text": "White hits the rook."
+        },
+        {
+          "san": "f6",
+          "text": "Block and hit the bishop.",
+          "hint": "Block with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bg3",
+          "text": "White steps back."
+        },
+        {
+          "san": "d5",
+          "text": "Hold the knight.",
+          "hint": "Back up the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White chases the knight."
+        },
+        {
+          "san": "Nxg3",
+          "text": "Take the bishop.",
+          "hint": "Trade the knight for the bishop.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g3"
+            }
+          ]
+        },
+        {
+          "san": "hxg3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qd6",
+          "text": "Hit g3.",
+          "hint": "Bring the queen toward the weak pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "g3"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White opens the bishop."
+        },
+        {
+          "san": "Qxg3+",
+          "text": "Take the pawn.",
+          "hint": "Win the pawn with check.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "g3"
+            }
+          ]
+        },
+        {
+          "san": "Ke2",
+          "text": "White steps up."
+        },
+        {
+          "san": "c5",
+          "text": "Hit the center.",
+          "hint": "Hit d4 from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We are a pawn up with two bishops. Bring the queen home in time.",
+        "them": "White traps the queen or hits g5 with Qe1 and f4."
+      }
+    },
+    {
+      "id": "n-trbc",
+      "title": "2...e6 3.e4 (Big Center)",
+      "kind": "variation",
+      "group": "Another way: 2...e6",
+      "opening": "Trompowsky Attack: Classical Defense, Big Center Variation",
+      "intro": "The simple answer: ask the bishop, take back with the queen and keep two bishops.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bg5"
+        },
+        {
+          "san": "e6",
+          "text": "Open the bishop and keep the pawns healthy.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the big center."
+        },
+        {
+          "san": "h6",
+          "text": "Ask the bishop.",
+          "hint": "Chase the bishop.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bxf6",
+          "text": "White gives up the bishop for time."
+        },
+        {
+          "san": "Qxf6",
+          "text": "Take back.",
+          "hint": "Take with the queen.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "Cover e5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Get ready to fianchetto.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White plans to castle long."
+        },
+        {
+          "san": "Qe7",
+          "text": "Make room for the bishop.",
+          "hint": "Step back with the queen.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7, castle and hit d4. We have two bishops.",
+        "them": "White has a big center and more space."
+      }
+    },
+    {
+      "id": "n-trpo",
+      "title": "2...c5 3.d5 Qb6 4.Nc3 (Poisoned Pawn)",
+      "kind": "variation",
+      "group": "Our sharp tries",
+      "opening": "Trompowsky Attack: Poisoned Pawn Variation",
+      "intro": "We can take the b2 pawn. It is risky but fine with care.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bg5"
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4 at once.",
+          "hint": "Hit the center from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "Qb6",
+          "text": "Hit b2, which the bishop left.",
+          "hint": "Bring the queen out to hit b2.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White offers the pawn."
+        },
+        {
+          "san": "Qxb2",
+          "text": "Take it.",
+          "hint": "Take the b-pawn.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White guards the knight and plans to trap the queen."
+        },
+        {
+          "san": "Qb6",
+          "text": "Come home at once.",
+          "hint": "Bring the queen back.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "Stop e5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White pushes for e5."
+        },
+        {
+          "san": "Qd8",
+          "text": "Go all the way home before e5 comes.",
+          "hint": "Take the queen home.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "a6",
+          "text": "Stop Nb5.",
+          "hint": "Take b5 away from White.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "e6",
+          "text": "Hit the center.",
+          "hint": "Hit d5 with a pawn.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Open the center a little, castle and keep the pawn.",
+        "them": "White has a big center and quick play."
+      }
+    }
+  ]
+}

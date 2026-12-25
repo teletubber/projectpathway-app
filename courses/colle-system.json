@@ -1,0 +1,1142 @@
+{
+  "id": "colle-system",
+  "title": "Colle System",
+  "opening": "Queen's Pawn Game: Colle System",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Colle System starts 1.d4, 2.Nf3 and 3.e3. We build a solid pawn triangle on c3, d4 and e3, put the bishop on d3 and castle. Then we push e4 to open the center and attack Black's king.",
+    "suits": "Players who want one easy set-up with White and a clear attacking plan.",
+    "keyIdeas": [
+      "Play d4, Nf3, e3, Bd3, c3 and Nbd2, then castle.",
+      "Push e4 when it's ready. Swap on c5 first if Black's bishop is on d6.",
+      "After e4, push e5 to chase the f6 knight and attack on the kingside.",
+      "The Colle-Zukertort with b3 and Bb2 aims both bishops at Black's king.",
+      "Against ...Bf5, swap bishops with Bd3."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 5.c3 Nc6 6.Nbd2 Bd6 7.O-O O-O 8.dxc5 Bxc5 9.e4",
+      "kind": "main",
+      "group": "Main line: 3...e6 4.Bd3 (Colle-Koltanowski)",
+      "opening": "Queen's Pawn Game: Colle System, Traditional Colle",
+      "intro": "This is the classic Colle.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. The idea: a solid pawn on e3 guards d4. Our bishop goes to d3, and later we push e4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "d3"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: put the bishop on its best diagonal, aiming at h7.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with a pawn. Now we have a solid triangle of pawns.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop the knight to d2, where it backs up the e4 push.",
+          "hint": "Develop your queenside knight to d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "dxc5",
+          "text": "The idea: swap on c5 to make Black's bishop move again. This clears the way for e4.",
+          "hint": "Take on c5."
+        },
+        {
+          "san": "Bxc5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: the Colle push. We open the center and our bishop on d3 comes alive.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qe2, Re1 and e5 to push Black's knight away from f6. Then attack the kingside.",
+        "them": "Black will play ...Qc7 and take on e4, or ...dxe4 and ...Bb6."
+      }
+    },
+    {
+      "id": "nbd7",
+      "title": "5.c3 Nbd7 6.Nbd2 Bd6 7.O-O O-O 8.e4",
+      "kind": "variation",
+      "group": "Main line: 3...e6 4.Bd3 (Colle-Koltanowski)",
+      "opening": "Queen's Pawn Game: Colle System",
+      "intro": "Black puts the knight on d7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. The idea: a solid pawn on e3 guards d4. Our bishop goes to d3, and later we push e4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "d3"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: put the bishop on its best diagonal, aiming at h7.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with a pawn. Now we have a solid triangle of pawns.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black develops the knight to d7."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop and back up e4.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: push e4 at once. Black has no knight on c6 to hit d4.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Re1 and e5, or take on d5 and use the e-file.",
+        "them": "Black will swap with ...cxd4 and ...dxe4."
+      }
+    },
+    {
+      "id": "c6",
+      "title": "3...c6 4.Bd3 Bg4 5.Nbd2 Nbd7 6.h3",
+      "kind": "variation",
+      "group": "Main line: 3...e6 4.Bd3 (Colle-Koltanowski)",
+      "opening": "Queen's Pawn Game: Colle System",
+      "intro": "Black plays ...c6 and ...Bg4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. The idea: a solid pawn on e3 guards d4. Our bishop goes to d3, and later we push e4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "d3"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black plays a Slav set-up."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop and back up e4.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black develops and gets ready for ...e5."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop first. If we play c3 at once, ...e5 is strong, because the pinned knight can't guard d4 well.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Bh5",
+          "text": "Black keeps the pin."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Push e4 next, then Re1. If Black took on f3 instead, take back with the d2 knight.",
+        "them": "Black will play ...Bd6 and swap on e4."
+      }
+    },
+    {
+      "id": "zuk-bd3",
+      "title": "4.b3 c5 5.Bb2 Nc6 6.Bd3",
+      "kind": "variation",
+      "group": "Another way: 4.b3 (Colle-Zukertort)",
+      "opening": "Queen's Pawn Game: Colle System",
+      "intro": "The bishop goes to b2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. The idea: a solid pawn on e3 guards d4. Our bishop goes to d3, and later we push e4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "d3"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "b3",
+          "text": "The Colle-Zukertort. The idea: the bishop goes to b2, aiming at Black's king along the long diagonal.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: both bishops aim at Black's king.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        }
+      ],
+      "plans": {
+        "us": "Play Nbd2 and Ne5, then f4 for a kingside attack.",
+        "them": "Black will play ...b6 and ...Bb7, or ...cxd4."
+      }
+    },
+    {
+      "id": "zuk-nbd2",
+      "title": "4.b3 c5 5.Bb2 Nc6 6.Nbd2",
+      "kind": "variation",
+      "group": "Another way: 4.b3 (Colle-Zukertort)",
+      "opening": "Queen's Pawn Game: Colle System",
+      "intro": "The knight comes out first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. The idea: a solid pawn on e3 guards d4. Our bishop goes to d3, and later we push e4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "d3"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "b3",
+          "text": "The Colle-Zukertort. The idea: the bishop goes to b2, aiming at Black's king along the long diagonal.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop the knight first.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Ne5 and f4.",
+        "them": "Black will play ...b6 or ...Qe7 and ...e5."
+      }
+    },
+    {
+      "id": "anti-colle",
+      "title": "3...Bf5 4.Bd3 (Anti-Colle)",
+      "kind": "variation",
+      "group": "Black's other moves",
+      "opening": "Queen's Pawn Game: Colle System, Anti-Colle",
+      "intro": "Black's bishop comes out first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. The idea: a solid pawn on e3 guards d4. Our bishop goes to d3, and later we push e4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "d3"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "The Anti-Colle. Black gets the bishop out before we can play Bd3."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: offer to swap bishops. Black's good bishop is gone and Black's pawns change.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "e6",
+          "text": "Black guards f5."
+        },
+        {
+          "san": "Bxf5",
+          "text": "The idea: swap.",
+          "hint": "Take on f5."
+        },
+        {
+          "san": "exf5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qd3",
+          "text": "The idea: hit the f5 pawn.",
+          "hint": "Move your queen to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "f5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play b3, c4 and Nc3. Black's f5 pawn can be a target.",
+        "them": "Black will play ...Qc8 and ...Nc6."
+      }
+    },
+    {
+      "id": "gruenfeld",
+      "title": "3...g6 4.Bd3 Bg7 5.O-O O-O 6.b3",
+      "kind": "variation",
+      "group": "Black's other moves",
+      "opening": "Queen's Pawn Game: Colle System, Grünfeld Formation",
+      "intro": "Black plays a Grünfeld set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. The idea: a solid pawn on e3 guards d4. Our bishop goes to d3, and later we push e4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "d3"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: against a fianchetto, our bishop goes to b2 to fight Black's bishop.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to b2."
+        }
+      ],
+      "plans": {
+        "us": "Play Nbd2, c4 and Qe2.",
+        "them": "Black will play ...Nc6 and ...cxd4."
+      }
+    },
+    {
+      "id": "krause",
+      "title": "2...c5 3.e3 Nf6 4.Nbd2 e6 5.b3",
+      "kind": "variation",
+      "group": "Black's other moves",
+      "opening": "Queen's Pawn Game: Zukertort Variation",
+      "intro": "Black hits d4 at move two.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "c5",
+          "text": "The Krause Variation. Black hits d4 at once."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: the bishop goes to b2, as in the Colle-Zukertort.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "b2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bb2, Bd3 and castle.",
+        "them": "Black will play ...cxd4 and ...Bd6."
+      }
+    },
+    {
+      "id": "traditional",
+      "title": "1...Nf6 2.Nf3 e6 3.e3 c5 4.Bd3 d5 5.c3 (Traditional Colle)",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6",
+      "opening": "Queen's Pawn Game: Colle System, Traditional Colle",
+      "intro": "The moves come in another order.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: the Colle set-up.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4. This is the Traditional Colle.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: back up e4.",
+          "hint": "Develop your queenside knight to d2."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then dxc5 and e4, as in the main line.",
+        "them": "Black will play ...Bd6 and castle."
+      }
+    },
+    {
+      "id": "qid",
+      "title": "1...Nf6 2.Nf3 e6 3.e3 b6 (Colle-Zukertort)",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6",
+      "opening": "Queen's Pawn Game: Colle System",
+      "intro": "Black plays a Queen's Indian set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: the Colle set-up.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "b6",
+          "text": "Black will put the bishop on b7."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: our bishop goes to b2 to match Black's.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to b2."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop and back up e4.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        }
+      ],
+      "plans": {
+        "us": "Play Ne5, f4 and Qf3, or c4.",
+        "them": "Black will play ...Nbd7 and ...Rc8."
+      }
+    },
+    {
+      "id": "kid",
+      "title": "1...Nf6 2.Nf3 g6 3.e3 Bg7 4.Bd3 d6 (King's Indian Variation)",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6",
+      "opening": "Indian Defense: Colle System, King's Indian Variation",
+      "intro": "Black plays a King's Indian set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: the Colle set-up.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a King's Indian set-up."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: Black didn't play ...d5, so we take the whole center.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play c3, Nbd2 and Re1. Keep the center.",
+        "them": "Black will play ...c5 or ...e5."
+      }
+    },
+    {
+      "id": "stonewall",
+      "title": "1...d5 2.e3 Nf6 3.Bd3 e6 4.f4 (Stonewall Attack)",
+      "kind": "variation",
+      "group": "Another way: the Stonewall Attack",
+      "opening": "Queen's Pawn Game: Stonewall Attack",
+      "intro": "A cousin of the Colle with f4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The Stonewall Attack. The idea: aim the bishop at h7, then build a wall with c3, d4, e3 and f4.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: take e5 with a pawn. A knight on e5 will be very strong.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: finish the wall.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: develop. The other knight goes to f3, then e5.",
+          "hint": "Develop your queenside knight to d2."
+        }
+      ],
+      "plans": {
+        "us": "Play Ngf3, O-O and Ne5, then Qf3 and g4 for an attack.",
+        "them": "Black will play ...Bd6 and ...O-O, and later ...b6 and ...Ba6 to swap our good bishop."
+      }
+    },
+    {
+      "id": "n-qgma",
+      "title": "1...d5 2.f4 (Mason Attack)",
+      "kind": "variation",
+      "group": "Another way: the Stonewall Attack",
+      "opening": "Queen's Pawn Game: Mason Attack",
+      "intro": "A Stonewall right away. It gives up the e4 square, so prepare it with e3 if you like this set-up.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "f4",
+          "text": "Grab the e5 square.",
+          "hint": "This line builds a Stonewall at once.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "Hold it.",
+          "hint": "Hold d4 with a pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits it again."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "Finish the wall.",
+          "hint": "Finish the triangle of pawns.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins the knight."
+        },
+        {
+          "san": "Be2",
+          "text": "Break the pin.",
+          "hint": "Make room to castle.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, play Ne5 and attack on the kingside.",
+        "them": "Black uses the e4 square."
+      }
+    }
+  ]
+}

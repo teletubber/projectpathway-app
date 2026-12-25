@@ -1,0 +1,111 @@
+{
+  "id": "clemenz-opening-white",
+  "title": "Clemenz Opening: 1.h3 (as White)",
+  "opening": "Clemenz Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.h3 is a waiting move. We take the center next and develop. The Spike Lee Gambit with g4 is a trick to know.",
+    "suits": "Curious players who want to know the names.",
+    "keyIdeas": [
+      "A quiet first move is fine if we take the center next with d4 or e4.",
+      "Develop knights and bishops before pushing more pawns.",
+      "Castle early."
+    ]
+  },
+  "lines": [
+    {
+      "id": "clemenz",
+      "title": "1.h3 e5 2.e4",
+      "kind": "main",
+      "opening": "Clemenz Opening",
+      "intro": "1.h3 is a waiting move. Then we take the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h3",
+          "text": "The idea: a small waiting move. This is the Clemenz Opening.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center too.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4 again."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap.",
+          "hint": "Take on d5."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3 and Bc4. Our h3 stops ...Bg4.",
+        "them": "Black will take back on d5 and develop."
+      }
+    },
+    {
+      "id": "spike-lee",
+      "title": "1...h5 2.g4? (Spike Lee Gambit)",
+      "kind": "variation",
+      "opening": "Clemenz Opening: Spike Lee Gambit",
+      "intro": "A wild gambit.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "h3",
+          "text": "The idea: a small waiting move. This is the Clemenz Opening.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "h5",
+          "text": "Black pushes the h-pawn."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: offer a pawn. This is the Spike Lee Gambit. Don't take back with the h-pawn: ...Rxh1 wins our rook.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 2.g4 as a bad gambit."
+        },
+        {
+          "san": "hxg4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop. We can't take back on g4 because the h-file opens for Black's rook.",
+          "hint": "Develop your bishop to g2."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and Bf4.",
+        "them": "Black will play ...gxh3 and ...Nf6."
+      }
+    }
+  ]
+}

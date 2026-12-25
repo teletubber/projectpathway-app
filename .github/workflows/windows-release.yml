@@ -1,0 +1,44 @@
+name: Windows release
+
+# Builds the installer from this code and puts it on the Releases page.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the installer
+        run: npm run dist
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+      - name: Check that the app starts and Stockfish evaluates
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath "release\win-unpacked\ProjectPathway.exe" -ArgumentList "--self-test" -Wait -PassThru
+          $out = Get-Content self-test.txt -ErrorAction SilentlyContinue
+          Write-Host "Exit code: $($p.ExitCode)"
+          Write-Host $out
+          if ($out -notmatch 'SELF-TEST OK') { throw "Self-test failed" }
+      - name: Publish the release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $version = (Get-Content package.json | ConvertFrom-Json).version
+          gh release view "v$version" *> $null
+          if ($LASTEXITCODE -eq 0) { Write-Host "v$version is already released."; exit 0 }
+          Copy-Item "release\ProjectPathway Setup $version.exe" ProjectPathway-Setup.exe
+          gh release create "v$version" ProjectPathway-Setup.exe --latest --target ${{ github.sha }} --title "ProjectPathway $version" --notes "Download **ProjectPathway-Setup.exe** below and open it. The code it was built from is under Source code."
+          exit $LASTEXITCODE

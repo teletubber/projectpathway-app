@@ -1,0 +1,284 @@
+{
+  "id": "zaire-defense-black",
+  "title": "Zaire Defense: 1.d4 Nc6 2.d5 Nb8 (as Black)",
+  "opening": "Zaire Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "We invite the white pawns forward and bring both knights home. The hope is that the pawns become targets. Honest warning: we have made four moves and developed nothing, so White is better.",
+    "suits": "Players with a sense of humor who like to counterattack.",
+    "keyIdeas": [
+      "Hit the pawns with ...d6 at once.",
+      "Swap on d6 and develop normally.",
+      "Castle quickly. We are behind in development.",
+      "If White pushes too far, take the pawn."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 5.Nf3 d6 6.exd6 exd6 7.Be2 Nf6 8.O-O Be7",
+      "kind": "main",
+      "opening": "Zaire Defense",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: tempt the d-pawn forward.",
+          "hint": "Develop and look at d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White gains time."
+        },
+        {
+          "san": "Nb8",
+          "text": "The idea: go home. The pawn on d5 has left its guards.",
+          "hint": "Go back where you came from.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "e4",
+          "text": "White takes more space."
+        },
+        {
+          "san": "Nf6",
+          "text": "Tempt the other pawn too.",
+          "hint": "Hit e4 and invite the pawn forward.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "e5",
+          "text": "White pushes again."
+        },
+        {
+          "san": "Ng8",
+          "text": "Home again. We are back at the start.",
+          "hint": "Go home again.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: hit the far pawn.",
+          "hint": "Attack the pawn that went too far.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd6",
+          "text": "White swaps."
+        },
+        {
+          "san": "exd6",
+          "text": "Open our bishop.",
+          "hint": "Take back and open a bishop."
+        },
+        {
+          "san": "Be2",
+          "text": "White prepares to castle."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop, this time for real.",
+          "hint": "Develop and hit d5.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Be7",
+          "text": "Prepare to castle.",
+          "hint": "Clear the way to castle."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Bg4 or ...Nbd7-e5.",
+        "them": "White has more space and plays c4."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "5.c4 d6 6.exd6 exd6 7.Nc3 Nf6",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nb8",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "Nf6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Ng8",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "c4",
+          "text": "White holds d5."
+        },
+        {
+          "san": "d6",
+          "text": "Hit e5.",
+          "hint": "Attack the pawn that went too far.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd6",
+          "text": "White swaps."
+        },
+        {
+          "san": "exd6",
+          "text": "Open our bishop.",
+          "hint": "Take back and open a bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7, castle and ...Nbd7-c5.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "d6",
+      "title": "5.d6 exd6 6.exd6 Bxd6",
+      "kind": "variation",
+      "group": "White's other moves",
+      "intro": "White pushes too far.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nb8",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "Nf6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Ng8",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d6",
+          "text": "White wants to break our position but loses a pawn."
+        },
+        {
+          "san": "exd6",
+          "text": "Take it.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "exd6",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bxd6",
+          "text": "We win a pawn and develop.",
+          "hint": "Take it for free.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop and get ready to castle."
+        }
+      ],
+      "plans": {
+        "us": "Castle. We are simply a pawn up.",
+        "them": "White has a little lead in development."
+      }
+    }
+  ]
+}

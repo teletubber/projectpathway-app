@@ -1,0 +1,128 @@
+{
+  "id": "kangaroo-defense-white",
+  "title": "Kangaroo Defense: 1.d4 e6 2.c4 Bb4+ (as White)",
+  "opening": "Kangaroo Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black checks on b4 early. We block with Bd2 or Nc3 and keep a nice center. If Black swaps on d2, we take back with the queen and develop.",
+    "suits": "Players who play 1.d4 and 2.c4.",
+    "keyIdeas": [
+      "Block the check with Bd2 to offer a swap.",
+      "Keep the center with d4 and c4.",
+      "Develop the knights to c3 and f3 and castle."
+    ]
+  },
+  "lines": [
+    {
+      "id": "kangaroo-bd2",
+      "title": "1.d4 e6 2.c4 Bb4+ 3.Bd2 Bxd2+ 4.Qxd2 Nf6 5.Nc3",
+      "kind": "main",
+      "opening": "Kangaroo Defense",
+      "intro": "We block with Bd2 and Black swaps.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take more space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Kangaroo. Black checks at once."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block the check and offer a swap.",
+          "hint": "Block with your bishop on d2."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Qxd2",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. We have the center and an easy game.",
+          "hint": "Develop your knight to c3."
+        }
+      ],
+      "plans": {
+        "us": "Play e4 if allowed, or Nf3, g3 and Bg2.",
+        "them": "Black will play ...d5 or ...O-O and ...d6."
+      }
+    },
+    {
+      "id": "kangaroo",
+      "title": "1...e6 2.c4 Bb4+ 3.Nc3 c5 4.dxc5 (Kangaroo)",
+      "kind": "variation",
+      "opening": "Kangaroo Defense: Keres Defense, Transpositional Variation",
+      "intro": "Black plays 2...Bb4+.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Kangaroo Defense. Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block and develop.",
+          "hint": "Block with your queenside knight."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "dxc5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on c5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: put our bishop on g2.",
+          "hint": "Push your g-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Bg2 and Nf3. Try to keep the c5 pawn.",
+        "them": "Black will play ...Ne4 or ...Qa5 to win c5 back."
+      }
+    }
+  ]
+}

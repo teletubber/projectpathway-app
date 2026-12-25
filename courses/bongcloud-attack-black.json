@@ -1,0 +1,125 @@
+{
+  "id": "bongcloud-attack-black",
+  "title": "Bongcloud Attack: 1.e4 e5 2.Ke2 (as Black)",
+  "opening": "Bongcloud Attack",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White moves the king on move two. We develop fast and open the center with ...d5, so White's king is stuck in the middle.",
+    "suits": "Anyone who wants to punish a joke move.",
+    "keyIdeas": [
+      "Develop with tempo: ...Nf6 hits e4.",
+      "Open the center with ...d5 while White's king is on e2.",
+      "Castle and bring rooks to the open files."
+    ]
+  },
+  "lines": [
+    {
+      "id": "bongcloud",
+      "title": "2.Ke2 (Bongcloud)",
+      "kind": "main",
+      "opening": "Bongcloud Attack",
+      "intro": "White moves the king.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Ke2",
+          "text": "The Bongcloud. White's king walks out. It's a joke move."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "d3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: open the center while White's king is stuck.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bc5, ...O-O and ...Re8. Open lines at the king.",
+        "them": "White will try to walk the king back to e1."
+      }
+    },
+    {
+      "id": "bongcloud-nc3",
+      "title": "2.Ke2 Nf6 3.Nc3 d5 4.exd5 Nxd5",
+      "kind": "variation",
+      "opening": "Bongcloud Attack",
+      "intro": "White guards e4 with Nc3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Ke2",
+          "text": "The Bongcloud. White's king walks out."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4 with the knight."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: open the center while White's king is in the way.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "exd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take back. The center is open and White's king is on e2.",
+          "hint": "Take back on d5 with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Bc5 and ...O-O, then ...Re8.",
+        "them": "White will try Ke1 to hide the king again."
+      }
+    }
+  ]
+}

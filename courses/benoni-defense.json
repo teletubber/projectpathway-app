@@ -1,0 +1,3321 @@
+{
+  "id": "benoni-defense",
+  "title": "Benoni Defense (as Black)",
+  "opening": "Benoni Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Modern Benoni starts 1.d4 Nf6 2.c4 c5 3.d5 e6. We swap on d5, then put the bishop on g7 and the rook on e8. White gets space, we get active pieces and a queenside pawn majority.",
+    "suits": "Players who want a sharp, unbalanced fight with Black against 1.d4.",
+    "keyIdeas": [
+      "Hit d5 with ...e6 and swap, then play ...d6.",
+      "Put the bishop on g7, castle and put the rook on e8.",
+      "Push ...a6 and ...b5 to use the queenside majority.",
+      "Bring a knight to c7 (via a6) or e5 (via d7).",
+      "Watch out for White's e5 push in the sharp lines."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: Classical, 9.O-O Re8 (Czerniak Defense)",
+      "kind": "main",
+      "group": "Classical: 6.e4 g6 7.Nf3",
+      "opening": "Benoni Defense: Classical Variation, Czerniak Defense",
+      "intro": "The main line. White has more space, but we have the long diagonal, the e-file and a queenside pawn majority.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7. From there it hits the long diagonal and backs up ...b5 later.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Classical Variation. White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Re8",
+          "text": "The Czerniak Defense. The idea: put the rook on the open e-file and hit e4.",
+          "hint": "Move your rook to e8.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd2",
+          "text": "The Tal Line. White guards e4 with the knight and gets ready for Nc4."
+        },
+        {
+          "san": "Na6",
+          "text": "The idea: develop and head for c7, where the knight backs up ...b5.",
+          "hint": "Develop your knight to a6.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn."
+        },
+        {
+          "san": "Nc7",
+          "text": "The idea: back up ...b5 and guard e8.",
+          "hint": "Move your knight to c7.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: guard c5 and get ready for ...Rb8, ...a6 and ...b5 later.",
+          "hint": "Push your b-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rb8, ...a6 and ...b5. Our play is on the queenside.",
+        "them": "White will play Nc4 and Bf4 to press on d6."
+      }
+    },
+    {
+      "id": "new-york",
+      "title": "8.h3 (New York Variation)",
+      "kind": "variation",
+      "group": "Classical: 6.e4 g6 7.Nf3",
+      "opening": "Benoni Defense: Classical Variation, New York Variation",
+      "intro": "White pushes h3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7. From there it hits the long diagonal and backs up ...b5 later.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Classical Variation. White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "The New York Variation. White stops ...Bg4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: offer the b-pawn. If White takes, we hit e4 with ...Nxe4 and the queen check on a5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "If Bxb5, play ...Nxe4 and ...Qa5+.",
+        "them": "White will take on b5 or castle."
+      }
+    },
+    {
+      "id": "averbakh-grivas",
+      "title": "8.Bg5 (Averbakh-Grivas Attack)",
+      "kind": "variation",
+      "group": "Classical: 6.e4 g6 7.Nf3",
+      "opening": "Benoni Defense: Classical Variation, Averbakh-Grivas Attack",
+      "intro": "White pins our knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7. From there it hits the long diagonal and backs up ...b5 later.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Classical Variation. White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "The Averbakh-Grivas Attack. White pins our knight."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: develop and swap the f3 knight, which guards e4 and d4.",
+          "hint": "Develop your bishop to g4.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Swap on f3 and play ...Nbd7 and ...O-O.",
+        "them": "White will play Be2 and O-O."
+      }
+    },
+    {
+      "id": "four-pawns",
+      "title": "7.f4 Bg7 8.Nf3 O-O (Four Pawns Attack)",
+      "kind": "variation",
+      "group": "Four Pawns Attack: 7.f4",
+      "opening": "Benoni Defense: Four Pawns Attack, Main Line",
+      "intro": "White pushes four pawns and plans e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7. From there it hits the long diagonal and backs up ...b5 later.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "f4",
+          "text": "The Pawn Storm Variation. White pushes four pawns."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and guard e5 against the push.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: hit e4 with the rook.",
+          "hint": "Move your rook to e8.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd2",
+          "text": "White guards e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space and free c5 for our knight.",
+          "hint": "Push your c-pawn to c4.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc5 and ...a5. The knight on c5 hits e4.",
+        "them": "White will push e5."
+      }
+    },
+    {
+      "id": "taimanov",
+      "title": "8.Bb5+ (Taimanov Variation)",
+      "kind": "variation",
+      "group": "Four Pawns Attack: 7.f4",
+      "opening": "Benoni Defense: Taimanov Variation",
+      "intro": "White checks on b5. This is one of the hardest lines for Black. The engine likes White, but the game is still long.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7. From there it hits the long diagonal and backs up ...b5 later.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "f4",
+          "text": "The Pawn Storm Variation. White pushes four pawns."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Bb5+",
+          "text": "The Taimanov Variation. White checks to stop our pieces from finding good squares."
+        },
+        {
+          "san": "Nfd7",
+          "text": "The idea: block with the knight. Blocking with the bishop lets e5 come.",
+          "hint": "Block with your f6 knight."
+        },
+        {
+          "san": "Be2",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "Qh4+",
+          "text": "The idea: check and make White weaken the kingside with g3.",
+          "hint": "Check with your queen on h4."
+        },
+        {
+          "san": "g3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qd8",
+          "text": "The idea: go back home. The g3 pawn is a new weakness.",
+          "hint": "Move your queen back to d8."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Na6 and ...Nc7, and ...Re8.",
+        "them": "White will castle and push f5 or e5."
+      }
+    },
+    {
+      "id": "mikenas",
+      "title": "8.e5 (Mikenas Variation)",
+      "kind": "variation",
+      "group": "Four Pawns Attack: 7.f4",
+      "opening": "Benoni Defense: Mikenas Variation",
+      "intro": "White pushes e5 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7. From there it hits the long diagonal and backs up ...b5 later.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "f4",
+          "text": "The Pawn Storm Variation. White pushes four pawns."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "e5",
+          "text": "The Mikenas Variation. White pushes e5 at once."
+        },
+        {
+          "san": "Nfd7",
+          "text": "The idea: step back. White's pawns are far forward and can become weak.",
+          "hint": "Move your knight to d7."
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards e5."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Take on e5 and hit the d5 pawn.",
+        "them": "White will play Be2 and O-O."
+      }
+    },
+    {
+      "id": "f3-be3",
+      "title": "7.f3 Bg7 8.Be3",
+      "kind": "variation",
+      "group": "White guards e4 with 7.f3",
+      "opening": "Benoni Defense: King's Pawn Line, with Be3",
+      "intro": "White guards e4 with f3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7. From there it hits the long diagonal and backs up ...b5 later.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn, like the Sämisch."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qd2",
+          "text": "White connects queen and bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the e-file.",
+          "hint": "Move your rook to e8."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7 and ...Rb8, then ...b5.",
+        "them": "White will play Be2 and Nge2."
+      }
+    },
+    {
+      "id": "f3-bg5",
+      "title": "8.Bg5",
+      "kind": "variation",
+      "group": "White guards e4 with 7.f3",
+      "opening": "Benoni Defense: King's Pawn Line, with Bg5",
+      "intro": "White pins our knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7. From there it hits the long diagonal and backs up ...b5 later.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn, like the Sämisch."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qd2",
+          "text": "White connects queen and bishop."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Qc7",
+          "text": "The idea: connect the rooks and get ready for ...c4.",
+          "hint": "Move your queen to c7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7 and ...c4.",
+        "them": "White will play Be2 and Bh6."
+      }
+    },
+    {
+      "id": "f3-nge2",
+      "title": "8.Nge2",
+      "kind": "variation",
+      "group": "White guards e4 with 7.f3",
+      "opening": "Benoni Defense: King's Pawn Line, with Nge2",
+      "intro": "White's knight goes to e2 and g3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7. From there it hits the long diagonal and backs up ...b5 later.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "f3",
+          "text": "White guards e4 with a pawn, like the Sämisch."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Nge2",
+          "text": "White's knight heads for g3."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Ng3",
+          "text": "White's knight guards e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and head for e5.",
+          "hint": "Develop your queenside knight to d7.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ne5 and ...a6.",
+        "them": "White will play Be2 and O-O."
+      }
+    },
+    {
+      "id": "fianchetto",
+      "title": "7.g3 (Fianchetto Variation)",
+      "kind": "variation",
+      "group": "Quiet: 6.Nf3 g6",
+      "opening": "Benoni Defense: Fianchetto Variation, Hastings Defense, Main Line",
+      "intro": "White fianchettoes.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "The Fianchetto Variation. White's bishop will go to g2."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and head for e5 or c5.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "Nd2",
+          "text": "White's knight heads for c4."
+        },
+        {
+          "san": "Re8",
+          "text": "The Hastings Defense main line. The idea: put the rook on the e-file.",
+          "hint": "Move your rook to e8."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rb8 and ...Ne5, then ...b5.",
+        "them": "White will play Nc4 and h3."
+      }
+    },
+    {
+      "id": "knights-tour",
+      "title": "7.Nd2 (Knight's Tour Variation)",
+      "kind": "variation",
+      "group": "Quiet: 6.Nf3 g6",
+      "opening": "Benoni Defense: Knight's Tour Variation",
+      "intro": "White's knight goes via d2 to c4. The engine likes White a bit.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nd2",
+          "text": "The Knight's Tour Variation. White's knight heads for c4 to hit d6."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "e4",
+          "text": "White builds the center."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: hit e4.",
+          "hint": "Move your rook to e8.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Na6 and ...Nc7, then ...b5.",
+        "them": "White will castle and play f3 and Nc4."
+      }
+    },
+    {
+      "id": "uhlmann",
+      "title": "7.Bg5 (Uhlmann Variation)",
+      "kind": "variation",
+      "group": "Quiet: 6.Nf3 g6",
+      "opening": "Benoni Defense: Uhlmann Variation",
+      "intro": "White pins our knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The Modern Benoni. The idea: hit d5 and open the e-file for our rook.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap pawns. White's d5 pawn is now alone in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop d6 and open the c8 bishop. Our plan is ...g6, ...Bg7, ...O-O and ...Re8.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Uhlmann Variation. White pins our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bh4",
+          "text": "White keeps the pin."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: break the pin.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "h4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg3",
+          "text": "White steps back."
+        },
+        {
+          "san": "Nh5",
+          "text": "The idea: go for the g3 bishop and win the bishop pair.",
+          "hint": "Move your knight to h5.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "g3",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on g3, then play ...Bg7 and ...Nd7.",
+        "them": "White will play Nd2 and e4."
+      }
+    },
+    {
+      "id": "weenink",
+      "title": "3.dxc5 e6 (Weenink Variation)",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Benoni Defense: Weenink Variation",
+      "intro": "White takes on c5 instead of pushing d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. If White pushes past with d5, we get a Benoni.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "e6",
+          "text": "The Weenink Variation. The idea: open the bishop and win the pawn back.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxc5",
+          "text": "The idea: take the pawn back.",
+          "hint": "Take back on c5 with your bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...b6.",
+        "them": "White will play a3 and b4."
+      }
+    },
+    {
+      "id": "old-benoni-zilbermints",
+      "title": "2.b4 (Zilbermints-Benoni Gambit)",
+      "kind": "variation",
+      "opening": "Benoni Defense: Zilbermints-Benoni Gambit",
+      "intro": "White gives the b-pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. The idea: hit d4 from the side at once.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "b4",
+          "text": "The Zilbermints-Benoni Gambit. White gives a pawn."
+        },
+        {
+          "san": "cxb4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the b4 pawn."
+        },
+        {
+          "san": "a3",
+          "text": "White offers another pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center. We don't need to grab more pawns.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 and ...Nc6.",
+        "them": "White will take on b4 and play Bb2."
+      },
+      "group": "Reached from other openings"
+    },
+    {
+      "id": "old-benoni-tamarkin",
+      "title": "2.Nf3 cxd4 3.b4 e5 (Tamarkin Countergambit)",
+      "kind": "variation",
+      "opening": "Benoni Defense: Zilbermints-Benoni Gambit, Tamarkin Countergambit",
+      "intro": "White offers the b-pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. The idea: hit d4 from the side at once.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "b4",
+          "text": "The Zilbermints-Benoni Gambit. White offers a pawn."
+        },
+        {
+          "san": "e5",
+          "text": "The Tamarkin Countergambit. The idea: guard d4 and grab the center.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White guards b4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and back up the center pawns.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 and ...Nf6. We are a pawn up.",
+        "them": "White will try to win the d4 pawn back."
+      },
+      "group": "Reached from other openings"
+    },
+    {
+      "id": "n-beki",
+      "title": "1.d4 c5 2.d5 Nf6 3.Nf3 (Benoni-Indian)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Benoni Defense: Benoni-Indian Defense, Kingside Move Order",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4 at once.",
+          "hint": "Strike at d4 with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White gains space."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit d5.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops without c4."
+        },
+        {
+          "san": "b5",
+          "text": "Take the space c4 would have covered.",
+          "hint": "Push the b-pawn two steps.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White hits the knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "Hit the bishop back.",
+          "hint": "Move the knight to hit the bishop.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bh4",
+          "text": "White steps back."
+        },
+        {
+          "san": "Bb7",
+          "text": "Hit d5.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hit d5 and play ...Qa5+ or ...e6.",
+        "them": "White plays a4 to break the wing."
+      }
+    },
+    {
+      "id": "n-bear",
+      "title": "Classical: 9...a6 10.a4 Bg4 (Argentine)",
+      "kind": "variation",
+      "group": "Classical: 6.e4 g6 7.Nf3",
+      "opening": "Benoni Defense: Classical Variation, Argentine Counterattack",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6",
+          "text": "Another way into the Benoni.",
+          "hint": "Make a small center move first.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "Now strike.",
+          "hint": "Strike at d4 with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White gains space."
+        },
+        {
+          "san": "exd5",
+          "text": "Trade to open the e-file.",
+          "hint": "Take on d5.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "Hold the center.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "a6",
+          "text": "Plan ...b5.",
+          "hint": "Make a small wing move.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops it."
+        },
+        {
+          "san": "Bg4",
+          "text": "Trade the bishop, which has no great square.",
+          "hint": "Pin the knight on f3.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White hits d6."
+        },
+        {
+          "san": "Re8",
+          "text": "Hit e4.",
+          "hint": "Bring a rook to the e-file.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nd2",
+          "text": "White guards e4 and offers a trade."
+        },
+        {
+          "san": "Bxe2",
+          "text": "Trade.",
+          "hint": "Trade bishops.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e2"
+            }
+          ]
+        },
+        {
+          "san": "Qxe2",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nh5",
+          "text": "Hit the bishop.",
+          "hint": "Hit the bishop with the knight.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "f4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nd7 and ...f5 or ...b5.",
+        "them": "White plays Be3 and f4 with space."
+      }
+    },
+    {
+      "id": "n-befu",
+      "title": "Classical: 9...a6 10.a4 (Full Line)",
+      "kind": "variation",
+      "group": "Classical: 6.e4 g6 7.Nf3",
+      "opening": "Benoni Defense: Classical Variation, Full Line",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "exd5"
+        },
+        {
+          "san": "cxd5"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Be2"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "a6",
+          "text": "Plan ...b5.",
+          "hint": "Make a small wing move.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "White stops it."
+        },
+        {
+          "san": "Bg4",
+          "text": "Trade the bishop, which has no great square.",
+          "hint": "Pin the knight on f3.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White hits d6."
+        },
+        {
+          "san": "Bxf3",
+          "text": "Trade at once so White can't avoid it.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Bxf3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qe7",
+          "text": "Guard d6 and hit e4.",
+          "hint": "Bring the queen up one step.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7-e5 and ...Rfe8.",
+        "them": "White pushes e5 with two bishops."
+      }
+    },
+    {
+      "id": "n-behd",
+      "title": "Fianchetto: 9...Nbd7 (Hastings)",
+      "kind": "variation",
+      "group": "White plays g3: the Fianchetto",
+      "opening": "Benoni Defense: Fianchetto Variation, Hastings Defense",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "g3",
+          "text": "White plans Bg2."
+        },
+        {
+          "san": "c5",
+          "text": "Strike.",
+          "hint": "Strike at d4 with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White gains space."
+        },
+        {
+          "san": "exd5",
+          "text": "Trade to open the e-file.",
+          "hint": "Take on d5.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "Hold the center.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "Bg7",
+          "text": "So do we.",
+          "hint": "Finish your fianchetto.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Support ...Ne5 and ...b5.",
+          "hint": "Develop the other knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White hits d6."
+        },
+        {
+          "san": "Qe7",
+          "text": "Guard it.",
+          "hint": "Guard d6 with the queen.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...a6, ...Rb8 and ...b5.",
+        "them": "White plays a4 and Re1 for e4."
+      }
+    },
+    {
+      "id": "n-befs",
+      "title": "1.d4 e6 2.c4 c5 3.d5: ...Bg7 and ...Ne7",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Benoni Defense: Franco-Sicilian Hybrid",
+      "intro": "The knight goes to e7 so the f-pawn can move. White has a clear space edge.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6",
+          "text": "A flexible first move.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White takes space."
+        },
+        {
+          "san": "c5",
+          "text": "Strike.",
+          "hint": "Strike at d4 with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White gains space."
+        },
+        {
+          "san": "exd5",
+          "text": "Trade.",
+          "hint": "Take on d5.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "Hold the center.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Ne7",
+          "text": "Keep the f-pawn free. ...Nf6 is the usual move.",
+          "hint": "Develop the king's knight one step.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g6"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "f5",
+          "text": "Hit e4.",
+          "hint": "Hit e4 with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hit the center and use the long diagonal.",
+        "them": "White uses the space and e6."
+      }
+    },
+    {
+      "id": "n-befb",
+      "title": "1.e4 e6 2.d4 c5 3.d5 (French Benoni)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Benoni Defense: French Benoni",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White starts with the king's pawn."
+        },
+        {
+          "san": "e6",
+          "text": "Start like a French Defense.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "Strike with the c-pawn instead of the d-pawn.",
+          "hint": "Strike at d4 from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White gains space."
+        },
+        {
+          "san": "exd5",
+          "text": "Open the e-file.",
+          "hint": "Take on d5.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "Hold the center.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Be7",
+          "text": "Get ready to castle.",
+          "hint": "Develop your bishop quietly.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "g8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and trade pieces with ...Bg4.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "n-beha",
+      "title": "1.d4 Nf6 2.Nf3 c5 3.d5 c4 (Hawk)",
+      "kind": "variation",
+      "group": "Our other tries",
+      "opening": "Benoni Defense: Hawk Variation",
+      "intro": "We take b3 and d3 from White's pawns, but lose too much time. 3...b5 or 3...e6 is better.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops without c4."
+        },
+        {
+          "san": "c5",
+          "text": "Strike.",
+          "hint": "Strike at d4 with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White gains space."
+        },
+        {
+          "san": "c4",
+          "text": "Push on to cramp White's queenside.",
+          "hint": "This line shows an odd pawn push.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "c4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and plans e4."
+        },
+        {
+          "san": "Qa5",
+          "text": "Guard c4 from behind and pin the knight.",
+          "hint": "Bring the queen to the side.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nd2",
+          "text": "White guards e4 and hits c4."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Take the center pawn. The knight on c3 is pinned.",
+          "hint": "Use the pin on the knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold the pawn and step back when chased.",
+        "them": "White gains time with Nxc4 and e4."
+      }
+    },
+    {
+      "id": "n-behr",
+      "title": "2.c4 c5 3.d5 d6 (Hromádka)",
+      "kind": "variation",
+      "group": "Our other tries",
+      "opening": "Benoni Defense: Hromádka System",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "d6",
+          "text": "Keep the center closed for now.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "e6",
+          "text": "Now hit the center.",
+          "hint": "Hit d5 with a small pawn move.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Trade on d5 and play a Benoni.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "n-besi",
+      "title": "2.c4 c5 3.d5 e5 4.Nc3 d6 5.e4 g6 (King's Indian System)",
+      "kind": "variation",
+      "group": "Our other tries",
+      "opening": "Benoni Defense: King's Indian System",
+      "intro": "A closed game. White has more space, and we wait for ...f5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e5",
+          "text": "Close the center. The Czech Benoni.",
+          "hint": "Block the center with the e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "Hold e5.",
+          "hint": "Support e5 with a pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes space."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Ne8",
+          "text": "Prepare ...f5.",
+          "hint": "Step the knight back to free the f-pawn.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "f5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push ...f5.",
+        "them": "White pushes b4 or attacks with Bg5."
+      }
+    },
+    {
+      "id": "n-besn",
+      "title": "5...Bd6 (Snake)",
+      "kind": "variation",
+      "group": "Our other tries",
+      "opening": "Benoni Defense: Modern Variation, Snake Variation",
+      "intro": "The bishop snakes its way to c7 and a5. Tricky, but a bit slow.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "exd5"
+        },
+        {
+          "san": "cxd5"
+        },
+        {
+          "san": "Bd6",
+          "text": "Head for c7 and a5.",
+          "hint": "Bring the bishop out in front of the d-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "c7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Re8",
+          "text": "Hit e4.",
+          "hint": "Bring a rook to the e-file.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White lets the pawn go for quick play."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Take it.",
+          "hint": "Take the center pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes."
+        },
+        {
+          "san": "Rxe4",
+          "text": "Take back.",
+          "hint": "Take back with the rook.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        }
+      ],
+      "plans": {
+        "us": "Step back with the rook and play ...Bc7 and ...d6.",
+        "them": "White has more space and pushes e5."
+      }
+    },
+    {
+      "id": "n-besc",
+      "title": "1.d4 c5 2.d5 d6 3.Nc3 g6 (Schmid)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Benoni Defense: Old Benoni, Schmid Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "d6",
+          "text": "Hold e5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Na6-c7 and ...b5.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "n-besl",
+      "title": "1.d4 c5 2.d5 Na6 (Snail)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Benoni Defense: Snail Variation",
+      "intro": "A slow start, like its name. White gets the center for free.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Na6",
+          "text": "Head for c7 right away.",
+          "hint": "Bring the knight to the side.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "Hold e5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White takes more."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, castle and hit the center with ...e6.",
+        "them": "White has a big center."
+      }
+    },
+    {
+      "id": "n-bewo",
+      "title": "1.d4 c5 2.d5 Nf6 3.Nc3 Qa5 (Woozle)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Benoni Defense: Woozle",
+      "intro": "Named after a creature from the Winnie-the-Pooh books. The queen goes out early to stop e4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nc3",
+          "text": "White plans e4."
+        },
+        {
+          "san": "Qa5",
+          "text": "Pin the knight to fight e4.",
+          "hint": "Bring the queen to the side.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Bd2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "d6",
+          "text": "Hold e5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "Plan ...Bg7.",
+          "hint": "Prepare to fianchetto.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and trade with ...Bg4.",
+        "them": "White gains time on the queen."
+      }
+    }
+  ]
+}

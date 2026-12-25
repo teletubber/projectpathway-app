@@ -1,0 +1,2398 @@
+{
+  "id": "bird-black",
+  "title": "Bird Opening (as Black)",
+  "opening": "Bird Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "Against 1.f4 we have two choices: the solid 1...d5, or From's Gambit 1...e5, which is full of fast traps.",
+    "suits": "Solid players (1...d5) and attackers who like traps (1...e5).",
+    "keyIdeas": [
+      "1...d5 takes the center. Then fianchetto with ...g6 and ...Bg7.",
+      "From's Gambit gives pawns for open lines to White's king.",
+      "In From's Gambit, watch the e1-h4 diagonal: ...Qh4+ and ...Bg3 are the big threats.",
+      "If White plays e4, take with check on h4.",
+      "If White turns it into a King's Gambit, take on f4 and guard it with ...g5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "d5-e3",
+      "title": "1...d5 2.Nf3 Nf6 3.e3 g6",
+      "kind": "main",
+      "group": "1...d5: the solid way",
+      "opening": "Bird Opening: Dutch Variation",
+      "intro": "Against the Bird we take the center with ...d5 and fianchetto. Our bishop on g7 fights White's on b2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center. This is the safest answer.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e3",
+          "text": "White opens the light bishop."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put our bishop on g7, where it bites on e5 and the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "b3",
+          "text": "White gets ready for Bb2."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Bb2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d4 to block White's bishop, or ...Bf5 and ...Qc7.",
+        "them": "White will play Ne5 and Bf3."
+      }
+    },
+    {
+      "id": "d5-g3",
+      "title": "3.g3 g6 4.Bg2 Bg7 5.O-O O-O 6.d3 c5",
+      "kind": "variation",
+      "group": "1...d5: the solid way",
+      "opening": "Bird Opening: Dutch Variation",
+      "intro": "White plays g3 and Bg2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center. This is the safest answer.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "g3",
+          "text": "White plays a Leningrad set-up."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: copy White.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "d3",
+          "text": "White gets ready for e4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...d4 to grab more space.",
+        "them": "White will play Qe1 and e4."
+      }
+    },
+    {
+      "id": "d5-b3",
+      "title": "2.b3 Bg4",
+      "kind": "variation",
+      "group": "1...d5: the solid way",
+      "opening": "Bird Opening: Dutch Variation",
+      "intro": "White plays 2.b3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center. This is the safest answer.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "b3",
+          "text": "White gets ready for Bb2."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: bring the bishop out before ...e6.",
+          "hint": "Develop your bishop to g4."
+        },
+        {
+          "san": "h3",
+          "text": "White asks the bishop."
+        },
+        {
+          "san": "Bh5",
+          "text": "The idea: keep the bishop on the diagonal.",
+          "hint": "Move your bishop to h5."
+        },
+        {
+          "san": "g4",
+          "text": "White chases it again."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open our dark bishop. If White plays gxh5, we play ...Qh4+.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg6",
+          "text": "The idea: step back.",
+          "hint": "Move your bishop to g6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...h5 to break up White's kingside.",
+        "them": "White will play e3 and Bb2."
+      }
+    },
+    {
+      "id": "williams",
+      "title": "2.e4? dxe4 3.Nc3 Nf6 4.d3 Bf5",
+      "kind": "variation",
+      "group": "1...d5: the solid way",
+      "opening": "Bird Opening: Williams Gambit",
+      "intro": "White gambits with 2.e4. We take and guard the pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center. This is the safest answer.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e4",
+          "text": "White offers a pawn. This is the Williams Gambit."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "White hits e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: guard e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White hits e4 again."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: guard e4 again.",
+          "hint": "Develop your bishop to f5.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6, ...Bb4 and ...exd3. We stay a pawn up.",
+        "them": "White will play Be3 and take on e4."
+      }
+    },
+    {
+      "id": "lasker",
+      "title": "4.Nf3 g5 5.g3 g4 6.Nh4 Be7 (Lasker Variation)",
+      "kind": "variation",
+      "group": "1...e5: From's Gambit and its traps",
+      "opening": "Bird Opening: From's Gambit, Lasker Variation",
+      "intro": "From's Gambit: two pawns for open lines and fast attacks. The main line goes 4.Nf3 g5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: offer a pawn to open lines toward White's king. This is From's Gambit.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: offer a second pawn to open the bishop's path to g3.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "exd6",
+          "text": "White takes."
+        },
+        {
+          "san": "Bxd6",
+          "text": "The idea: take back. Our bishop aims at g3 and h2, right at White's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "g3"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards h4 so our queen can't check there."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: threaten ...g4, which chases the knight away from h4.",
+          "hint": "Push your g-pawn two squares."
+        },
+        {
+          "san": "g3",
+          "text": "White stops ...Bg3+ for good."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: kick the knight.",
+          "hint": "Push your g-pawn to g4."
+        },
+        {
+          "san": "Nh4",
+          "text": "The knight goes to the edge."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: hit the knight on h4.",
+          "hint": "Move your bishop to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "Ng2",
+          "text": "The knight steps back."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: push the h-pawn to open the h-file at White's king.",
+          "hint": "Push your h-pawn two squares."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: keep pushing.",
+          "hint": "Push your h-pawn to h4."
+        }
+      ],
+      "plans": {
+        "us": "Take on g3 and use the open h-file. Then play ...Nc6 and ...Bf5.",
+        "them": "White will play Bf4 and Qd3, and try to keep the extra pawn."
+      }
+    },
+    {
+      "id": "lasker-d4",
+      "title": "5.d4 g4 6.Ne5 Bxe5 7.dxe5 Qxd1+",
+      "kind": "variation",
+      "group": "1...e5: From's Gambit and its traps",
+      "opening": "Bird Opening: From's Gambit, Lasker Variation",
+      "intro": "White plays 5.d4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: offer a pawn to open lines toward White's king. This is From's Gambit.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: offer a second pawn to open the bishop's path to g3.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "exd6",
+          "text": "White takes."
+        },
+        {
+          "san": "Bxd6",
+          "text": "The idea: take back. Our bishop aims at g3 and h2, right at White's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "g3"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards h4 so our queen can't check there."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: threaten ...g4, which chases the knight away from h4.",
+          "hint": "Push your g-pawn two squares."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: kick the knight.",
+          "hint": "Push your g-pawn to g4."
+        },
+        {
+          "san": "Ne5",
+          "text": "The knight jumps to the center."
+        },
+        {
+          "san": "Bxe5",
+          "text": "The idea: swap our bishop for the knight.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qxd1+",
+          "text": "The idea: swap queens with check. White's king loses the right to castle.",
+          "hint": "Take on d1 with check."
+        },
+        {
+          "san": "Kxd1",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit e5. We will win one pawn back.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be6, ...O-O-O and ...Nxe5. The endgame is about equal.",
+        "them": "White will play Bf4 and Nc3 to guard e5."
+      }
+    },
+    {
+      "id": "trap-h3",
+      "title": "4.Nf3 g5 5.h3?? Bg3# (trap)",
+      "kind": "variation",
+      "group": "1...e5: From's Gambit and its traps",
+      "trapFor": "us",
+      "opening": "Bird Opening: From's Gambit, Lasker Variation",
+      "intro": "A trap: if White plays 5.h3, mate in one.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: offer a pawn to open lines toward White's king. This is From's Gambit.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: offer a second pawn to open the bishop's path to g3.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "exd6",
+          "text": "White takes."
+        },
+        {
+          "san": "Bxd6",
+          "text": "The idea: take back. Our bishop aims at g3 and h2, right at White's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "g3"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards h4 so our queen can't check there."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: threaten ...g4, which chases the knight away from h4.",
+          "hint": "Push your g-pawn two squares."
+        },
+        {
+          "san": "h3",
+          "text": "White makes a mistake: this opens the e1-h4 diagonal."
+        },
+        {
+          "san": "Bg3#",
+          "text": "The idea: checkmate! The bishop checks and nothing can block or take it.",
+          "hint": "Move your bishop to g3."
+        }
+      ],
+      "plans": {
+        "us": "Game over.",
+        "them": "White lost."
+      }
+    },
+    {
+      "id": "trap-nc3",
+      "title": "4.Nc3?? Qh4+ 5.g3 Bxg3+ 6.hxg3 Qxg3# (trap)",
+      "kind": "variation",
+      "group": "1...e5: From's Gambit and its traps",
+      "trapFor": "us",
+      "opening": "Bird Opening: From's Gambit",
+      "intro": "A trap: if White doesn't play Nf3, ...Qh4+ is crushing.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: offer a pawn to open lines toward White's king. This is From's Gambit.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: offer a second pawn to open the bishop's path to g3.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "exd6",
+          "text": "White takes."
+        },
+        {
+          "san": "Bxd6",
+          "text": "The idea: take back. Our bishop aims at g3 and h2, right at White's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "g3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops, but forgets to guard h4."
+        },
+        {
+          "san": "Qh4+",
+          "text": "The idea: check! The queen comes in on the open diagonal.",
+          "hint": "Move your queen to h4 with check."
+        },
+        {
+          "san": "g3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Bxg3+",
+          "text": "The idea: take with check.",
+          "hint": "Take on g3 with check."
+        },
+        {
+          "san": "hxg3",
+          "text": "White takes our bishop."
+        },
+        {
+          "san": "Qxg3#",
+          "text": "The idea: checkmate!",
+          "hint": "Take on g3 with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Game over.",
+        "them": "White lost."
+      }
+    },
+    {
+      "id": "trap-e4",
+      "title": "3.e4? Qh4+ (trap)",
+      "kind": "variation",
+      "group": "1...e5: From's Gambit and its traps",
+      "trapFor": "us",
+      "opening": "Bird Opening: From's Gambit",
+      "intro": "A trap: 3.e4 lets our queen in.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: offer a pawn to open lines toward White's king. This is From's Gambit.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: offer a second pawn to open the bishop's path to g3.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White grabs the center, but opens the king."
+        },
+        {
+          "san": "Qh4+",
+          "text": "The idea: check!",
+          "hint": "Move your queen to h4 with check."
+        },
+        {
+          "san": "Ke2",
+          "text": "The king has to walk."
+        },
+        {
+          "san": "Qxe4+",
+          "text": "The idea: take e4 with check.",
+          "hint": "Take on e4 with check."
+        },
+        {
+          "san": "Kf2",
+          "text": "The king moves."
+        },
+        {
+          "san": "Qd4+",
+          "text": "The idea: keep checking.",
+          "hint": "Move your queen to d4 with check."
+        },
+        {
+          "san": "Ke1",
+          "text": "The king goes back."
+        },
+        {
+          "san": "Qh4+",
+          "text": "The idea: check again.",
+          "hint": "Move your queen to h4 with check."
+        },
+        {
+          "san": "g3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qe4+",
+          "text": "The idea: check and hit the rook on h1.",
+          "hint": "Move your queen to e4 with check.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "h1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on h1 next. White's king is a wreck.",
+        "them": "White will play Qe2 to block."
+      }
+    },
+    {
+      "id": "kings-gambit",
+      "title": "2.e4 exf4 3.Nf3 g5 (King's Gambit)",
+      "kind": "variation",
+      "group": "1...e5: From's Gambit and its traps",
+      "opening": "King's Gambit Accepted",
+      "intro": "White plays 2.e4. Now it's a King's Gambit Accepted.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: offer a pawn to open lines toward White's king. This is From's Gambit.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "e4",
+          "text": "White turns it into a King's Gambit."
+        },
+        {
+          "san": "exf4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on f4."
+        },
+        {
+          "san": "Nf3",
+          "text": "White stops ...Qh4+."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: guard the f4 pawn.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7, ...d6 and ...h6. Keep the extra pawn.",
+        "them": "White will play d4, h4 and Bc4."
+      }
+    },
+    {
+      "id": "from-nf3",
+      "title": "2.Nf3 e4 3.Nd4 c5 4.Nb3 d5",
+      "kind": "variation",
+      "group": "1...e5: From's Gambit and its traps",
+      "opening": "Bird Opening: From's Gambit",
+      "intro": "White plays 2.Nf3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "The Bird Opening. White grabs e5."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: offer a pawn to open lines toward White's king. This is From's Gambit.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops instead of taking."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: kick the knight.",
+          "hint": "Push your e-pawn to e4."
+        },
+        {
+          "san": "Nd4",
+          "text": "The knight jumps to d4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: kick it again.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nb3",
+          "text": "The knight goes back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: build a big center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...Nc6 and ...Be7. We have lots of space.",
+        "them": "White will play d3 and e3."
+      }
+    },
+    {
+      "id": "sicilian-defense-two-f4-batavo",
+      "title": "2.f4 d5 3.Nf3 dxe4 (Batavo Gambit)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Bird Opening: Dutch Variation, Batavo Gambit",
+      "intro": "White lets us take e4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White puts a pawn in the center."
+        },
+        {
+          "san": "c5",
+          "text": "The Sicilian. The idea: fight for the center from the side. Our c-pawn controls d4, and if White plays d4 we swap it for White's d-pawn. That leaves us with two center pawns (d and e) against one, and a half-open c-file for our rooks.",
+          "hint": "Answer 1.e4 by fighting for d4 with a pawn from the side."
+        },
+        {
+          "san": "f4",
+          "text": "The Grand Prix Attack without Nc3. White wants a kingside attack."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit e4 at once. White's f4 left e4 and the king weak.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and lets us take e4."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the pawn. White gets nothing for it.",
+          "hint": "Take on e4 with your d-pawn."
+        },
+        {
+          "san": "Ng5",
+          "text": "White hits e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: guard e4 with a developing move.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White hits e4 again."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: guard e4 once more.",
+          "hint": "Develop your bishop to f5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...e6 and ...h6. Keep the extra pawn.",
+        "them": "White will play Bb5+ and Qe2 to win e4 back."
+      }
+    },
+    {
+      "id": "z-dudw",
+      "title": "1.f4 d5 2.g4? (Dudweiler Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Dutch Variation, Dudweiler Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Put a pawn in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "g4",
+          "text": "White gives a pawn for nothing."
+        },
+        {
+          "san": "Bxg4",
+          "text": "Take it.",
+          "hint": "Take the free pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White hits d5 and hopes for tricks."
+        },
+        {
+          "san": "e6",
+          "text": "Guard d5.",
+          "hint": "Support d5.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Nf6 and ...Be7. We are a pawn up.",
+        "them": "White plays c4 and hits d5 and b7."
+      }
+    },
+    {
+      "id": "z-sturm",
+      "title": "1.f4 d5 2.c4 (Sturm Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Sturm Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4",
+          "text": "White offers a wing pawn."
+        },
+        {
+          "san": "e5",
+          "text": "Hit back in the center.",
+          "hint": "Strike with your other center pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d4",
+          "text": "Take space. e5 will fall later.",
+          "hint": "Push past and cramp White.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c3"
+            },
+            {
+              "from": "d4",
+              "to": "e3"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White holds e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Hit e5.",
+          "hint": "Develop and hit e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win e5 back and attack the open king.",
+        "them": "White tries to finish developing."
+      }
+    },
+    {
+      "id": "z-thomas",
+      "title": "1.f4 d5 2.b3 Nf6 3.Bb2 d4 4.Nf3 c5 5.e3 (Thomas Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Thomas Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "b3",
+          "text": "White plans Bb2."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bb2",
+          "text": "White aims at e5."
+        },
+        {
+          "san": "d4",
+          "text": "Shut the bishop out.",
+          "hint": "Block the long diagonal with a pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "b2"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits d4."
+        },
+        {
+          "san": "c5",
+          "text": "Guard it.",
+          "hint": "Support d4 with a pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White breaks our wall."
+        },
+        {
+          "san": "Nc6",
+          "text": "Guard d4 again.",
+          "hint": "Develop and guard d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold d4 or swap it for e3.",
+        "them": "White opens the diagonal for the b2 bishop."
+      }
+    },
+    {
+      "id": "z-willz",
+      "title": "1.f4 d5 2.e4? dxe4 3.Nc3 Nf6 4.Nge2 (Williams-Zilbermints)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Williams-Zilbermints Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e4",
+          "text": "White gives a center pawn."
+        },
+        {
+          "san": "dxe4",
+          "text": "Take it.",
+          "hint": "Take the free pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White hits e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Guard it.",
+          "hint": "Develop and guard e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nge2",
+          "text": "White heads for g3."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Develop your other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Ng3",
+          "text": "White attacks e4 again."
+        },
+        {
+          "san": "Bg4",
+          "text": "Hit the queen.",
+          "hint": "Develop and hit the queen.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "d1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Swap bishops and keep the extra pawn.",
+        "them": "White wins e4 back at best."
+      }
+    },
+    {
+      "id": "z-bahr",
+      "title": "From's Gambit: 2.Nc3 (Bahr Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: From's Gambit, Bahr Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "e5",
+          "text": "From's Gambit: hit f4 at once.",
+          "hint": "Strike at f4.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ],
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "Nc3",
+          "text": "White declines and develops."
+        },
+        {
+          "san": "exf4",
+          "text": "Take.",
+          "hint": "Take the f-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White stops the check on h4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 and ...Bb4 and keep the pawn.",
+        "them": "White builds with d4 and takes f4."
+      }
+    },
+    {
+      "id": "z-langheld",
+      "title": "From's Gambit: 3...Nf6 (Langheld Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: From's Gambit, Langheld Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d6",
+          "text": "Offer the pawn for quick development.",
+          "hint": "Open lines for your bishops.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd6",
+          "text": "White takes."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop first.",
+          "hint": "Develop a knight before taking back.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White guards h2."
+        },
+        {
+          "san": "Bxd6",
+          "text": "Now take.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "d6"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "h5",
+          "text": "Attack g3.",
+          "hint": "Start a pawn attack on the king side.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push ...h4 and open the h-file.",
+        "them": "White plays d4 and holds the extra pawn."
+      }
+    },
+    {
+      "id": "z-lipke",
+      "title": "From's Gambit: 4...Bxd6 5.Nf3 Nh6 (Lipke)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: From's Gambit, Lipke Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "fxe5"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "exd6"
+        },
+        {
+          "san": "Bxd6",
+          "text": "Take back and threaten ...Qh4+.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "g3"
+            },
+            {
+              "from": "d8",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White stops the check."
+        },
+        {
+          "san": "Nh6",
+          "text": "Head for g4.",
+          "hint": "Bring the knight toward g4.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Ng4",
+          "text": "Hit h2 and e3.",
+          "hint": "Jump forward and aim at h2.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "h2"
+            },
+            {
+              "from": "g4",
+              "to": "e3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Attack h2 or jump to e3.",
+        "them": "White builds a big center with e4."
+      }
+    },
+    {
+      "id": "z-hobbsb",
+      "title": "1.f4 g5? (Hobbs Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Hobbs Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "g5",
+          "text": "Give a wing pawn. 1...d5 is better.",
+          "hint": "Offer your g-pawn.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "fxg5",
+          "text": "White takes."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Take the center in return.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Develop and prepare a center push.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Build with ...e5 and attack the king side.",
+        "them": "White holds the extra pawn."
+      }
+    },
+    {
+      "id": "z-hobbsz",
+      "title": "1.f4 h6 2.Nf3 g5 (Hobbs-Zilbermints)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Hobbs-Zilbermints Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "h6",
+          "text": "Prepare ...g5. It is slow.",
+          "hint": "Prepare a wing push.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g5",
+          "text": "Attack f4.",
+          "hint": "Attack f4 from the side.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g4",
+          "text": "Hit the knight.",
+          "hint": "Chase the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "White jumps in."
+        },
+        {
+          "san": "h5",
+          "text": "Guard g4.",
+          "hint": "Guard g4 with a pawn.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "g4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Chase the knight with ...d6 and ...f6.",
+        "them": "White is better developed."
+      }
+    },
+    {
+      "id": "z-laskerb",
+      "title": "1.f4 e5 2.fxe5 f6 (Lasker Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Lasker Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "fxe5"
+        },
+        {
+          "san": "f6",
+          "text": "Offer more. 2...d6 is better.",
+          "hint": "Attack e5 from the side.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Develop and hit e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "fxe5",
+          "text": "Take back.",
+          "hint": "Take the pawn back.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Nf6 and ...Bc5.",
+        "them": "White plays Bc4 against our open king."
+      }
+    },
+    {
+      "id": "z-platz",
+      "title": "1.f4 e5 2.fxe5 Ne7 (Platz Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Platz Gambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "fxe5"
+        },
+        {
+          "san": "Ne7",
+          "text": "Head for g6 to win e5.",
+          "hint": "Bring the knight toward g6.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g6"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "d4",
+          "text": "White guards."
+        },
+        {
+          "san": "Ng6",
+          "text": "Eye e5 and h4.",
+          "hint": "Aim at e5 and h4.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "e5"
+            },
+            {
+              "from": "g6",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards again."
+        },
+        {
+          "san": "d6",
+          "text": "Open lines.",
+          "hint": "Hit e5 with a pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win e5 back and use the h4 square.",
+        "them": "White has the center and an extra pawn."
+      }
+    },
+    {
+      "id": "z-schlecht",
+      "title": "1.f4 e5 2.fxe5 Nc6 (Schlechter Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Schlechter Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "fxe5"
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and hit e5.",
+          "hint": "Develop and hit e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards."
+        },
+        {
+          "san": "d6",
+          "text": "Now play it like the From.",
+          "hint": "Open lines for your bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd6",
+          "text": "White takes."
+        },
+        {
+          "san": "Bxd6",
+          "text": "Take back.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "d6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Attack with ...g5 or ...Nf6 and castle long.",
+        "them": "White plays d4 and holds the pawn."
+      }
+    },
+    {
+      "id": "z-siegen",
+      "title": "1.f4 e5 2.d4? exd4 3.Nf3 c5 4.c3 (Siegener)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Siegener Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White can keep an edge with careful play. From's Gambit is sharp and full of traps."
+        },
+        {
+          "san": "d4",
+          "text": "White gives a pawn."
+        },
+        {
+          "san": "exd4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White wants it back."
+        },
+        {
+          "san": "c5",
+          "text": "Hold it.",
+          "hint": "Guard d4 with a pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "c3",
+          "text": "White offers more."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and guard d4.",
+          "hint": "Develop and guard d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes."
+        },
+        {
+          "san": "cxd4",
+          "text": "Take back.",
+          "hint": "Take back with the pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Bc5 and ...Nf6.",
+        "them": "White takes d4 but has weak squares."
+      }
+    },
+    {
+      "id": "z-swiss",
+      "title": "1.f4 f5 2.e4 fxe4 3.Nc3 Nf6 4.g4 (Swiss Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Bird Opening: Swiss Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "f5",
+          "text": "Copy White.",
+          "hint": "Copy White's first move.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White gives a pawn."
+        },
+        {
+          "san": "fxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White hits e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Guard it.",
+          "hint": "Develop and guard e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "g4",
+          "text": "White chases the knight."
+        },
+        {
+          "san": "e6",
+          "text": "Prepare ...d5 and ...Bb4.",
+          "hint": "Open your bishop and support d5.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "b4"
+            },
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold e4 with ...d5.",
+        "them": "White pushes g5 and wins e4 back."
+      }
+    },
+    {
+      "id": "n-bibp",
+      "title": "1.f4 Nf6 2.Nf3 g6 3.b4 (Batavo-Polish)",
+      "kind": "variation",
+      "group": "Other first moves for us",
+      "opening": "Bird Opening: Batavo-Polish Attack",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4",
+          "text": "White takes space on the kingside."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and wait.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "Plan a fianchetto.",
+          "hint": "Get ready to fianchetto.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "b4",
+          "text": "White takes queenside space too."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Bb2",
+          "text": "White faces our bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White opens the other bishop."
+        },
+        {
+          "san": "d6",
+          "text": "Plan ...e5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "a5",
+          "text": "Hit the wing pawn.",
+          "hint": "Hit the b-pawn.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Break with ...e5 or ...c5.",
+        "them": "White castles and holds the wings."
+      }
+    },
+    {
+      "id": "n-bidd",
+      "title": "1.f4 f5 2.d4 d5 (Double Duck)",
+      "kind": "variation",
+      "group": "Other first moves for us",
+      "opening": "Bird Opening: Double Duck Formation",
+      "intro": "Both sides build a wall of pawns that look like two ducks.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "f5",
+          "text": "Copy White.",
+          "hint": "Make the same move.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "Copy again.",
+          "hint": "Copy the center move too.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White makes a wall."
+        },
+        {
+          "san": "e6",
+          "text": "Make our wall.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "Be7",
+          "text": "Do the same.",
+          "hint": "Make room to castle.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and use the e4 square for a knight.",
+        "them": "White uses e5 in the same way."
+      }
+    },
+    {
+      "id": "n-bihf",
+      "title": "1.f4 Nh6 (Horsefly)",
+      "kind": "variation",
+      "group": "Other first moves for us",
+      "opening": "Bird Opening: Horsefly Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "Nh6",
+          "text": "Send the knight toward f5.",
+          "hint": "This line sends the knight to the edge.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Take the center with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White opens the bishop."
+        },
+        {
+          "san": "g6",
+          "text": "Plan a fianchetto.",
+          "hint": "Get ready to fianchetto.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...c5.",
+        "them": "White castles and uses e5."
+      }
+    },
+    {
+      "id": "n-bila",
+      "title": "1.f4 d5 2.Nf3 Nf6 3.e3 c5 (Lasker)",
+      "kind": "variation",
+      "group": "1...d5: the solid way",
+      "opening": "Bird Opening: Lasker Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "c5",
+          "text": "Take more space at once.",
+          "hint": "Gain space next to the d-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White plans Bb2."
+        },
+        {
+          "san": "g6",
+          "text": "Face the bishop on the long diagonal.",
+          "hint": "Get ready to fianchetto.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Bb2",
+          "text": "White takes the diagonal."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...d4.",
+        "them": "White puts a knight on e5."
+      }
+    },
+    {
+      "id": "n-bimu",
+      "title": "1.f4 Nf6 2.c4 (Mujannah)",
+      "kind": "variation",
+      "group": "Other first moves for us",
+      "opening": "Bird Opening: Mujannah",
+      "intro": "A thousand-year-old set-up with pawns on c4 and f4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4",
+          "text": "White takes space on both sides of the center."
+        },
+        {
+          "san": "e6",
+          "text": "Plan ...d5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Take the center with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White holds back."
+        },
+        {
+          "san": "c5",
+          "text": "Take more space.",
+          "hint": "Gain space next to the d-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White holds c4."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7, castle and push ...d4.",
+        "them": "White plays Bb2 and Be2."
+      }
+    },
+    {
+      "id": "n-bimy",
+      "title": "1.f4 b5 (Myers)",
+      "kind": "variation",
+      "group": "Other first moves for us",
+      "opening": "Bird Opening: Myers Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "f4"
+        },
+        {
+          "san": "b5",
+          "text": "Take queenside space.",
+          "hint": "This line grabs queenside space.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White hits b5."
+        },
+        {
+          "san": "a6",
+          "text": "Guard it.",
+          "hint": "Guard the pawn.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "Take the long diagonal.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "e6",
+          "text": "Open the other bishop.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...c5 and castle.",
+        "them": "White plays b3 or a4."
+      }
+    }
+  ]
+}

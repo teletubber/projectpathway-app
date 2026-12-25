@@ -1,0 +1,194 @@
+{
+  "id": "sodium-attack-white",
+  "title": "Sodium Attack: 1.Na3 (as White)",
+  "opening": "Sodium Attack",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.Na3 puts a knight on the edge, on its way to c4 or c2. We take the center next and develop. The named gambits after 1.Na3 are tricks to know.",
+    "suits": "Curious players who want to know the names.",
+    "keyIdeas": [
+      "A quiet first move is fine if we take the center next with d4 or e4.",
+      "Develop knights and bishops before pushing more pawns.",
+      "Castle early.",
+      "A knight on a3 is best on c4 or c2, back towards the center."
+    ]
+  },
+  "lines": [
+    {
+      "id": "durkin",
+      "title": "1...e5 2.Nc4 Nc6 3.e4 f5 (Durkin Gambit)",
+      "kind": "main",
+      "opening": "Sodium Attack: Durkin Gambit",
+      "intro": "We bring the knight to c4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Na3",
+          "text": "The idea: develop the knight to the edge. It can come to c4. This is the Sodium Attack.",
+          "hint": "Develop your knight to a3.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "c4"
+            }
+          ],
+          "engineNote": "The engine rates 1.Na3 below 1.e4 or 1.d4: a knight on the edge does less."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nc4",
+          "text": "The idea: bring the knight to a better square and hit e5.",
+          "hint": "Move your knight to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "f5",
+          "text": "Black hits e4. This is the Durkin Gambit."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "exf5",
+          "text": "The idea: take.",
+          "hint": "Take on f5."
+        }
+      ],
+      "plans": {
+        "us": "Play d3, Be2 and O-O.",
+        "them": "Black will play ...e4 and ...d5."
+      }
+    },
+    {
+      "id": "celadon",
+      "title": "1...e5 2.d3 Bxa3 3.bxa3 d5 4.e3 c5 5.Rb1 (Celadon)",
+      "kind": "variation",
+      "opening": "Sodium Attack: Celadon Variation",
+      "intro": "Black swaps the bishop for our knight on a3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "Na3",
+          "text": "The idea: develop the knight to the edge. It can come to c4. This is the Sodium Attack.",
+          "hint": "Develop your knight to a3.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "c4"
+            }
+          ],
+          "engineNote": "The engine rates 1.Na3 below 1.e4 or 1.d4: a knight on the edge does less."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: guard e4. But this leaves the knight on a3 loose.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Bxa3",
+          "text": "Black takes our knight and breaks our pawns."
+        },
+        {
+          "san": "bxa3",
+          "text": "The idea: take back. We have the two bishops.",
+          "hint": "Take back with your b-pawn."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space."
+        },
+        {
+          "san": "Rb1",
+          "text": "The idea: put the rook on the open b-file. This is the Celadon Variation.",
+          "hint": "Move your rook to b1."
+        }
+      ],
+      "plans": {
+        "us": "Play Ne2, g3 and Bg2.",
+        "them": "Black will play ...Nc6 and ...Nge7."
+      }
+    },
+    {
+      "id": "chenoboskion",
+      "title": "1...g6 2.g4 (Chenoboskion)",
+      "kind": "variation",
+      "opening": "Sodium Attack: Chenoboskion Variation",
+      "intro": "An odd attack.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "Na3",
+          "text": "The idea: develop the knight to the edge. It can come to c4. This is the Sodium Attack.",
+          "hint": "Develop your knight to a3.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "c4"
+            }
+          ],
+          "engineNote": "The engine rates 1.Na3 below 1.e4 or 1.d4: a knight on the edge does less."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn. This is the Chenoboskion Variation.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 2.g4 as a loss of time."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: grab space.",
+          "hint": "Push your g-pawn to g5."
+        }
+      ],
+      "plans": {
+        "us": "Play d4, c3 and h4.",
+        "them": "Black will play ...c6, ...e5 and ...h6."
+      }
+    }
+  ]
+}

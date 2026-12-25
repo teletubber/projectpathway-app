@@ -1,0 +1,116 @@
+{
+  "id": "creepy-crawly-formation-white",
+  "title": "Creepy Crawly Formation: 1.h3 and a3 (as White)",
+  "opening": "Creepy Crawly Formation",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "We push the two rook's pawns one square and then take the center. It wastes time, but the position stays solid if we follow with e3 and d4.",
+    "suits": "Curious players who want to know the names.",
+    "keyIdeas": [
+      "A quiet first move is fine if we take the center next with d4 or e4.",
+      "Develop knights and bishops before pushing more pawns.",
+      "Castle early."
+    ]
+  },
+  "lines": [
+    {
+      "id": "creepy-crawly",
+      "title": "1...d5 2.a3 e5 (Creepy Crawly)",
+      "kind": "main",
+      "opening": "Creepy Crawly Formation: Classical Defense",
+      "intro": "Two waiting moves, then we hit the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h3",
+          "text": "The idea: a small waiting move. This is the Clemenz Opening.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: another waiting move.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black builds a big center. This is the Creepy Crawly Formation, Classical Defense."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play c4 and Nc3.",
+        "them": "Black will play ...e4 and ...c6."
+      }
+    },
+    {
+      "id": "creepy-nf6",
+      "title": "1.h3 d5 2.a3 Nf6 3.d4 Bf5 4.Nf3",
+      "kind": "variation",
+      "opening": "Clemenz Opening",
+      "intro": "Black develops calmly.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h3",
+          "text": "The idea: a waiting move.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: another waiting move. This is the Creepy Crawly.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: now take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bf5",
+          "text": "Black brings the bishop out."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play e3, Bd3 and O-O.",
+        "them": "Black will play ...e6 and ...Bd6."
+      }
+    }
+  ]
+}

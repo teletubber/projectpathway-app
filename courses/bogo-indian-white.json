@@ -1,0 +1,963 @@
+{
+  "id": "bogo-indian-white",
+  "title": "Bogo-Indian Defense (as White)",
+  "opening": "Bogo-Indian Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Against 3...Bb4+ we block with 4.Bd2 and then fianchetto our bishop on g2, like in the Catalan. We aim to push e4 later.",
+    "suits": "Players who meet the Bogo-Indian and want a simple, safe plan.",
+    "keyIdeas": [
+      "Block the check with Bd2.",
+      "If Black swaps on d2, take back with the queen.",
+      "Fianchetto with g3 and Bg2.",
+      "Put the queen on c2 and a rook on d1 to push e4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4...Be7 (Retreat Variation)",
+      "kind": "main",
+      "opening": "Bogo-Indian Defense: Retreat Variation",
+      "intro": "Black steps back to e7. We fianchetto and push for e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more of the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Nf3 before Nc3 avoids the Nimzo-Indian pin.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. Black checks anyway."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop and offer a swap. This is the most natural block.",
+          "hint": "Block the check with your bishop on d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black steps back and keeps the bishop."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: fianchetto our bishop, like in the Catalan.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes a share of the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: put the bishop on the long diagonal. It presses on d5.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: guard c4 and back up e4.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black makes d5 solid."
+        },
+        {
+          "san": "Rd1",
+          "text": "The idea: put the rook behind the d-pawn, ready for e4.",
+          "hint": "Move your f1 rook to d1."
+        }
+      ],
+      "plans": {
+        "us": "Play Bf4 or Bc3, then push e4.",
+        "them": "Black will play ...b6, ...Bb7 or ...Ba6 and ...c5."
+      }
+    },
+    {
+      "id": "exchange",
+      "title": "4...Bxd2+ (Exchange Variation)",
+      "kind": "variation",
+      "opening": "Bogo-Indian Defense: Exchange Variation",
+      "intro": "Black swaps bishops at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more of the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Nf3 before Nc3 avoids the Nimzo-Indian pin.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. Black checks anyway."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop and offer a swap. This is the most natural block.",
+          "hint": "Block the check with your bishop on d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Bxd2+",
+          "text": "The Exchange Variation. Black swaps bishops."
+        },
+        {
+          "san": "Qxd2",
+          "text": "The idea: take back with the queen. Our knight can still go to c3.",
+          "hint": "Take back on d2 with your queen."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes a share of the center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open our bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and press on d5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "Black connects the rooks."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop the bishop.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Castle and push b4-b5, the minority attack.",
+        "them": "Black will play ...Nbd7 and ...c6."
+      }
+    },
+    {
+      "id": "nimzowitsch",
+      "title": "4...Qe7 (Nimzowitsch Variation)",
+      "kind": "variation",
+      "opening": "Bogo-Indian Defense: Nimzowitsch Variation",
+      "intro": "Black guards the bishop with the queen.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more of the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Nf3 before Nc3 avoids the Nimzo-Indian pin.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. Black checks anyway."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop and offer a swap. This is the most natural block.",
+          "hint": "Block the check with your bishop on d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "The Nimzowitsch Variation. Black guards the bishop with the queen."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: fianchetto our bishop.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops and gets ready for ...e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Bxc3",
+          "text": "Black swaps on c3."
+        },
+        {
+          "san": "Bxc3",
+          "text": "The idea: take back with the bishop. It now sits on the long diagonal.",
+          "hint": "Take back on c3 with your bishop."
+        },
+        {
+          "san": "Ne4",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Rc1",
+          "text": "The idea: guard the bishop with the rook.",
+          "hint": "Move your a1 rook to c1."
+        }
+      ],
+      "plans": {
+        "us": "Play Bg2 and O-O, then push d5.",
+        "them": "Black will castle and play ...d6."
+      }
+    },
+    {
+      "id": "nimzowitsch-swap",
+      "title": "4...Qe7 5.g3 Bxd2+",
+      "kind": "variation",
+      "opening": "Bogo-Indian Defense: Nimzowitsch Variation",
+      "intro": "Black swaps bishops first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more of the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Nf3 before Nc3 avoids the Nimzo-Indian pin.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. Black checks anyway."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop and offer a swap. This is the most natural block.",
+          "hint": "Block the check with your bishop on d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "The Nimzowitsch Variation. Black guards the bishop with the queen."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: fianchetto our bishop.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "Black swaps bishops."
+        },
+        {
+          "san": "Qxd2",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back on d2 with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes a share of the center."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: finish the fianchetto. Our bishop presses on d5.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and press on d5.",
+        "them": "Black will castle and play ...Rd8."
+      }
+    },
+    {
+      "id": "wade-smyslov",
+      "title": "4...a5 (Wade-Smyslov and Yates)",
+      "kind": "variation",
+      "opening": "Queen's Indian Defense: Yates Variation",
+      "intro": "Black supports the bishop with ...a5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more of the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Nf3 before Nc3 avoids the Nimzo-Indian pin.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. Black checks anyway."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop and offer a swap. This is the most natural block.",
+          "hint": "Block the check with your bishop on d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "a5",
+          "text": "The Wade-Smyslov Variation. Black supports the bishop with a pawn."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: fianchetto our bishop.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "b6",
+          "text": "Black gets ready for ...Bb7."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: put our bishop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bb7",
+          "text": "The Yates Variation. Black's bishop meets ours."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the knight and get ready for Nc3.",
+          "hint": "Move your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black steps back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Qc2 and push e4.",
+        "them": "Black will play ...Ne4 to swap pieces."
+      }
+    },
+    {
+      "id": "vitolins",
+      "title": "4...c5 (Vitolins Variation)",
+      "kind": "variation",
+      "opening": "Bogo-Indian Defense: Vitolins Variation",
+      "intro": "Black hits d4 with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more of the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Nf3 before Nc3 avoids the Nimzo-Indian pin.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. Black checks anyway."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop and offer a swap. This is the most natural block.",
+          "hint": "Block the check with your bishop on d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Vitolins Variation. Black hits d4."
+        },
+        {
+          "san": "Bxb4",
+          "text": "The idea: swap bishops. Black must take back with the c-pawn.",
+          "hint": "Take the b4 bishop."
+        },
+        {
+          "san": "cxb4",
+          "text": "Black takes back. The b4 pawn cramps our knight."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open our bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "b6",
+          "text": "Black gets ready for ...Bb7."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop the knight to d2, since c3 is covered.",
+          "hint": "Develop your queenside knight to d2."
+        }
+      ],
+      "plans": {
+        "us": "Play Re1 and push e4.",
+        "them": "Black will play ...d6 and ...Nc6."
+      }
+    },
+    {
+      "id": "haiti",
+      "title": "4...Nc6 (Haiti Variation)",
+      "kind": "variation",
+      "opening": "Bogo-Indian Defense: Haiti Variation",
+      "intro": "Black develops the knight to c6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more of the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Nf3 before Nc3 avoids the Nimzo-Indian pin.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. Black checks anyway."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop and offer a swap. This is the most natural block.",
+          "hint": "Block the check with your bishop on d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "The Haiti Variation. Black develops and gets ready for ...e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open our bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d6",
+          "text": "Black gets ready for ...e5."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and castle next.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play a3 or Qc2.",
+        "them": "Black will push ...e5."
+      }
+    },
+    {
+      "id": "queens-indian-monticelli",
+      "title": "Monticelli Trap: 9...Nxc3?? 10.Ng5",
+      "kind": "trap",
+      "group": "Reached from other openings",
+      "trapFor": "us",
+      "opening": "Bogo-Indian Defense: Monticelli Trap",
+      "intro": "A famous trap. If Black takes on c3 too quickly, Ng5 opens our bishop on b7 and wins material.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more of the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. We play Nf3 before Nc3, so Black can't pin the knight with ...Bb4 (the Nimzo-Indian).",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "b6",
+          "text": "The Queen's Indian. Black's bishop will go to b7 or a6."
+        },
+        {
+          "san": "g3",
+          "text": "The Fianchetto Variation. The idea: put our bishop on g2 to fight Black's bishop on the long diagonal.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "a8"
+            }
+          ]
+        },
+        {
+          "san": "Bb7",
+          "text": "Black puts the bishop on the long diagonal."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: our bishop meets Black's bishop head on.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop and offer a swap.",
+          "hint": "Block with your bishop on d2."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "Black swaps bishops."
+        },
+        {
+          "san": "Qxd2",
+          "text": "The idea: take back with the queen.",
+          "hint": "Take back on d2 with your queen."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "Black hits our queen."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: step away and hit the knight.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxc3",
+          "text": "The mistake: Black takes the knight without thinking. This walks into a trick.",
+          "mistake": true
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: the Monticelli Trap. Our knight hits h7 and, more important, our bishop on g2 now hits Black's bishop on b7. Black can't save everything.",
+          "hint": "Move your knight to g5. It opens the long diagonal.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7",
+              "color": "red"
+            },
+            {
+              "from": "g5",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qxg5",
+          "text": "Black grabs the knight."
+        },
+        {
+          "san": "Bxb7",
+          "text": "The idea: take the bishop. The rook on a8 is hit too.",
+          "hint": "Take the b7 bishop.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "a8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxe2",
+          "text": "Black's knight escapes with a pawn."
+        },
+        {
+          "san": "Qxe2",
+          "text": "The idea: take the knight back.",
+          "hint": "Take the e2 knight with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black tries to save the rook."
+        },
+        {
+          "san": "Bxa8",
+          "text": "The idea: win the rook. We are up the exchange.",
+          "hint": "Take the a8 rook."
+        }
+      ],
+      "plans": {
+        "us": "Use the extra exchange. Put the rooks on open files.",
+        "them": "Black will try to use the knight and queen to make threats."
+      }
+    },
+    {
+      "id": "n-bwne",
+      "title": "3...Bb4+ 4.Nfd2 (New England)",
+      "kind": "variation",
+      "opening": "Bogo-Indian Defense: New England Variation",
+      "intro": "An odd retreat: we keep all the pieces and plan e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Nfd2",
+          "text": "Block with the knight that already moved.",
+          "hint": "This line shows an odd block.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e3",
+          "text": "Make a solid wall.",
+          "hint": "Guard d4 with a pawn.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "a3",
+          "text": "Ask the bishop.",
+          "hint": "Chase the bishop.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black steps back."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, castle and gain space with b4.",
+        "them": "Black hits back with ...c5."
+      }
+    }
+  ]
+}

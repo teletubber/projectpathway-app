@@ -1,0 +1,259 @@
+{
+  "id": "gunderam-defense-black",
+  "title": "Gunderam Defense: 1.e4 e5 2.Nf3 Qe7 (as Black)",
+  "opening": "Gunderam Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The queen guards e5, so our structure stays firm. The cost: she blocks the f8 bishop. We play ...c6, ...d6 and ...Nf6 with a solid but slow position. White is a bit better.",
+    "suits": "Players who want a solid, rare answer to 2.Nf3.",
+    "keyIdeas": [
+      "Hold e5 with the queen and ...d6.",
+      "Play ...c6 so the c3 knight can't jump to d5.",
+      "Develop with ...Nf6 and ...Nbd7.",
+      "Move the queen to c7 later to free the bishop."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3.Nc3 c6 4.d4 d6 5.Be2 Nf6 6.O-O Nbd7",
+      "kind": "main",
+      "opening": "Gunderam Defense",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "We take our share.",
+          "hint": "Take your share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "White attacks e5."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: guard e5 with the queen.",
+          "hint": "Guard e5 in an unusual way.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nc3",
+          "text": "White wants Nd5 to hit the queen."
+        },
+        {
+          "san": "c6",
+          "text": "Stop that.",
+          "hint": "Keep the knight out of d5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White hits the center."
+        },
+        {
+          "san": "d6",
+          "text": "Hold e5.",
+          "hint": "Support e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit e4.",
+          "hint": "Develop and attack e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Support e5 again.",
+          "hint": "Develop your last knight behind the wall.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qc7, ...Be7 and castle.",
+        "them": "White takes space with a4 and d5."
+      }
+    },
+    {
+      "id": "bc4",
+      "title": "3.Bc4 Nf6 4.d3 c6 5.O-O d6",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Qe7",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Bc4",
+          "text": "White looks at f7. Our queen guards it."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit e4.",
+          "hint": "Develop and attack e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "c6",
+          "text": "Prepare ...d5 or ...b5.",
+          "hint": "Take space from White's bishop and knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d6",
+          "text": "Open the c8 bishop.",
+          "hint": "Open your bishop.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be6 or ...h6, then ...Nbd7.",
+        "them": "White plays a4 and Nc3 with a small edge."
+      }
+    },
+    {
+      "id": "d4",
+      "title": "3.d4 exd4 4.Qxd4 Nc6",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Qe7",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4",
+          "text": "White opens the center."
+        },
+        {
+          "san": "exd4",
+          "text": "Take it. Now e4 is under our queen's eye.",
+          "hint": "Take in the center.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes with the queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and hit the queen.",
+          "hint": "Gain time on the queen.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qe3",
+          "text": "White steps back."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit e4.",
+          "hint": "Attack e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nb4 or ...d5 quickly.",
+        "them": "White develops with Nc3 and Bd2."
+      }
+    }
+  ]
+}

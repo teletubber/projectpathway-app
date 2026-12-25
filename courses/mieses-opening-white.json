@@ -1,0 +1,185 @@
+{
+  "id": "mieses-opening-white",
+  "title": "Mieses Opening: 1.d3 (as White)",
+  "opening": "Mieses Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.d3 is a quiet move. We follow with Nf3, g3, Bg2 and e4 or c4, getting a King's Indian Attack or a reversed opening. It is sound and easy to play.",
+    "suits": "Players who like quiet, flexible set-ups.",
+    "keyIdeas": [
+      "A quiet first move is fine if we take the center next with d4 or e4.",
+      "Develop knights and bishops before pushing more pawns.",
+      "Castle early.",
+      "A King's Indian Attack set-up (Nf3, g3, Bg2, O-O, e4) works against almost anything."
+    ]
+  },
+  "lines": [
+    {
+      "id": "reversed-rat",
+      "title": "1.d3 e5 2.Nf3 (Reversed Rat)",
+      "kind": "main",
+      "opening": "Mieses Opening: Reversed Rat",
+      "intro": "1.d3 is a quiet start.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d3",
+          "text": "The idea: open the dark bishop and guard e4. This is the Mieses Opening.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center. This is the Reversed Rat."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Be2 and O-O.",
+        "them": "Black will play ...d5 and ...Bd6."
+      }
+    },
+    {
+      "id": "myers-spike",
+      "title": "1...g6 2.g4 (Myers Spike Attack)",
+      "kind": "variation",
+      "opening": "Mieses Opening: Myers Spike Attack",
+      "intro": "2.g4 is an odd attacking move.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d3",
+          "text": "The idea: open the dark bishop and guard e4. This is the Mieses Opening.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to attack. This is the Myers Spike Attack.",
+          "hint": "Push your g-pawn two squares.",
+          "engineNote": "The engine rates 2.g4 as a loss of time."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g2."
+        },
+        {
+          "san": "e5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play c4 and Nc3.",
+        "them": "Black will play ...e4 and ...c6."
+      }
+    },
+    {
+      "id": "venezolana",
+      "title": "1...c5 2.Nc3 Nc6 3.g3 (Venezolana Variation)",
+      "kind": "variation",
+      "opening": "Mieses Opening: Venezolana Variation",
+      "intro": "A Closed Sicilian with colors almost reversed.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d3",
+          "text": "The idea: open the dark bishop and guard e4. This is the Mieses Opening.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: get ready for Bg2.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g2."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play f4, Nf3 and O-O. It's a Closed Sicilian.",
+        "them": "Black will play ...d4 and ...e5."
+      }
+    }
+  ]
+}

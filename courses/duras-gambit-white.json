@@ -1,0 +1,142 @@
+{
+  "id": "duras-gambit-white",
+  "title": "Duras Gambit: 1...f5 (as White)",
+  "opening": "Duras Gambit",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "After 1...f5, Black offers the f-pawn. We take it and use the open diagonal to Black's king. Develop fast and keep the extra pawn if we can.",
+    "suits": "Anyone who wants to punish a risky reply to 1.e4.",
+    "keyIdeas": [
+      "Take the f5 pawn.",
+      "Black's king has lost its f-pawn: Qh5+ and Bd3 aim at it.",
+      "Take the center with d4 and develop."
+    ]
+  },
+  "lines": [
+    {
+      "id": "duras",
+      "title": "1...f5 2.exf5 (Duras Gambit)",
+      "kind": "main",
+      "opening": "Duras Gambit",
+      "intro": "Black plays 1...f5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The Duras Gambit. Black hits e4."
+        },
+        {
+          "san": "exf5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on f5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and guard f5.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, O-O and Re1. Black's king is weak.",
+        "them": "Black will play ...e6 to win the pawn back."
+      }
+    },
+    {
+      "id": "duras-d5",
+      "title": "1...f5 2.exf5 d5 3.Qh5+ Kd7 4.Nf3 Qe8 5.Ne5+",
+      "kind": "variation",
+      "opening": "Duras Gambit",
+      "intro": "Black plays 2...d5, and Qh5+ shows why opening the e8-h5 diagonal is dangerous.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "f5",
+          "text": "The Duras Gambit. Black offers the f-pawn."
+        },
+        {
+          "san": "exf5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on f5."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and wants to win the pawn back."
+        },
+        {
+          "san": "Qh5+",
+          "text": "The idea: check! With the f-pawn gone, the diagonal to Black's king is open. If 3...g6, then 4.fxg6 wins a lot.",
+          "hint": "Give check with your queen on h5.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kd7",
+          "text": "Black's king has to walk out."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and get ready to jump into e5 with check.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qe8",
+          "text": "Black offers to swap queens."
+        },
+        {
+          "san": "Ne5+",
+          "text": "The idea: check again. Black's king is stuck in the middle and we are a pawn up.",
+          "hint": "Jump into e5 with check."
+        }
+      ],
+      "plans": {
+        "us": "Keep the queens on and attack the king: d4, Bb5+ or Nf7+ ideas.",
+        "them": "Black will try to run the king to c8 and swap queens."
+      }
+    }
+  ]
+}

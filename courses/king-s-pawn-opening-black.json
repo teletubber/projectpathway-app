@@ -1,0 +1,207 @@
+{
+  "id": "king-s-pawn-opening-black",
+  "title": "King's Pawn Opening: rare 2nd moves (as Black)",
+  "opening": "King's Pawn Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "After 1.e4 e5, White's rare second moves (2.b3, 2.Qg4, 2.Qe2) are not dangerous. We develop knights, hit the early queen with tempo, and take the center with ...d5 when it is safe.",
+    "suits": "Players who want simple answers to White's odd second moves.",
+    "keyIdeas": [
+      "Hit an early queen with developing moves.",
+      "Develop knights before bishops.",
+      "Take the center with ...d5 when White can't take it for free."
+    ]
+  },
+  "lines": [
+    {
+      "id": "speers",
+      "title": "2.Qg4 Nf6 3.Qf5 (Speers)",
+      "kind": "main",
+      "opening": "King's Pawn Opening: Speers",
+      "intro": "White's queen goes to g4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Qg4",
+          "text": "White's queen hits g7."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop with tempo on the queen.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Qf5",
+          "text": "The Speers. The queen steps to f5."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop. White's queen is lost in our half.",
+          "hint": "Develop your knight to c6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 or ...g6 to chase the queen with tempo.",
+        "them": "White will play Bb5 and try to find a home for the queen."
+      }
+    },
+    {
+      "id": "van-hooydoon",
+      "title": "2.Qe2 Nc6 3.c3 Nf6 4.Nf3 Bc5 5.d4 exd4 6.cxd4 Nxd4 (Van Hooydoon)",
+      "kind": "variation",
+      "opening": "King's Pawn Opening: Van Hooydoon Gambit",
+      "intro": "White's queen goes to e2.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Qe2",
+          "text": "White's queen guards e4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "c3",
+          "text": "White wants d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: develop and aim at f2.",
+          "hint": "Develop your bishop to c5."
+        },
+        {
+          "san": "d4",
+          "text": "White pushes d4."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The Van Hooydoon Gambit. The idea: take d4. Our c5 bishop guards the knight.",
+          "hint": "Take the d4 pawn with your knight."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes."
+        },
+        {
+          "san": "Bxd4",
+          "text": "The idea: take back. We are a pawn up.",
+          "hint": "Take back with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O and ...Re8. Hit e4.",
+        "them": "White will play Be3 to swap bishops."
+      }
+    },
+    {
+      "id": "b3",
+      "title": "2.b3",
+      "kind": "variation",
+      "opening": "King's Pawn Opening",
+      "intro": "White plays 2.b3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White fianchettoes the queen's bishop."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to c5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 and ...O-O.",
+        "them": "White will play Bb2 and Nf3."
+      }
+    }
+  ]
+}

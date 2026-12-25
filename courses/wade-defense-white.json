@@ -1,0 +1,131 @@
+{
+  "id": "wade-defense-white",
+  "title": "Wade Defense: 1.d4 d6 2.Nf3 Bg4 (as White)",
+  "opening": "Wade Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black pins our knight early. We take the center with e4 or c4 and hit b7 with Qb3 when the bishop has left c8.",
+    "suits": "Players who play 1.d4 and 2.Nf3.",
+    "keyIdeas": [
+      "When Black's bishop leaves c8, b7 is weak: Qb3 hits it.",
+      "Take the center with e4 or c4.",
+      "Chase the bishop with h3 when it helps."
+    ]
+  },
+  "lines": [
+    {
+      "id": "wade",
+      "title": "1...d6 2.Nf3 Bg4 3.c4 Nd7 4.Qb3 Rb8 (Wade Defense)",
+      "kind": "main",
+      "opening": "Zukertort Opening: Wade Defense, Chigorin Plan",
+      "intro": "Black plays 2...Bg4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays ...d6 first."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg4",
+          "text": "The Wade Defense. Black pins our knight."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit b7. Black's bishop left it alone.",
+          "hint": "Move your queen to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Rb8",
+          "text": "Black guards b7. This is the Chigorin Plan."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play e4 and Be2. We have more space.",
+        "them": "Black will play ...Ngf6 and ...e5."
+      }
+    },
+    {
+      "id": "wade-e4",
+      "title": "2...Bg4 3.e4 e6 4.h3 Bh5",
+      "kind": "variation",
+      "opening": "Wade Defense",
+      "intro": "We take the whole center and chase the bishop.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a flexible move."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "Bg4",
+          "text": "The Wade Defense. Black pins our knight."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the whole center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop where it wants to go.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Be3 and Qd2, or g4 to chase the bishop again.",
+        "them": "Black will play ...Bh5 and ...Nf6."
+      }
+    }
+  ]
+}

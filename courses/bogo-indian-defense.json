@@ -1,0 +1,1274 @@
+{
+  "id": "bogo-indian-defense",
+  "title": "Bogo-Indian Defense (as Black)",
+  "opening": "Bogo-Indian Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Bogo-Indian starts 1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+. When White's Nf3 stops the Nimzo-Indian, we check anyway. White has to block, then we build a solid center with ...d5 and ...c6.",
+    "suits": "Players who want a simple, solid defense against 1.d4 with few long lines to learn.",
+    "keyIdeas": [
+      "Check on b4 and make White block.",
+      "Step back to e7 when White blocks with Bd2.",
+      "Build a pawn wall with ...d5 and ...c6.",
+      "Later play ...b6 and ...Ba6 or ...Bb7, then ...c5.",
+      "If White blocks with a knight, swap on d2 and watch e4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.Bd2 Be7 (Retreat Variation), 9.Rd1 h6",
+      "kind": "main",
+      "group": "White plays 4.Bd2",
+      "opening": "Bogo-Indian Defense: Retreat Variation",
+      "intro": "The main line. We check on b4, step back to e7 and build a solid center with ...d5 and ...c6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and avoids the Nimzo-Indian pin."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. The idea: check at once. White has to block, and every block has a small downside.",
+          "hint": "Check with your bishop on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks with the bishop and offers a swap."
+        },
+        {
+          "san": "Be7",
+          "text": "The Retreat Variation. The idea: step back. White's bishop on d2 is now on a dull square, and we keep our bishop.",
+          "hint": "Move your bishop back to e7."
+        },
+        {
+          "san": "g3",
+          "text": "White gets ready to fianchetto."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center. Now we have a Catalan-like set-up where White's bishop on d2 is misplaced.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen guards c4 and backs up e4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: make d5 rock solid. Our pawns on c6, d5 and e6 make a wall.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop the last knight. It backs up ...e5 or ...c5 later.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "Rd1",
+          "text": "White puts the rook on d1, behind the d-pawn."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: make a hole for our king and stop Bg5 ideas. Next we play ...b6 and ...Bb7 or ...Ba6.",
+          "hint": "Push your h-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b6, ...Bb7 or ...Ba6 and ...Rc8, then ...c5.",
+        "them": "White will play Bf4 or Bc3 and push e4."
+      }
+    },
+    {
+      "id": "retreat-b3",
+      "title": "9.b3",
+      "kind": "variation",
+      "group": "White plays 4.Bd2",
+      "opening": "Bogo-Indian Defense: Retreat Variation",
+      "intro": "White guards c4 with b3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and avoids the Nimzo-Indian pin."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. The idea: check at once. White has to block, and every block has a small downside.",
+          "hint": "Check with your bishop on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks with the bishop and offers a swap."
+        },
+        {
+          "san": "Be7",
+          "text": "The Retreat Variation. The idea: step back. White's bishop on d2 is now on a dull square, and we keep our bishop.",
+          "hint": "Move your bishop back to e7."
+        },
+        {
+          "san": "g3",
+          "text": "White gets ready to fianchetto."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center. Now we have a Catalan-like set-up where White's bishop on d2 is misplaced.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen guards c4 and backs up e4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: make d5 rock solid. Our pawns on c6, d5 and e6 make a wall.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop the last knight. It backs up ...e5 or ...c5 later.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "b3",
+          "text": "White guards c4 with a pawn."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready for ...Bb7. Then we hit the center with ...c5.",
+          "hint": "Push your b-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7, ...Rc8 and ...c5.",
+        "them": "White will play Rd1 and Nc3."
+      }
+    },
+    {
+      "id": "retreat-rc1",
+      "title": "9.Rc1",
+      "kind": "variation",
+      "group": "White plays 4.Bd2",
+      "opening": "Bogo-Indian Defense: Retreat Variation",
+      "intro": "White puts the rook on c1.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and avoids the Nimzo-Indian pin."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. The idea: check at once. White has to block, and every block has a small downside.",
+          "hint": "Check with your bishop on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks with the bishop and offers a swap."
+        },
+        {
+          "san": "Be7",
+          "text": "The Retreat Variation. The idea: step back. White's bishop on d2 is now on a dull square, and we keep our bishop.",
+          "hint": "Move your bishop back to e7."
+        },
+        {
+          "san": "g3",
+          "text": "White gets ready to fianchetto."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center. Now we have a Catalan-like set-up where White's bishop on d2 is misplaced.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen guards c4 and backs up e4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: make d5 rock solid. Our pawns on c6, d5 and e6 make a wall.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop the last knight. It backs up ...e5 or ...c5 later.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "Rc1",
+          "text": "White puts the rook on the c-file."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready for ...Ba6 or ...Bb7.",
+          "hint": "Push your b-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ba6 to hit c4.",
+        "them": "White will swap on d5 and use the c-file."
+      }
+    },
+    {
+      "id": "retreat-bf4",
+      "title": "9.Bf4 b6 10.Nbd2 Ba6",
+      "kind": "variation",
+      "group": "White plays 4.Bd2",
+      "opening": "Bogo-Indian Defense: Retreat Variation",
+      "intro": "White moves the d2 bishop to f4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and avoids the Nimzo-Indian pin."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. The idea: check at once. White has to block, and every block has a small downside.",
+          "hint": "Check with your bishop on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks with the bishop and offers a swap."
+        },
+        {
+          "san": "Be7",
+          "text": "The Retreat Variation. The idea: step back. White's bishop on d2 is now on a dull square, and we keep our bishop.",
+          "hint": "Move your bishop back to e7."
+        },
+        {
+          "san": "g3",
+          "text": "White gets ready to fianchetto."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center. Now we have a Catalan-like set-up where White's bishop on d2 is misplaced.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen guards c4 and backs up e4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: make d5 rock solid. Our pawns on c6, d5 and e6 make a wall.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop the last knight. It backs up ...e5 or ...c5 later.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "Bf4",
+          "text": "White moves the bishop to a better square."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready for ...Ba6.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Nbd2",
+          "text": "White develops the last knight."
+        },
+        {
+          "san": "Ba6",
+          "text": "The idea: put our bishop on a6 to press on c4.",
+          "hint": "Move your bishop to a6.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rc8 and ...c5.",
+        "them": "White will play Rfe1 and push e4."
+      }
+    },
+    {
+      "id": "nbd2-a3",
+      "title": "4.Nbd2 b6 5.a3",
+      "kind": "variation",
+      "group": "White plays 4.Nbd2: the Grünfeld Variation",
+      "opening": "Queen's Indian Defense, with e3",
+      "intro": "White blocks with the queenside knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and avoids the Nimzo-Indian pin."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. The idea: check at once. White has to block, and every block has a small downside.",
+          "hint": "Check with your bishop on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nbd2",
+          "text": "The Grünfeld Variation. White blocks with the knight and keeps the bishops."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready for ...Bb7 to watch e4.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White asks our bishop what it wants."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "The idea: swap the bishop for the knight. White's knight was guarding e4.",
+          "hint": "Take the d2 knight."
+        },
+        {
+          "san": "Qxd2",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at e4.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ne4 and ...d6 or ...f5 to hold the e4 square.",
+        "them": "White will play b4, Bb2 and Be2."
+      }
+    },
+    {
+      "id": "nbd2-e3",
+      "title": "4.Nbd2 b6 5.e3",
+      "kind": "variation",
+      "group": "White plays 4.Nbd2: the Grünfeld Variation",
+      "opening": "Queen's Indian Defense, with e3, Bb4+ Line",
+      "intro": "White plays e3 before a3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and avoids the Nimzo-Indian pin."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. The idea: check at once. White has to block, and every block has a small downside.",
+          "hint": "Check with your bishop on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nbd2",
+          "text": "The Grünfeld Variation. White blocks with the knight and keeps the bishops."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready for ...Bb7 to watch e4.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6 or ...Ne4.",
+        "them": "White will play a3 and O-O."
+      }
+    },
+    {
+      "id": "nfd2",
+      "title": "4.Nfd2 (New England Variation)",
+      "kind": "variation",
+      "group": "White plays 4.Nfd2: the New England Variation",
+      "opening": "Bogo-Indian Defense: New England Variation",
+      "intro": "White blocks with the f3 knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more of the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and avoids the Nimzo-Indian pin."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Bogo-Indian. The idea: check at once. White has to block, and every block has a small downside.",
+          "hint": "Check with your bishop on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nfd2",
+          "text": "The New England Variation. White blocks with the other knight."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. White's knights are a bit clumsy.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...dxc4.",
+        "them": "White will play a3 and Nf3 again."
+      }
+    },
+    {
+      "id": "n-bgex",
+      "title": "4.Bd2 Bxd2+ (Exchange)",
+      "kind": "variation",
+      "group": "White plays 4.Bd2",
+      "opening": "Bogo-Indian Defense: Exchange Variation",
+      "intro": "The simplest answer: trade and play a solid game.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Bd2"
+        },
+        {
+          "san": "Bxd2+",
+          "text": "Trade at once.",
+          "hint": "Take the bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "d2"
+            }
+          ]
+        },
+        {
+          "san": "Qxd2",
+          "text": "White takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White plans a fianchetto."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Take the center with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "Nbd7",
+          "text": "Develop.",
+          "hint": "Bring out the other knight.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "c6",
+          "text": "Hold d5.",
+          "hint": "Hold d5 with a small pawn move.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...b6 and ...Bb7, or ...dxc4 and ...e5.",
+        "them": "White has a little more space."
+      }
+    },
+    {
+      "id": "n-bgha",
+      "title": "4.Bd2 Nc6 (Haiti)",
+      "kind": "variation",
+      "group": "White plays 4.Bd2",
+      "opening": "Bogo-Indian Defense: Haiti Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Bd2"
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and guard the bishop.",
+          "hint": "Bring out a knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White plans a fianchetto."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "Trade.",
+          "hint": "Take the bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "d2"
+            }
+          ]
+        },
+        {
+          "san": "Nbxd2",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "Plan ...e5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "e5",
+          "text": "Hit d4.",
+          "hint": "Strike in the center.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...a5 and ...Nd7 if White closes with d5.",
+        "them": "White gains space."
+      }
+    },
+    {
+      "id": "n-bgni",
+      "title": "4.Bd2 Qe7 (Nimzowitsch)",
+      "kind": "variation",
+      "group": "White plays 4.Bd2",
+      "opening": "Bogo-Indian Defense: Nimzowitsch Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Bd2"
+        },
+        {
+          "san": "Qe7",
+          "text": "Guard the bishop with the queen.",
+          "hint": "Back up the bishop with the queen.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White plans a fianchetto."
+        },
+        {
+          "san": "Nc6",
+          "text": "Plan ...Bxd2+, ...d6 and ...e5.",
+          "hint": "Bring out a knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "Trade.",
+          "hint": "Take the bishop.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "d2"
+            }
+          ]
+        },
+        {
+          "san": "Nbxd2",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "Plan ...e5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push ...e5 next.",
+        "them": "White gains space with e4 or d5."
+      }
+    },
+    {
+      "id": "n-bgvi",
+      "title": "4.Bd2 c5 (Vitolins)",
+      "kind": "variation",
+      "group": "White plays 4.Bd2",
+      "opening": "Bogo-Indian Defense: Vitolins Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Bd2"
+        },
+        {
+          "san": "c5",
+          "text": "Back up the bishop and hit d4.",
+          "hint": "Guard the bishop with a pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bxb4",
+          "text": "White trades."
+        },
+        {
+          "san": "cxb4",
+          "text": "Take back and gain space.",
+          "hint": "Take with the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White plans a fianchetto."
+        },
+        {
+          "san": "b6",
+          "text": "Plan ...Bb7.",
+          "hint": "Get ready to fianchetto the other bishop.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "Bb7",
+          "text": "Face White's bishop.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...a5 and ...d6 and hold b4.",
+        "them": "White hits b4 with a3."
+      }
+    },
+    {
+      "id": "n-bgwa",
+      "title": "4.Bd2 a5 (Wade-Smyslov)",
+      "kind": "variation",
+      "group": "White plays 4.Bd2",
+      "opening": "Bogo-Indian Defense: Wade-Smyslov Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bb4+"
+        },
+        {
+          "san": "Bd2"
+        },
+        {
+          "san": "a5",
+          "text": "Guard the bishop with a pawn.",
+          "hint": "Back up the bishop with the a-pawn.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White plans a fianchetto."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Take the center with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White finishes the fianchetto."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Be7",
+          "text": "Step back and keep the bishop.",
+          "hint": "Take the bishop home.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c6 and ...b6 with a solid game.",
+        "them": "White plays Qc2 and e4."
+      }
+    }
+  ]
+}

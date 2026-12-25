@@ -1,0 +1,192 @@
+{
+  "id": "hippopotamus-defense-white",
+  "title": "Hippopotamus Defense: 1...Nh6 (as White)",
+  "opening": "Hippopotamus Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...Nh6 puts a knight on the edge. We build a big center and, when it helps, take the knight on h6 to break up Black's kingside pawns.",
+    "suits": "Anyone who wants a clear plan against a knight on the rim.",
+    "keyIdeas": [
+      "Take the center with e4 and d4.",
+      "A knight on h6 can be taken by our c1 bishop: Bxh6 doubles Black's pawns.",
+      "Develop fast and castle.",
+      "Grab space with c4 and Nc3 if Black stays passive."
+    ]
+  },
+  "lines": [
+    {
+      "id": "hippo-d5",
+      "title": "1...Nh6 2.d4 d5 3.exd5 g6 4.Nf3 Qxd5 5.Nc3 Qd8 6.Bf4",
+      "kind": "main",
+      "opening": "Hippopotamus Defense",
+      "intro": "Black plays 2...d5. We take and develop with threats.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nh6",
+          "text": "The knight jumps to the edge of the board."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn. Black has to spend time winning it back.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "g6",
+          "text": "Black prepares ...Bg7."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black wins the pawn back with the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop with a threat to the queen.",
+          "hint": "Develop your knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qd8",
+          "text": "The queen goes home."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop. We are well ahead in development.",
+          "hint": "Develop your bishop to f4."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2, O-O-O and Bxh6 when it helps.",
+        "them": "Black will play ...Bg7, ...Nf5 and ...O-O."
+      }
+    },
+    {
+      "id": "hippo",
+      "title": "1...Nh6 2.d4 g6 3.c4 f6 (Hippopotamus)",
+      "kind": "variation",
+      "opening": "Hippopotamus Defense",
+      "intro": "Black plays 1...Nh6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "Nh6",
+          "text": "The Hippopotamus Defense. The knight goes to the edge."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "Black fianchettoes."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "f6",
+          "text": "Black makes a wall of pawns."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and O-O. Use our space.",
+        "them": "Black will play ...d6, ...e5 and ...Nf7."
+      }
+    },
+    {
+      "id": "hippo-e6",
+      "title": "1...Nh6 2.d4 e6 3.Bxh6 gxh6 4.Nf3",
+      "kind": "variation",
+      "opening": "Hippopotamus Defense",
+      "intro": "Black plays 2...e6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nh6",
+          "text": "The knight jumps to the edge."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the way for the f8 bishop."
+        },
+        {
+          "san": "Bxh6",
+          "text": "The idea: take the knight and break up Black's pawns.",
+          "hint": "Take the knight on h6 with your bishop."
+        },
+        {
+          "san": "gxh6",
+          "text": "Black has to take with the pawn: the bishop on f8 was blocked."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. We have a big center and Black has doubled pawns.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Bd3, Qd2 and castle.",
+        "them": "Black will play ...b6, ...Bb7 and ...Bg7."
+      }
+    }
+  ]
+}

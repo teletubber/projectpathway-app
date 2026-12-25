@@ -1,0 +1,146 @@
+{
+  "id": "dory-defense-white",
+  "title": "Döry Defense: 1.d4 Nf6 2.Nf3 Ne4 (as White)",
+  "opening": "Döry Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black's knight jumps to e4 early. We challenge it with Nfd2 or play e3 and Bd3, then c4. Black's knight usually has to swap or go back.",
+    "suits": "Players who play 1.d4 and 2.Nf3.",
+    "keyIdeas": [
+      "Challenge a knight on e4 with Nfd2.",
+      "Take space with c4.",
+      "Develop and castle."
+    ]
+  },
+  "lines": [
+    {
+      "id": "dory-nfd2-w",
+      "title": "3.Nfd2 d5 4.Nxe4 dxe4 5.Nc3",
+      "kind": "main",
+      "opening": "Döry Defense",
+      "intro": "We challenge the knight right away.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "Ne4",
+          "text": "The Döry. Black's knight jumps in."
+        },
+        {
+          "san": "Nfd2",
+          "text": "The idea: challenge the knight at once.",
+          "hint": "Move your knight to d2."
+        },
+        {
+          "san": "d5",
+          "text": "Black supports the knight."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: swap.",
+          "hint": "Take the knight on e4."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play e3 or Bf4, then Qc2 to win the e4 pawn.",
+        "them": "Black will play ...Bf5 and ...e6 to hold e4."
+      }
+    },
+    {
+      "id": "dory-def",
+      "title": "2...Ne4 3.e3 e6 4.Bd3 d5 (Döry Defense)",
+      "kind": "variation",
+      "opening": "Döry Defense",
+      "intro": "Black plays 2...Ne4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and keep our options open.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The Döry Defense. Black's knight jumps in at once."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: hit the knight and develop.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black guards the knight."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 to swap the e4 knight, then castle.",
+        "them": "Black will play ...Bb4+ and ...f5."
+      }
+    }
+  ]
+}

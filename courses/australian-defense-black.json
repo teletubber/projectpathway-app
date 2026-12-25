@@ -1,0 +1,307 @@
+{
+  "id": "australian-defense-black",
+  "title": "Australian Defense: 1.d4 Na6 (as Black)",
+  "opening": "Australian Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "A knight on a6 on move one. We plan ...c6 and ...Nc7, or ...c6 and ...d5. White takes the center and is better, but our set-up is hard to break quickly.",
+    "suits": "Players who want an odd game without losing material.",
+    "keyIdeas": [
+      "Play ...c6 to open c7 for the knight.",
+      "Against c4 play ...d5 with a Slav set-up.",
+      "Against e4 play ...g6, ...d6 and ...Bg7.",
+      "Castle early."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.e4 c6 3.Nf3 g6 4.Bd3 d6 5.O-O Nc7",
+      "kind": "main",
+      "opening": "Australian Defense",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Na6",
+          "text": "It develops, but to the edge.",
+          "hint": "A knight goes to the edge.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the full center."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: make c7 free for the knight.",
+          "hint": "Make a better square for your knight.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "Prepare ...Bg7.",
+          "hint": "Prepare to develop your king's bishop."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "Hold e5 back.",
+          "hint": "Stop White's e-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nc7",
+          "text": "Bring the knight back into play.",
+          "hint": "Bring the edge knight back.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7, ...Nf6 and castle.",
+        "them": "White has more space and pushes e5."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "2.c4 c6 3.Nc3 d5 4.Nf3 Nf6 5.e3 e6",
+      "kind": "variation",
+      "group": "White plays c4",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Na6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "c4",
+          "text": "White takes space."
+        },
+        {
+          "san": "c6",
+          "text": "Prepare ...d5.",
+          "hint": "Support the d5 push.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "Take our share.",
+          "hint": "Take your share of the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        },
+        {
+          "san": "e3",
+          "text": "White guards c4."
+        },
+        {
+          "san": "e6",
+          "text": "A firm wall.",
+          "hint": "Support d5 and open your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7 or ...Bd6 and castle.",
+        "them": "White has a better placed queen's knight."
+      }
+    },
+    {
+      "id": "e5",
+      "title": "2.c4 e5 3.dxe5 d6: a gambit",
+      "kind": "variation",
+      "group": "White plays c4",
+      "intro": "A Budapest-style surprise.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Na6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4 and open lines.",
+          "hint": "Hit the center from the other side.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d6",
+          "text": "Offer it for quick development.",
+          "hint": "Offer a swap to open your pieces.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg4",
+          "text": "Pin the knight.",
+          "hint": "Pin the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take back e5 and castle queen side.",
+        "them": "White keeps a small edge with Bg5 or Nc3."
+      }
+    },
+    {
+      "id": "e6",
+      "title": "2.e4 e6 3.Nf3 d5 4.exd5 exd5 5.Bxa6 bxa6",
+      "kind": "variation",
+      "group": "A French set-up",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Na6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e6",
+          "text": "Prepare ...d5.",
+          "hint": "Support a push in the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "Hit e4.",
+          "hint": "Hit the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "exd5",
+          "text": "Take back.",
+          "hint": "Take back."
+        },
+        {
+          "san": "Bxa6",
+          "text": "White breaks our pawns."
+        },
+        {
+          "san": "bxa6",
+          "text": "We get two bishops and the b-file.",
+          "hint": "Take back."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bd6",
+          "text": "Develop actively.",
+          "hint": "Point your bishop at the king side.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "h2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ne7, castle and ...Rb8.",
+        "them": "White has the better pawns."
+      }
+    }
+  ]
+}

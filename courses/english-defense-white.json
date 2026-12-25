@@ -1,0 +1,491 @@
+{
+  "id": "english-defense-white",
+  "title": "English Defense: 1.d4 e6 2.c4 b6 (as White)",
+  "opening": "English Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black puts the bishop on b7 and hits e4. We build a big center with e4 and guard it with Nc3 and Bd3, and watch out for Black's quick ...Qh4 and ...Bb4 tricks.",
+    "suits": "Players who play 1.d4 and 2.c4.",
+    "keyIdeas": [
+      "Build a center with e4.",
+      "Guard e4 with Nc3, Bd3 and f3.",
+      "Watch for ...Qh4 and ...Bb4 hitting e4 and c3."
+    ]
+  },
+  "lines": [
+    {
+      "id": "perrin",
+      "title": "1...e6 2.c4 b6 3.e4 Bb7 4.Bd3 Nc6 (Perrin Variation)",
+      "kind": "main",
+      "opening": "English Defense: Perrin Variation",
+      "intro": "This is the main line. We build a big center and Black hits it.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "b6",
+          "text": "The English Defense. Black will put a bishop on b7."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big pawn center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "The Perrin Variation. Black hits d4."
+        },
+        {
+          "san": "Ne2",
+          "text": "The idea: guard d4 and keep f2 free for f3 or f4.",
+          "hint": "Develop your knight to e2.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nb4",
+          "text": "Black hits our d3 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. If Black takes on d3, we take back with the queen.",
+          "hint": "Castle."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits the center."
+        }
+      ],
+      "plans": {
+        "us": "Take on d5, then play Bb5+ or a3. Keep the center strong.",
+        "them": "Black will play ...Nxd3 or ...dxe4."
+      }
+    },
+    {
+      "id": "poli",
+      "title": "4.f3 f5 5.exf5 Nh6 (Poli Gambit)",
+      "kind": "variation",
+      "opening": "English Defense: Poli Gambit",
+      "intro": "Another way: guard e4 with 4.f3. Black can answer with the sharp Poli Gambit.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "b6",
+          "text": "The English Defense. Black will put a bishop on b7."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big pawn center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: guard e4 with a pawn.",
+          "hint": "Push your f-pawn one square."
+        },
+        {
+          "san": "f5",
+          "text": "Black hits e4 anyway."
+        },
+        {
+          "san": "exf5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on f5.",
+          "engineNote": "The engine prefers 5.Nc3. Taking leads to the named Poli Gambit, which is sharp but fine for us."
+        },
+        {
+          "san": "Nh6",
+          "text": "The Poli Gambit. Black wants to win f5 back."
+        },
+        {
+          "san": "fxe6",
+          "text": "The idea: take another pawn. Black's king is getting weak.",
+          "hint": "Take on e6."
+        },
+        {
+          "san": "Nf5",
+          "text": "Black's knight jumps forward."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop and guard the e3 square.",
+          "hint": "Develop your bishop to f4."
+        },
+        {
+          "san": "dxe6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. If Black takes on d4, Qd2 and long castling come next.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Black takes d4."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: develop the queen and get ready to castle long.",
+          "hint": "Move your queen to d2."
+        }
+      ],
+      "plans": {
+        "us": "Castle long, then play Nge2 to chase the d4 knight. The position is sharp.",
+        "them": "Black will play ...Nbc6 and ...e5."
+      }
+    },
+    {
+      "id": "b6",
+      "title": "1...b6 2.e4 Bb7 3.Nc3",
+      "kind": "variation",
+      "opening": "English Defense",
+      "intro": "Black plays 1...b6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "b6",
+          "text": "The English Defense. Black will put a bishop on b7."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big pawn center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard e4 again and get ready to castle.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Qe2 and Bd2. We have a big center.",
+        "them": "Black will play ...Nf6 or ...d6."
+      }
+    },
+    {
+      "id": "eastbourne",
+      "title": "1...b6 2.c4 Bb7 3.Nc3 e5 4.dxe5 (Eastbourne Gambit)",
+      "kind": "variation",
+      "opening": "English Defense: Eastbourne Gambit",
+      "intro": "If you meet 1...b6 with 2.c4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "b6",
+          "text": "Black will put a bishop on b7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "e5",
+          "text": "The Eastbourne Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: unpin.",
+          "hint": "Develop your bishop to d2."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play a3 and e3. Keep the extra pawn.",
+        "them": "Black will play ...Qe7 to win e5 back."
+      }
+    },
+    {
+      "id": "agincourt-hartlaub-dec",
+      "title": "2.d4 b6 3.Nc3 Bb7 4.e4 f5 5.d5 (Hartlaub Gambit Declined)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "English Defense: Hartlaub Gambit Declined",
+      "intro": "Black plays the Hartlaub Gambit.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black gets ready for ...d5."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "b6",
+          "text": "The English Defense. Black's bishop goes to b7."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bb7",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "f5",
+          "text": "The Hartlaub Gambit. Black hits e4 with a pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and block the b7 bishop. We give e4 back for space.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "b7"
+            }
+          ],
+          "engineNote": "The engine prefers 5.exf5 (see the next line). 5.d5 is the named Hartlaub Gambit Declined."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: keep Black's pieces off b4.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nge2-g3 and win e4 back.",
+        "them": "Black will play ...Nf6 and ...Na6-c5."
+      }
+    },
+    {
+      "id": "agincourt-hartlaub-acc",
+      "title": "5.exf5 Nf6 (Hartlaub Gambit Accepted)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "English Defense: Hartlaub Gambit Accepted",
+      "intro": "We take the Hartlaub Gambit.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The idea: take control of d5 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black gets ready for ...d5."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "b6",
+          "text": "The English Defense."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "f5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "exf5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on f5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops. This is the Hartlaub Gambit Accepted."
+        },
+        {
+          "san": "fxe6",
+          "text": "The idea: take another pawn.",
+          "hint": "Take on e6."
+        },
+        {
+          "san": "dxe6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3 and castle. We are a pawn up.",
+        "them": "Black will play ...Bd6 and ...Qd7, then castle long."
+      }
+    }
+  ]
+}

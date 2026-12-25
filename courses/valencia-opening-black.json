@@ -1,0 +1,253 @@
+{
+  "id": "valencia-opening-black",
+  "title": "Valencia Opening: 1.d3 and Nd2 (as Black)",
+  "opening": "Valencia Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White plays 1.d3 and 2.Nd2 and blocks the c1 bishop. We take the center with ...e5 and ...d5 and get a comfortable game.",
+    "suits": "Everyone who meets slow set-ups.",
+    "keyIdeas": [
+      "Take the center with ...e5 and ...d5.",
+      "Develop knights to c6 and f6.",
+      "Put the bishop on c5 or d6 and castle.",
+      "When White plays e4, keep the tension or swap once."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 1...e5 2.Nd2 d5 3.Ngf3 Nc6 4.e4 Nf6 5.Be2 Bc5",
+      "kind": "main",
+      "opening": "Valencia Opening",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d3",
+          "text": "White plays small."
+        },
+        {
+          "san": "e5",
+          "text": "Take the center.",
+          "hint": "Take the center."
+        },
+        {
+          "san": "Nd2",
+          "text": "White blocks the c1 bishop."
+        },
+        {
+          "san": "d5",
+          "text": "Take all of it.",
+          "hint": "Take the rest of the center."
+        },
+        {
+          "san": "Ngf3",
+          "text": "White attacks e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Guard it.",
+          "hint": "Guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hold d5.",
+          "hint": "Develop and guard d5.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White prepares to castle."
+        },
+        {
+          "san": "Bc5",
+          "text": "Aim at f2.",
+          "hint": "Put your bishop on its most active square.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "So do we.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...a5 to stop b4, then ...Re8.",
+        "them": "White plays c3 and b4 for space."
+      }
+    },
+    {
+      "id": "g3",
+      "title": "3.g3 Nf6 4.Bg2 c6 5.Ngf3 Bd6",
+      "kind": "variation",
+      "group": "White's other set-ups",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nd2"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "g3",
+          "text": "White prepares Bg2."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White looks at d5."
+        },
+        {
+          "san": "c6",
+          "text": "Hold it firmly.",
+          "hint": "Support d5 with a pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Ngf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Bd6",
+          "text": "Guard it.",
+          "hint": "Guard e5 with a bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "So do we.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8 and ...Nbd7.",
+        "them": "White strikes with e4 or c4."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "3.c4 d4",
+      "kind": "variation",
+      "group": "White's other set-ups",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nd2"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "d4",
+          "text": "Push past. White's knight on d2 is badly placed now.",
+          "hint": "Push past the attack.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares Bg2."
+        },
+        {
+          "san": "Nc6",
+          "text": "Support the center.",
+          "hint": "Develop and support your center.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "a5",
+          "text": "The idea: stop b4.",
+          "hint": "Stop White's queen-side push.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...Be7 and castle with more space.",
+        "them": "White tries e3 or b4 to open lines."
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "zaire-defense-white",
+  "title": "Zaire and Montevideo: 1.d4 Nc6 2.d5 Nb8 (as White)",
+  "opening": "Zaire Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black brings a knight out and goes straight back. We take the center with e4 and push e5 to chase Black's other knight too. We are far ahead in development.",
+    "suits": "Anyone who wants to punish a time-wasting line.",
+    "keyIdeas": [
+      "Take the center with d4, d5 and e4.",
+      "Push e5 to chase a knight on f6.",
+      "Develop fast: Black has wasted several moves."
+    ]
+  },
+  "lines": [
+    {
+      "id": "zaire",
+      "title": "1...Nc6 2.d5 Nb8 3.e4 Nf6 4.e5 Ng8 (Zaire Defense)",
+      "kind": "main",
+      "opening": "Zaire Defense",
+      "intro": "A simple way against 1...Nc6: push 2.d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black's knight hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: chase the knight at once.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Nb8",
+          "text": "The Montevideo Defense. The knight goes home."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: chase the knight again.",
+          "hint": "Push your e-pawn to e5.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Ng8",
+          "text": "The Zaire Defense. The knight goes home again."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. We are far ahead in development.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Bf4 and Bc4, then castle. Black's pieces are all at home.",
+        "them": "Black will play ...g6 and ...Bg7."
+      }
+    },
+    {
+      "id": "montevideo-e5",
+      "title": "1.d4 Nc6 2.d5 Nb8 3.e4 e5 4.Nf3 d6 5.c4",
+      "kind": "variation",
+      "opening": "Montevideo Defense",
+      "intro": "Black sets up a closed center with ...e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black brings the knight out."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: chase the knight with a pawn.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nb8",
+          "text": "The knight goes home. This is the Montevideo Defense."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take more of the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes some space."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab space on the queenside. We have a big space edge.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Be2 and O-O, then push c5 later.",
+        "them": "Black will play ...Be7, ...Nf6 and ...O-O."
+      }
+    }
+  ]
+}

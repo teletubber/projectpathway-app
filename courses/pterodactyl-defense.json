@@ -1,0 +1,2738 @@
+{
+  "id": "pterodactyl-defense",
+  "title": "Pterodactyl Defense (as Black)",
+  "opening": "Pterodactyl Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "A fun, aggressive system: bishop to g7, pawn to c5 and queen to a5. All three aim at White's c3 knight and the d4 pawn. It works against 1.e4, 1.d4 and 1.Nf3. The engine says White is a bit better in most lines, but White has to know what to do.",
+    "suits": "Players who like the Modern Defense and want quick queen play and tricks.",
+    "keyIdeas": [
+      "Play ...g6, ...Bg7, ...c5 and ...Qa5: four moves, one target.",
+      "The queen on a5 pins or hits a knight on c3.",
+      "Swap ...Bxc3+ when it doubles White's pawns, then attack them.",
+      "If White pushes d5, play ...d6 and get a Benoni-style game.",
+      "If White puts a bishop on c4, watch for ...Qc5 or ...Qa5+ winning it."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "1.e4 g6 2.d4 Bg7 3.Nc3 c5 4.Nf3 Qa5 5.Be2 d6",
+      "kind": "main",
+      "opening": "Pterodactyl Defense: Sicilian, Quetzalcoatlus",
+      "intro": "The main idea: bishop on g7, pawn on c5 and queen on a5, all aimed at White's c3 knight and the d4 pawn.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "The engine prefers 4...cxd4 here. 4...Qa5 is the named Pterodactyl move; it gives White a small edge but keeps the game playable."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops calmly."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...O-O and ...Nc6. Keep the pressure on c3 and d4.",
+        "them": "White will play O-O and d5 to gain space."
+      },
+      "group": "Against 1.e4 and 3.Nc3"
+    },
+    {
+      "id": "siroccopteryx",
+      "title": "4.Nf3 Qa5 5.Bc4? cxd4 6.Nxd4 Qc5 (wins a piece)",
+      "kind": "trap",
+      "trapFor": "us",
+      "opening": "Pterodactyl Defense: Sicilian, Siroccopteryx",
+      "intro": "White plays the natural-looking 5.Bc4, and our queen wins a piece.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "The engine prefers 4...cxd4 here. 4...Qa5 is the named Pterodactyl move; it gives White a small edge but keeps the game playable."
+        },
+        {
+          "san": "Bc4",
+          "text": "White's bishop aims at f7."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap pawns, so our g7 bishop sees further down the long diagonal.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qc5",
+          "text": "The idea: hit the c4 bishop and the d4 knight at once. One of them falls.",
+          "hint": "Move your queen to c5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "c4",
+              "color": "red"
+            },
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take the piece that White leaves loose, then develop.",
+        "them": "White will try Bb3 or Nd5, but loses material."
+      },
+      "group": "Against 1.e4 and 3.Nc3"
+    },
+    {
+      "id": "eastern-anhanguera",
+      "title": "3...c5 4.Be3 cxd4 5.Bxd4 Nf6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Eastern, Anhanguera",
+      "intro": "White guards d4 with 4.Be3. We swap and develop.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White develops and guards d4."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap pawns, so our g7 bishop sees further down the long diagonal.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Bxd4",
+          "text": "White plays Bxd4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...O-O and ...d6.",
+        "them": "White will play e5 or Qd2 and O-O-O."
+      },
+      "group": "Against 1.e4 and 3.Nc3"
+    },
+    {
+      "id": "eastern-benoni",
+      "title": "3...c5 4.d5 d6 5.Nf3 Nf6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Eastern, Benoni",
+      "intro": "White pushes past with 4.d5. We set up like a Modern Benoni.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...a6 and ...b5 or ...e6. We get a Benoni.",
+        "them": "White will play Be2 and O-O."
+      },
+      "group": "Against 1.e4 and 3.Nc3"
+    },
+    {
+      "id": "eastern-benoni-ptero",
+      "title": "3...c5 4.d5 Qa5 5.Bd2 d6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Eastern, Benoni Pterodactyl",
+      "intro": "We play the queen move even after 4.d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks or breaks the pin with the bishop."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...O-O and ...a6.",
+        "them": "White will play f4 or Nf3 and Bc4, then O-O."
+      },
+      "group": "Against 1.e4 and 3.Nc3"
+    },
+    {
+      "id": "eastern-benoni-pteranodon",
+      "title": "3...c5 4.d5 Bxc3+ 5.bxc3 Qa5 6.Bd2 d6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Eastern, Benoni Pteranodon",
+      "intro": "We give up our bishop for the knight to break White's pawns.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: give up our bishop to double White's c-pawns. Our queen then hits the weak pawns. This swap is a key Pterodactyl idea.",
+          "hint": "Take the knight on c3 with check.",
+          "engineNote": "The engine prefers 4...d6. Giving up the g7 bishop this early leaves our dark squares weak, so White is clearly better."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back. Now White has doubled c-pawns."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5 to hit the doubled pawn on c3 and the a2 pawn. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks or breaks the pin with the bishop."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...Nbd7 and ...e5. Keep the c-pawns as targets.",
+        "them": "White will play c4, Bd3 and Ne2. White has the two bishops."
+      },
+      "group": "Against 1.e4 and 3.Nc3"
+    },
+    {
+      "id": "eastern-pteranodon",
+      "title": "3...c5 4.dxc5 Bxc3+ 5.bxc3 Qa5 6.Qd4 Nf6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Eastern, Pteranodon",
+      "intro": "White takes on c5. We break up White's pawns first.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: give up our bishop to double White's c-pawns. Our queen then hits the weak pawns. This swap is a key Pterodactyl idea.",
+          "hint": "Take the knight on c3 with check."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back. Now White has doubled c-pawns."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5 to hit the doubled pawn on c3 and the a2 pawn. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qd4",
+          "text": "White's queen hits our rook on h8 and guards c3."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qc7 and ...Nc6, then win back c5.",
+        "them": "White will try to hold c5 with Qb4."
+      },
+      "group": "Against 1.e4 and 3.Nc3"
+    },
+    {
+      "id": "eastern-rhamphorhynchus",
+      "title": "3...c5 4.dxc5 Qa5 5.Bd2 Qxc5",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Eastern, Rhamphorhynchus",
+      "intro": "White takes on c5 and we win the pawn back with the queen.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks or breaks the pin with the bishop."
+        },
+        {
+          "san": "Qxc5",
+          "text": "The idea: win our pawn back.",
+          "hint": "Take back on c5 with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...d6 and ...Nf6.",
+        "them": "White will play Nd5 and Be3 to chase our queen."
+      },
+      "group": "Against 1.e4 and 3.Nc3"
+    },
+    {
+      "id": "austriadactylus",
+      "title": "3.f4 c5 4.Nf3 Qa5+ 5.Nc3 Nf6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Austrian, Austriadactylus Western",
+      "intro": "White grabs space with f4. We hit back with ...c5 and ...Qa5+.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White grabs space with f4: the Austrian set-up."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check from a5. White must block, and our queen joins the fight for c3 and d2. This queen move is the Pterodactyl.",
+          "hint": "Give check with your queen on a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ],
+          "engineNote": "The engine prefers 4...cxd4. The check on a5 is the named move and is still playable."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4, ...d6 and ...O-O.",
+        "them": "White will play Bd2 and d5 or e5."
+      },
+      "group": "Against 1.e4: other White set-ups"
+    },
+    {
+      "id": "grand-prix",
+      "title": "1.e4 g6 2.Nc3 Bg7 3.f4 c5 4.Nf3 Qa5 5.Bc4 a6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Austrian, Grand Prix Pterodactyl",
+      "intro": "White plays a Grand Prix Attack set-up.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White grabs space with f4: the Austrian set-up."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "The engine prefers 4...Nc6. The queen move is the named idea and is still playable."
+        },
+        {
+          "san": "Bc4",
+          "text": "White's bishop aims at f7."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: get ready for ...b5 to take space on the queenside.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b5, ...Bb7 and ...e6.",
+        "them": "White will play d3, O-O and f5."
+      },
+      "group": "Against 1.e4: other White set-ups"
+    },
+    {
+      "id": "austrian-pteranodon",
+      "title": "3.f4 c5 4.c3 Qa5 5.d5 d6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Austrian, Pteranodon",
+      "intro": "White guards d4 with c3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White grabs space with f4: the Austrian set-up."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4 with a pawn."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...O-O and ...e6.",
+        "them": "White will play Nf3, Bd3 and O-O."
+      },
+      "group": "Against 1.e4: other White set-ups"
+    },
+    {
+      "id": "king-pterodactyl",
+      "title": "3.g3 c5 4.Nf3 Qa5+ 5.Bd2 Qb6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Fianchetto, King Pterodactyl",
+      "intro": "White fianchettoes too.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check from a5. White must block, and our queen joins the fight for c3 and d2. This queen move is the Pterodactyl.",
+          "hint": "Give check with your queen on a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks or breaks the pin with the bishop."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: move the queen to b6, where it hits b2 and d4.",
+          "hint": "Move your queen to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4, ...Nc6 and ...d6. Hit b2 and d4.",
+        "them": "White will play Bc3 and Bg2."
+      },
+      "group": "Against 1.e4: other White set-ups"
+    },
+    {
+      "id": "fianchetto-rhamph",
+      "title": "3.g3 c5 4.dxc5 Qa5+ 5.Bd2 Qxc5",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Fianchetto, Rhamphorhynchus",
+      "intro": "White takes on c5 and we win the pawn back.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check from a5. White must block, and our queen joins the fight for c3 and d2. This queen move is the Pterodactyl.",
+          "hint": "Give check with your queen on a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks or breaks the pin with the bishop."
+        },
+        {
+          "san": "Qxc5",
+          "text": "The idea: win our pawn back.",
+          "hint": "Take back on c5 with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...d6 and ...Nf6.",
+        "them": "White will play Nc3, Bg2 and Ne2."
+      },
+      "group": "Against 1.e4: other White set-ups"
+    },
+    {
+      "id": "western-anhanguera",
+      "title": "3.Nf3 c5 4.Be3 Qa5+ 5.Nc3 Nf6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Western, Anhanguera",
+      "intro": "White guards d4 with Be3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be3",
+          "text": "White develops and guards d4."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check from a5. White must block, and our queen joins the fight for c3 and d2. This queen move is the Pterodactyl.",
+          "hint": "Give check with your queen on a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ],
+          "engineNote": "The engine prefers 4...Nf6. The check is the named move and is still playable."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4, ...Ng4 or ...d6, and ...O-O.",
+        "them": "White will play Qd2 and d5."
+      },
+      "group": "Against 1.e4: other White set-ups"
+    },
+    {
+      "id": "western-siroccopteryx",
+      "title": "1.e4 g6 2.Nf3 Bg7 3.d4 c5 4.Bc4 cxd4 5.Nxd4 Qa5+ 6.c3 Nf6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Western, Siroccopteryx",
+      "intro": "White brings the bishop to c4. Our check on a5 hits it later.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White's bishop aims at f7."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap pawns, so our g7 bishop sees further down the long diagonal.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check from a5. White must block, and our queen joins the fight for c3 and d2. This queen move is the Pterodactyl.",
+          "hint": "Give check with your queen on a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4 with a pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...O-O and ...d6.",
+        "them": "White will play O-O, Qe2 and f3."
+      },
+      "group": "Against 1.e4: other White set-ups"
+    },
+    {
+      "id": "central-anhanguera",
+      "title": "3.c4 c5 4.Nc3 d6 5.Be3 Qa5",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Central, Anhanguera",
+      "intro": "White builds a big center with c4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square.",
+          "engineNote": "The engine says 4...cxd4 wins the d4 pawn here: the c3 knight doesn't guard it. The named line plays 4...d6 instead. In your own games, take the pawn."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops and guards d4."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bxc3+ when it doubles White's pawns, then ...Nf6 and ...O-O.",
+        "them": "White will play d5 and Qd2."
+      },
+      "group": "Against 1.e4 and 3.c4"
+    },
+    {
+      "id": "central-benoni-quetzal",
+      "title": "3.c4 c5 4.d5 d6 5.Nc3 Qa5",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Central, Benoni Quetzalcoatlus",
+      "intro": "White pushes past with d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "The engine prefers 5...Bxc3+ first, to double White's pawns. 5...Qa5 is the named move."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...O-O and ...e6.",
+        "them": "White will play Bd2, Bd3 and Nf3."
+      },
+      "group": "Against 1.e4 and 3.c4"
+    },
+    {
+      "id": "central-quetzal-gambit",
+      "title": "3.c4 c5 4.Nc3 d6 5.dxc5 Qa5",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Central, Quetzalcoatlus Gambit",
+      "intro": "White takes on c5 and we answer with the queen.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square.",
+          "engineNote": "The engine says 4...cxd4 wins the d4 pawn here: the c3 knight doesn't guard it. The named line plays 4...d6 instead. In your own games, take the pawn."
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "The engine prefers 5...Bxc3+. After 5...Qa5, White takes on d6 and keeps an extra pawn."
+        }
+      ],
+      "plans": {
+        "us": "Take back on c5 or d6 and develop.",
+        "them": "White will play cxd6 and keep an extra pawn."
+      },
+      "group": "Against 1.e4 and 3.c4"
+    },
+    {
+      "id": "sicilian-anhanguera",
+      "title": "1.e4 c5 2.Nf3 g6 3.d4 Bg7 4.Nc3 Qa5 5.Be3 cxd4 6.Nxd4 d6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Sicilian, Anhanguera",
+      "intro": "We reach the Pterodactyl from the Sicilian move order.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. This is a Sicilian move order.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "The engine prefers 4...cxd4 here. 4...Qa5 is the named Pterodactyl move; it gives White a small edge but keeps the game playable."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops and guards d4."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap pawns, so our g7 bishop sees further down the long diagonal.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Nf6 and ...O-O.",
+        "them": "White will play Qd2 and O-O-O."
+      },
+      "group": "Against 1.e4 c5 2.Nf3 g6 (Sicilian move order)"
+    },
+    {
+      "id": "sicilian-benoni-gambit",
+      "title": "4.Nc3 Qa5 5.d5 d6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Sicilian, Benoni Gambit",
+      "intro": "White pushes past with 5.d5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. This is a Sicilian move order.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "The engine prefers 4...cxd4 here. 4...Qa5 is the named Pterodactyl move; it gives White a small edge but keeps the game playable."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...O-O and ...a6.",
+        "them": "White will play Bd2 and Be2."
+      },
+      "group": "Against 1.e4 c5 2.Nf3 g6 (Sicilian move order)"
+    },
+    {
+      "id": "sicilian-unpin",
+      "title": "4.Nc3 Qa5 5.Bd2 cxd4 6.Nd5 Qd8",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Sicilian, Unpin",
+      "intro": "White breaks the pin with 5.Bd2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. This is a Sicilian move order.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ],
+          "engineNote": "The engine prefers 4...cxd4 here. 4...Qa5 is the named Pterodactyl move; it gives White a small edge but keeps the game playable."
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks or breaks the pin with the bishop."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap pawns, so our g7 bishop sees further down the long diagonal.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nd5",
+          "text": "White's knight jumps in and hits our queen."
+        },
+        {
+          "san": "Qd8",
+          "text": "The idea: bring the queen home; on a5 it would only get chased.",
+          "hint": "Move your queen back to d8."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...Nf6 and ...O-O.",
+        "them": "White will play Bf4 and Nxd4."
+      },
+      "group": "Against 1.e4 c5 2.Nf3 g6 (Sicilian move order)"
+    },
+    {
+      "id": "sicilian-pteranodon",
+      "title": "3.d4 Bg7 4.dxc5 Qa5+ 5.Nc3 Bxc3+ 6.bxc3 Qxc3+ 7.Bd2 Qxc5",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Sicilian, Pteranodon",
+      "intro": "White takes on c5. We check, swap on c3 and win the pawn back.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. This is a Sicilian move order.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check from a5. White must block, and our queen joins the fight for c3 and d2. This queen move is the Pterodactyl.",
+          "hint": "Give check with your queen on a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: give up our bishop to double White's c-pawns. Our queen then hits the weak pawns. This swap is a key Pterodactyl idea.",
+          "hint": "Take the knight on c3 with check."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back. Now White has doubled c-pawns."
+        },
+        {
+          "san": "Qxc3+",
+          "text": "The idea: take the doubled pawn with check.",
+          "hint": "Take on c3 with check."
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks or breaks the pin with the bishop."
+        },
+        {
+          "san": "Qxc5",
+          "text": "The idea: win our pawn back.",
+          "hint": "Take back on c5 with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...Nf6 and ...Nc6. We are safe and have won our pawn back.",
+        "them": "White will play Bd3 and O-O, using the two bishops."
+      },
+      "group": "Against 1.e4 c5 2.Nf3 g6 (Sicilian move order)"
+    },
+    {
+      "id": "western-pterodactyl",
+      "title": "1.e4 c5 2.Nf3 g6 3.c3 Bg7 4.d4 Qa5",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Western, Pterodactyl",
+      "intro": "White plays an Alapin set-up with c3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. This is a Sicilian move order.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4 with a pawn."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4, ...d5 and ...Nf6.",
+        "them": "White will play Bc4 and O-O."
+      },
+      "group": "Against 1.e4 c5 2.Nf3 g6 (Sicilian move order)"
+    },
+    {
+      "id": "queen-benoni-ptero",
+      "title": "1.d4 g6 2.c4 Bg7 3.Nc3 c5 4.d5 Qa5 5.Bd2 Nf6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Fianchetto, Queen Benoni Pterodactyl",
+      "intro": "Against 1.d4 and 2.c4 we use the same ideas.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks or breaks the pin with the bishop."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop the knight and get ready to castle.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...O-O and ...e6.",
+        "them": "White will play e4, Nf3 and Be2."
+      },
+      "group": "Against 1.d4"
+    },
+    {
+      "id": "queen-pteranodon",
+      "title": "4.d5 Bxc3+ 5.bxc3 Qa5 6.e4 Nf6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Fianchetto, Queen Pteranodon",
+      "intro": "We break up White's queenside pawns.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: give up our bishop to double White's c-pawns. Our queen then hits the weak pawns. This swap is a key Pterodactyl idea.",
+          "hint": "Take the knight on c3 with check."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back. Now White has doubled c-pawns."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5 to hit the doubled pawn on c3 and the a2 pawn. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...Nbd7 and ...e5. Hit c4 and c3.",
+        "them": "White will play Qc2 and Bd3."
+      },
+      "group": "Against 1.d4"
+    },
+    {
+      "id": "beefeater",
+      "title": "4.d5 d6 5.e4 Bxc3+ 6.bxc3 Qa5",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Central, Benoni Beefeater Pterodactyl",
+      "intro": "We first play ...d6, then swap on c3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: give up our bishop to double White's c-pawns. Our queen then hits the weak pawns. This swap is a key Pterodactyl idea.",
+          "hint": "Take the knight on c3 with check."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back. Now White has doubled c-pawns."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5 to hit the doubled pawn on c3 and the a2 pawn. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...f5, ...Nf6 and ...Nbd7.",
+        "them": "White will play Qc2, Bd3 and Ne2."
+      },
+      "group": "Against 1.d4"
+    },
+    {
+      "id": "central-benoni-ptero",
+      "title": "1.d4 g6 2.c4 Bg7 3.e4 c5 4.d5 Qa5+ 5.Bd2 Qb6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Central, Benoni Pterodactyl",
+      "intro": "White builds a big center first.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check from a5. White must block, and our queen joins the fight for c3 and d2. This queen move is the Pterodactyl.",
+          "hint": "Give check with your queen on a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks or breaks the pin with the bishop."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: move the queen to b6, where it hits b2 and d4.",
+          "hint": "Move your queen to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...Nf6 and ...O-O. Hit b2.",
+        "them": "White will play Nc3, Qc2 and Nf3."
+      },
+      "group": "Against 1.d4"
+    },
+    {
+      "id": "bogolubovia",
+      "title": "3.e4 d6 4.Nc3 c5 5.Nge2 Qa5 6.d5 b5",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Central, Bogolubovia",
+      "intro": "White develops the knight to e2. We offer a pawn to open the queenside.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nge2",
+          "text": "White develops the knight to e2."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: bring the queen to a5. It lines up with our g7 bishop against the c3 knight, and eyes the a5-e1 diagonal. This queen move is the Pterodactyl.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past and gains space."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: offer a pawn to open lines on the queenside, like the Benko Gambit.",
+          "hint": "Push your b-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...a6 and ...Nd7, using the open b-file like the Benko.",
+        "them": "White will take on b5 and try to keep the pawn."
+      },
+      "group": "Against 1.d4"
+    },
+    {
+      "id": "quiet-line",
+      "title": "3.Nc3 c5 4.e3 Nf6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Queen Pterodactyl, Quiet Line",
+      "intro": "White guards d4 quietly with e3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays quietly."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop the knight and get ready to castle.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...cxd4 and ...d5.",
+        "them": "White will play Nf3 and Be2."
+      },
+      "group": "Against 1.d4"
+    },
+    {
+      "id": "queen-pterodactyl",
+      "title": "1.d4 g6 2.Nf3 Bg7 3.g3 c5 4.Bg2 Qa5+ 5.Bd2 Qb6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Fianchetto, Queen Pterodactyl",
+      "intro": "White fianchettoes.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White prepares to put the bishop on g2."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side. Now the g7 bishop and the c5 pawn both aim at d4; next comes ...Qa5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop takes the long diagonal."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check from a5. White must block, and our queen joins the fight for c3 and d2. This queen move is the Pterodactyl.",
+          "hint": "Give check with your queen on a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks or breaks the pin with the bishop."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: move the queen to b6, where it hits b2 and d4.",
+          "hint": "Move your queen to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4 and ...Nc6, hitting b2 and d4.",
+        "them": "White will play c3 or Bc3 and O-O."
+      },
+      "group": "Against 1.d4"
+    },
+    {
+      "id": "nf3-order",
+      "title": "1.Nf3 c5 2.c4 g6 3.d4 Bg7 4.e4 Qa5+ 5.Nc3 d6",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense",
+      "intro": "We reach the Pterodactyl after 1.Nf3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side, like a Symmetrical English.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal, aiming at d4 and c3.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check from a5. White must block, and our queen joins the fight for c3 and d2. This queen move is the Pterodactyl.",
+          "hint": "Give check with your queen on a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and the e5 square, and open the way for our c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bxc3+ or ...Nf6 and ...O-O.",
+        "them": "White will play d5 and Bd2."
+      },
+      "group": "Against 1.d4"
+    },
+    {
+      "id": "n-ptlo",
+      "title": "1.d4 g6 2.Nf3 Bg7 3.Bf4 c5 4.c3 cxd4 5.cxd4 Qa5+ (against the London)",
+      "kind": "variation",
+      "group": "Against 1.d4",
+      "opening": "Queen's Pawn Game: London System, Pterodactyl Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White plays the London."
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4.",
+          "hint": "Hit the center from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White holds d4."
+        },
+        {
+          "san": "cxd4",
+          "text": "Take.",
+          "hint": "Take the d-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qa5+",
+          "text": "Check and ask White how to block.",
+          "hint": "Check with the queen.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks and develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White opens the bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 or ...d6 and ...Nc6.",
+        "them": "White has a little more space."
+      }
+    },
+    {
+      "id": "n-ptcr",
+      "title": "1.Nf3 c5 2.e3 g6 3.d4 Bg7 4.dxc5 Qa5+ (Colle, Rhamphorhynchus)",
+      "kind": "variation",
+      "group": "Against 1.d4",
+      "opening": "Colle System: Rhamphorhynchus Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "White develops and hides the plan."
+        },
+        {
+          "san": "c5",
+          "text": "Take queenside space.",
+          "hint": "Move the c-pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plans d4."
+        },
+        {
+          "san": "g6",
+          "text": "Plan a fianchetto.",
+          "hint": "Get ready to fianchetto.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Bg7",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qa5+",
+          "text": "Check and win the pawn back.",
+          "hint": "Check with the queen.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Nbd2",
+          "text": "White blocks."
+        },
+        {
+          "san": "Qxc5",
+          "text": "Take the pawn.",
+          "hint": "Take with the queen.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White shuts the long diagonal."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take the center with ...d5.",
+        "them": "White hits the queen with b4 or Nb3."
+      }
+    }
+  ]
+}

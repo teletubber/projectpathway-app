@@ -1,0 +1,94 @@
+{
+  "id": "queens-indian-accelerated-white",
+  "title": "Queen's Indian Accelerated: 1.d4 Nf6 2.c4 b6 (as White)",
+  "opening": "Queen's Indian Accelerated",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black plays ...b6 before ...e6. We develop with Nc3 and take the center with e4 when Black allows it.",
+    "suits": "Players who play 1.d4 and 2.c4.",
+    "keyIdeas": [
+      "Develop knights to c3 and f3.",
+      "Take the center with e4 when it's safe.",
+      "Guard e4 with Qc2, f3 or Bd3."
+    ]
+  },
+  "lines": [
+    {
+      "id": "accelerated",
+      "title": "1.d4 Nf6 2.c4 b6 (Accelerated)",
+      "kind": "main",
+      "opening": "Queen's Indian Accelerated",
+      "intro": "Black plays ...b6 on move 2, so we can push e4 straight away.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more of the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "b6",
+          "text": "The Accelerated Queen's Indian. Black goes for ...Bb7 before ...e6."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bb7",
+          "text": "Black watches e4."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: back up e4.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: grab the center with two pawns.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your bishop to d3."
+        }
+      ],
+      "plans": {
+        "us": "Play Ne2 and O-O. Our big center gives us the edge.",
+        "them": "Black will take on c3 and hit the center with ...c5."
+      }
+    }
+  ]
+}

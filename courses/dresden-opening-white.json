@@ -1,0 +1,292 @@
+{
+  "id": "dresden-opening-white",
+  "title": "Dresden Opening: 1.e4 e5 2.Nf3 Nc6 3.c4 (as White)",
+  "opening": "Dresden Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "3.c4 takes a firm grip on d5. The position is slow and about equal, and Black is often surprised. The Dresden Gambit with 4.Nxe5 is a different story: it just loses a piece.",
+    "suits": "Players who like closed positions and want to avoid theory.",
+    "keyIdeas": [
+      "The c4 pawn controls d5. A knight belongs there.",
+      "Play Nc3, d3, Be2 and castle.",
+      "The hole on d4 is our weak spot. Swap knights that land there.",
+      "Later push f4 or b4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3...Bc5 4.Nc3 d6 5.d3 Nf6 6.Be2 O-O 7.O-O",
+      "kind": "main",
+      "opening": "King's Pawn Game: Dresden Opening",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "Take the center.",
+          "hint": "Take the center."
+        },
+        {
+          "san": "e5",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Nf3",
+          "text": "Attack e5.",
+          "hint": "Develop and attack e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: control d5.",
+          "hint": "Take control of d5 with a pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black aims at f2 and d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "Look at d5 again.",
+          "hint": "Develop toward d5.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "d3",
+          "text": "Hold e4.",
+          "hint": "Support e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Be2",
+          "text": "Prepare to castle.",
+          "hint": "Clear the way to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "We are fully safe.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play h3, Be3 and Nd5.",
+        "them": "Black puts a knight on d4."
+      }
+    },
+    {
+      "id": "nf6",
+      "title": "3...Nf6 4.Nc3 Bb4 5.Nd5",
+      "kind": "variation",
+      "group": "Black's other moves",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c4",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black attacks e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "Guard e4.",
+          "hint": "Guard e4 with a knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins the knight."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: jump to our best square and hit the bishop.",
+          "hint": "Use the square your c-pawn controls.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black swaps."
+        },
+        {
+          "san": "cxd5",
+          "text": "Gain time on the knight.",
+          "hint": "Take back and hit the other knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Nd4",
+          "text": "Black's knight jumps in."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Swap it off.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bc4",
+          "text": "Develop and support d5.",
+          "hint": "Develop your bishop behind the pawn."
+        }
+      ],
+      "plans": {
+        "us": "Castle, play d3 and use the f-file with f4.",
+        "them": "Black holds d4 and plays ...d6."
+      }
+    },
+    {
+      "id": "gambit",
+      "title": "Dresden Gambit: 4.Nxe5 Nxe5 5.d4",
+      "kind": "variation",
+      "opening": "King's Pawn Game: Dresden Opening",
+      "intro": "A knight for one pawn. We only show it because it has a name.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c4",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nxe5",
+          "text": "We give a knight for the center. The sound move is 4.Nc3.",
+          "hint": "Take the pawn and give the knight.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black takes."
+        },
+        {
+          "san": "d4",
+          "text": "Gain time on the knight.",
+          "hint": "Hit the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black steps back."
+        },
+        {
+          "san": "d5",
+          "text": "Chase it again.",
+          "hint": "Keep chasing.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black answers with check."
+        },
+        {
+          "san": "Bd2",
+          "text": "Block.",
+          "hint": "Block the check.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push the center pawns and hope.",
+        "them": "Black gives a pawn back and wins with the extra piece."
+      }
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "id": "mid-winning",
+  "title": "You're Ahead: How to Win It",
+  "opening": "",
+  "section": "midgame",
+  "topic": "Winning and defending",
+  "order": 8,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Winning a piece is only half the job. Many games at your level are thrown away from winning positions. This course shows the safe way to convert: trade pieces, stop your opponent's tricks first, and turn the extra material into a new queen.",
+    "suits": "Everyone who has ever lost a game a rook up.",
+    "keyIdeas": [
+      "When you're ahead in material, trade pieces (not pawns). With fewer pieces, your extra one matters more.",
+      "Safety first. Ask what your opponent threatens before you take one more pawn.",
+      "Keep your pawns, because one of them has to become a queen.",
+      "Use your king. Once the queens are gone, it is a strong piece."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Trade queens, then clean up",
+      "kind": "main",
+      "start": "r3r1k1/pppn1ppp/3q4/8/8/2P1BN2/PP3PPP/R2Q1RK1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qxd6",
+          "text": "The idea: trade queens. Black has no attack without her, and our extra bishop will decide the game.",
+          "hint": "You're ahead. Which trade takes away most of Black's chances?",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd6",
+          "text": "Black takes back, and the pawn on d6 is weak too."
+        },
+        {
+          "san": "Rfd1",
+          "text": "The idea: attack the weak pawn with a developing move. An extra piece means we can always attack something once more than Black can defend it.",
+          "hint": "Put a rook on the open file against the weak pawn.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black pushes the pawn out of the first attack."
+        },
+        {
+          "san": "Rxd5",
+          "text": "The idea: collect it. The rook is safe here, and we win a pawn too.",
+          "hint": "The pawn is still attacked and not defended.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black attacks the rook."
+        },
+        {
+          "san": "Rd2",
+          "text": "The idea: a calm retreat that keeps the open file. We're in no hurry, because the material doesn't run away.",
+          "hint": "Retreat, but keep control of the d-file.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "d8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We're a bishop and a pawn up. Double rooks on the d-file, offer rook trades and then push the queenside pawns.",
+        "them": "Black avoids trades and hopes for a mistake, such as a back-rank mate."
+      },
+      "intro": "We are a bishop up. Black's best chance is to make things messy with the queen. So we take that chance away."
+    },
+    {
+      "id": "safety-first",
+      "title": "Stop the threat, then take the pawn",
+      "kind": "variation",
+      "start": "3r2k1/p4ppp/8/8/8/2B5/R4PPP/6K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: give the king air before anything else. One quiet pawn move removes Black's only trick, and the a7 pawn will still be there.",
+          "hint": "Don't take yet. What is Black's only threat? Make an escape square.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "g2",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Rd1+",
+          "text": "Black tries the check anyway."
+        },
+        {
+          "san": "Kg2",
+          "text": "Our king has a comfortable square, so the check does nothing.",
+          "hint": "Use the square you just made."
+        },
+        {
+          "san": "a5",
+          "text": "The pawn tries to run."
+        },
+        {
+          "san": "Rxa5",
+          "text": "The idea: now the pawn is really free. Same pawn, one move later, no risk.",
+          "hint": "Now it's safe to collect.",
+          "arrows": [
+            {
+              "from": "a2",
+              "to": "a5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We have an extra bishop and Black has lost the last queenside pawn. Bring the king up and attack the remaining pawns.",
+        "them": "Black can only wait and set small traps."
+      },
+      "intro": "We're a bishop up, and the a7 pawn looks free. But look at our own king: no escape square, and Black's rook stands on an open file."
+    },
+    {
+      "id": "pawn-ending",
+      "title": "Trade into a winning pawn ending",
+      "kind": "variation",
+      "start": "3rk3/5ppp/8/8/P7/8/5PPP/3R2K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Rxd8+",
+          "text": "The idea: trade the last pieces. Pawn endings are the easiest to win with an extra pawn, especially a distant one.",
+          "hint": "Trade into an ending where only kings and pawns are left.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kxd8",
+          "text": "Black must take back."
+        },
+        {
+          "san": "Kf1",
+          "text": "The idea: the king is now our strongest piece, so bring it to the center at once.",
+          "hint": "No more danger of mate. Activate your king."
+        },
+        {
+          "san": "Kc7",
+          "text": "Black's king has to go and catch the a-pawn."
+        },
+        {
+          "san": "Ke2",
+          "text": "Keep going toward the center.",
+          "hint": "Keep marching."
+        },
+        {
+          "san": "Kb6",
+          "text": "The king gets closer to the a-pawn, and further from its own pawns."
+        },
+        {
+          "san": "Kd3",
+          "text": "The king steps up. We don't need to defend the a-pawn: it is the bait.",
+          "hint": "Stay on course for the center."
+        },
+        {
+          "san": "Ka5",
+          "text": "Black's king is now completely on the other side of the board."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: a useful waiting move that gains space on the side where we'll win.",
+          "hint": "Your king can wait one move. Gain space with a pawn on the side where you'll win."
+        },
+        {
+          "san": "Kxa4",
+          "text": "Black takes the bait. Material is even, but look at the kings."
+        },
+        {
+          "san": "Kd4",
+          "text": "The idea: go for the kingside pawns. Black's king needs too many moves to get back.",
+          "hint": "The bait has worked. Head for the pawns that are left alone.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "blue"
+            },
+            {
+              "from": "e5",
+              "to": "f7",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Kb5",
+          "text": "Black hurries back."
+        },
+        {
+          "san": "Kd5",
+          "text": "The idea: get closer and keep Black's king out at the same time. We stand in its way.",
+          "hint": "Get closer and block Black's king with your own."
+        },
+        {
+          "san": "Kb6",
+          "text": "Black can't get past."
+        },
+        {
+          "san": "Kd6",
+          "text": "The idea: next comes Ke7, and all three black pawns fall.",
+          "hint": "One more step, and the pawns are yours.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e7",
+              "color": "blue"
+            },
+            {
+              "from": "e7",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Ke7, eat the f7, g7 and h7 pawns and make a queen.",
+        "them": "Black pushes the pawns to win time, but our king is much closer."
+      },
+      "intro": "We have one extra pawn, far away on the a-file. With rooks on, Black can fight. Without them, the a-pawn wins by itself: it pulls Black's king away from the other pawns."
+    },
+    {
+      "id": "greedy",
+      "title": "Greed on the back rank",
+      "kind": "trap",
+      "start": "3r2k1/p4ppp/8/8/8/2B5/R4PPP/6K1 w - - 0 1",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "Rxa7",
+          "text": "A free pawn, but the rook leaves our side of the board, and our king has no air.",
+          "highlights": {
+            "a7": "red"
+          },
+          "mistake": true
+        },
+        {
+          "san": "Rd1+",
+          "text": "Check along the back rank. Our king is locked in by its own pawns."
+        },
+        {
+          "san": "Be1",
+          "text": "The only move: the bishop blocks."
+        },
+        {
+          "san": "Rxe1#",
+          "text": "Checkmate. We were a bishop up and one careless pawn cost the game."
+        }
+      ],
+      "plans": {
+        "us": "Before every capture when you're winning, ask: \"What can my opponent check?\" If the back rank is weak, make air first.",
+        "them": "Black had one trick in the position, and we walked into it."
+      },
+      "trapFor": "them",
+      "intro": "The same position as \"Stop the threat\". We're winning with almost any move. Except one."
+    }
+  ]
+}

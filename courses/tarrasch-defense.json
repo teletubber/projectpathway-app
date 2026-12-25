@@ -1,0 +1,2076 @@
+{
+  "id": "tarrasch-defense",
+  "title": "Tarrasch Defense (as Black)",
+  "opening": "Tarrasch Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Tarrasch Defense starts 1.d4 d5 2.c4 e6 3.Nc3 c5. We hit d4 at once. After cxd5 exd5 we get a lone pawn on d5, but our pieces get open lines and quick development.",
+    "suits": "Players who like active pieces and open lines, and don't mind a weak pawn in return.",
+    "keyIdeas": [
+      "Hit d4 with ...c5 on move 3.",
+      "Take back on d5 with the e-pawn: the c8 bishop is free.",
+      "Develop fast: ...Nc6, ...Nf6, ...Be7 and ...O-O.",
+      "Guard d5 with pieces: ...Be6, ...Nf6 and the queen.",
+      "Use the open e-file and c-file for the rooks."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: the Classical Variation",
+      "kind": "main",
+      "group": "White plays 6.g3: the Rubinstein System",
+      "opening": "Tarrasch Defense: Classical Variation, Main Line",
+      "intro": "The main line. We take on d4 and use our active pieces. White attacks the lone d5 pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "The Rubinstein System. White's bishop will go to g2 and aim at our d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "Be7",
+          "text": "The Prague Variation. The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight, which guards d5."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap on d4. Our pieces get the c-file and open lines.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Be3",
+          "text": "White's bishop steps back and guards d4."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the open e-file.",
+          "hint": "Move your rook to e8."
+        },
+        {
+          "san": "Rc1",
+          "text": "White puts the rook on the c-file."
+        },
+        {
+          "san": "Bf8",
+          "text": "The idea: step the bishop back so the e-file opens for our rook.",
+          "hint": "Move your bishop back to f8."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 or ...Be6 and ...Qd7. Our pieces are active; the d5 pawn is our only worry.",
+        "them": "White will play Qc2 or Qb3 and Rfd1 to attack d5."
+      }
+    },
+    {
+      "id": "chandler",
+      "title": "12...Be6 (Chandler Variation)",
+      "kind": "variation",
+      "group": "White plays 6.g3: the Rubinstein System",
+      "opening": "Tarrasch Defense: Classical Variation, Chandler Variation",
+      "intro": "We guard d5 with the bishop.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "The Rubinstein System. White's bishop will go to g2 and aim at our d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "Be7",
+          "text": "The Prague Variation. The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight, which guards d5."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap on d4. Our pieces get the c-file and open lines.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Be3",
+          "text": "White's bishop steps back and guards d4."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook on the open e-file.",
+          "hint": "Move your rook to e8."
+        },
+        {
+          "san": "Rc1",
+          "text": "White puts the rook on the c-file."
+        },
+        {
+          "san": "Be6",
+          "text": "The Chandler Variation. The idea: develop the bishop and guard d5.",
+          "hint": "Develop your bishop to e6.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qd7 and ...Rad8.",
+        "them": "White will take on e6 and play Nb5."
+      }
+    },
+    {
+      "id": "spassky",
+      "title": "11...Bg4 (Spassky Variation)",
+      "kind": "variation",
+      "group": "White plays 6.g3: the Rubinstein System",
+      "opening": "Tarrasch Defense: Classical Variation, Spassky Variation",
+      "intro": "Another way: ...Bg4 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "The Rubinstein System. White's bishop will go to g2 and aim at our d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "Be7",
+          "text": "The Prague Variation. The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight, which guards d5."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap on d4. Our pieces get the c-file and open lines.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Be3",
+          "text": "White's bishop steps back and guards d4."
+        },
+        {
+          "san": "Bg4",
+          "text": "The Spassky Variation. The idea: develop the bishop with tempo on e2.",
+          "hint": "Develop your bishop to g4."
+        },
+        {
+          "san": "h3",
+          "text": "White asks the bishop what it wants."
+        },
+        {
+          "san": "Be6",
+          "text": "The idea: step back and guard d5.",
+          "hint": "Move your bishop back to e6.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qd7 and ...Rfd8.",
+        "them": "White will play Qd3 and Rad1."
+      }
+    },
+    {
+      "id": "petursson",
+      "title": "10...Re8 (Petursson Variation)",
+      "kind": "variation",
+      "group": "White plays 6.g3: the Rubinstein System",
+      "opening": "Tarrasch Defense: Classical Variation, Petursson Variation",
+      "intro": "Another way: ...Re8 before ...h6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "The Rubinstein System. White's bishop will go to g2 and aim at our d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "Be7",
+          "text": "The Prague Variation. The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight, which guards d5."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap on d4. Our pieces get the c-file and open lines.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Re8",
+          "text": "The Petursson Variation. The idea: put the rook on the e-file at once.",
+          "hint": "Move your rook to e8."
+        }
+      ],
+      "plans": {
+        "us": "Play ...h6 and ...Bg4.",
+        "them": "White will play e3 and Bxf6."
+      }
+    },
+    {
+      "id": "advance",
+      "title": "9...c4 (Advance Variation)",
+      "kind": "variation",
+      "group": "White plays 6.g3: the Rubinstein System",
+      "opening": "Tarrasch Defense: Classical Variation, Advance Variation",
+      "intro": "Another way: push ...c4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "The Rubinstein System. White's bishop will go to g2 and aim at our d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "Be7",
+          "text": "The Prague Variation. The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight, which guards d5."
+        },
+        {
+          "san": "c4",
+          "text": "The Advance Variation. The idea: push past and grab space on the queenside. Our d5 pawn is no longer alone.",
+          "hint": "Push your c-pawn to c4."
+        },
+        {
+          "san": "Ne5",
+          "text": "White's knight jumps in."
+        },
+        {
+          "san": "Be6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your bishop to e6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nd7 and ...b5.",
+        "them": "White will play e3 and Nxc6."
+      }
+    },
+    {
+      "id": "bogoljubow",
+      "title": "9...Be6 10.Rc1 c4 (Bogoljubow Variation)",
+      "kind": "variation",
+      "group": "White plays 6.g3: the Rubinstein System",
+      "opening": "Tarrasch Defense: Classical Variation, Bogoljubow Variation",
+      "intro": "Another way: ...Be6 and ...c4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "The Rubinstein System. White's bishop will go to g2 and aim at our d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "Be7",
+          "text": "The Prague Variation. The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight, which guards d5."
+        },
+        {
+          "san": "Be6",
+          "text": "The idea: develop and guard d5 first.",
+          "hint": "Develop your bishop to e6."
+        },
+        {
+          "san": "Rc1",
+          "text": "White puts the rook on the c-file."
+        },
+        {
+          "san": "c4",
+          "text": "The Bogoljubow Variation. The idea: push past and grab space.",
+          "hint": "Push your c-pawn to c4."
+        },
+        {
+          "san": "e3",
+          "text": "White gets ready for Ne5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rc8 and ...b5.",
+        "them": "White will play Ne5 and b3 to break our chain."
+      }
+    },
+    {
+      "id": "reti",
+      "title": "9.dxc5 Bxc5 10.Na4 (Réti Variation)",
+      "kind": "variation",
+      "group": "White plays 9.dxc5",
+      "opening": "Tarrasch Defense: Classical Variation, Réti Variation",
+      "intro": "White takes on c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "The Rubinstein System. White's bishop will go to g2 and aim at our d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "Be7",
+          "text": "The Prague Variation. The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "Bxc5",
+          "text": "The idea: take back. Our bishop is active.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "Na4",
+          "text": "The Réti Variation. White's knight hits our bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: step back.",
+          "hint": "Move your bishop back to e7."
+        },
+        {
+          "san": "Be3",
+          "text": "White develops and controls d4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 or ...Be6 and ...Re8.",
+        "them": "White will play Nd4 and Rc1."
+      }
+    },
+    {
+      "id": "tarrasch-gambit-9",
+      "title": "9.dxc5 d4 (Classical Tarrasch Gambit)",
+      "kind": "variation",
+      "group": "White plays 9.dxc5",
+      "opening": "Tarrasch Defense: Classical Variation, Classical Tarrasch Gambit",
+      "intro": "Another way: push ...d4 and give a pawn.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "The Rubinstein System. White's bishop will go to g2 and aim at our d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "Be7",
+          "text": "The Prague Variation. The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "d4",
+          "text": "The Classical Tarrasch Gambit. The idea: push past and chase the c3 knight. We give a pawn for space.",
+          "hint": "Push your d-pawn to d4.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Na4",
+          "text": "The knight goes to the edge."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: develop and aim at b1.",
+          "hint": "Develop your bishop to f5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bxc5 and ...Re8. Our d4 pawn cramps White.",
+        "them": "White will play b4 to hold c5."
+      }
+    },
+    {
+      "id": "swedish",
+      "title": "6...c4 (Swedish Variation)",
+      "kind": "variation",
+      "group": "Black's other 6th and 7th moves",
+      "opening": "Tarrasch Defense: Swedish Variation, Central Break",
+      "intro": "Another way: ...c4 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "White gets ready for Bg2."
+        },
+        {
+          "san": "c4",
+          "text": "The Swedish Variation, another way. The idea: push past and grab space on the queenside.",
+          "hint": "Push your c-pawn to c4."
+        },
+        {
+          "san": "e4",
+          "text": "The Central Break. White hits our d5 pawn at once."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check and develop.",
+          "hint": "Check with your bishop on b4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...O-O and ...Bf5.",
+        "them": "White will play Nc3 and Bg2."
+      }
+    },
+    {
+      "id": "wagner",
+      "title": "7...Bg4 (Wagner Variation)",
+      "kind": "variation",
+      "group": "Black's other 6th and 7th moves",
+      "opening": "Tarrasch Defense: Wagner Variation",
+      "intro": "Another way: ...Bg4 on move 7.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "The Rubinstein System. White's bishop will go to g2 and aim at our d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "Bg4",
+          "text": "The Wagner Variation, another way. The idea: develop the bishop and pin the f3 knight.",
+          "hint": "Develop your bishop to g4.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "d1",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 7...Be7. 7...Bg4 is the named Wagner Variation; White gets an edge with Bg5."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: break the pin.",
+          "hint": "Develop your bishop to e7."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Re8.",
+        "them": "White will take on f6 and on c5."
+      }
+    },
+    {
+      "id": "dubov",
+      "title": "7...cxd4 8.Nxd4 Bc5 (Dubov Tarrasch)",
+      "kind": "variation",
+      "group": "Black's other 6th and 7th moves",
+      "opening": "Tarrasch Defense: Dubov Tarrasch",
+      "intro": "Another way: swap on d4 and put the bishop on c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g3",
+          "text": "The Rubinstein System. White's bishop will go to g2 and aim at our d5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop hits d5."
+        },
+        {
+          "san": "cxd4",
+          "text": "The Dubov Tarrasch, another way. The idea: swap on d4 first.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: hit the d4 knight with the bishop.",
+          "hint": "Develop your bishop to c5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nb3",
+          "text": "The knight steps back and hits our bishop."
+        },
+        {
+          "san": "Bb6",
+          "text": "The idea: step back. The bishop aims at f2.",
+          "hint": "Move your bishop back to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "f2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...d4 when you can.",
+        "them": "White will try to win the d5 pawn."
+      }
+    },
+    {
+      "id": "marshall-gambit",
+      "title": "5.e4 (Marshall Gambit)",
+      "kind": "variation",
+      "group": "White's gambits: 5.e4, 5.dxc5 and 6.dxc5",
+      "opening": "Tarrasch Defense: Marshall Gambit",
+      "intro": "White pushes e4 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "The Marshall Gambit. White hits d5 with a pawn."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: break the pin.",
+          "hint": "Develop your bishop to e7."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...Bf5. We are a pawn up.",
+        "them": "White will play Nge2 and Ng3 to win e4 back."
+      }
+    },
+    {
+      "id": "tarrasch-gambit",
+      "title": "5.dxc5 d4 6.Na4 b5 (Tarrasch Gambit)",
+      "kind": "variation",
+      "group": "White's gambits: 5.e4, 5.dxc5 and 6.dxc5",
+      "opening": "Tarrasch Defense: Tarrasch Gambit",
+      "intro": "White takes on c5 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: push past and chase the c3 knight.",
+          "hint": "Push your d-pawn to d4.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Na4",
+          "text": "The knight goes to the edge."
+        },
+        {
+          "san": "b5",
+          "text": "The Tarrasch Gambit. The idea: hit the a4 knight. If White takes en passant, our pieces come out fast.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "a4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb6",
+          "text": "White takes en passant."
+        },
+        {
+          "san": "axb6",
+          "text": "The idea: take back. Our a8 rook now sees the a4 knight.",
+          "hint": "Take back with your a-pawn.",
+          "arrows": [
+            {
+              "from": "a8",
+              "to": "a4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd7 and ...Nf6. White's knight on a4 is stuck.",
+        "them": "White will play e4 and b3."
+      }
+    },
+    {
+      "id": "grunfeld-gambit",
+      "title": "6.dxc5 d4 7.Na4 b5 (Grünfeld Gambit)",
+      "kind": "variation",
+      "group": "White's gambits: 5.e4, 5.dxc5 and 6.dxc5",
+      "opening": "Tarrasch Defense: Grünfeld Gambit",
+      "intro": "White takes on c5 after Nf3 and ...Nc6.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back with the e-pawn. Our c8 bishop is now free, and the e-file is open.",
+          "hint": "Take back with your e-pawn.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and add pressure on d4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes on c5."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: push past and chase the c3 knight.",
+          "hint": "Push your d-pawn to d4.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Na4",
+          "text": "The knight goes to the edge."
+        },
+        {
+          "san": "b5",
+          "text": "The Grünfeld Gambit. The idea: hit the a4 knight.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "a4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 7...Bxc5. 7...b5 is the named Grünfeld Gambit; White gets an edge with 8.cxb6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ba6 and ...Nf6. We have active pieces for the pawns.",
+        "them": "White will take en passant and keep the extra pawn."
+      }
+    },
+    {
+      "id": "schara",
+      "title": "4...cxd4 (Schara Gambit, von Hennig Gambit)",
+      "kind": "variation",
+      "group": "Another way: 4...cxd4 (the Schara Gambit)",
+      "opening": "Tarrasch Defense: von Hennig Gambit",
+      "intro": "A sharp gambit: ...cxd4 instead of ...exd5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c5",
+          "text": "The Tarrasch Defense. The idea: hit d4 at once. We accept a lone pawn on d5, but our pieces get free, open lines.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps on d5."
+        },
+        {
+          "san": "cxd4",
+          "text": "The Schara Gambit, another way. The idea: take on d4 and give a pawn for fast development.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop with tempo on the queen.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qd1",
+          "text": "White's queen steps back."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back. Now White can win the d5 pawn.",
+          "hint": "Take back with your e-pawn."
+        },
+        {
+          "san": "Qxd5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Be6",
+          "text": "The von Hennig Gambit. The idea: develop with tempo on the queen.",
+          "hint": "Develop your bishop to e6.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qxd8+",
+          "text": "White swaps queens."
+        },
+        {
+          "san": "Rxd8",
+          "text": "The idea: take back. Our rook is on the open d-file.",
+          "hint": "Take back with your rook."
+        }
+      ],
+      "plans": {
+        "us": "Play ...g6, ...Bg7 and ...Nf6. Our pieces are active for the pawn.",
+        "them": "White will play Bd2 and Nf3 and keep the extra pawn."
+      }
+    },
+    {
+      "id": "symmetrical-tarrasch",
+      "title": "2.Nc3 Nc6 3.Nf3 Nf6 4.e3 e6 5.d4 d5",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "English Opening: Symmetrical Variation, Four Knights Variation",
+      "intro": "White plays e3 and d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c4",
+          "text": "The English Opening."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: copy White and take d4 under control.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e3",
+          "text": "White gets ready for d4."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: get ready for ...d5.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center too.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4 and ...Bb4 or ...Be7, then castle.",
+        "them": "White will play a3 or cxd5."
+      }
+    },
+    {
+      "id": "symmetrical",
+      "title": "4.e3 Nf6 5.Nf3 Nc6 6.cxd5 exd5 (Symmetrical Variation)",
+      "kind": "variation",
+      "opening": "Tarrasch Defense: Symmetrical Variation",
+      "intro": "White plays a quiet e3 and we develop symmetrically.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "White offers the c-pawn."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit back at d4. This is the Tarrasch Defense.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays quietly."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4. This is the Symmetrical Variation.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take back. Our d5 pawn gives our pieces room.",
+          "hint": "Take back on d5 with your e-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd6 or ...Be7, ...O-O and ...c4 or ...cxd4.",
+        "them": "White will play Be2 or Bb5, and O-O."
+      }
+    }
+  ]
+}

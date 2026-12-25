@@ -1,0 +1,344 @@
+{
+  "id": "mengarini-attack-white",
+  "title": "Mengarini Attack: 1.d4 Nf6 2.c4 g6 3.Qc2 (as White)",
+  "opening": "Queen's Pawn, Mengarini Attack",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The queen goes to c2 to help push e4 against the King's Indian and Grünfeld set-ups. It is sound. White keeps a small edge in many lines.",
+    "suits": "1.d4 players who want to avoid main-line King's Indian and Grünfeld theory.",
+    "keyIdeas": [
+      "The queen supports e2-e4.",
+      "If Black plays ...d5, take it and push e4 with gain of time.",
+      "If Black plays ...Bg7 and ...d6, build a big center.",
+      "Develop quickly. The queen has already moved once."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3...Bg7 4.e4 d6 5.Nc3 O-O 6.Nf3",
+      "kind": "main",
+      "opening": "Queen's Pawn, Mengarini Attack",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "Take the center.",
+          "hint": "Take the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "Gain space and control d5.",
+          "hint": "Take more of the center.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black prepares ...Bg7."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: support e4.",
+          "hint": "Use the queen to help e4.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "e4",
+          "text": "Take the whole center.",
+          "hint": "Push the pawn your queen supports."
+        },
+        {
+          "san": "d6",
+          "text": "Black stops e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop.",
+          "hint": "Develop and support the center."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black prepares ...e5."
+        },
+        {
+          "san": "Be2",
+          "text": "Prepare to castle.",
+          "hint": "Clear the way to castle."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "d5",
+          "text": "Gain space and hit the knight.",
+          "hint": "Push past and hit a knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play on the queen side with b4 and c5.",
+        "them": "Black jumps to d4 or plays for ...f5."
+      }
+    },
+    {
+      "id": "d5n",
+      "title": "3...d5 4.cxd5 Nxd5 5.e4 Nb6",
+      "kind": "variation",
+      "group": "Black plays ...d5",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Qc2",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d5",
+          "text": "Black plays like a Grünfeld."
+        },
+        {
+          "san": "cxd5",
+          "text": "Take.",
+          "hint": "Take the center pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: big center with gain of time.",
+          "hint": "Build a center and hit the knight.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nb6",
+          "text": "The knight steps away."
+        },
+        {
+          "san": "Nf3",
+          "text": "Support d4.",
+          "hint": "Develop and guard d4."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black attacks d4."
+        },
+        {
+          "san": "Be3",
+          "text": "Guard it again.",
+          "hint": "Support d4 with a bishop.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Be2 and castle, then push d5.",
+        "them": "Black hits the center with ...Nc6 and ...Bg4."
+      }
+    },
+    {
+      "id": "d5q",
+      "title": "3...d5 4.cxd5 Qxd5 5.Nc3",
+      "kind": "variation",
+      "group": "Black plays ...d5",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Qc2",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "cxd5"
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes with the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "Gain time.",
+          "hint": "Develop and hit the queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Qd8",
+          "text": "The queen goes home."
+        },
+        {
+          "san": "e4",
+          "text": "The full center.",
+          "hint": "Build your center."
+        }
+      ],
+      "plans": {
+        "us": "Develop with Nf3 and Be3 and castle.",
+        "them": "Black needs ...c5 or ...e5 quickly."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "3...c5 4.d5 e6 5.Nc3 exd5 6.cxd5 d6 7.e4",
+      "kind": "variation",
+      "group": "Black plays ...c5",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Qc2",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "c5",
+          "text": "Black plays like a Benoni."
+        },
+        {
+          "san": "d5",
+          "text": "Gain space.",
+          "hint": "Push past."
+        },
+        {
+          "san": "e6",
+          "text": "Black attacks d5."
+        },
+        {
+          "san": "Nc3",
+          "text": "Support it.",
+          "hint": "Develop and guard d5.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "Black swaps."
+        },
+        {
+          "san": "cxd5",
+          "text": "Keep a strong d5 pawn.",
+          "hint": "Take back with the c-pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Black stops the pawn."
+        },
+        {
+          "san": "e4",
+          "text": "Support it.",
+          "hint": "Support d5 and open your bishop.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and castle, then aim for e5.",
+        "them": "Black plays on the queen side with ...a6 and ...b5."
+      }
+    }
+  ]
+}

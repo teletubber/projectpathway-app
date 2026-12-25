@@ -1,0 +1,570 @@
+{
+  "id": "end-two-bishops",
+  "title": "King and Both Bishops",
+  "opening": "",
+  "section": "endgame",
+  "topic": "Harder checkmates",
+  "order": 8,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "One bishop can't checkmate, but two can. Side by side they build a wall of diagonals that the enemy king can't cross. This course shows how to build that wall, push the king into a corner, and finish.",
+    "suits": "Players who already know the mates with a queen and with a rook. It's rare in real games, but it teaches you how strong two bishops are together.",
+    "keyIdeas": [
+      "Put the bishops next to each other in the center. Together they control two neighboring diagonals, and the king can't cross them.",
+      "The bishops only build the wall. Your king has to do the pushing.",
+      "The mate happens in a corner, and with two bishops any corner works.",
+      "You have 50 moves, and 19 are always enough. Take your time and watch out for stalemate."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Pushing the king into the corner",
+      "kind": "main",
+      "start": "8/8/3k4/5K2/3BB3/8/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bb6",
+          "text": "The idea: take squares without giving check. From b6 the bishop covers c7 and d8, so Black's king can't run to the queenside corner by the back door.",
+          "hint": "No check. Use the dark-squared bishop to close the way out on the queenside.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "d8",
+              "color": "green"
+            },
+            {
+              "from": "b6",
+              "to": "c5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd7",
+          "text": "The king looks for a way out."
+        },
+        {
+          "san": "Ke5",
+          "text": "The idea: the king does the pushing. It takes d6 and e6 away.",
+          "hint": "The bishops hold the wall. Move your king closer.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d6",
+              "color": "green"
+            },
+            {
+              "from": "e5",
+              "to": "e6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke7",
+          "text": "The king slides along our wall."
+        },
+        {
+          "san": "Ba5",
+          "text": "The idea: a waiting move. The bishop still covers d8, and now Black has to give ground.",
+          "hint": "Everything stands well. Make a quiet move with the dark-squared bishop on its diagonal.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "d8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf7",
+          "text": "Black steps toward the kingside corner."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: move the wall along with the king. The bishop now covers g6, h7, e6 and d7.",
+          "hint": "Black's king went to the kingside. Bring the light-squared bishop's diagonals there.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "h7",
+              "color": "green"
+            },
+            {
+              "from": "f5",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kg7",
+          "text": "The king is running out of room."
+        },
+        {
+          "san": "Ke6",
+          "text": "The idea: the king follows. It covers f7 and f6.",
+          "hint": "Follow with your king.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "f7",
+              "color": "green"
+            },
+            {
+              "from": "e6",
+              "to": "f6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh6",
+          "text": "Black tries to slip out along the h-file."
+        },
+        {
+          "san": "Kf6",
+          "text": "The idea: keep the king on the edge. It can't get back to g7, g6 or g5.",
+          "hint": "Stay close and take g7, g6 and g5 away.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "g7",
+              "color": "green"
+            },
+            {
+              "from": "f6",
+              "to": "g5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh5",
+          "text": "The last way out is down the h-file."
+        },
+        {
+          "san": "Be1",
+          "text": "The idea: close the h-file from far away. The bishop covers h4, so the king has to go back up.",
+          "hint": "Which square does Black want to go to next? Cover it with the dark-squared bishop.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "h4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh6",
+          "text": "Forced back."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: take h5 away as well. The box is only a few squares now.",
+          "hint": "Take away the square the king just came from.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "h5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh7",
+          "text": "Black's king has to go toward the corner."
+        },
+        {
+          "san": "Kf7",
+          "text": "The idea: cover g8 and g7. The king can only go back and forth between h7, h8 and h6.",
+          "hint": "Bring your king so close that the back row is closed.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "g8",
+              "color": "green"
+            },
+            {
+              "from": "f7",
+              "to": "g7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh8",
+          "text": "The corner."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: take h6 away. Now Black can only step to h7 and back, so there's still a legal move and no stalemate.",
+          "hint": "The king still has h7. Take away h6 with the dark-squared bishop.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "h6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh7",
+          "text": "The only move."
+        },
+        {
+          "san": "Bf5+",
+          "text": "The idea: now the checks begin. First the light squares: the king has to go into the corner.",
+          "hint": "Everything is ready. Check on the light squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kh8",
+          "text": "The only square."
+        },
+        {
+          "san": "Bc3#",
+          "text": "Checkmate on the long diagonal. One bishop covers h7, the other gives check, and our king covers g7 and g8.",
+          "hint": "Now the other bishop, on the dark squares.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "h8",
+              "color": "red"
+            },
+            {
+              "from": "f5",
+              "to": "h7",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Wall first, then the king, then the checks. The checks come only at the very end.",
+        "them": "The lone king stays in the middle as long as it can and hopes for a stalemate."
+      },
+      "intro": "The bishops stand side by side in the center and our king has joined them. Now we take away squares, one step at a time. Notice how rarely we give check."
+    },
+    {
+      "id": "build-wall",
+      "title": "Building the wall",
+      "kind": "variation",
+      "start": "8/8/8/3k4/8/8/8/2B1KB2 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bg2+",
+          "text": "The idea: develop with a check. The bishop takes the long light diagonal, so the king has to leave d5.",
+          "hint": "Bring out the light-squared bishop with a check on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke5",
+          "text": "The king stays in the center."
+        },
+        {
+          "san": "Ke2",
+          "text": "The idea: our king is needed, so it starts walking right away.",
+          "hint": "Your king has a long way to go. Start now."
+        },
+        {
+          "san": "Kf5",
+          "text": "Black waits."
+        },
+        {
+          "san": "Ke3",
+          "text": "The idea: closer to the center. It covers d4, e4 and f4.",
+          "hint": "Keep walking toward the middle.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "e4",
+              "color": "green"
+            },
+            {
+              "from": "e3",
+              "to": "f4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke5",
+          "text": "Black's king wants to keep our king out."
+        },
+        {
+          "san": "Bb2+",
+          "text": "The idea: the second bishop comes out with check on the other long diagonal.",
+          "hint": "Your other bishop has a long diagonal too.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kf5",
+          "text": "The king has to leave the center square."
+        },
+        {
+          "san": "Bd4",
+          "text": "The idea: the dark-squared bishop takes a central post, protected by our king.",
+          "hint": "Put the dark-squared bishop in the center, next to your king.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke6",
+          "text": "Black steps back."
+        },
+        {
+          "san": "Be4",
+          "text": "The idea: the wall is ready. The bishops stand side by side and cover two diagonals next to each other in every direction. The king can't get through.",
+          "hint": "Place the other bishop right next to the first one.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "b7",
+              "color": "green"
+            },
+            {
+              "from": "e4",
+              "to": "h7",
+              "color": "green"
+            },
+            {
+              "from": "d4",
+              "to": "a7",
+              "color": "green"
+            },
+            {
+              "from": "d4",
+              "to": "h8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Now bring the king to f5 or d5 and push, as in the main lesson.",
+        "them": "Black's king is shut out of our half of the board."
+      },
+      "group": "Step by step",
+      "intro": "Everything is still at home and Black's king stands in the middle. First we bring our pieces out and place the bishops next to each other."
+    },
+    {
+      "id": "finish",
+      "title": "The finish from the back row",
+      "kind": "variation",
+      "start": "3k4/8/3K4/3BB3/8/8/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bf7",
+          "text": "The idea: take e8 away. Now the king can only go toward the queenside corner.",
+          "hint": "The king must not run to the kingside. Take e8 away.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "e8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc8",
+          "text": "The only move."
+        },
+        {
+          "san": "Kc6",
+          "text": "The idea: follow the king and cover b7, c7 and d7.",
+          "hint": "Follow with your king.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b7",
+              "color": "green"
+            },
+            {
+              "from": "c6",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "It tries to go back."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: take e7 away. Now the king can't leave the back row.",
+          "hint": "Close the last hole on the kingside.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc8",
+          "text": "The only move."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: take d8 away. Every quiet move makes the box one square smaller.",
+          "hint": "Take away the square the king just came from.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "It goes toward the corner."
+        },
+        {
+          "san": "Kb6",
+          "text": "The idea: our king covers a7 and b7. This is the best square for our king: a knight's move away from the corner.",
+          "hint": "Put your king a knight's move away from the corner.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "a7",
+              "color": "green"
+            },
+            {
+              "from": "b6",
+              "to": "b7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc8",
+          "text": "The last way out, but it's guarded."
+        },
+        {
+          "san": "Be6+",
+          "text": "The idea: now the checks. The king has to go to b8.",
+          "hint": "Time for checks. Start with the light-squared bishop.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "c8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "Forced."
+        },
+        {
+          "san": "Bd6+",
+          "text": "The idea: the other bishop drives the king into the corner.",
+          "hint": "Now the dark-squared bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "b8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ka8",
+          "text": "The corner."
+        },
+        {
+          "san": "Bd5#",
+          "text": "Checkmate.",
+          "hint": "The last check, on the long light diagonal.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "a8",
+              "color": "red"
+            },
+            {
+              "from": "d6",
+              "to": "b8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "King a knight's move from the corner, then check with one bishop after the other.",
+        "them": "None. The game is over."
+      },
+      "group": "Step by step",
+      "intro": "Black's king is on the back row, and ours stands opposite. Now we guide it into the a8 corner."
+    },
+    {
+      "id": "stalemate",
+      "title": "The stalemate trap",
+      "kind": "trap",
+      "start": "8/8/5K2/5B2/5B1k/8/8/8 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Kg6",
+          "text": "It looks natural to take g5 and h5 away. But the bishops already cover g3, g4 and h3. Black isn't in check and has no legal move: stalemate, a draw.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "g3",
+              "color": "red"
+            },
+            {
+              "from": "f5",
+              "to": "g4",
+              "color": "red"
+            },
+            {
+              "from": "f5",
+              "to": "h3",
+              "color": "red"
+            }
+          ],
+          "mistake": true
+        }
+      ],
+      "plans": {
+        "us": "Before every quiet move, find a legal move for Black's king. If there is none, play something else. A bishop move such as Bc7 or Be5 wins here.",
+        "them": "Stalemate is the lone king's only hope."
+      },
+      "trapFor": "them",
+      "intro": "We're close to the goal. Black's king is on the edge, and a careless move with our king throws everything away."
+    }
+  ]
+}

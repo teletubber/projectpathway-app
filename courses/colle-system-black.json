@@ -1,0 +1,645 @@
+{
+  "id": "colle-system-black",
+  "title": "Colle System (as Black)",
+  "opening": "Queen's Pawn Game: Colle System",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "How to face the Colle System (1.d4, 2.Nf3, 3.e3). We play the Anti-Colle with 3...Bf5: our bishop comes out before White's reaches d3, and White's e4 push gets much harder.",
+    "suits": "Players who face the Colle or the Stonewall Attack and want an easy plan.",
+    "keyIdeas": [
+      "Play 1...d5, 2...Nf6 and 3...Bf5.",
+      "Follow with ...e6. If White swaps on f5, take back with the e-pawn.",
+      "Keep e4 under control. A knight on e4 is great for us.",
+      "If White's queen hits b7, develop with ...Nc6 and let it take if it wants.",
+      "Against the Stonewall, play ...c5, ...Nc6 and ...Bg4 before ...e6."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.Bd3 e6 5.Bxf5 exf5 6.Qd3 Qc8",
+      "kind": "main",
+      "group": "Main line: 3...Bf5 (Anti-Colle)",
+      "opening": "Queen's Pawn Game: Colle System, Anti-Colle",
+      "intro": "This is the most common answer to the Anti-Colle.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. White wants Bd3, c3, Nbd2 and e4."
+        },
+        {
+          "san": "Bf5",
+          "text": "The Anti-Colle. The idea: get our bishop out before White's bishop reaches d3. Now e4 is much harder for White.",
+          "hint": "Develop your bishop to f5.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "b1"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White offers to swap bishops."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard f5 and open the f8 bishop. If White swaps, we take back with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bxf5",
+          "text": "White swaps."
+        },
+        {
+          "san": "exf5",
+          "text": "The idea: take back. Our pawn on f5 stops e4 for good.",
+          "hint": "Take back with the e-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qd3",
+          "text": "White's queen hits f5."
+        },
+        {
+          "san": "Qc8",
+          "text": "The idea: guard f5 with the queen. It can go to e6 later.",
+          "hint": "Move your queen to c8.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White gets ready for Bb2 and c4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit b4 and e5.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qe6, ...Bd6, castle and ...Ne4. The e4 square is ours.",
+        "them": "White will play c4 and Nc3 to hit d5."
+      }
+    },
+    {
+      "id": "c3",
+      "title": "4.c3 e6 5.Bd3 Bxd3 6.Qxd3 c5",
+      "kind": "variation",
+      "group": "Main line: 3...Bf5 (Anti-Colle)",
+      "opening": "Queen's Pawn Game: Colle System, Anti-Colle",
+      "intro": "White plays c3 first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. White wants Bd3, c3, Nbd2 and e4."
+        },
+        {
+          "san": "Bf5",
+          "text": "The Anti-Colle. The idea: get our bishop out before White's bishop reaches d3. Now e4 is much harder for White.",
+          "hint": "Develop your bishop to f5.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "b1"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop and guard d5.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bd3",
+          "text": "White offers a swap."
+        },
+        {
+          "san": "Bxd3",
+          "text": "The idea: swap. White's queen must take back.",
+          "hint": "Take on d3."
+        },
+        {
+          "san": "Qxd3",
+          "text": "White takes back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. White's queen is not doing much on d3.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Be7 and castle. Later ...c4 gains space.",
+        "them": "White will castle and play Nbd2 and e4."
+      }
+    },
+    {
+      "id": "nbd2",
+      "title": "4.Nbd2 e6 5.Bd3 Bg6",
+      "kind": "variation",
+      "group": "Main line: 3...Bf5 (Anti-Colle)",
+      "opening": "Queen's Pawn Game: Colle System, Anti-Colle",
+      "intro": "White develops the knight first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. White wants Bd3, c3, Nbd2 and e4."
+        },
+        {
+          "san": "Bf5",
+          "text": "The Anti-Colle. The idea: get our bishop out before White's bishop reaches d3. Now e4 is much harder for White.",
+          "hint": "Develop your bishop to f5.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "b1"
+            }
+          ]
+        },
+        {
+          "san": "Nbd2",
+          "text": "White develops and gets ready for e4."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bd3",
+          "text": "White offers a swap."
+        },
+        {
+          "san": "Bg6",
+          "text": "The idea: keep our bishop. If White takes on g6, we take back with the h-pawn and get the h-file.",
+          "hint": "Move your bishop back to g6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7, ...c5 and castle.",
+        "them": "White will castle and push e4."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "4.c4 e6 5.Nc3 c6 6.Nh4 Bg6",
+      "kind": "variation",
+      "group": "Main line: 3...Bf5 (Anti-Colle)",
+      "opening": "Queen's Pawn Game: Colle System, Anti-Colle",
+      "intro": "White plays c4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. White wants Bd3, c3, Nbd2 and e4."
+        },
+        {
+          "san": "Bf5",
+          "text": "The Anti-Colle. The idea: get our bishop out before White's bishop reaches d3. Now e4 is much harder for White.",
+          "hint": "Develop your bishop to f5.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "b1"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White hits d5. This is like a Slav."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5 and open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: guard d5 again. Our pawns are very solid.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nh4",
+          "text": "White's knight chases our bishop."
+        },
+        {
+          "san": "Bg6",
+          "text": "The idea: step back. If White takes, we take back toward the center with the h-pawn.",
+          "hint": "Move your bishop back to g6."
+        },
+        {
+          "san": "Nxg6",
+          "text": "White takes."
+        },
+        {
+          "san": "hxg6",
+          "text": "The idea: take back. The h-file is open for our rook.",
+          "hint": "Take back with the h-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7, ...Bd6 or ...Bb4, and keep the king in the middle until it's clear.",
+        "them": "White will play Bd2 and Qb3 or Qc2."
+      }
+    },
+    {
+      "id": "qb3",
+      "title": "4.c4 e6 5.Qb3 Nc6",
+      "kind": "variation",
+      "group": "Main line: 3...Bf5 (Anti-Colle)",
+      "opening": "Queen's Pawn Game: Colle System, Anti-Colle",
+      "intro": "White hits b7 with the queen.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. White wants Bd3, c3, Nbd2 and e4."
+        },
+        {
+          "san": "Bf5",
+          "text": "The Anti-Colle. The idea: get our bishop out before White's bishop reaches d3. Now e4 is much harder for White.",
+          "hint": "Develop your bishop to f5.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "b1"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: guard d5.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Qb3",
+          "text": "White's queen hits b7."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and offer b7. If White's queen takes it, ...Nb4 or ...Rb8 chases the queen and our pieces are very active.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rb8, ...Bd6 and castle.",
+        "them": "White will play Bd2 and Nc3."
+      }
+    },
+    {
+      "id": "b3",
+      "title": "4.b3 e6 5.Bb2 Nbd7 6.Bd3 Ne4",
+      "kind": "variation",
+      "group": "Main line: 3...Bf5 (Anti-Colle)",
+      "opening": "Queen's Pawn Game: Colle System, Anti-Colle",
+      "intro": "White plays b3 and Bb2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e3",
+          "text": "The Colle System. White wants Bd3, c3, Nbd2 and e4."
+        },
+        {
+          "san": "Bf5",
+          "text": "The Anti-Colle. The idea: get our bishop out before White's bishop reaches d3. Now e4 is much harder for White.",
+          "hint": "Develop your bishop to f5.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "b1"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "The Colle-Zukertort idea. The bishop goes to b2."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bb2",
+          "text": "White develops."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and back up ...Ne4.",
+          "hint": "Develop your queenside knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White offers a swap."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump into e4. The knight is strong there and blocks White's bishop on d3.",
+          "hint": "Jump your knight to e4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd6, castle and ...Qf6.",
+        "them": "White will castle and play c4 or Nbd2."
+      }
+    },
+    {
+      "id": "stonewall",
+      "title": "Stonewall: 5.f4 Bg4",
+      "kind": "variation",
+      "group": "Against the Stonewall Attack (2.e3 and 3.Bd3)",
+      "opening": "Queen's Pawn Game: Stonewall Attack",
+      "intro": "White builds the stone wall.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "The Stonewall Attack. White aims at h7."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 before White builds the wall.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4 again.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "f4",
+          "text": "White builds the stone wall: c3, d4, e3, f4."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: our bishop gets outside the pawn chain before ...e6. It pins the f3 knight when it comes out.",
+          "hint": "Develop your bishop to g4."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd6, castle and ...Qc7. The e4 square is weak for White.",
+        "them": "White will castle and play h3 and Nbd2."
+      }
+    },
+    {
+      "id": "stonewall-nd2",
+      "title": "Stonewall: 5.Nd2 e5",
+      "kind": "variation",
+      "group": "Against the Stonewall Attack (2.e3 and 3.Bd3)",
+      "opening": "Queen's Pawn Game: Stonewall Attack",
+      "intro": "White develops the knight first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "The Stonewall Attack. White aims at h7."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 before White builds the wall.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4 again.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "Nd2",
+          "text": "White develops before f4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center before White plays f4.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd6, ...O-O and ...Qc7.",
+        "them": "White will play dxe5 or Ngf3."
+      }
+    }
+  ]
+}

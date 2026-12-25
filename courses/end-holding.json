@@ -1,0 +1,593 @@
+{
+  "id": "end-holding",
+  "title": "Saving a Lost Position: Holding the Draw",
+  "opening": "",
+  "section": "endgame",
+  "topic": "King and pawn",
+  "order": 3,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "A draw from a bad position is worth half a point, and your opponent will be annoyed. This course teaches the positions where the weaker side holds: against one pawn, against the wrong bishop, with a rook, and even a lone pawn against a queen.",
+    "suits": "Everyone who tends to resign too early. Knowing the drawn positions also tells you what to aim for when you're a pawn down.",
+    "keyIdeas": [
+      "Against one pawn: stay in front of it, and when you have to step back, step straight back.",
+      "An a-pawn or h-pawn is the attacker's worst pawn. Get your king into the corner in front of it.",
+      "In rook endings, keep your rook active and check from far away.",
+      "Opposite-colored bishops are the defender's best friends."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "King against king and pawn",
+      "kind": "main",
+      "start": "8/8/8/4k3/4p3/8/4K3/8 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Ke3",
+          "text": "The idea: block. The king stands right in front of the pawn, so it can't move.",
+          "hint": "Stand directly in front of the pawn.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kd5",
+          "text": "Black protects the pawn from the side."
+        },
+        {
+          "san": "Ke2",
+          "text": "The idea: step straight back. We stay on the pawn's file, ready to face Black's king wherever it comes forward.",
+          "hint": "You have to move. Stay on the same file as the pawn."
+        },
+        {
+          "san": "Kd4",
+          "text": "Black's king comes forward."
+        },
+        {
+          "san": "Kd2",
+          "text": "The idea: take the opposition. Face to face, and Black has to move, so the king can't get past us.",
+          "hint": "Black's king came forward. Stand face to face with it.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "d3",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "e3+",
+          "text": "Black pushes, because the king can't make progress."
+        },
+        {
+          "san": "Ke2",
+          "text": "Back in front of the pawn.",
+          "hint": "Block the pawn again.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke4",
+          "text": "Black protects the pawn."
+        },
+        {
+          "san": "Ke1",
+          "text": "The idea: the key move. Step STRAIGHT back. If we step to the side, Black takes the opposition and wins.",
+          "hint": "The most important move of all. Which way should you step back?",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "e2",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd3",
+          "text": "Black comes to one side."
+        },
+        {
+          "san": "Kd1",
+          "text": "The idea: now face to face again. Because we went straight back, we can answer on either side.",
+          "hint": "Face the king.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d2",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "e2+",
+          "text": "The pawn moves with check: that's good news for us."
+        },
+        {
+          "san": "Ke1",
+          "text": "We stand in front of the pawn for the last time.",
+          "hint": "Block one last time.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "e2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke3",
+          "text": "Black must protect the pawn, and now we have no legal move. We're not in check, so it's stalemate. Draw!"
+        }
+      ],
+      "plans": {
+        "us": "In front of the pawn, straight back, then face to face. Practice it until it's automatic.",
+        "them": "Black can try the same thing again from another side, but there's no way through."
+      },
+      "intro": "Black has an extra pawn, and we have only our king. If we know the method, it's a draw every time."
+    },
+    {
+      "id": "rook-pawn",
+      "title": "The a-pawn: hide in the corner",
+      "kind": "variation",
+      "start": "8/8/8/8/p7/1k6/8/3K4 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Kc1",
+          "text": "The idea: run to the corner in front of the pawn. Every tempo counts here.",
+          "hint": "Head for the corner in front of the pawn.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "b1",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Ka2",
+          "text": "Black keeps us out of the corner. But now the king stands in front of its own pawn."
+        },
+        {
+          "san": "Kc2",
+          "text": "The idea: lock the king in. It can't get out of the way of its own pawn.",
+          "hint": "Black's king is on the edge. Keep it there.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "b2",
+              "color": "green"
+            },
+            {
+              "from": "c2",
+              "to": "b1",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "Black pushes behind its own king."
+        },
+        {
+          "san": "Kc1",
+          "text": "The idea: keep guarding b1 and b2. Black either stays stuck or lets us into the corner.",
+          "hint": "Shuffle, but stay close enough to keep the king locked in.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "b1",
+              "color": "green"
+            },
+            {
+              "from": "c1",
+              "to": "b2",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kb3",
+          "text": "Black lets us in to try something else."
+        },
+        {
+          "san": "Kb1",
+          "text": "We're in front of the pawn. It's a draw.",
+          "hint": "Go to the corner.",
+          "arrows": [
+            {
+              "from": "b1",
+              "to": "a1",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "a2+",
+          "text": "The last try."
+        },
+        {
+          "san": "Ka1",
+          "text": "The idea: the corner. Black must give up the pawn or give stalemate.",
+          "hint": "Step into the corner.",
+          "arrows": [
+            {
+              "from": "a1",
+              "to": "a2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ka3",
+          "text": "Stalemate: we have no legal move. Draw."
+        }
+      ],
+      "plans": {
+        "us": "Against an a-pawn or h-pawn, run to the corner in front of it.",
+        "them": "Black can only win if our king is kept away from both the corner and c1 or c2."
+      },
+      "group": "King against pawns",
+      "intro": "An a-pawn or h-pawn is hard to win with, because there's no other side to go around. We only have to reach the corner."
+    },
+    {
+      "id": "wrong-bishop",
+      "title": "The wrong bishop",
+      "kind": "variation",
+      "start": "8/8/8/8/p1k5/3b4/1K6/8 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Ka1",
+          "text": "The idea: into the corner. The bishop can't attack a1, ever.",
+          "hint": "Go to the square the bishop can never reach.",
+          "highlights": {
+            "a1": "green"
+          }
+        },
+        {
+          "san": "a3",
+          "text": "Black takes away b2."
+        },
+        {
+          "san": "Ka2",
+          "text": "The idea: we attack the pawn, so Black's king has to stay near.",
+          "hint": "You have only one legal move, and it's a good one.",
+          "arrows": [
+            {
+              "from": "a2",
+              "to": "a3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb4",
+          "text": "Black protects the pawn."
+        },
+        {
+          "san": "Ka1",
+          "text": "Back into the corner. Nothing can happen to us here.",
+          "hint": "Back to the safe corner.",
+          "highlights": {
+            "a1": "green"
+          }
+        },
+        {
+          "san": "Kb3",
+          "text": "Black takes the last squares, and it's stalemate. A draw with a bishop and a pawn less!"
+        }
+      ],
+      "plans": {
+        "us": "Remember: an a-pawn or h-pawn with a bishop that can't control the corner square is a draw if the king gets to that corner.",
+        "them": "Black had to keep our king away from the corner, or keep another pawn."
+      },
+      "group": "King against pawns",
+      "intro": "Black has a whole bishop and a pawn more, and it's still a draw! The reason: the pawn becomes a queen on a1, a dark square, but the bishop moves on light squares. It can never chase us out of that corner."
+    },
+    {
+      "id": "philidor",
+      "title": "Rook ending: the Philidor defense",
+      "kind": "variation",
+      "start": "8/7r/8/8/3kp3/R7/8/4K3 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Rb3",
+          "text": "The idea: guard the third rank. As long as our rook is there, Black's king can't come closer to ours.",
+          "hint": "Your rook already stands on the right rank. Stay on it.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "h3",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Rh2",
+          "text": "Black cuts off our king and waits."
+        },
+        {
+          "san": "Ra3",
+          "text": "The idea: just wait, always on the third rank. Black has to do something.",
+          "hint": "Nothing has changed, so just wait on the same rank.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "h3",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "Black pushes the pawn to the third rank. Now the king has no shelter from checks anymore."
+        },
+        {
+          "san": "Ra8",
+          "text": "The idea: change plans at once. The rook goes far away to check from behind. The pawn now stands where Black's king would need to hide, so the checks can't be avoided.",
+          "hint": "The pawn has moved to your rook's rank. Now go as far behind the king as you can.",
+          "arrows": [
+            {
+              "from": "a8",
+              "to": "d8",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Kd3",
+          "text": "Black threatens mate on the back rank."
+        },
+        {
+          "san": "Rd8+",
+          "text": "The first check from far away.",
+          "hint": "Start the checks.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "d3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke4",
+          "text": "The king has no shelter."
+        },
+        {
+          "san": "Re8+",
+          "text": "Check again. If the king leaves the pawn, we attack it.",
+          "hint": "Keep checking from behind.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kf3",
+          "text": "The king tries the other side."
+        },
+        {
+          "san": "Rf8+",
+          "text": "And again. Black can't escape the checks and keep the pawn.",
+          "hint": "And again.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "f3",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Third rank until the pawn gets there, then checks from far behind. That's a draw.",
+        "them": "Black can repeat, but there's no shelter from the checks."
+      },
+      "group": "With pieces on the board",
+      "intro": "The most useful rook ending for the defender. The method has two steps: keep the rook on the third rank so the king can't come forward, and as soon as the pawn steps there, check from behind."
+    },
+    {
+      "id": "opposite-bishops",
+      "title": "Opposite-colored bishops: two pawns down",
+      "kind": "variation",
+      "start": "8/8/3k4/2b1p3/3pK3/5B2/8/8 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Bg2",
+          "text": "The idea: wait. Our king on e4 blocks the pawns, and the bishop only needs to keep it company.",
+          "hint": "Your king stands on the perfect square. Make a waiting move with the bishop on the diagonal that protects it.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "e4",
+              "color": "green"
+            }
+          ],
+          "highlights": {
+            "e4": "green"
+          }
+        },
+        {
+          "san": "Ke6",
+          "text": "Black tries to find another way in."
+        },
+        {
+          "san": "Bh3+",
+          "text": "A useful check, just to push the king around. The bishop stays on light squares.",
+          "hint": "A check on a light square costs nothing.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "e6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kf6",
+          "text": "The king steps away."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: go back to protect e4.",
+          "hint": "Return to the diagonal behind your king.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "e4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kg5",
+          "text": "Black tries to come around the side."
+        },
+        {
+          "san": "Bf3",
+          "text": "The idea: guard g4, so the king can't come in there.",
+          "hint": "Keep Black's king out of g4 while still protecting e4.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "g4",
+              "color": "green"
+            },
+            {
+              "from": "f3",
+              "to": "e4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf6",
+          "text": "Nothing to do there, so the king goes back."
+        },
+        {
+          "san": "Bh1",
+          "text": "We simply wait. Black can't make progress.",
+          "hint": "Wait again, on the same diagonal.",
+          "arrows": [
+            {
+              "from": "h1",
+              "to": "e4",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Keep the king on e4 and move the bishop between safe light squares. If a pawn moves forward, take it.",
+        "them": "Black can give up a pawn to break through, but one extra pawn isn't enough either."
+      },
+      "group": "With pieces on the board",
+      "intro": "Black has two extra pawns, connected and in the center. But our bishop moves on light squares and theirs on dark ones. We can block on light squares, and Black's bishop can never attack us there."
+    },
+    {
+      "id": "pawn-vs-queen",
+      "title": "A pawn against a queen",
+      "kind": "variation",
+      "start": "8/PK6/8/8/4q3/8/8/6k1 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Kb8",
+          "text": "The idea: threaten to make a queen. Black has to keep checking or control a8.",
+          "hint": "Get out of the check, and stay close to a8.",
+          "arrows": [
+            {
+              "from": "a7",
+              "to": "a8",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Qe5+",
+          "text": "Check."
+        },
+        {
+          "san": "Kb7",
+          "text": "Back, and the threat is still there.",
+          "hint": "Step back, but keep protecting the pawn.",
+          "arrows": [
+            {
+              "from": "a7",
+              "to": "a8",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Qd5+",
+          "text": "The queen comes closer."
+        },
+        {
+          "san": "Kb8",
+          "text": "The only good square.",
+          "hint": "Stay next to the pawn."
+        },
+        {
+          "san": "Qb5+",
+          "text": "Usually this is where the queen wins: the king must step in front of its pawn, and Black's king gets a free move to come closer."
+        },
+        {
+          "san": "Ka8",
+          "text": "The idea: go into the corner. We block our own pawn, but now it's stalemate if the queen isn't careful.",
+          "hint": "Go into the corner in front of your own pawn.",
+          "highlights": {
+            "a8": "green"
+          }
+        },
+        {
+          "san": "Qc6+",
+          "text": "Black has to keep checking, because a quiet move would leave us without a legal move."
+        },
+        {
+          "san": "Kb8",
+          "text": "And out again.",
+          "hint": "Come out again."
+        },
+        {
+          "san": "Qb6+",
+          "text": "Check again."
+        },
+        {
+          "san": "Ka8",
+          "text": "The same trick.",
+          "hint": "Back into the corner."
+        },
+        {
+          "san": "Qc7",
+          "text": "Black stops the pawn, but we have no legal move and aren't in check. Stalemate. Draw!"
+        }
+      ],
+      "plans": {
+        "us": "With an a-pawn, c-pawn, f-pawn or h-pawn on the seventh rank and the enemy king far away, you can draw against a queen.",
+        "them": "Black wins only if the king is close enough to help."
+      },
+      "group": "With pieces on the board",
+      "intro": "Black has a queen, we have one pawn, and it's still a draw. The pawn is an a-pawn on the seventh rank, and Black's king is far away. The secret is stalemate."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "czech-defense-white",
+  "title": "Czech Defense: 1...d6 2.d4 Nf6 3.Nc3 c6 (as White)",
+  "opening": "Czech Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black plays ...c6 to prepare ...Qa5 and ...e5. We grab space with f4, develop with Bd3 and Nf3, and keep a big center.",
+    "suits": "Players who face the Pirc and want one plan against ...c6.",
+    "keyIdeas": [
+      "Take the center with e4 and d4, then play Nc3.",
+      "Grab space with f4.",
+      "Guard e4 with Bd3 against ...Qa5 tricks.",
+      "Castle and then push e5 when ready."
+    ]
+  },
+  "lines": [
+    {
+      "id": "two-d6",
+      "title": "2...d6",
+      "kind": "main",
+      "intro": "Black plays ...d6. We grab space with f4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: put a pawn in the center. It controls d5 and f5 and opens lines for our queen and light-squared bishop.",
+          "hint": "Start with a center pawn that also frees your queen and light-squared bishop."
+        },
+        {
+          "san": "c6",
+          "text": "The Caro-Kann. Black prepares ...d5 with a pawn, without blocking the c8 bishop."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Put your other center pawn next to the first one."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a slow set-up."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: grab space with the f-pawn. Next e5.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qa5",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard e4.",
+          "hint": "Develop your bishop to guard e4."
+        },
+        {
+          "san": "e5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play fxe5 or dxe5.",
+        "them": "Black will try ...Bg4 and ...Nbd7."
+      }
+    },
+    {
+      "id": "c6-3",
+      "title": "3...c6",
+      "kind": "variation",
+      "opening": "Pirc Defense",
+      "intro": "If Black plays ...c6 early, grab space with f4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "The Pirc. Black lets us build a big center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns. Black will try to attack it later.",
+          "hint": "Build a two-pawn center with your d-pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our e4 pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Guard e4 with your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black plays ...c6 first."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: grab even more space. Black's set-up is slow.",
+          "hint": "Push your f-pawn."
+        },
+        {
+          "san": "Qa5",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your light-squared bishop to guard e4.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. Our center is strong.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Qe1 or e5.",
+        "them": "Black is cramped."
+      }
+    }
+  ]
+}

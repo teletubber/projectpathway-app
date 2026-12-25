@@ -1,0 +1,358 @@
+{
+  "id": "end-knight-pawn",
+  "title": "King, Knight and Pawn",
+  "opening": "",
+  "section": "endgame",
+  "topic": "With pieces",
+  "order": 15,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "A knight and one pawn win against a lone king, if you protect the pawn the right way. This course shows that way, the one mistake that throws the win away, and how a knight stops a dangerous pawn.",
+    "suits": "Everyone who keeps a knight in the endgame. A knight alone can't checkmate, so the pawn is worth a queen.",
+    "keyIdeas": [
+      "A knight alone can't win. Don't lose your last pawn.",
+      "Protect the pawn with the knight from behind. If the king takes the knight, the pawn runs.",
+      "The king leads the way, just as in king and pawn endings.",
+      "With an a-pawn or h-pawn, don't push it to the seventh row too early."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "King, knight and pawn against a king",
+      "kind": "main",
+      "start": "8/3k4/8/4P3/2N5/8/6K1/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kf3",
+          "text": "The idea: the pawn is safe, so bring the king.",
+          "hint": "The knight looks after the pawn. Which piece isn't helping yet?"
+        },
+        {
+          "san": "Ke6",
+          "text": "Black stands in front of the pawn."
+        },
+        {
+          "san": "Ke4",
+          "text": "The idea: closer. The king protects the pawn too, so our knight is free.",
+          "hint": "Keep walking toward the pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke7",
+          "text": "Black waits."
+        },
+        {
+          "san": "Kd5",
+          "text": "The idea: our king goes past the pawn and leads the way.",
+          "hint": "The king should be next to or in front of its pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e6",
+              "color": "green"
+            },
+            {
+              "from": "d5",
+              "to": "d6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd7",
+          "text": "Black keeps us out of d6."
+        },
+        {
+          "san": "e6+",
+          "text": "The idea: push with check. Our king protects the pawn.",
+          "hint": "Your king protects e6.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke7",
+          "text": "Black blocks the pawn."
+        },
+        {
+          "san": "Ke5",
+          "text": "The idea: a waiting move. The pawn stays protected, and Black has to give way.",
+          "hint": "Black would like you to rush. Just wait next to your pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "e6",
+              "color": "green"
+            },
+            {
+              "from": "e5",
+              "to": "d6",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "Black has to step back."
+        },
+        {
+          "san": "Kd6",
+          "text": "The idea: now our king stands beside the pawn and controls its road.",
+          "hint": "Go forward again.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e7",
+              "color": "green"
+            },
+            {
+              "from": "d6",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "Black hopes for a stalemate trick."
+        },
+        {
+          "san": "e7+",
+          "text": "The idea: with a knight on the board, this check is fine, because the knight can always make a move.",
+          "hint": "Push the pawn.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e8",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "Black blocks again."
+        },
+        {
+          "san": "Nb6",
+          "text": "The idea: a waiting move with the knight. Our king still protects the pawn, and Black has only one square left, f7.",
+          "hint": "Black's king is almost out of moves. Wait with your knight, but leave Black one legal move.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf7",
+          "text": "The only move, and the king has to leave the pawn's square."
+        },
+        {
+          "san": "Kd7",
+          "text": "The idea: our king protects e8 and e7. The pawn can't be stopped anymore.",
+          "hint": "Take control of the square where the pawn becomes a queen.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e8",
+              "color": "green"
+            },
+            {
+              "from": "d7",
+              "to": "e7",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "The pawn becomes a queen next move.",
+        "them": "Black hopes for stalemate. Check before every quiet move that Black still has a legal move."
+      },
+      "intro": "The knight on c4 protects the pawn from behind. So Black can't take it, and we have all the time we need to bring the king."
+    },
+    {
+      "id": "a-pawn",
+      "title": "The a-pawn: knight first",
+      "kind": "variation",
+      "start": "1k6/8/PK6/8/8/2N5/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Nd5",
+          "text": "The idea: the knight heads for c7, where it covers a8.",
+          "hint": "Don't push. Bring the knight to a square from which it will cover a8.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c7",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Ka8",
+          "text": "Black goes into the corner."
+        },
+        {
+          "san": "Nc7+",
+          "text": "The idea: check, and take a8 away.",
+          "hint": "Check, so the king has to leave the corner.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "a8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "The only square."
+        },
+        {
+          "san": "a7+",
+          "text": "The idea: now the push works, because the knight covers a8.",
+          "hint": "The corner is covered now.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "a8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc8",
+          "text": "The king has to go."
+        },
+        {
+          "san": "a8=Q+",
+          "text": "A new queen with check.",
+          "hint": "Make a queen.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "a8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Mate comes in two more moves.",
+        "them": "Black could only hope that we push too early."
+      },
+      "intro": "The pawn is on the edge, and Black's king is near the corner. If we push, it could be stalemate. So the knight clears the corner first."
+    },
+    {
+      "id": "a-pawn-stalemate",
+      "title": "The a-pawn: pushed too early",
+      "kind": "trap",
+      "start": "1k6/8/PK6/8/8/2N5/8/8 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "a7+",
+          "text": "It looks strong, but now Black's king gets the corner.",
+          "mistake": true
+        },
+        {
+          "san": "Ka8",
+          "text": "The king sits in front of the pawn. b7 and b8 are covered, so it has no moves."
+        },
+        {
+          "san": "Nb5",
+          "text": "Any quiet knight move is stalemate, and if our king steps away, we lose the pawn. It's a draw."
+        }
+      ],
+      "plans": {
+        "us": "With an a-pawn or h-pawn, cover the corner square with the knight before you push to the seventh row.",
+        "them": "Black aims for the corner in front of the pawn."
+      },
+      "trapFor": "them",
+      "intro": "The same position. See what happens when we push the pawn at once."
+    },
+    {
+      "id": "stop-pawn",
+      "title": "A knight stops a pawn",
+      "kind": "variation",
+      "start": "8/8/8/4N3/8/pk6/8/7K w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Nd3",
+          "text": "The idea: don't run after the pawn. Go to a square from which the knight can give check on c1.",
+          "hint": "You can't catch the pawn directly. Which square prepares a fork on c1?",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "c1",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "a2",
+          "text": "Black pushes. The pawn is one step from the goal."
+        },
+        {
+          "san": "Nc1+",
+          "text": "The idea: the fork. The knight checks the king and attacks the pawn.",
+          "hint": "Attack the king and the pawn at the same time.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "b3",
+              "color": "red"
+            },
+            {
+              "from": "c1",
+              "to": "a2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb2",
+          "text": "The king attacks our knight."
+        },
+        {
+          "san": "Nxa2",
+          "text": "The idea: give the knight for the last pawn. Without pawns, Black can't win.",
+          "hint": "Take the pawn, even if you lose the knight.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "a2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kxa2",
+          "text": "Only the kings are left. Draw."
+        }
+      ],
+      "plans": {
+        "us": "A knight stops a pawn with forks. Count the jumps before you give up.",
+        "them": "Black had no better way to make progress."
+      },
+      "intro": "Now the other way around. Black has a dangerous a-pawn, two steps from becoming a queen, and our king is far away. The knight has to stop it alone."
+    }
+  ]
+}

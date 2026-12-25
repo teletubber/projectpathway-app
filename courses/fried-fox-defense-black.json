@@ -1,0 +1,151 @@
+{
+  "id": "fried-fox-defense-black",
+  "title": "Fried Fox Defense: 1...f6 2.d4 Kf7 (as Black)",
+  "opening": "Fried Fox Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "We move the f-pawn and then the king. It is a joke opening: we break two basic rules in two moves. Honest warning: White is winning or close to it.",
+    "suits": "Only for fun with friends.",
+    "keyIdeas": [
+      "Play ...e6 to shut the c4-f7 diagonal.",
+      "Bring the knight to e7 and a rook to e8.",
+      "Tuck the king on g8 later.",
+      "Keep the center closed."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3.Bc4+ e6 4.Nc3 Bb4 5.Bd2 Ne7",
+      "kind": "main",
+      "opening": "Fried Fox Defense",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "f6",
+          "text": "It weakens our king.",
+          "hint": "Move the pawn beside your king one step.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the full center."
+        },
+        {
+          "san": "Kf7",
+          "text": "The joke. Our king walks out by itself.",
+          "hint": "Your king goes for a walk.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Bc4+",
+          "text": "White checks at once."
+        },
+        {
+          "san": "e6",
+          "text": "Block.",
+          "hint": "Block the check with a pawn.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb4",
+          "text": "Develop and pin.",
+          "hint": "Pin a knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "Ne7",
+          "text": "Develop and guard d5.",
+          "hint": "Develop your king-side knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5, ...Re8 and ...Kg8.",
+        "them": "White plays d5 or Qf3 and attacks the king."
+      }
+    },
+    {
+      "id": "nf3",
+      "title": "3.Nf3 e6 4.Bd3 Ne7 5.O-O d6",
+      "kind": "variation",
+      "group": "White develops quietly",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "f6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Kf7",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "e6",
+          "text": "Close the diagonal to our king.",
+          "hint": "Close the diagonal to your king."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Ne7",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: keep White's pieces out of e5.",
+          "hint": "Guard e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbc6, ...g6 and ...Kg7.",
+        "them": "White has a big center and a safe king."
+      }
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "ware-defense-white",
+  "title": "Ware Defense: 1...a5 (as White)",
+  "opening": "Ware Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...a5 does nothing for the center. We take it with e4 and d4 and develop. Most of Black's moves here waste time.",
+    "suits": "Anyone who wants an easy answer to a strange first move.",
+    "keyIdeas": [
+      "Take the center with e4 and d4.",
+      "Develop knights first, then bishops, then castle.",
+      "If Black hits our center late, take and develop with threats."
+    ]
+  },
+  "lines": [
+    {
+      "id": "ware-def-d5",
+      "title": "1...a5 2.d4 d5 3.exd5 Qxd5 4.Nc3",
+      "kind": "main",
+      "opening": "Ware Defense",
+      "intro": "Black hits the center with ...d5 a move late.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "a5",
+          "text": "The Ware Defense. Black pushes the a-pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4 a move late."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn. Black must spend a queen move to win it back.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop with a threat to the queen. This is why an early queen move is bad.",
+          "hint": "Develop your knight to c3 and hit the queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qd8",
+          "text": "The queen steps aside to d8."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop the other knight. We are two moves ahead in development.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 or Bd3, O-O and Re1. We are ahead in development.",
+        "them": "Black will play ...Nf6 and ...Bf5."
+      }
+    },
+    {
+      "id": "ware",
+      "title": "1...a5 2.d4 Nc6 (Ware, Snagglepuss)",
+      "kind": "variation",
+      "opening": "Ware Defense: Snagglepuss Defense",
+      "intro": "Black plays 1...a5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "a5",
+          "text": "The Ware Defense. A slow move."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "The Snagglepuss Defense. Black hits d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your knight to c3."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, O-O and d5.",
+        "them": "Black will play ...d5 or ...Bb4."
+      }
+    },
+    {
+      "id": "ware-def-e5",
+      "title": "1...a5 2.d4 e5 3.dxe5 Nc6 4.Nf3",
+      "kind": "variation",
+      "opening": "Ware Defense",
+      "intro": "Black gives a pawn with 2...e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "a5",
+          "text": "The Ware Defense."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black gives a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 with a developing move.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bf4, Nc3 and Qd2. Keep the extra pawn.",
+        "them": "Black will play ...Nge7 and ...Ng6."
+      }
+    }
+  ]
+}

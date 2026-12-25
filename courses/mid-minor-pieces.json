@@ -1,0 +1,296 @@
+{
+  "id": "mid-minor-pieces",
+  "title": "Outposts and Better Pieces",
+  "opening": "",
+  "section": "midgame",
+  "topic": "Making a plan",
+  "order": 5,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "What do you do when nothing is attacked and nobody is in danger? Improve your worst piece. This course is about giving your knights great squares: outposts, where no enemy pawn can ever chase them away.",
+    "suits": "Players who feel lost once the opening is over. Finding a better square for one piece is a complete plan.",
+    "keyIdeas": [
+      "An outpost is a square in or near enemy territory that enemy pawns can't attack anymore.",
+      "Knights love outposts, because they're short-legged and need to stand close to the action.",
+      "Trade the pieces that could challenge your knight on its square.",
+      "No idea what to do? Find your worst piece and give it a better square."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "A knight on d5",
+      "kind": "main",
+      "start": "r2q1rk1/pp2bppp/2np1n2/4p1B1/4P3/2NQ4/PPP1NPPP/R4RK1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bxf6",
+          "text": "The idea: trade a piece that guards d5. We give a bishop for a knight because the knight on f6 was the one fighting for the key square.",
+          "hint": "One black knight defends d5. Trade it off.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6",
+              "color": "red"
+            },
+            {
+              "from": "f6",
+              "to": "d5",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "d5": "green"
+          }
+        },
+        {
+          "san": "Bxf6",
+          "text": "Black takes back with the bishop. That bishop can never defend d5, because d5 is a light square and it moves on dark ones."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: occupy the outpost. No black pawn can chase the knight away, and Black has no light-squared bishop to trade it.",
+          "hint": "Your knight has a perfect square now. Go there.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "green"
+            }
+          ],
+          "highlights": {
+            "d5": "green"
+          }
+        },
+        {
+          "san": "g6",
+          "text": "Black gives the bishop a new home on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: support the knight with a pawn. If Black ever takes on d5, we can take back with a pawn and get even more space.",
+          "hint": "Give your knight a pawn to lean on.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "The bishop looks at its own pawn on e5. Compare it with our knight: this is a good knight against a bad bishop (a bishop blocked by its own pawns)."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: take space on the queenside and stop ...b5, the pawn move that could undermine our c4 pawn.",
+          "hint": "Stop Black from attacking your c4 pawn with the b-pawn.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Double rooks on the d-file against the weak d6 pawn. The knight on d5 stays, and everything else works around it.",
+        "them": "Black tries ...f5 to get play, and would love to trade the knight with ...Ne7."
+      },
+      "intro": "Look at d5. Black's c-pawn and e-pawn can't protect it: the c-pawn is gone and the e-pawn has passed it. That makes d5 a hole, a perfect home for a knight."
+    },
+    {
+      "id": "reroute",
+      "title": "The knight's long road to f5",
+      "kind": "variation",
+      "start": "r2q1rk1/bpp2ppp/p1np1n2/4p2b/4P3/1BPP1N1P/PP1N1PP1/R1BQR1K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Nf1",
+          "text": "The idea: start the trip d2-f1-g3-f5. It takes a few moves, but the center is closed, so we have time.",
+          "hint": "Your d2 knight blocks your bishop. Start walking it toward the kingside.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "g3",
+              "color": "blue"
+            },
+            {
+              "from": "g3",
+              "to": "f5",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Re8",
+          "text": "Black makes a normal move, and the h5 bishop may soon wish it had more room."
+        },
+        {
+          "san": "Ng3",
+          "text": "The idea: next stop, with a gain of time, because the knight attacks the bishop on h5.",
+          "hint": "Continue the trip, and attack something on the way.",
+          "arrows": [
+            {
+              "from": "g3",
+              "to": "h5",
+              "color": "red"
+            },
+            {
+              "from": "g3",
+              "to": "f5",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Bg6",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "Nh4",
+          "text": "The idea: now both knights look at f5, and we may also take the g6 bishop.",
+          "hint": "Your other knight can head for f5 too.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "f5",
+              "color": "blue"
+            },
+            {
+              "from": "h4",
+              "to": "g6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "Black regroups and lets us in."
+        },
+        {
+          "san": "Nhf5",
+          "text": "The idea: arrive. The knight on f5 attacks g7 and d6 and can't easily be chased, because ...g6 is blocked by Black's own bishop.",
+          "hint": "Jump into the outpost.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "f5",
+              "color": "green"
+            },
+            {
+              "from": "f5",
+              "to": "g7",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "f5": "green"
+          }
+        },
+        {
+          "san": "Nf6",
+          "text": "Black brings the knight back to defend the king."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the defender. The knight on f6 can't move without losing the queen on d8, so our pressure keeps growing.",
+          "hint": "Your last minor piece is free now. Use it to pin the knight that defends the king.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6",
+              "color": "red"
+            },
+            {
+              "from": "g5",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Bring the queen to f3 to add another attacker against f6. The pin and the f5 knight work together.",
+        "them": "Black wants to break the pin with ...h6 or trade the f5 knight with ...Bxf5."
+      },
+      "intro": "From the slow Italian you know. Our worst piece is the knight on d2, which blocks the c1 bishop. Where would it love to be? On f5, right next to the king."
+    },
+    {
+      "id": "octopus",
+      "title": "A knight on d6",
+      "kind": "variation",
+      "start": "r1r3k1/pb2qppp/1pn1p3/3pP3/8/P1N1QN2/1PP2PPP/R3R1K1 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Nb5",
+          "text": "The idea: go for d6. The pawn on e5 already protects that square, so the knight will be safe there.",
+          "hint": "Your e5 pawn protects a square deep in Black's position. Send a knight that way.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "d6",
+              "color": "blue"
+            },
+            {
+              "from": "e5",
+              "to": "d6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "Black asks the knight to leave, and it's happy to go forward."
+        },
+        {
+          "san": "Nd6",
+          "text": "The idea: occupy the outpost and attack the rook on c8 and the bishop on b7. A knight on the sixth rank is often as strong as a rook.",
+          "hint": "Black's pawn pushes you to the square you wanted.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "c8",
+              "color": "red"
+            },
+            {
+              "from": "d6",
+              "to": "b7",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "d6": "green"
+          }
+        },
+        {
+          "san": "Rc7",
+          "text": "The rook moves out of the attack and protects b7."
+        },
+        {
+          "san": "Qxb6",
+          "text": "The idea: collect the reward. Every black piece is busy with our knight, and the b6 pawn lost its protection when ...a6 was played.",
+          "hint": "Black's pieces are all busy with your knight. Look for a pawn that nobody protects anymore.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "b6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We're a pawn up and the knight on d6 rules the board. Bring the queen back to safety, support e5 and put the other knight on d4.",
+        "them": "Black attacks the base of the outpost with ...f6, trying to remove the e5 pawn."
+      },
+      "intro": "Our e5 pawn controls d6 and f6. That makes d6 an outpost deep in Black's camp, protected by our own pawn."
+    }
+  ]
+}

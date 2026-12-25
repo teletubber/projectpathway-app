@@ -1,0 +1,209 @@
+{
+  "id": "pseudo-queens-indian-black",
+  "title": "Pseudo Queen's Indian: 1.d4 Nf6 2.Nf3 b6 (as Black)",
+  "opening": "Pseudo Queen's Indian Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "We fianchetto the queen's bishop on b7, aiming at e4, before White plays c4. Against quiet set-ups with e3 and Bd3, we develop and castle and later break with ...c5 or ...d5.",
+    "suits": "Players who like the Queen's Indian.",
+    "keyIdeas": [
+      "Put the bishop on b7 to control e4.",
+      "Play ...e6, ...Be7 and ...O-O.",
+      "Break with ...c5 or ...d5 when ready."
+    ]
+  },
+  "lines": [
+    {
+      "id": "pqid-c4",
+      "title": "1.d4 Nf6 2.Nf3 b6 3.c4 e6 4.a3 Bb7 5.Nc3 d5",
+      "kind": "main",
+      "opening": "Pseudo Queen's Indian Defense",
+      "intro": "White plays c4: we are in a Queen's Indian.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready to put the bishop on b7.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the way for the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "a3",
+          "text": "White stops ...Bb4."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: fight for e4 from b7.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7, ...O-O and ...Nbd7.",
+        "them": "White will play cxd5 and Bg5 or Qc2."
+      }
+    },
+    {
+      "id": "quiet-nbd2",
+      "title": "Quiet set-up with 5.Nbd2",
+      "kind": "variation",
+      "opening": "Queen's Indian Defense, with e3",
+      "intro": "White keeps a slow set-up with the knight on d2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e3",
+          "text": "White plays a quiet e3 instead of c4."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: put our bishop on b7, aiming at e4, just like in the Queen's Indian.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop towards our king."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: the bishop watches e4.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nbd2",
+          "text": "White develops the knight to d2."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White gets ready for Bb2."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "Bb2",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: keep e5 under control.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "c4",
+          "text": "White pushes c4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop the last knight.",
+          "hint": "Develop your queenside knight to d7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8, ...Rc8 and ...cxd4.",
+        "them": "White will play Qe2 and e4."
+      }
+    }
+  ]
+}

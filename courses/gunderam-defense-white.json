@@ -1,0 +1,157 @@
+{
+  "id": "gunderam-defense-white",
+  "title": "Gunderam Defense: 1.e4 e5 2.Nf3 Qe7 (as White)",
+  "opening": "Gunderam Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black guards e5 with the queen, which blocks the f8 bishop. We develop fast with Nc3 and Bc4 and take the center with d4.",
+    "suits": "Players who want an easy plan against an early queen.",
+    "keyIdeas": [
+      "Develop knights and bishops quickly.",
+      "Take the center with d4.",
+      "Black's queen on e7 blocks the f8 bishop: that costs Black time."
+    ]
+  },
+  "lines": [
+    {
+      "id": "gunderam-nc3",
+      "title": "2...Qe7 3.Nc3 Nf6 4.Bc4 c6 5.O-O d6 6.d4",
+      "kind": "main",
+      "opening": "Gunderam Defense",
+      "intro": "Black guards e5 with the queen. We develop and castle.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "The Gunderam Defense. The queen guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to c3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop the bishop to its best diagonal.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black prepares ...d5."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5 again."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center. We are ahead in development.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Re1, h3 and Bg5.",
+        "them": "Black will play ...Bg4 and ...Nbd7."
+      }
+    },
+    {
+      "id": "gunderam",
+      "title": "2...Qe7 3.Bc4 f5 (Gunderam Gambit)",
+      "kind": "variation",
+      "opening": "King's Pawn Game: Gunderam Defense, Gunderam Gambit",
+      "intro": "Black guards e5 with the queen.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes a share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: hit e5 and develop.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "The Gunderam Defense. Black's queen guards e5."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and aim at f7.",
+          "hint": "Develop your bishop to c4."
+        },
+        {
+          "san": "f5",
+          "text": "The Gunderam Gambit. Black hits e4."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: open the center. Black's king is still at home.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, O-O and Bg5.",
+        "them": "Black will play ...Nc6 and ...Nf6."
+      }
+    }
+  ]
+}

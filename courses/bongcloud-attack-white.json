@@ -1,0 +1,238 @@
+{
+  "id": "bongcloud-attack-white",
+  "title": "Bongcloud Attack: 1.e4 e5 2.Ke2 (as White)",
+  "opening": "Bongcloud Attack",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The famous joke opening: the king moves on move two. We can't castle and we block two of our own pieces. Honest warning: Black is clearly better. Famous players have used it for fun in fast games.",
+    "suits": "Only for laughs. Don't use it in a game you care about.",
+    "keyIdeas": [
+      "Keep the center closed with d3.",
+      "Develop the knights quickly.",
+      "Walk the king back to e1 when you can.",
+      "Answer checks calmly and swap pieces."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2...Nf6 3.Nc3 Bc5 4.Nf3 d6 5.d3 O-O 6.Na4",
+      "kind": "main",
+      "opening": "Bongcloud Attack",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "Take the center.",
+          "hint": "Take the center."
+        },
+        {
+          "san": "e5",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Ke2",
+          "text": "The joke. The king blocks the queen and the bishop.",
+          "hint": "Which piece should never move this early?",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black attacks e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "Guard e4.",
+          "hint": "Guard e4 with a knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop and hit e5.",
+          "hint": "Develop and attack e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "d3",
+          "text": "Keep the center closed.",
+          "hint": "Support e4 and open your bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Na4",
+          "text": "The idea: swap off the strong bishop.",
+          "hint": "Chase the bishop that looks at your king side.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on c5, play h3 and find a safe place for the king.",
+        "them": "Black opens the center with ...d5."
+      }
+    },
+    {
+      "id": "d5",
+      "title": "2...Nf6 3.d3 d5 4.exd5 Bg4+",
+      "kind": "variation",
+      "group": "Black opens the center",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Ke2",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "d3",
+          "text": "Guard e4.",
+          "hint": "Guard e4 with a pawn.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black opens the center. This is the right idea."
+        },
+        {
+          "san": "exd5",
+          "text": "Take.",
+          "hint": "Take the pawn."
+        },
+        {
+          "san": "Bg4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nf3",
+          "text": "Block and develop.",
+          "hint": "Block with a developing move."
+        },
+        {
+          "san": "Bxf3+",
+          "text": "Black takes."
+        },
+        {
+          "san": "gxf3",
+          "text": "We have two bishops.",
+          "hint": "Take back."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes the pawn back."
+        },
+        {
+          "san": "Nc3",
+          "text": "Swap the strong knight.",
+          "hint": "Challenge the knight in the center.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Swap pieces and walk the king to safety.",
+        "them": "Black attacks the king in the center."
+      }
+    },
+    {
+      "id": "nc6",
+      "title": "2...Nc6 3.d3 d5 4.Ke1",
+      "kind": "variation",
+      "group": "Black opens the center",
+      "intro": "The king goes home. The engine approves.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Ke2",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d3",
+          "text": "Guard e4.",
+          "hint": "Support e4."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits the center."
+        },
+        {
+          "san": "Ke1",
+          "text": "The idea: free the queen and the bishop.",
+          "hint": "Admit the joke is over.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop and hit d5.",
+          "hint": "Develop and attack d5.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop simply. We have only lost time.",
+        "them": "Black is far ahead in development."
+      }
+    }
+  ]
+}

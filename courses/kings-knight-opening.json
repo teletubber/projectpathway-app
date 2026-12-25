@@ -1,0 +1,309 @@
+{
+  "id": "kings-knight-opening",
+  "title": "King's Knight Opening: 1.e4 e5 2.Nf3 (as White)",
+  "opening": "King's Knight Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "2.Nf3 is the most popular move after 1.e4 e5: it develops a knight and hits e5 at once. This short course shows where 2.Nf3 leads: the Italian, the Ruy Lopez, the quiet Konstantinopolsky, and our answers to the Philidor and the Petrov. Each has its own full course.",
+    "suits": "Every 1.e4 player.",
+    "keyIdeas": [
+      "Develop with a threat: Nf3 hits e5.",
+      "Develop knights, then bishops, then castle.",
+      "Take the center with d4 when it opens lines for us.",
+      "Know which opening you are in after move 3, and use that course."
+    ]
+  },
+  "lines": [
+    {
+      "id": "italian",
+      "title": "2...Nc6 3.Bc4 (into the Italian Game)",
+      "kind": "main",
+      "opening": "King's Knight Opening: Normal Variation",
+      "intro": "The main idea of 2.Nf3: hit e5 and develop towards castling.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5 at once. This is the King's Knight Opening, the start of most classical openings.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5. This is the Normal Variation."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop the bishop where it aims at f7, the weakest point in Black's camp.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play c3, d4 and O-O. See the Italian Game course for the full plans.",
+        "them": "Black will play ...Bc5 or ...Nf6."
+      }
+    },
+    {
+      "id": "ruy",
+      "title": "2...Nc6 3.Bb5 (into the Ruy Lopez)",
+      "kind": "variation",
+      "opening": "Ruy Lopez",
+      "intro": "Another way: put pressure on the knight that guards e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5 at once. This is the King's Knight Opening, the start of most classical openings.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: hit the knight that guards e5.",
+          "hint": "Develop your bishop to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play O-O, Re1, c3 and d4. See the Ruy Lopez course.",
+        "them": "Black will play ...a6 or ...Nf6."
+      }
+    },
+    {
+      "id": "konstantinopolsky",
+      "title": "2...Nc6 3.g3 (Konstantinopolsky)",
+      "kind": "variation",
+      "opening": "King's Knight Opening: Konstantinopolsky",
+      "intro": "A calm set-up with a fianchettoed bishop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5 at once. This is the King's Knight Opening, the start of most classical openings.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Konstantinopolsky, a quiet system.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: guard e4 with a pawn.",
+          "hint": "Push your d-pawn one square.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bg2, O-O, c3 and later d4.",
+        "them": "Black will play ...d5 or ...Bc5 and ...d6."
+      }
+    },
+    {
+      "id": "philidor",
+      "title": "2...d6 3.d4 (vs the Philidor)",
+      "kind": "variation",
+      "opening": "Philidor Defense: Exchange Variation",
+      "intro": "Black guards e5 with ...d6. We open the center.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5 at once. This is the King's Knight Opening, the start of most classical openings.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5 with a pawn. This is the Philidor Defense."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 again and take the center.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight, in the center.",
+          "hint": "Take back on d4 with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bf4 or Be3, Qd2 and O-O-O. See the Philidor course.",
+        "them": "Black will play ...Be7 and ...O-O."
+      }
+    },
+    {
+      "id": "petrov",
+      "title": "2...Nf6 3.Nxe5 (vs Petrov's Defense)",
+      "kind": "variation",
+      "opening": "Petrov's Defense: Classical Attack",
+      "intro": "Black counterattacks e4 with 2...Nf6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5 at once. This is the King's Knight Opening, the start of most classical openings.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our e4 pawn instead of guarding e5. This is Petrov's Defense."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the e5 pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "d6",
+          "text": "Black kicks our knight first. Don't play ...Nxe4 at once!"
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: go back to f3.",
+          "hint": "Move your knight back to f3."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black wins the pawn back."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, O-O and c4. See the Petrov course.",
+        "them": "Black will play ...d5, ...Be7 and ...O-O."
+      }
+    }
+  ]
+}

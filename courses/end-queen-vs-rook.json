@@ -1,0 +1,325 @@
+{
+  "id": "end-queen-vs-rook",
+  "title": "Queen Against Rook",
+  "opening": "",
+  "section": "endgame",
+  "topic": "Queen endings",
+  "order": 13,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Winning with a queen against a rook is hard, because king and rook defend each other. The trick is to reach one position where it's Black's move. Then the rook has to leave its king, and a check wins it.",
+    "suits": "Players who know the basic checkmates and queen endings well and want a real challenge.",
+    "keyIdeas": [
+      "Push the king to the edge first. The rook stays next to it, protected.",
+      "Reach the key position with Black to move, so that the rook has to leave the king.",
+      "When the rook leaves, find the check that attacks king and rook at the same time.",
+      "Watch out for tricks where Black gives up the rook to force stalemate or wins your queen."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Passing the turn to Black",
+      "kind": "main",
+      "start": "1k6/1r6/2K5/Q7/8/8/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qe5+",
+          "text": "The idea: start a triangle. We go around with checks and come back to a5 one move later.",
+          "hint": "You want this same position with Black to move. Go around with checks.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "b8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ka7",
+          "text": "The king goes to a7. If it goes to a8, we play the same way."
+        },
+        {
+          "san": "Qa1+",
+          "text": "The idea: the second side of the triangle, again with check.",
+          "hint": "Check along the a-file from far away.",
+          "arrows": [
+            {
+              "from": "a1",
+              "to": "a7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "The only square."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: the triangle is closed. The same position as at the start, but now it's Black's move, and the rook has to leave its king.",
+          "hint": "Go back to where you started.",
+          "highlights": {
+            "a5": "green"
+          }
+        },
+        {
+          "san": "Rh7",
+          "text": "The rook runs far away, so that a fork is harder to find."
+        },
+        {
+          "san": "Qe5+",
+          "text": "The idea: look for a check that sets up a fork.",
+          "hint": "Check, and get closer to a square that attacks both king and rook.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "b8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ka7",
+          "text": "Black picks the a-file."
+        },
+        {
+          "san": "Qa1+",
+          "text": "The idea: the same check as before. Now the king has to go back to b8.",
+          "hint": "You've used this check before.",
+          "arrows": [
+            {
+              "from": "a1",
+              "to": "a7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "Back again."
+        },
+        {
+          "san": "Qb1+",
+          "text": "The idea: the fork. The queen checks the king on the b-file and attacks h7 along the diagonal.",
+          "hint": "Which check also looks at h7?",
+          "arrows": [
+            {
+              "from": "b1",
+              "to": "b8",
+              "color": "red"
+            },
+            {
+              "from": "b1",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kc8",
+          "text": "The king steps away."
+        },
+        {
+          "san": "Qxh7",
+          "text": "The rook is gone, and mate follows soon.",
+          "hint": "Collect the rook.",
+          "arrows": [
+            {
+              "from": "b1",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Our king already stands well, so mate comes in a few moves.",
+        "them": "When the rook has to leave its king, there's always a fork somewhere."
+      },
+      "intro": "This is the key position, found by Philidor in the 18th century. If it were Black's move, the rook would have to leave. But it's our move, so we use three queen moves to reach the same position with Black to move."
+    },
+    {
+      "id": "rook-b1",
+      "title": "The rook goes to b1",
+      "kind": "variation",
+      "start": "1k6/1r6/2K5/Q7/8/8/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qe5+"
+        },
+        {
+          "san": "Ka8",
+          "text": "This time the king goes into the corner."
+        },
+        {
+          "san": "Qa1+",
+          "text": "The idea: the same triangle.",
+          "hint": "Check along the a-file.",
+          "arrows": [
+            {
+              "from": "a1",
+              "to": "a8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "Back to b8."
+        },
+        {
+          "san": "Qa5"
+        },
+        {
+          "san": "Rb1",
+          "text": "The best defense. The rook stays on the b-file, far from our queen."
+        },
+        {
+          "san": "Qc7+",
+          "text": "The idea: check and force the king into the corner.",
+          "hint": "Check from a square that your king protects.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "c7",
+              "color": "green"
+            },
+            {
+              "from": "c7",
+              "to": "b8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ka8",
+          "text": "The only square."
+        },
+        {
+          "san": "Qh7",
+          "text": "The idea: attack the rook on b1 and get ready to check on h8. The rook has only one good square.",
+          "hint": "From which square does your queen attack b1 and also look at the back row?",
+          "arrows": [
+            {
+              "from": "h7",
+              "to": "b1",
+              "color": "red"
+            },
+            {
+              "from": "h7",
+              "to": "h8",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Rb8",
+          "text": "The rook comes back to protect the back row."
+        },
+        {
+          "san": "Qf5",
+          "text": "The idea: a quiet move. It threatens mate on a5, and the rook has to leave again.",
+          "hint": "Prepare a check on the a-file.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "a5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rb3",
+          "text": "The rook has to make room on b8 for its king."
+        },
+        {
+          "san": "Qf8+",
+          "text": "The idea: check on the open back row.",
+          "hint": "The rook has left the back row.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "a8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ka7",
+          "text": "Out of the corner."
+        },
+        {
+          "san": "Qf7+",
+          "text": "The idea: the fork. The queen checks along the row and attacks b3 along the diagonal.",
+          "hint": "Find the check that also looks at b3.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "a7",
+              "color": "red"
+            },
+            {
+              "from": "f7",
+              "to": "b3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "The king steps away."
+        },
+        {
+          "san": "Qxb3+",
+          "text": "The rook is gone.",
+          "hint": "Take the rook.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "b3",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Now it's the basic checkmate with king and queen.",
+        "them": "Black held out as long as possible."
+      },
+      "group": "Other squares for the rook",
+      "intro": "The same start, but this time the rook goes to b1, the best defense. There is no fork at once, so we need two more quiet moves."
+    },
+    {
+      "id": "greedy-pin",
+      "title": "The pin that isn't one",
+      "kind": "trap",
+      "start": "1k6/1r6/2K5/Q7/8/8/8/8 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Qb6",
+          "text": "It looks like a pin, protected by our king. But a rook moves along the file, so it can simply take our queen.",
+          "mistake": true
+        },
+        {
+          "san": "Rxb6+",
+          "text": "Black takes the queen with check."
+        },
+        {
+          "san": "Kxb6",
+          "text": "We take the rook. Only the two kings are left, and that's a draw."
+        }
+      ],
+      "plans": {
+        "us": "A piece that is pinned can still move along the line of the pin. Never put your queen next to a rook on its own line.",
+        "them": "Black gladly gives the rook for the queen."
+      },
+      "trapFor": "them",
+      "intro": "The rook on b7 stands in front of its king. It's tempting to pin it. But be careful with the square."
+    }
+  ]
+}

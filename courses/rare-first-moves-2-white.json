@@ -1,0 +1,470 @@
+{
+  "id": "rare-first-moves-2-white",
+  "title": "Kádas Opening: 1.h4 (as White)",
+  "opening": "Kádas Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.h4 pushes the rook's pawn. It does little for the center, so we take it next with d4 and develop. The named gambits after 1.h4 give pawns for quick play; learn them as tricks, not as a main plan.",
+    "suits": "Curious players who want to know the names, and players who like surprise moves.",
+    "keyIdeas": [
+      "Take the center with d4 or e4 right after h4.",
+      "Don't push more kingside pawns before developing.",
+      "Gambits here give pawns for open lines: take back material when you can."
+    ]
+  },
+  "lines": [
+    {
+      "id": "kadas",
+      "title": "1.h4 d5 2.d4 Nf6 3.c4",
+      "kind": "main",
+      "group": "1.h4: Kádas",
+      "opening": "Kádas Opening",
+      "intro": "1.h4 is odd, but we can follow up with a Queen's Gambit.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn. This is the Kádas Opening.",
+          "hint": "Push your h-pawn two squares.",
+          "engineNote": "The engine rates 1.h4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center too.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5. Now it's a Queen's Gambit with h4 thrown in.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and Bg5. The h4 pawn can help guard g5.",
+        "them": "Black will play ...e6 or ...c6."
+      }
+    },
+    {
+      "id": "beginners-trap",
+      "title": "1...d5 2.Rh3?? Bxh3 (Beginner's Trap)",
+      "kind": "variation",
+      "group": "1.h4: Kádas",
+      "trapFor": "them",
+      "opening": "Kádas Opening: Beginner's Trap",
+      "intro": "A trap to avoid: don't bring the rook out on h3.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn. This is the Kádas Opening.",
+          "hint": "Push your h-pawn two squares.",
+          "engineNote": "The engine rates 1.h4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center and opens the bishop."
+        },
+        {
+          "san": "Rh3",
+          "text": "The mistake: bring the rook out. But Black's bishop on c8 now sees h3.",
+          "hint": "Move your rook to h3.",
+          "mistake": true,
+          "engineNote": "2.Rh3 loses the rook to ...Bxh3."
+        },
+        {
+          "san": "Bxh3",
+          "text": "Black takes the rook."
+        },
+        {
+          "san": "Nxh3",
+          "text": "The idea: take back. We lost a rook for a bishop.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "We are an exchange down. Rooks don't come out early!",
+        "them": "Black will develop and win."
+      }
+    },
+    {
+      "id": "koola-koola",
+      "title": "1...a5 2.d4 (Koola-Koola)",
+      "kind": "variation",
+      "group": "1.h4: Kádas",
+      "opening": "Kádas Opening: Koola-Koola Variation",
+      "intro": "Black plays 1...a5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn. This is the Kádas Opening.",
+          "hint": "Push your h-pawn two squares.",
+          "engineNote": "The engine rates 1.h4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "a5",
+          "text": "Black copies us on the other side. This is the Koola-Koola Variation."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and Nf3.",
+        "them": "Black will play ...e6 and ...Bb4."
+      }
+    },
+    {
+      "id": "kadas-gambit-c5",
+      "title": "1...c5 2.b4 (Kádas Gambit)",
+      "kind": "variation",
+      "group": "1.h4: Kádas",
+      "opening": "Kádas Opening: Kádas Gambit",
+      "intro": "A gambit against 1...c5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn. This is the Kádas Opening.",
+          "hint": "Push your h-pawn two squares.",
+          "engineNote": "The engine rates 1.h4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: offer a pawn. This is the Kádas Gambit.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 2.b4 as a dubious gambit."
+        },
+        {
+          "san": "cxb4",
+          "text": "Black takes."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: offer another pawn to open lines.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "bxa3",
+          "text": "Black takes."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nxa3, Bb2 and Nf3.",
+        "them": "Black will play ...e5 and ...Nc6."
+      }
+    },
+    {
+      "id": "kadas-gambit-d5",
+      "title": "1...d5 2.d4 c5 3.Nf3 cxd4 4.c3 (Kádas Gambit)",
+      "kind": "variation",
+      "group": "1.h4: Kádas",
+      "opening": "Kádas Opening: Kádas Gambit",
+      "intro": "Another Kádas Gambit, after 1...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn. This is the Kádas Opening.",
+          "hint": "Push your h-pawn two squares.",
+          "engineNote": "The engine rates 1.h4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center too.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: offer a pawn to open lines.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take back. Our pieces come out fast.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play e4 and Bb5+.",
+        "them": "Black will play ...e6 and ...Nf6."
+      }
+    },
+    {
+      "id": "kadas-gambit-e5",
+      "title": "1...e5 2.d4 exd4 3.c3 (Kádas Gambit)",
+      "kind": "variation",
+      "group": "1.h4: Kádas",
+      "opening": "Kádas Opening: Kádas Gambit",
+      "intro": "A Danish-style gambit after 1...e5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn. This is the Kádas Opening.",
+          "hint": "Push your h-pawn two squares.",
+          "engineNote": "The engine rates 1.h4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: offer a pawn, like a Danish Gambit.",
+          "hint": "Push your c-pawn one square.",
+          "engineNote": "The engine rates 3.c3 as a dubious gambit. 3.Qxd4 is simpler."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take back. Our pieces come out fast.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play e4, Bc4 and Qb3.",
+        "them": "Black will play ...Bc5 and ...c6."
+      }
+    },
+    {
+      "id": "myers",
+      "title": "1...d5 2.d4 c5 3.e4 (Myers Variation)",
+      "kind": "variation",
+      "group": "1.h4: Kádas",
+      "opening": "Kádas Opening: Myers Variation",
+      "intro": "We gambit with 3.e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn. This is the Kádas Opening.",
+          "hint": "Push your h-pawn two squares.",
+          "engineNote": "The engine rates 1.h4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center too.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: offer a pawn to grab the center. This is the Myers Variation.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win e4 back with Nh3-f4 or Bg5.",
+        "them": "Black will play ...a6 and ...b5."
+      }
+    },
+    {
+      "id": "schneider",
+      "title": "1...g5 2.hxg5 (Schneider Gambit)",
+      "kind": "variation",
+      "group": "1.h4: Kádas",
+      "opening": "Kádas Opening: Schneider Gambit",
+      "intro": "Black gives a pawn with 1...g5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn. This is the Kádas Opening.",
+          "hint": "Push your h-pawn two squares.",
+          "engineNote": "The engine rates 1.h4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "g5",
+          "text": "Black offers a pawn. This is the Schneider Gambit."
+        },
+        {
+          "san": "hxg5",
+          "text": "The idea: take it.",
+          "hint": "Take on g5."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center too.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to f4."
+        }
+      ],
+      "plans": {
+        "us": "Play e3, Nf3 and c3. We are a pawn up and have the h-file.",
+        "them": "Black will play ...Bg7 and ...h6."
+      }
+    },
+    {
+      "id": "steinbok",
+      "title": "1...f5 2.e4 fxe4 3.d3 (Steinbok Gambit)",
+      "kind": "variation",
+      "group": "1.h4: Kádas",
+      "opening": "Kádas Opening: Steinbok Gambit",
+      "intro": "A double gambit against the Dutch.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "h4",
+          "text": "The idea: push the h-pawn. This is the Kádas Opening.",
+          "hint": "Push your h-pawn two squares.",
+          "engineNote": "The engine rates 1.h4 below the main first moves: it does little for the center."
+        },
+        {
+          "san": "f5",
+          "text": "Black plays a Dutch."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: offer a pawn.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: offer another pawn to open lines. This is the Steinbok Gambit.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "exd3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bxd3",
+          "text": "The idea: take back. We aim at Black's open king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "g6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bg5, Nf3 and Qe2.",
+        "them": "Black will play ...Nf6 and ...e5."
+      }
+    }
+  ]
+}

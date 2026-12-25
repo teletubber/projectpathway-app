@@ -1,0 +1,180 @@
+{
+  "id": "vulture-defense-white",
+  "title": "Vulture Defense: 1.d4 Nf6 2.c4 c5 3.d5 Ne4 (as White)",
+  "opening": "Vulture Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black's knight jumps to e4 and looks for ...Qa5+ tricks. We guard with Qc2 or Nd2 and chase the knight away with e4 or Nd2. Black's knight gets in the way.",
+    "suits": "Players who play 1.d4 and 2.c4.",
+    "keyIdeas": [
+      "Watch for ...Qa5+ hitting the loose knight or bishop.",
+      "Chase the e4 knight with Nd2 or Qc2.",
+      "Take the center with e4 once the knight is gone."
+    ]
+  },
+  "lines": [
+    {
+      "id": "vulture-qc2-w",
+      "title": "3.d5 Ne4 4.Nf3 g6 5.Qc2 Qa5+ 6.Nfd2 f5 7.g3",
+      "kind": "main",
+      "opening": "Vulture Defense",
+      "intro": "We hit the e4 knight with Qc2.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take more space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and gain space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Ne4",
+          "text": "The Vulture."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "g6",
+          "text": "Black prepares ...Bg7."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: hit the e4 knight. It has no good square to go back to.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks to buy time."
+        },
+        {
+          "san": "Nfd2",
+          "text": "The idea: block the check and hit the knight again.",
+          "hint": "Block with your knight on d2."
+        },
+        {
+          "san": "f5",
+          "text": "Black holds the knight with a pawn."
+        },
+        {
+          "san": "g3",
+          "text": "The idea: get ready for Bg2, which hits e4 a third time.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bg2, O-O and Nc3. Black's knight on e4 is shaky.",
+        "them": "Black will play ...Bg7 and ...Nf6."
+      }
+    },
+    {
+      "id": "vulture",
+      "title": "2...c5 3.d5 Ne4 4.Qc2 Qa5+ 5.Nd2 (Vulture Defense)",
+      "kind": "variation",
+      "opening": "Vulture Defense",
+      "intro": "Black plays 3...Ne4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and stops e4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space in the center.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Ne4",
+          "text": "The Vulture. Black's knight jumps in."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: hit the knight.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: block and hit the knight again.",
+          "hint": "Block with your knight on d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black's knight goes back."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big center.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Ngf3, Be2 and castle. We have lots of space.",
+        "them": "Black will play ...d6 and ...g6."
+      }
+    }
+  ]
+}

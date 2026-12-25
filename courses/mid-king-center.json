@@ -1,0 +1,455 @@
+{
+  "id": "mid-king-center",
+  "title": "Punishing a King in the Center",
+  "opening": "",
+  "section": "midgame",
+  "topic": "Attacking the king",
+  "order": 2,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Many games at your level are decided because one side never castles. This course shows what to do when the enemy king is still on e8: open lines, use the e-file, and stop it from castling at all. It also shows what happens when you are the one who forgets.",
+    "suits": "Players who develop quickly and castle early, and want to be rewarded for it.",
+    "keyIdeas": [
+      "When the enemy king is in the center, open the position. Closed positions keep it safe.",
+      "Rooks belong on the e-file and d-file, facing the king.",
+      "Development is worth more than a pawn, sometimes more than a piece, when the king can't run.",
+      "Castle your own king first. The side with the safe king is the one that can attack."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "The Opera Game attack",
+      "kind": "main",
+      "start": "rn2kb1r/p3qppp/2p2n2/1p2p1B1/2B1P3/1QN5/PPP2PPP/R3K2R w KQkq - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Nxb5",
+          "text": "The idea: don't retreat, open lines. Black just spent a move on a pawn instead of development, so we give a knight for two pawns and a direct road to the king.",
+          "hint": "Black attacked your bishop with a pawn. Instead of moving away, open the position with a sacrifice.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "Black takes the knight. Now nothing protects the diagonal from b5 to e8."
+        },
+        {
+          "san": "Bxb5+",
+          "text": "The idea: check on the open diagonal. Black must block, and whichever piece blocks will be pinned (it can't move, because the king is behind it).",
+          "hint": "Take back with check.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black blocks with the knight. It is pinned to the king, so it's a target, not a defender."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: one move, two jobs. Our king gets safe, and the rook lands on the open d-file aiming at the pinned knight.",
+          "hint": "Make your king safe and bring a rook to the open d-file in one move.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d7",
+              "color": "red"
+            },
+            {
+              "from": "b5",
+              "to": "d7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rd8",
+          "text": "Black defends the knight once more. But Black's other rook and bishop still haven't moved."
+        },
+        {
+          "san": "Rxd7",
+          "text": "The idea: remove the defender and keep the pin going. We give a rook for a knight because our other rook will replace it at once, and Black has nobody left to help.",
+          "hint": "Attack the pinned piece with everything. Capture it, even if it costs you material.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Rxd7",
+          "text": "Black takes back, and now the rook on d7 is pinned instead."
+        },
+        {
+          "san": "Rd1",
+          "text": "The idea: bring in the last piece. Every one of our pieces takes part, while Black's h8 rook and f8 bishop are still asleep.",
+          "hint": "You have one piece that isn't helping yet. Aim it at the pinned rook.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qe6",
+          "text": "Black offers a queen trade and unpins the f6 knight. It doesn't stop the main threat."
+        },
+        {
+          "san": "Bxd7+",
+          "text": "The idea: take with check to pull the last defender, the f6 knight, over to d7.",
+          "hint": "Capture on d7 with check.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "d7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxd7",
+          "text": "Black takes back with the knight. Now b8 and d8 are the squares to look at."
+        },
+        {
+          "san": "Qb8+",
+          "text": "The idea: a queen sacrifice that forces the knight away from d7. When the knight takes, the d-file is open for our rook.",
+          "hint": "Give up your queen on the back rank so the d7 knight has to leave the d-file.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxb8",
+          "text": "Forced. The knight leaves the d-file open."
+        },
+        {
+          "san": "Rd8#",
+          "text": "Checkmate with the last two pieces: the bishop on g5 protects the rook. Black still has almost everything, at home, doing nothing.",
+          "hint": "Your rook has an open road, and your bishop protects the last square.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d8",
+              "color": "red"
+            },
+            {
+              "from": "g5",
+              "to": "d8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "The recipe: develop fast, castle, open lines, and bring every piece before the final blow.",
+        "them": "Black lost because of slow moves. ...b5 should have been a developing move."
+      },
+      "intro": "From the most famous attacking game ever, played by Paul Morphy at the Paris Opera in 1858. Count the pieces: we have four in play. Black has a queen in the way of a bishop, and a king that needs several moves to castle."
+    },
+    {
+      "id": "e-file",
+      "title": "Using the e-file",
+      "kind": "variation",
+      "start": "r2qkb1r/ppp2ppp/2n1b3/3n4/8/2N2N2/PPP1BPPP/R1BQR1K1 w kq - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Nxd5",
+          "text": "The idea: start trading on d5, because at the end of the trades something of Black's will be left on a square we can attack with tempo.",
+          "hint": "Trade knights in the center. Look at which of Black's pieces will end up on d5.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Qxd5",
+          "text": "The idea: trade queens too. The king on e8 is still in trouble without them, because the e-file is about to open.",
+          "hint": "Keep trading on the same square.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxd5",
+          "text": "Natural, but now nothing stands on e6, and the e-file is open except for our own bishop."
+        },
+        {
+          "san": "Bc4+",
+          "text": "A discovered check: the bishop steps aside and the rook on e1 checks the king. At the same moment the bishop attacks the one on d5.",
+          "hint": "Move the bishop off the e-file so your rook gives check, and attack something at the same time.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "e8",
+              "color": "red"
+            },
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks the check, but the bishop on d5 is left hanging. (...Be6 is better and only loses a pawn after we take on e6 twice.)"
+        },
+        {
+          "san": "Bxd5",
+          "text": "We win a piece. The king in the center cost Black the bishop, even with the queens off the board.",
+          "hint": "Take the piece your bishop attacked.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We're a bishop up and the e7 bishop is still pinned. Play Bf4 and Bxc6+ when it helps, then trade down.",
+        "them": "Black castles as soon as possible and hopes to make it hard."
+      },
+      "intro": "Our rook stands on e1, facing the king on e8. There are pieces in between, but the rook is already doing something: any time our bishop leaves e2, the rook looks straight at the king's file."
+    },
+    {
+      "id": "stop-castling",
+      "title": "Don't let the king castle",
+      "kind": "variation",
+      "start": "r1b1k2r/pp1n1ppp/1qp1pn2/3p4/2PP4/1PN1PN2/P1Q2PPP/R1B2RK1 w kq - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Ba3",
+          "text": "The idea: the bishop controls f8, so Black can't castle. One quiet move keeps the king in the center for a long time.",
+          "hint": "Find the bishop move that attacks a square the king must cross to castle.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "f8",
+              "color": "red"
+            }
+          ],
+          "highlights": {
+            "f8": "red"
+          }
+        },
+        {
+          "san": "c5",
+          "text": "Black tries to block the diagonal with a pawn. But opening the center helps the side whose king is safe, and that's us."
+        },
+        {
+          "san": "dxc5",
+          "text": "The idea: open lines. Every trade in the center makes the king on e8 easier to reach.",
+          "hint": "Your king is safe and theirs isn't. Open the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxc5",
+          "text": "Black takes back with the knight, which now blocks the diagonal but stands loose there."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: open the position further before Black finds a safe place.",
+          "hint": "Open one more line with a pawn capture.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "Now the e-file and c-file are open, and Black's king still stands on e8."
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: win a pawn with a small tactic. Our knight attacks the queen on b6, the only piece that defends the c5 knight. Whatever Black does, something falls.",
+          "hint": "Take a center pawn with a piece that attacks Black's queen at the same time.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            },
+            {
+              "from": "d5",
+              "to": "b6",
+              "color": "red"
+            },
+            {
+              "from": "a3",
+              "to": "c5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes the knight."
+        },
+        {
+          "san": "Bxc5",
+          "text": "We take the knight on c5 and get our piece back, a pawn up, and the bishop still stops castling.",
+          "hint": "Take back the piece, with your bishop staying on the same diagonal.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "c5",
+              "color": "red"
+            },
+            {
+              "from": "c5",
+              "to": "f8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qg6",
+          "text": "Black offers to trade queens, a sensible idea when your king is in danger."
+        },
+        {
+          "san": "Qc4",
+          "text": "The idea: say no. With the enemy king in the center we keep queens on. The queen protects the bishop and attacks the knight on d5.",
+          "hint": "Avoid the queen trade. Find a square that protects your bishop and attacks the knight.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            },
+            {
+              "from": "c4",
+              "to": "c5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Nb6",
+          "text": "The knight runs and hits our queen."
+        },
+        {
+          "san": "Qd4",
+          "text": "The idea: stay in the center and keep the bishop protected. From d4 the queen also looks at g7.",
+          "hint": "Step to a central square that still protects the bishop.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "g7",
+              "color": "red"
+            },
+            {
+              "from": "d4",
+              "to": "c5",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We have an extra pawn and Black still can't castle. Bring rooks to d1 and c1 and attack along the open files.",
+        "them": "Black tries ...Be6 and ...Rd8 to trade pieces, or walks the king to safety by hand."
+      },
+      "intro": "Black wants to castle next move. But Black's dark-squared bishop is gone, so nobody guards the diagonal from a3 to f8. A king may not castle across an attacked square."
+    },
+    {
+      "id": "own-king",
+      "title": "Pawn grabbing with your own king at home",
+      "kind": "trap",
+      "start": "r1bqkbnr/pppp1ppp/8/4p3/2BnP3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 1",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "Nxe5",
+          "text": "We take a free pawn with our knight and even attack f7. But we've moved the same knight twice and our king is still at home. Simply taking the knight on d4, or castling, was good.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f7",
+              "color": "red"
+            }
+          ],
+          "mistake": true
+        },
+        {
+          "san": "Qg5",
+          "text": "Black's queen attacks two things at once: our knight on e5 and the pawn on g2."
+        },
+        {
+          "san": "Nxf7",
+          "text": "Getting greedier: this forks queen and rook. But Black isn't worried about the rook.",
+          "mistake": true
+        },
+        {
+          "san": "Qxg2",
+          "text": "Black takes the pawn next to our king and attacks our rook."
+        },
+        {
+          "san": "Rf1",
+          "text": "We save the rook, and now the king has even less room."
+        },
+        {
+          "san": "Qxe4+",
+          "text": "Check on the open e-file, exactly what happens to a king that didn't castle."
+        },
+        {
+          "san": "Be2",
+          "text": "We block, but our own pieces now surround the king."
+        },
+        {
+          "san": "Nf3#",
+          "text": "Checkmate by the knight. Our bishop on e2 is pinned by the queen, so it can't take the knight. This is called a smothered mate, because our own pieces take away every square."
+        }
+      ],
+      "plans": {
+        "us": "When someone offers a pawn and your king is in the center, ask what lines it opens. Developing and castling is almost always the better move.",
+        "them": "Black set a trap with a slightly bad move. If we don't take the bait, we are better."
+      },
+      "trapFor": "them",
+      "intro": "The other side of the coin. Our king is still on e1 and Black offers a pawn. Watch what happens if we get greedy."
+    }
+  ]
+}

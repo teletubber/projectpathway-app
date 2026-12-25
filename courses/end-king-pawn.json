@@ -1,0 +1,441 @@
+{
+  "id": "end-king-pawn",
+  "title": "King and Pawn: Making a Queen",
+  "opening": "",
+  "section": "endgame",
+  "topic": "King and pawn",
+  "order": 2,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "One extra pawn is often enough to win, if you know how to walk it home. This course teaches the rules that decide king and pawn endings: put your king in front of the pawn, use the opposition, and know when the pawn can run alone.",
+    "suits": "Everyone. All other endgames can turn into this one, so it tells you when a trade is good.",
+    "keyIdeas": [
+      "The king goes first, the pawn follows. A pawn that runs ahead of its king is usually a draw.",
+      "Opposition: when the kings stand face to face with one square between them, the side that does NOT have to move is better.",
+      "If your king reaches the sixth rank in front of its pawn, you win (unless it's an a-pawn or h-pawn).",
+      "The rule of the square tells you at a glance whether a king can catch a running pawn."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Opposition: the king leads the way",
+      "kind": "main",
+      "start": "8/8/4k3/8/4K3/8/4P3/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e3",
+          "text": "The idea: pass the turn. The pawn move changes nothing except that Black now has to move, and Black's king must step aside. We have the opposition.",
+          "hint": "You don't want to move your king. Is there another move that just waits?"
+        },
+        {
+          "san": "Kd6",
+          "text": "The king has to give way to one side."
+        },
+        {
+          "san": "Kf5",
+          "text": "The idea: go around the other side. Our king takes new ground in front of the pawn.",
+          "hint": "Black went left. Go forward on the other side.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke7",
+          "text": "Black tries to stay in front."
+        },
+        {
+          "san": "Ke5",
+          "text": "The idea: face to face again, with Black to move. We have the opposition again.",
+          "hint": "Put your king face to face with Black's again.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "e6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd7",
+          "text": "It has to step aside again."
+        },
+        {
+          "san": "Kf6",
+          "text": "Around the other side again.",
+          "hint": "The same trick as before.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "Black goes back in front of the pawn."
+        },
+        {
+          "san": "Ke6",
+          "text": "The idea: the sixth rank. With our king here, in front of the pawn, the win is certain whoever moves.",
+          "hint": "Take the opposition one last time.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "e7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "Black steps aside."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: now bring the pawn. The king has cleared the way, so the pawn can follow.",
+          "hint": "Your king has done its job. Bring the pawn."
+        },
+        {
+          "san": "Ke8",
+          "text": "Black goes back."
+        },
+        {
+          "san": "e5",
+          "text": "The pawn stands right behind the king. Again it's Black who has to move.",
+          "hint": "Again, bring the pawn closer."
+        },
+        {
+          "san": "Kf8",
+          "text": "The king steps to the other side this time."
+        },
+        {
+          "san": "Kd7",
+          "text": "The idea: go to the side away from Black's king. From here our king covers e8, e7 and e6, the pawn's whole road.",
+          "hint": "Step to the side where your king protects the pawn's path.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e8",
+              "color": "green"
+            },
+            {
+              "from": "d7",
+              "to": "e7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf7",
+          "text": "Black attacks nothing anymore. It can only watch."
+        },
+        {
+          "san": "e6+",
+          "text": "The pawn runs, protected by the king.",
+          "hint": "Run."
+        },
+        {
+          "san": "Kf8",
+          "text": "Black keeps trying."
+        },
+        {
+          "san": "e7+",
+          "text": "One step to go.",
+          "hint": "Run again."
+        },
+        {
+          "san": "Kf7",
+          "text": "The king can't stop the pawn."
+        },
+        {
+          "san": "e8=Q+",
+          "text": "The idea: a new queen, protected by our king. Now it's the queen mate you know from the basic checkmates.",
+          "hint": "Make a queen.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "King in front, opposition, then the pawn. Now mate with king and queen.",
+        "them": "Black can only hope we push the pawn too early."
+      },
+      "intro": "The most important position in all endgames. The kings stand face to face. Whoever has to move must give way, and it's our move. Luckily we have a spare move."
+    },
+    {
+      "id": "king-first",
+      "title": "From the start: king before pawn",
+      "kind": "variation",
+      "start": "4k3/8/8/8/8/8/4P3/4K3 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kd2",
+          "text": "The idea: run with the king. The pawn stays at home and keeps its spare moves for later.",
+          "hint": "Which piece should go first in a pawn ending?"
+        },
+        {
+          "san": "Ke7",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Ke3",
+          "text": "Keep going.",
+          "hint": "Keep going up the board."
+        },
+        {
+          "san": "Ke6",
+          "text": "The kings meet in the middle."
+        },
+        {
+          "san": "Ke4",
+          "text": "The idea: take the opposition. The kings are face to face and it's Black's turn.",
+          "hint": "Stand face to face with Black's king, with Black to move.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd6",
+          "text": "The king has to give way."
+        },
+        {
+          "san": "Kf5",
+          "text": "The idea: go around on the other side. This is the position from the main line, so the win is routine.",
+          "hint": "Go forward on the side Black left.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e6",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "From here it's the same as the main line: opposition, sixth rank, then the pawn.",
+        "them": "Black needed one more move to get the opposition."
+      },
+      "group": "The king leads",
+      "intro": "Both kings are at home. It's tempting to push the pawn. Don't: only our king decides this."
+    },
+    {
+      "id": "sixth-rank",
+      "title": "The king on the sixth rank",
+      "kind": "variation",
+      "start": "4k3/8/3K4/4P3/8/8/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Ke6",
+          "text": "The idea: king in front of the pawn on the sixth rank. This always wins, whoever moves next.",
+          "hint": "Your king wants to stand in front of the pawn, not beside it.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "e7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf8",
+          "text": "Black steps to one side."
+        },
+        {
+          "san": "Kd7",
+          "text": "The idea: go to the other side and cover the pawn's path.",
+          "hint": "Go to the side away from Black's king.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e8",
+              "color": "green"
+            },
+            {
+              "from": "d7",
+              "to": "e7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf7",
+          "text": "Black comes closer, but the road is protected."
+        },
+        {
+          "san": "e6+",
+          "text": "The pawn can walk home under our king's protection.",
+          "hint": "Push."
+        }
+      ],
+      "plans": {
+        "us": "Two more pawn moves and we have a queen.",
+        "them": "There's no defense once our king is on the sixth rank in front of the pawn."
+      },
+      "group": "The king leads",
+      "intro": "Our king stands beside the pawn's path, and it's our move. There is one winning move here. The pawn push isn't it."
+    },
+    {
+      "id": "no-check",
+      "title": "Seventh rank without check",
+      "kind": "variation",
+      "start": "4k3/8/3KP3/8/8/8/8/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e7",
+          "text": "The idea: the king on e8 is not in check and can't stay where it is, because it must move. It has to leave the pawn's square.",
+          "hint": "Push, and see if it gives check.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kf7",
+          "text": "The only move."
+        },
+        {
+          "san": "Kd7",
+          "text": "The idea: cover e8 with the king. Making a queen at once would lose her to the king.",
+          "hint": "Don't make a queen yet, because she could be taken. Protect the square first.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Next move e8 becomes a queen.",
+        "them": "With the king on d8 instead, e7 would have been check, and the game would be a draw."
+      },
+      "group": "Pawn tricks",
+      "intro": "The pawn is on the sixth rank and it's our move. A handy rule: if the pawn reaches the seventh rank WITHOUT giving check, we win. With check, it's a draw."
+    },
+    {
+      "id": "square",
+      "title": "The rule of the square",
+      "kind": "variation",
+      "start": "8/8/8/5k2/P7/8/8/6K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a5",
+          "text": "The idea: push, and the square gets smaller (now a5, a8, d8, d5). The king on f5 can't get into it, so the pawn is free.",
+          "hint": "Picture the square between the pawn and the last rank. Make it smaller.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "a8",
+              "color": "green"
+            }
+          ],
+          "highlights": {
+            "d5": "blue",
+            "d8": "blue",
+            "a8": "blue"
+          }
+        },
+        {
+          "san": "Ke6",
+          "text": "The king runs, but it's still outside the square."
+        },
+        {
+          "san": "a6",
+          "text": "Every push shrinks the square again.",
+          "hint": "Keep running."
+        },
+        {
+          "san": "Kd7",
+          "text": "Almost, but one step behind."
+        },
+        {
+          "san": "a7",
+          "text": "And again.",
+          "hint": "Run."
+        },
+        {
+          "san": "Kc7",
+          "text": "One step too late."
+        },
+        {
+          "san": "a8=Q",
+          "text": "The pawn becomes a queen, all alone. Our king didn't have to do anything.",
+          "hint": "Finish the run."
+        }
+      ],
+      "plans": {
+        "us": "Now mate with king and queen. Use the square whenever a pawn is free to run.",
+        "them": "If it had been Black's move at the start, ...Ke5 would have been in the square, with a draw."
+      },
+      "group": "Pawn tricks",
+      "intro": "Can Black's king catch the pawn? Don't count moves. Draw a square from the pawn to the last rank: a4, a8, e8, e4. If the king can step into that square, it catches the pawn. It's our move."
+    },
+    {
+      "id": "pushed-too-early",
+      "title": "Pushing the pawn too early",
+      "kind": "trap",
+      "start": "4k3/8/3K4/4P3/8/8/8/8 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e6",
+          "text": "The natural push, and a mistake. The pawn gets in front of its king and the winning square e6 is taken.",
+          "mistake": true
+        },
+        {
+          "san": "Kd8",
+          "text": "The right defense: face to face with our king."
+        },
+        {
+          "san": "e7+",
+          "text": "We push with check, and the rule says: with check, it's a draw."
+        },
+        {
+          "san": "Ke8",
+          "text": "The king blocks the pawn."
+        },
+        {
+          "san": "Ke6",
+          "text": "We have to protect the pawn. But now Black's king has no legal move and isn't in check. Stalemate, a draw.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "e7",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "King first, pawn second. Here Ke6 instead of e6 wins every time.",
+        "them": "Black only has to remember to stand face to face with our king."
+      },
+      "trapFor": "them",
+      "intro": "The same position as \"The king on the sixth rank\". Most players push the pawn here. See why that gives away the win."
+    }
+  ]
+}

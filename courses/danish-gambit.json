@@ -1,0 +1,2341 @@
+{
+  "id": "danish-gambit",
+  "title": "Danish Gambit",
+  "opening": "Danish Gambit",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Danish starts 1.e4 e5 2.d4 exd4 3.c3. We give up two pawns to get our bishops aimed at Black's king. If Black defends well, the game becomes a level ending.",
+    "suits": "Players who love sacrifices and fast attacks. Stockfish gives Black a small edge, but Black must know the defense.",
+    "keyIdeas": [
+      "Offer pawns with c3 and Bc4.",
+      "Aim both bishops at Black's king: Bc4 at f7 and Bb2 at g7.",
+      "Against 5...d5, take on f7 and swap queens: the ending is level.",
+      "Punish greed: if Black grabs e4, castle and open the e-file."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: Black's best defense, 5...d5",
+      "kind": "main",
+      "opening": "Danish Gambit Accepted: Schlechter Defense",
+      "intro": "Black gives a pawn back to stop the attack. Everything comes off and the ending is equal.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our two bishops aim at f7 and g7, straight at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black's best: give back a pawn to block our bishop and develop."
+        },
+        {
+          "san": "Bxd5",
+          "text": "The idea: take, keeping the bishop on the diagonal.",
+          "hint": "Take the d5 pawn with your bishop."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and attacks our bishop."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "The idea: take f7 with check so the queens come off and the game is level.",
+          "hint": "Take f7 with check."
+        },
+        {
+          "san": "Kxf7",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd8",
+          "text": "The idea: take the queen. Black's king has moved, so ...Bb4+ is Black's only way to win it back.",
+          "hint": "Take Black's queen."
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: block with the queen. The queens come off.",
+          "hint": "Block the check with your queen."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "Black takes the queen."
+        },
+        {
+          "san": "Nxd2",
+          "text": "The idea: take back. The ending is level: Black has an extra pawn, but our pieces are active.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Develop, put rooks in the center and use the b2 bishop.",
+        "them": "Black will try to use the extra pawn on the queenside."
+      }
+    },
+    {
+      "id": "nf6",
+      "title": "5...Nf6 (Classical)",
+      "kind": "variation",
+      "group": "Black's 5th moves",
+      "opening": "Danish Gambit Accepted: Classical Defense",
+      "intro": "Black develops normally. We hit f7 with the queen.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our two bishops aim at f7 and g7, straight at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and protect e4.",
+          "hint": "Develop your queenside knight to protect e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins the knight."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: attack f7 and b4 together.",
+          "hint": "Bring your queen out to attack f7 and b4.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "f7",
+              "color": "red"
+            },
+            {
+              "from": "b3",
+              "to": "b4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and attack f7 with Ng5 and e5.",
+        "them": "Black will castle and play ...d6 to defend."
+      }
+    },
+    {
+      "id": "copenhagen",
+      "title": "5...Bb4+ (Copenhagen)",
+      "kind": "variation",
+      "group": "Black's 5th moves",
+      "opening": "Danish Gambit Accepted: Copenhagen Defense",
+      "intro": "Black checks first. We hit f7 and b4 with the queen.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our two bishops aim at f7 and g7, straight at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Copenhagen Defense. Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block with the knight. It also guards e4.",
+          "hint": "Block the check with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit f7 and the b4 bishop together.",
+          "hint": "Bring your queen out to attack f7 and b4.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "f7",
+              "color": "red"
+            },
+            {
+              "from": "b3",
+              "to": "b4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Ne2 and O-O, then e5.",
+        "them": "Black will castle and play ...Bxc3+ and ...d6."
+      }
+    },
+    {
+      "id": "trap-nxe4",
+      "title": "Trap: when Black grabs e4",
+      "kind": "trap",
+      "group": "Black's 5th moves",
+      "trapFor": "us",
+      "opening": "Danish Gambit Accepted: Copenhagen Defense",
+      "intro": "Grabbing a fourth pawn is too greedy.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our two bishops aim at f7 and g7, straight at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "The Copenhagen Defense. Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block with the knight. It also guards e4.",
+          "hint": "Block the check with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Ne2",
+          "text": "The idea: protect the c3 knight and get ready to castle.",
+          "hint": "Develop your kingside knight to protect c3.",
+          "engineNote": "Stockfish prefers 7.Qb3; 7.Ne2 sets the trap and stays playable."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The mistake: Black grabs a fourth pawn."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Black's knight and bishop are both hanging on c3 and the e-file opens for our rook.",
+          "hint": "Castle and bring your rook into play."
+        }
+      ],
+      "plans": {
+        "us": "Take the e4 knight or play Re1 and Qd4. Our attack is crushing.",
+        "them": "Black's king is stuck in the center."
+      }
+    },
+    {
+      "id": "chigorin",
+      "title": "5...Qe7 (Chigorin)",
+      "kind": "variation",
+      "group": "Black's 5th moves",
+      "opening": "Danish Gambit Accepted: Chigorin Defense",
+      "intro": "The queen on e7 blocks Black's own bishop. We develop and castle.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our two bishops aim at f7 and g7, straight at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "The Chigorin Defense. Black's queen guards e5 and hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and protect e4.",
+          "hint": "Develop your queenside knight to protect e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nge2",
+          "text": "The idea: develop and castle. (Nd5? would let Black hit back with ...Nxd5.)",
+          "hint": "Develop your kingside knight to e2."
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...d5."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Now Re1 and e5 are coming, and Black's queen is in the way of the f8 bishop.",
+          "hint": "Castle kingside."
+        }
+      ],
+      "plans": {
+        "us": "Play Nd4 and Re1, then e5.",
+        "them": "Black will play ...d6 and ...Na6."
+      }
+    },
+    {
+      "id": "chigorin-c6",
+      "title": "5...Qe7 6.Nc3 c6",
+      "kind": "variation",
+      "group": "Black's 5th moves",
+      "opening": "Danish Gambit Accepted: Chigorin Defense",
+      "intro": "Black stops our knights. We just develop.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our two bishops aim at f7 and g7, straight at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "The Chigorin Defense. Black's queen guards e5 and hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and protect e4.",
+          "hint": "Develop your queenside knight to protect e4."
+        },
+        {
+          "san": "c6",
+          "text": "Black stops Nd5 and Nb5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. We are far ahead in development.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Re1 and e5.",
+        "them": "Black will try ...d5."
+      }
+    },
+    {
+      "id": "nc6-5",
+      "title": "5...Nc6",
+      "kind": "variation",
+      "group": "Black's 5th moves",
+      "opening": "Danish Gambit Accepted",
+      "intro": "Black develops normally. We hit f7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our two bishops aim at f7 and g7, straight at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit f7 with the queen and bishop together.",
+          "hint": "Bring your queen out to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Nc3 and Rd1, then e5.",
+        "them": "Black will play ...Qd7 or ...Na5 to swap our bishop."
+      }
+    },
+    {
+      "id": "d6-5",
+      "title": "5...d6",
+      "kind": "variation",
+      "group": "Black's 5th moves",
+      "opening": "Danish Gambit Accepted",
+      "intro": "Black plays ...d6. We develop and castle.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our two bishops aim at f7 and g7, straight at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black plays solidly."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. (6.Nc3?! lets Black play ...Nf6 with no worries.)",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle and get ready for e5.",
+          "hint": "Castle kingside."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Qb3 and e5.",
+        "them": "Black will play ...Be7 and castle."
+      }
+    },
+    {
+      "id": "c6-5",
+      "title": "5...c6",
+      "kind": "variation",
+      "group": "Black's 5th moves",
+      "opening": "Danish Gambit Accepted",
+      "intro": "Black blocks the center. We check and castle.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our two bishops aim at f7 and g7, straight at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...d5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop first. (6.Nc3? is too slow here.)",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bb5+",
+          "text": "The idea: check and develop.",
+          "hint": "Check with your bishop."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Next Re1+ hits Black's king.",
+          "hint": "Castle kingside."
+        }
+      ],
+      "plans": {
+        "us": "Play Re1+ and Nd4. Black's king is still in the center.",
+        "them": "Black will play ...Nf6 and ...Be7."
+      }
+    },
+    {
+      "id": "trap-bc5",
+      "title": "Trap: 5...Bc5??",
+      "kind": "trap",
+      "group": "Black's 5th moves",
+      "trapFor": "us",
+      "opening": "Danish Gambit Accepted",
+      "intro": "With our bishop on b2, the g7 pawn is a target.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our two bishops aim at f7 and g7, straight at Black's king.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "Black develops, but forgets the b2 bishop."
+        },
+        {
+          "san": "Bxg7",
+          "text": "The idea: take g7. Our bishop hits the h8 rook.",
+          "hint": "Take the g7 pawn with your bishop.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qh4",
+          "text": "Black hits f2."
+        },
+        {
+          "san": "Qf3",
+          "text": "The idea: guard f2 and hit f7. Black's rook on h8 is still hanging.",
+          "hint": "Move your queen to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take the h8 rook next.",
+        "them": "Black's position falls apart."
+      }
+    },
+    {
+      "id": "d6-4",
+      "title": "4...d6",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Danish Gambit Accepted",
+      "intro": "Black only takes one pawn. We take back and hit f7.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "d6",
+          "text": "Black doesn't take the second pawn."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take back. We have a lead in development for one pawn.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit f7 and b7 with the queen.",
+          "hint": "Bring your queen out to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "f7",
+              "color": "red"
+            },
+            {
+              "from": "b3",
+              "to": "b7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, O-O and e5.",
+        "them": "Black will play ...Qd7 or ...Qe7."
+      }
+    },
+    {
+      "id": "nf6-4",
+      "title": "4...Nf6",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Danish Gambit Accepted",
+      "intro": "If Black doesn't take on b2, we chase the knight with e5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: offer a third pawn! Our bishop aims at f7, and the b2 pawn is the price for a second strong bishop.",
+          "hint": "Develop your bishop towards f7 and offer another pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxc3 (about 0.5 better); 4.Bc4 is the real Danish."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops instead of taking."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: chase the knight from f6.",
+          "hint": "Push your e-pawn, hitting the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "exf6",
+          "text": "The idea: take the knight.",
+          "hint": "Take the knight."
+        },
+        {
+          "san": "dxc4",
+          "text": "Black takes our bishop."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "The idea: swap queens with check.",
+          "hint": "Take the queen."
+        },
+        {
+          "san": "Kxd8",
+          "text": "Black takes back."
+        },
+        {
+          "san": "fxg7",
+          "text": "The idea: take g7 and hit the h8 rook. We win material.",
+          "hint": "Take the g7 pawn.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the h8 rook or the exchange. We are ahead.",
+        "them": "Black will play ...Rg8."
+      }
+    },
+    {
+      "id": "declined",
+      "title": "3...d5 (Sörensen)",
+      "kind": "variation",
+      "group": "Black's 3rd moves",
+      "opening": "Danish Gambit Declined: Sörensen Defense",
+      "intro": "Black declines. We take back and get a normal game.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "d5",
+          "text": "The Sörensen Defense. Black declines and strikes back."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Capture on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take back the pawn. Material is equal.",
+          "hint": "Take back on d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks d4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: defend d4.",
+          "hint": "Defend d4 with your knight."
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: break the pin.",
+          "hint": "Block the pin with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Nc3 to kick the queen.",
+        "them": "Black will castle long and attack d4."
+      }
+    },
+    {
+      "id": "declined-bb4",
+      "title": "3...d5 ... 5...Bb4+",
+      "kind": "variation",
+      "group": "Black's 3rd moves",
+      "opening": "Danish Gambit Declined: Sörensen Defense",
+      "intro": "Black checks first. We block and develop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "d5",
+          "text": "The Sörensen Defense. Black declines and strikes back."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Capture on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "cxd4",
+          "text": "Take back on d4.",
+          "hint": "Take back on d4."
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block with a developing move.",
+          "hint": "Block the check with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard d4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and castle next.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Be3. Our pieces are active.",
+        "them": "Black will hit d4 with ...Nc6 and ...Rd8."
+      }
+    },
+    {
+      "id": "declined-nf6",
+      "title": "3...d5 4.exd5 Nf6",
+      "kind": "variation",
+      "group": "Black's 3rd moves",
+      "opening": "Danish Gambit Declined: Sörensen Defense",
+      "intro": "If Black doesn't take back on d5, we keep the pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "d5",
+          "text": "The Sörensen Defense. Black declines and strikes back."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Capture on d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops instead of taking back."
+        },
+        {
+          "san": "Bb5+",
+          "text": "The idea: check and keep the d5 pawn.",
+          "hint": "Check with your bishop."
+        },
+        {
+          "san": "c6",
+          "text": "Black blocks with a pawn."
+        },
+        {
+          "san": "dxc6",
+          "text": "The idea: take.",
+          "hint": "Take on c6."
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: the bishop steps back to a good diagonal. We are a pawn up.",
+          "hint": "Move your bishop back to c4."
+        }
+      ],
+      "plans": {
+        "us": "Take on d4 and develop.",
+        "them": "Black will try ...Bc5 and ...O-O."
+      }
+    },
+    {
+      "id": "svenonius",
+      "title": "3...Ne7 (Svenonius)",
+      "kind": "variation",
+      "group": "Black's 3rd moves",
+      "opening": "Danish Gambit Accepted: Svenonius Defense",
+      "intro": "Black declines with ...Ne7. We take back and get a good center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "Ne7",
+          "text": "The Svenonius Defense. Black gets ready for ...d5."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take back. We have a big center.",
+          "hint": "Take back on d4."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take back. Our pieces are active and the d4 pawn is strong.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nf5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard d4 and develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3 and O-O.",
+        "them": "Black will play ...Be7 and castle."
+      }
+    },
+    {
+      "id": "qe7-3",
+      "title": "3...Qe7",
+      "kind": "variation",
+      "group": "Black's 3rd moves",
+      "opening": "Danish Gambit",
+      "intro": "Stockfish's favorite reply. We are a pawn down but get fast development.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "Qe7",
+          "text": "Black hits e4 at once."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take back. Black takes e4, but we get time.",
+          "hint": "Take back on d4."
+        },
+        {
+          "san": "Qxe4+",
+          "text": "Black takes e4 with check."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: block with a developing move.",
+          "hint": "Block the check with your bishop."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and chase the queen.",
+          "hint": "Develop your queenside knight, hitting the queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Bd3 and O-O. We have fast development for the pawn.",
+        "them": "Black will play ...Qe7 and ...d5."
+      }
+    },
+    {
+      "id": "nf6-3",
+      "title": "3...Nf6",
+      "kind": "variation",
+      "group": "Black's 3rd moves",
+      "opening": "Danish Gambit",
+      "intro": "Against 3...Nf6 we push e5 and win back the pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: chase the knight.",
+          "hint": "Push your e-pawn, hitting the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "Black's knight goes to the center."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: win back the pawn and hit the d5 knight.",
+          "hint": "Take back on d4 with your queen.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards the knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and hit the d5 knight again.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3 and O-O.",
+        "them": "Black will play ...Nb6 or ...d6."
+      }
+    },
+    {
+      "id": "nc6-3",
+      "title": "3...Nc6",
+      "kind": "variation",
+      "group": "Black's 3rd moves",
+      "opening": "Danish Gambit",
+      "intro": "Black guards d4. We take and develop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards d4."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take. We have a big center.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard d4 and develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 to hit the queen, then Be2 and O-O.",
+        "them": "Black will play ...Bg4 and ...O-O-O."
+      }
+    },
+    {
+      "id": "bc5-3",
+      "title": "3...Bc5?",
+      "kind": "variation",
+      "group": "Black's 3rd moves",
+      "opening": "Danish Gambit",
+      "intro": "3...Bc5 loses time. We take the center.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: strike in the center at once.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c3",
+          "text": "The Danish Gambit. The idea: give up pawns to get our bishops aimed at Black's king very fast.",
+          "hint": "Offer a second pawn with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Nf3 by about 0.6 here; the Danish is a sharp, well-known attacking gambit."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black guards d4 with the bishop."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take. The bishop has to move again.",
+          "hint": "Take on d4.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block with a developing move.",
+          "hint": "Block the check with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard e4.",
+          "hint": "Develop your bishop to d3, guarding e4."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4 again."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: push and hit the knight.",
+          "hint": "Push your e-pawn, hitting the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black's knight goes to e4."
+        },
+        {
+          "san": "Nge2",
+          "text": "The idea: develop. Next we play O-O and f3 to win the e4 knight.",
+          "hint": "Develop your kingside knight to e2."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play f3 to chase the knight.",
+        "them": "Black will try ...c5."
+      }
+    }
+  ]
+}

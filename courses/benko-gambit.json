@@ -1,0 +1,2152 @@
+{
+  "id": "benko-gambit",
+  "title": "Benko Gambit (as Black)",
+  "opening": "Benko Gambit",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Benko Gambit starts 1.d4 Nf6 2.c4 c5 3.d5 b5. We give a pawn to get open a- and b-files for our rooks and a strong bishop on g7. Our pieces press on White's queenside for a long time.",
+    "suits": "Players who like long-term pressure and active pieces, and don't mind being a pawn down.",
+    "keyIdeas": [
+      "Give the b-pawn with ...b5 and ...a6.",
+      "Take back on a6 with the bishop and swap it for White's f1 bishop.",
+      "Put the bishop on g7 and castle.",
+      "Rooks on a8 and b8, queen on a5 or b6: press on a2 and b2.",
+      "If White declines, push ...b4 and grab space."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 7.e4 Bxf1 8.Kxf1 d6 9.g3",
+      "kind": "main",
+      "opening": "Benko Gambit Accepted: Fully Accepted Variation",
+      "intro": "The main line. White grabs two pawns but gives us open files and a strong bishop on g7. The engine likes White a bit, but Black's play is easy to understand.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxa6",
+          "text": "The Fully Accepted Variation. White takes again."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready for ...Bg7. The bishop will hit the queenside along the long diagonal.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxa6",
+          "text": "The idea: take back with the bishop. Our rooks will use the a- and b-files.",
+          "hint": "Take back on a6 with your bishop."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "Bxf1",
+          "text": "The idea: swap bishops. White can't castle any more.",
+          "hint": "Take the f1 bishop."
+        },
+        {
+          "san": "Kxf1",
+          "text": "White takes back with the king."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and open our queen's way to a5 and b6.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White makes a home for the king on g2."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Kg2",
+          "text": "White's king tucks in on g2."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and head for b6 or e5.",
+          "hint": "Develop your queenside knight to d7."
+        }
+      ],
+      "plans": {
+        "us": "Put the rooks on a8 and b8, the queen on a5 or b6, and press on a2 and b2. We get the pawn back in the long run.",
+        "them": "White will play a4, Qc2 and Re1, and try to push e5."
+      },
+      "group": "White takes everything: 5.bxa6"
+    },
+    {
+      "id": "yugoslav",
+      "title": "9.Nge2 (Yugoslav)",
+      "kind": "variation",
+      "group": "White takes everything: 5.bxa6",
+      "opening": "Benko Gambit Accepted: Yugoslav",
+      "intro": "White develops the knight to e2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxa6",
+          "text": "The Fully Accepted Variation. White takes again."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready for ...Bg7. The bishop will hit the queenside along the long diagonal.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxa6",
+          "text": "The idea: take back with the bishop. Our rooks will use the a- and b-files.",
+          "hint": "Take back on a6 with your bishop."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "Bxf1",
+          "text": "The idea: swap bishops. White can't castle any more.",
+          "hint": "Take the f1 bishop."
+        },
+        {
+          "san": "Kxf1",
+          "text": "White takes back with the king."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and open our queen's way to a5 and b6.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nge2",
+          "text": "White's knight goes to e2."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "g3",
+          "text": "White makes a home for the king."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Kg2",
+          "text": "White's king tucks in."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: put the queen on the b-file and press on b2.",
+          "hint": "Move your queen to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Na6-c7 and ...Rfb8.",
+        "them": "White will play Rb1 and b3."
+      }
+    },
+    {
+      "id": "king-walk",
+      "title": "7.Nf3 d6 8.e4 (King Walk)",
+      "kind": "variation",
+      "group": "White takes everything: 5.bxa6",
+      "opening": "Benko Gambit Accepted: King Walk Variation",
+      "intro": "White plays Nf3 before e4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxa6",
+          "text": "The Fully Accepted Variation. White takes again."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready for ...Bg7. The bishop will hit the queenside along the long diagonal.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxa6",
+          "text": "The idea: take back with the bishop. Our rooks will use the a- and b-files.",
+          "hint": "Take back on a6 with your bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops before pushing e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "Bxf1",
+          "text": "The idea: swap bishops.",
+          "hint": "Take the f1 bishop."
+        },
+        {
+          "san": "Kxf1",
+          "text": "White takes back with the king."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "g3",
+          "text": "White makes a home for the king."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Kg2",
+          "text": "The King Walk Variation. White's king walks to g2."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qa5, ...Rfb8 and ...Ne8-c7.",
+        "them": "White will play a4 and Qc2."
+      }
+    },
+    {
+      "id": "nf3-g3",
+      "title": "7.Nf3 d6 8.g3 (Fianchetto)",
+      "kind": "variation",
+      "group": "White takes everything: 5.bxa6",
+      "opening": "Benko Gambit: Fianchetto Variation",
+      "intro": "White fianchettoes and castles.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxa6",
+          "text": "The Fully Accepted Variation. White takes again."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready for ...Bg7. The bishop will hit the queenside along the long diagonal.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxa6",
+          "text": "The idea: take back with the bishop. Our rooks will use the a- and b-files.",
+          "hint": "Take back on a6 with your bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops before pushing e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "The Fianchetto Variation. White's bishop goes to g2 and White can castle."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qb6 or ...Qa5, and ...Rfb8.",
+        "them": "White will play Qc2, Rd1 and Rb1."
+      }
+    },
+    {
+      "id": "nf3-nd2",
+      "title": "8.Nd2 (Nd2 Variation)",
+      "kind": "variation",
+      "group": "White takes everything: 5.bxa6",
+      "opening": "Benko Gambit: Nd2 Variation",
+      "intro": "White's knight goes to d2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxa6",
+          "text": "The Fully Accepted Variation. White takes again."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready for ...Bg7. The bishop will hit the queenside along the long diagonal.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxa6",
+          "text": "The idea: take back with the bishop. Our rooks will use the a- and b-files.",
+          "hint": "Take back on a6 with your bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops before pushing e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nd2",
+          "text": "The Nd2 Variation. White's knight heads for c4."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "e4",
+          "text": "White builds the center."
+        },
+        {
+          "san": "Bxf1",
+          "text": "The idea: swap bishops.",
+          "hint": "Take the f1 bishop."
+        },
+        {
+          "san": "Kxf1",
+          "text": "White takes back with the king."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qc8 or ...Nbd7 and ...Ne5.",
+        "them": "White will play g3, Kg2 and a4."
+      }
+    },
+    {
+      "id": "g3-first",
+      "title": "7.g3 (Fianchetto Variation)",
+      "kind": "variation",
+      "group": "White takes everything: 5.bxa6",
+      "opening": "Benko Gambit Accepted: Fianchetto Variation",
+      "intro": "White fianchettoes at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxa6",
+          "text": "The Fully Accepted Variation. White takes again."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready for ...Bg7. The bishop will hit the queenside along the long diagonal.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxa6",
+          "text": "The idea: take back with the bishop. Our rooks will use the a- and b-files.",
+          "hint": "Take back on a6 with your bishop."
+        },
+        {
+          "san": "g3",
+          "text": "White fianchettoes first."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nb6 and ...Qd7 or ...Qb6.",
+        "them": "White will play Rb1 and b3."
+      }
+    },
+    {
+      "id": "central-storming",
+      "title": "7.f4 (Central Storming)",
+      "kind": "variation",
+      "group": "White takes everything: 5.bxa6",
+      "opening": "Benko Gambit Accepted: Central Storming Variation",
+      "intro": "White pushes f4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxa6",
+          "text": "The Fully Accepted Variation. White takes again."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready for ...Bg7. The bishop will hit the queenside along the long diagonal.",
+          "hint": "Push your g-pawn one square.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxa6",
+          "text": "The idea: take back with the bishop. Our rooks will use the a- and b-files.",
+          "hint": "Take back on a6 with your bishop."
+        },
+        {
+          "san": "f4",
+          "text": "The Central Storming Variation. White pushes f4."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop e5.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "Bxf1",
+          "text": "The idea: swap bishops.",
+          "hint": "Take the f1 bishop."
+        },
+        {
+          "san": "Kxf1",
+          "text": "White takes back with the king."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qc8 and ...Na6.",
+        "them": "White will play g3 and Kg2, and push e5."
+      }
+    },
+    {
+      "id": "zaitsev",
+      "title": "5.Nc3 axb5 6.e4 b4 7.Nb5 (Zaitsev, Nescafe Frappe)",
+      "kind": "variation",
+      "group": "White's other 5th moves",
+      "opening": "Benko Gambit: Nescafe Frappe Attack",
+      "intro": "White develops the knight before taking.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "The Zaitsev System. White develops instead of taking."
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: take back the pawn.",
+          "hint": "Take on b5."
+        },
+        {
+          "san": "e4",
+          "text": "White hits b5."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: push on and hit the c3 knight.",
+          "hint": "Push your b-pawn to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nb5",
+          "text": "The Nescafe Frappe Attack. White's knight jumps to b5."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: stop the knight from going to d6 or c7.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Bc4",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready for ...Bg7.",
+          "hint": "Push your g-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7 and ...O-O. Hit e4 with ...Nbd7-e5 or ...Ba6.",
+        "them": "White will push e5."
+      }
+    },
+    {
+      "id": "dlugy",
+      "title": "5.f3 (Dlugy Variation)",
+      "kind": "variation",
+      "group": "White's other 5th moves",
+      "opening": "Benko Gambit Accepted: Dlugy Variation",
+      "intro": "White plays f3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "The Dlugy Variation. White gets ready for e4."
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: take the pawn back.",
+          "hint": "Take on b5."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check and pin.",
+          "hint": "Check with your queen on a5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b4 and ...e6.",
+        "them": "White will play Bd2 and Na3."
+      }
+    },
+    {
+      "id": "modern",
+      "title": "5.e3 (Modern Variation)",
+      "kind": "variation",
+      "group": "White's other 5th moves",
+      "opening": "Benko Gambit Accepted: Modern Variation",
+      "intro": "White plays e3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "The Modern Variation. White guards d4 and opens the bishop."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: hit d5. White's center is not so strong.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Swap on d5 and play ...d5.",
+        "them": "White will play Nc3 and Nf3."
+      }
+    },
+    {
+      "id": "pawn-return",
+      "title": "5.b6 (Pawn Return Variation)",
+      "kind": "variation",
+      "group": "White's other 5th moves",
+      "opening": "Benko Gambit Accepted: Pawn Return Variation",
+      "intro": "White gives the pawn back.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: offer another pawn. If White takes, our rooks get open files.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "b6",
+          "text": "The Pawn Return Variation. White gives the pawn back to keep the files closed."
+        },
+        {
+          "san": "Qxb6",
+          "text": "The idea: take with the queen.",
+          "hint": "Take on b6 with your queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...g6, ...Bg7 and ...Nbd7.",
+        "them": "White will play e4 and Nf3."
+      }
+    },
+    {
+      "id": "dec-nf3",
+      "title": "4.Nf3 (Declined, Main Line)",
+      "kind": "variation",
+      "group": "White declines the gambit",
+      "opening": "Benko Gambit Declined: Main Line",
+      "intro": "White develops instead of taking.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "The Declined Main Line. White develops instead of taking."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: push on and grab space. The c3 square is taken from White's knight.",
+          "hint": "Push your b-pawn to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...g6, ...d6 and ...a5.",
+        "them": "White will push e4."
+      }
+    },
+    {
+      "id": "dec-a4",
+      "title": "4.a4 (Sosonko Variation)",
+      "kind": "variation",
+      "group": "White declines the gambit",
+      "opening": "Benko Gambit Declined: Sosonko Variation",
+      "intro": "White hits b5 with a4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "a4",
+          "text": "The Sosonko Variation. White hits b5."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: push on and keep the queenside closed.",
+          "hint": "Push your b-pawn to b4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...g6, ...d6 and ...Bg7.",
+        "them": "White will play Nd2 and e4."
+      }
+    },
+    {
+      "id": "dec-bg5",
+      "title": "4.Bg5 (Bishop Attack)",
+      "kind": "variation",
+      "group": "White declines the gambit",
+      "opening": "Benko Gambit Declined: Bishop Attack",
+      "intro": "White pins our knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "The Bishop Attack. White pins our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump out of the pin and hit the bishop.",
+          "hint": "Jump your knight to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "g5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White steps back."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qa5+ and ...g5.",
+        "them": "White will play Nd2."
+      }
+    },
+    {
+      "id": "dec-e4",
+      "title": "4.e4 (Hjørring Countergambit)",
+      "kind": "variation",
+      "group": "White declines the gambit",
+      "opening": "Benko Gambit Declined: Hjørring Countergambit",
+      "intro": "White gives the e-pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "The Hjørring Countergambit. White gives a pawn."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the e4 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...a6 and ...Qa5+.",
+        "them": "White will play Bd3 and Nf3."
+      }
+    },
+    {
+      "id": "dec-f3",
+      "title": "4.f3 (Pseudo-Sämisch)",
+      "kind": "variation",
+      "group": "White declines the gambit",
+      "opening": "Benko Gambit Declined: Pseudo-Sämisch",
+      "intro": "White plays f3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "The Pseudo-Sämisch. White gets ready for e4."
+        },
+        {
+          "san": "bxc4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "e4",
+          "text": "White builds the center."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard c5 and keep the extra pawn.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...g6, ...Bg7 and ...Nbd7.",
+        "them": "White will take back on c4."
+      }
+    },
+    {
+      "id": "dec-nd2",
+      "title": "4.Nd2 (Quiet Line)",
+      "kind": "variation",
+      "group": "White declines the gambit",
+      "opening": "Benko Gambit Declined: Quiet Line",
+      "intro": "White guards c4 with the knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd2",
+          "text": "The Quiet Line. White guards c4."
+        },
+        {
+          "san": "bxc4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "e4",
+          "text": "White builds the center."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6 and ...d6.",
+        "them": "White will take back on c4."
+      }
+    },
+    {
+      "id": "mutkin",
+      "title": "4.g4 (Mutkin Countergambit)",
+      "kind": "variation",
+      "group": "White declines the gambit",
+      "opening": "Benko Gambit: Mutkin Countergambit",
+      "intro": "White gives the g-pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs more space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Benko Gambit. The idea: give a pawn to open the a- and b-files for our rooks, and the long diagonal for our bishop.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g4",
+          "text": "The Mutkin Countergambit. White gives the g-pawn."
+        },
+        {
+          "san": "Nxg4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the g4 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...bxc4 or ...g6.",
+        "them": "White will take on b5."
+      }
+    },
+    {
+      "id": "blumenfeld",
+      "title": "1.d4 Nf6 2.c4 e6 3.Nf3 c5 4.d5 b5 (Blumenfeld)",
+      "kind": "variation",
+      "group": "Blumenfeld Countergambit (after 2...e6)",
+      "opening": "Blumenfeld Countergambit: Spielmann Variation",
+      "intro": "A close cousin of the Benko. We give the b-pawn after ...e6. The engine likes White a bit.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Blumenfeld Countergambit. The idea: give the b-pawn to get a big center with ...exd5 and ...d5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "The Duz-Khotimirsky Variation. White pins our knight."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "h6",
+          "text": "The Spielmann Variation. The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxf6",
+          "text": "White takes our knight."
+        },
+        {
+          "san": "Qxf6",
+          "text": "The idea: take back with the queen. We have the two bishops.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard e5 and open the c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...a6, ...Nd7 and ...Be7.",
+        "them": "White will push e4 and a4."
+      }
+    },
+    {
+      "id": "blumenfeld-accepted",
+      "title": "Blumenfeld: 5.dxe6 fxe6 6.cxb5 d5 (Accepted)",
+      "kind": "variation",
+      "group": "Blumenfeld Countergambit (after 2...e6)",
+      "opening": "Blumenfeld Countergambit Accepted",
+      "intro": "White takes on e6, then on b5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Blumenfeld Countergambit.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "dxe6",
+          "text": "White takes on e6 first."
+        },
+        {
+          "san": "fxe6",
+          "text": "The idea: take back toward the center. Our pawns on e6 and c5 will support ...d5.",
+          "hint": "Take back with the f-pawn."
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the b-pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: build a big pawn center with d5, e6 and c5. This is what we gave the pawn for.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White opens the bishop."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and get ready to castle. Later ...e5 and ...e4 can push White back.",
+          "hint": "Develop your bishop to d6."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play ...Bb7, ...Nbd7 and ...e5.",
+        "them": "White will play b3, Bb2 and castle."
+      }
+    }
+  ]
+}

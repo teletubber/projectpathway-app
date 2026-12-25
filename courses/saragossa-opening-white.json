@@ -1,0 +1,135 @@
+{
+  "id": "saragossa-opening-white",
+  "title": "Saragossa Opening: 1.c3 (as White)",
+  "opening": "Saragossa Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.c3 is a quiet move that prepares d4. We follow with d4 and develop, usually reaching a London-style set-up.",
+    "suits": "Players who like solid, system-style openings.",
+    "keyIdeas": [
+      "A quiet first move is fine if we take the center next with d4 or e4.",
+      "Develop knights and bishops before pushing more pawns.",
+      "Castle early.",
+      "Bishop to f4 before e3, like the London System."
+    ]
+  },
+  "lines": [
+    {
+      "id": "saragossa",
+      "title": "1.c3 e5 2.d4 (Saragossa Opening)",
+      "kind": "main",
+      "opening": "Saragossa Opening",
+      "intro": "1.c3 gets ready for d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c3",
+          "text": "The idea: get ready for d4. This is the Saragossa Opening.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "Black pushes past."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit the center from the side, like a French with colors reversed.",
+          "hint": "Push your c-pawn to c4."
+        },
+        {
+          "san": "c6",
+          "text": "Black guards d5."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop before e3.",
+          "hint": "Develop your bishop to f4."
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a pawn chain."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Qb3 and Ne2.",
+        "them": "Black will play ...Nf6 and ...Be7."
+      }
+    },
+    {
+      "id": "saragossa-d5",
+      "title": "1.c3 d5 2.d4 Nf6 3.Bf4 Bf5 4.e3 e6 5.Nd2",
+      "kind": "variation",
+      "opening": "Saragossa Opening",
+      "intro": "Black plays ...d5. We set up a London System.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "c3",
+          "text": "The idea: start quietly and prepare d4.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: bring the bishop out before playing e3, like the London.",
+          "hint": "Develop your bishop to f4."
+        },
+        {
+          "san": "Bf5",
+          "text": "Black copies."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the way for the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e6",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: develop and get ready for Qb3 to hit b7.",
+          "hint": "Develop your knight to d2."
+        }
+      ],
+      "plans": {
+        "us": "Play Ngf3, Bd3 or Be2, and O-O.",
+        "them": "Black will play ...Bd6 and ...O-O."
+      }
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "id": "mid-pawn-breaks",
+  "title": "Pawn Breaks: How to Open the Position",
+  "opening": "",
+  "section": "midgame",
+  "topic": "Making a plan",
+  "order": 7,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "A pawn break is a pawn move that attacks enemy pawns to open lines. When your pieces are developed and nothing seems to happen, a pawn break is usually the next step. This course shows the four you'll use most: in the center, on the queenside, on the kingside, and in a closed position.",
+    "suits": "Players who get stuck when the pieces are out and the pawns are locked.",
+    "keyIdeas": [
+      "Look at your pawns: they point toward the side of the board where you should play.",
+      "Prepare the break with pieces first, so you are the one who profits from the open lines.",
+      "If your opponent attacks on the side, hit back in the center.",
+      "Open lines help the side with better development and the safer king."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Answer a wing attack in the center",
+      "kind": "main",
+      "start": "r1bqk2r/ppp2p2/2np1n1p/2b1p1p1/2B1P3/2PP1N2/PP3PPP/RNBQR1K1 w kq - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: open the center while Black's king is still there. The pawn hits e5 and the c5 bishop, so Black has no time for ...g4 ideas.",
+          "hint": "Black attacks on the side. Strike in the center, with a pawn that hits two things.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            },
+            {
+              "from": "d4",
+              "to": "c5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes and the e-file is one step closer to opening."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: build a full pawn center with a gain of time, because the bishop on c5 is attacked.",
+          "hint": "Take back toward the center and attack the bishop.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb6",
+          "text": "The bishop retreats and keeps an eye on d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. The knight protects e4 and looks at d5. In an open position every developed piece counts.",
+          "hint": "Bring out a new piece that supports your center.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4",
+              "color": "green"
+            },
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight to put pressure on d4."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: protect d4 with a developing move, so our center stays strong.",
+          "hint": "Defend your center pawn and develop at the same time.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Nh5",
+          "text": "Black heads for f4, but the knight leaves the center and stands loose on h5."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop a question. If it takes our knight, our queen takes back and attacks the loose knight on h5 and the f7 pawn.",
+          "hint": "Challenge the bishop with a pawn. Notice which black piece is undefended on h5.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black trades."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: the queen comes in with two threats: the knight on h5 and the pawn on f7.",
+          "hint": "Take back with the piece that creates threats.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "h5",
+              "color": "red"
+            },
+            {
+              "from": "f3",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Black has holes everywhere and a king in the center. Win the loose pieces or attack f7.",
+        "them": "Black must save the knight and f7 at once. The early ...g5 made too many weaknesses."
+      },
+      "intro": "Black has pushed the g-pawn before castling and wants to attack our king. There is a golden rule for this: answer an attack on the wing with a break in the center."
+    },
+    {
+      "id": "minority",
+      "title": "The minority attack",
+      "kind": "variation",
+      "start": "r1bqrnk1/pp2bppp/2p2n2/3p2B1/3P4/2NBPN2/PPQ2PPP/R4RK1 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Rab1",
+          "text": "The idea: prepare b2-b4-b5. The rook supports the pawn all the way.",
+          "hint": "Which pawn will run at c6? Put a rook behind it.",
+          "arrows": [
+            {
+              "from": "b1",
+              "to": "b5",
+              "color": "green"
+            },
+            {
+              "from": "b5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "a5",
+          "text": "Black slows us down by controlling b4."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: insist. With a3 played, we can push to b4 and take back with a pawn.",
+          "hint": "Support the push to b4 with another pawn.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "b4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ng6",
+          "text": "Black gets on with things on the kingside."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: one step closer to b5.",
+          "hint": "Continue the plan.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "b5",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "axb4",
+          "text": "Black opens the a-file."
+        },
+        {
+          "san": "axb4",
+          "text": "We take back and the b-pawn is ready to go.",
+          "hint": "Take back with the pawn."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black aims at our king. Each side plays where it is stronger."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: contact. The pawn attacks c6. However Black reacts, a weak pawn will stay behind on c6 or d5.",
+          "hint": "Push the pawn until it touches Black's chain.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "h6",
+          "text": "Black asks our bishop what it wants to do."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: trade a kingside attacker before returning to the queenside.",
+          "hint": "Trade the piece that would help Black's attack on your king.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qxf6",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "bxc6",
+          "text": "The idea: carry out the plan. Black has to take back with a pawn.",
+          "hint": "Now open the b-file.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxc6",
+          "text": "This is what we wanted: the c6 pawn stands alone on an open board, with no neighbor to protect it. We can attack it for the rest of the game."
+        }
+      ],
+      "plans": {
+        "us": "Attack c6 with knight, queen and rooks along the b-file and c-file. The knight dreams of c5.",
+        "them": "Black attacks our king with ...Bg4 and ...Nh4. The game is about even, but our plan is easier to follow."
+      },
+      "intro": "From the Queen's Gambit. We have two pawns on the queenside against three. It sounds strange, but attacking with fewer pawns is a real plan: the minority attack. We don't want a passed pawn, we want to leave Black with a weak one."
+    },
+    {
+      "id": "kingside-f5",
+      "title": "The f4-f5 push",
+      "kind": "variation",
+      "start": "r1bq1rk1/pp2ppbp/2np1np1/2p5/2B1PP2/2NP1N2/PPP3PP/R1BQ1RK1 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Qe1",
+          "text": "The idea: bring the queen to h4, near the king. From e1 she goes there along the diagonal in one more move.",
+          "hint": "Your queen wants to join the attack on the kingside. Find the square from which she can swing over.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "h4",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "Black prepares to push on the queenside."
+        },
+        {
+          "san": "f5",
+          "text": "The idea: the break. It opens the f-file for the rook and the diagonal for our c1 bishop. We're ready to give a pawn for the attack.",
+          "hint": "Your f-pawn does nothing on f4. Use it to open lines.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "g6",
+              "color": "red"
+            },
+            {
+              "from": "c1",
+              "to": "h6",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "b5",
+          "text": "Black hits our bishop and gains space."
+        },
+        {
+          "san": "Bb3",
+          "text": "The bishop keeps looking at f7.",
+          "hint": "Keep your bishop on the diagonal toward the king.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "gxf5",
+          "text": "Black takes the pawn, which opens the king's shelter. Better was to leave it alone."
+        },
+        {
+          "san": "Qh4",
+          "text": "The idea: arrive. The queen is next to the king, and Bh6 and Ng5 are coming to help.",
+          "hint": "Bring the queen to the square she was heading for.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "h7",
+              "color": "red"
+            },
+            {
+              "from": "c1",
+              "to": "h6",
+              "color": "blue"
+            },
+            {
+              "from": "f3",
+              "to": "g5",
+              "color": "blue"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bh6 to trade the g7 bishop and Ng5 to hit h7. Be careful with the b3 bishop: ...c4 can trap it, so be ready to open lines first.",
+        "them": "Black goes for ...c4 against our bishop, and tries to trade queens."
+      },
+      "intro": "Our pawn on f4 and rook on f1 point at Black's king. The break we want is f4-f5, with the queen swinging to h4."
+    },
+    {
+      "id": "closed-chain",
+      "title": "Closed center: play where your pawns point",
+      "kind": "variation",
+      "start": "r1bq1rk1/ppp1npbp/3p1np1/3Pp3/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Ne1",
+          "text": "The idea: move the knight out of the way so we can support the center with f3, and bring it to d3, where it helps the push c5.",
+          "hint": "The center is closed, so you have time. Bring your f3 knight toward the queenside.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "d3",
+              "color": "blue"
+            },
+            {
+              "from": "d3",
+              "to": "c5",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "Black does the same: the knight moves so the f-pawn can go to f5."
+        },
+        {
+          "san": "Nd3",
+          "text": "The idea: support c4-c5, our pawn break against d6.",
+          "hint": "Put the knight where it supports your queenside break.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "c5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "Black's break. The f-pawn attacks the front of our chain."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: finish developing and connect the back rank, so a rook can go to c1.",
+          "hint": "Your last bishop needs to move so a rook can reach the c-file."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black attacks e4 again."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: hold the center firmly. With e4 protected by a pawn, our other pieces are free for the queenside.",
+          "hint": "Protect e4 with a pawn.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "Black closes the kingside and prepares a pawn storm with ...g5 and ...g4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: our break, in time. The pawn attacks d6, the bottom link of Black's chain (attack a pawn chain at its base).",
+          "hint": "Black's attack is coming. Start yours, and hit the base of Black's pawn chain.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g5",
+          "text": "Black rolls forward too."
+        },
+        {
+          "san": "Rc1",
+          "text": "The idea: put the rook on the file that is about to open.",
+          "hint": "Which file will open when pawns are traded on d6? Put a rook on it.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "c7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ng6",
+          "text": "Black brings more pieces to the kingside."
+        },
+        {
+          "san": "Nb5",
+          "text": "The idea: jump in and attack c7 and d6. The queenside is where we break through.",
+          "hint": "Bring a knight close to c7 and d6.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7",
+              "color": "red"
+            },
+            {
+              "from": "b5",
+              "to": "d6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Trade on d6 and go in through the c-file. Play fast, because Black's attack is dangerous.",
+        "them": "Black plays ...g4 and tries to open lines against our king. Whoever is first wins."
+      },
+      "intro": "From the King's Indian. The center is locked, so nobody can break there. Our pawns on e4 and d5 point to the queenside: that's where we play. Black's point to the kingside."
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "id": "end-rooks",
+  "title": "Rook Endings: The Winning Methods",
+  "opening": "",
+  "section": "endgame",
+  "topic": "With pieces",
+  "order": 5,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Rook endings are the most common endings of all. Three ideas win most of them: building a bridge (the Lucena position), putting your rook behind your passed pawn, and cutting off the enemy king. For the defender's side, see the Philidor position in \"Holding the Draw\".",
+    "suits": "Everyone who reaches rook endings a pawn up and isn't sure how to continue.",
+    "keyIdeas": [
+      "Rooks belong behind passed pawns, yours and your opponent's.",
+      "An active rook is worth a pawn. A rook that only defends is half a rook.",
+      "Cut the enemy king off from your pawn with your rook, along a file or a rank.",
+      "If your king is in front of your pawn on the seventh rank and theirs is cut off, build a bridge."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Building a bridge: the Lucena position",
+      "kind": "main",
+      "start": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Rd1+",
+          "text": "The idea: push Black's king one file further away, so our king can come out.",
+          "hint": "Make room for your king by pushing Black's king away.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke7",
+          "text": "The king has to move away from the pawn."
+        },
+        {
+          "san": "Rd4",
+          "text": "The idea: the bridge. It looks strange, but on the fourth rank the rook will block the last check later.",
+          "hint": "The key move. Put your rook on the fourth rank, where it can become a shield later.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "b4",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Ra1",
+          "text": "Black waits. Nothing better exists."
+        },
+        {
+          "san": "Kc7",
+          "text": "The idea: now the king comes out and the pawn is ready to go.",
+          "hint": "Step out of the pawn's way.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Rc1+",
+          "text": "Black begins the checks."
+        },
+        {
+          "san": "Kb6",
+          "text": "The idea: walk down the board toward our rook. We stay close to the pawn.",
+          "hint": "Walk toward your rook, one step at a time, staying close to the pawn."
+        },
+        {
+          "san": "Rb1+",
+          "text": "Another check."
+        },
+        {
+          "san": "Kc6",
+          "text": "Still protecting the pawn.",
+          "hint": "Keep protecting the pawn."
+        },
+        {
+          "san": "Rc1+",
+          "text": "And another one."
+        },
+        {
+          "san": "Kb5",
+          "text": "The king reaches the fifth rank, right next to the bridge.",
+          "hint": "One step closer to the bridge.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "b4",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Rb1+",
+          "text": "The last check."
+        },
+        {
+          "san": "Rb4",
+          "text": "The idea: the rook closes the bridge. The check is blocked, and the pawn can't be stopped anymore.",
+          "hint": "Now use your rook as a shield.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "b1",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "The pawn becomes a queen next move, or Black trades rooks and loses to the queen anyway.",
+        "them": "Black has no more checks."
+      },
+      "intro": "The most famous winning position in rook endings. Our pawn is one step from becoming a queen, but our king is in the way, and when it steps out, Black gives check after check. The answer: use our rook as a shield."
+    },
+    {
+      "id": "rook-behind",
+      "title": "Rook behind the passed pawn",
+      "kind": "variation",
+      "start": "5k2/3r1pp1/7p/8/P7/6P1/5PKP/2R5 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Ra1",
+          "text": "The idea: behind the pawn. Every time the pawn moves forward, our rook gets more room, and Black's rook in front of it gets less.",
+          "hint": "Rooks belong behind passed pawns.",
+          "arrows": [
+            {
+              "from": "a1",
+              "to": "a4",
+              "color": "green"
+            },
+            {
+              "from": "a1",
+              "to": "a8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ra7",
+          "text": "Black blocks the pawn with the rook. But now that rook is only a guard and can't do anything else."
+        },
+        {
+          "san": "a5",
+          "text": "The idea: push. Our rook gets stronger with every step of the pawn.",
+          "hint": "Move the pawn forward and make your rook's file longer."
+        },
+        {
+          "san": "Ke7",
+          "text": "Black's king comes to help, so the rook gets free again."
+        },
+        {
+          "san": "Kf3",
+          "text": "The idea: our king moves up too. While Black's pieces watch the a-pawn, our king has free choice.",
+          "hint": "Both black pieces are looking at your pawn. Bring your king."
+        },
+        {
+          "san": "Kd6",
+          "text": "Black's king goes to the queenside."
+        },
+        {
+          "san": "Ke4",
+          "text": "We take the center.",
+          "hint": "Toward the center."
+        },
+        {
+          "san": "Kc5",
+          "text": "Black attacks the pawn's path."
+        },
+        {
+          "san": "Ke5",
+          "text": "The idea: when Black's king goes left, ours goes right. The kingside pawns have no guard.",
+          "hint": "Black's king left the kingside. Go there.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f5",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Kb5",
+          "text": "Black wants to win the a-pawn."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: gain space and get a second passed pawn ready. Two targets on two sides are too much for one king.",
+          "hint": "Start your majority on the other side."
+        }
+      ],
+      "plans": {
+        "us": "Go after the g7 and f7 pawns with the king. If Black wins the a-pawn, trade rooks when it leaves us with a won pawn ending.",
+        "them": "Black wins the a-pawn and hopes to come back in time."
+      },
+      "intro": "We have an extra pawn on the a-file. Where should our rook go? In front, beside or behind? One of them is much better than the others."
+    },
+    {
+      "id": "cut-off",
+      "title": "Cutting off the king",
+      "kind": "variation",
+      "start": "5r2/8/2k5/8/5P2/5K2/8/4R3 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kg4",
+          "text": "The idea: the rook does its job without moving. So the king helps the pawn.",
+          "hint": "Your rook already keeps Black's king out. Use your king to support the pawn.",
+          "arrows": [
+            {
+              "from": "e1",
+              "to": "e8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Rg8+",
+          "text": "Black checks from far away."
+        },
+        {
+          "san": "Kh5",
+          "text": "The idea: go toward the checking rook, on the side. The checks will run out.",
+          "hint": "Get closer to the rook that checks you, on the edge."
+        },
+        {
+          "san": "Rf8",
+          "text": "Black attacks the pawn instead."
+        },
+        {
+          "san": "Kg5",
+          "text": "The king protects the pawn.",
+          "hint": "Protect the pawn.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Rg8+",
+          "text": "One more check."
+        },
+        {
+          "san": "Kf6",
+          "text": "The idea: step in front of the pawn. The king shields it, and there are no useful checks left.",
+          "hint": "Step forward, in front of your pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "f5",
+              "color": "green"
+            },
+            {
+              "from": "e1",
+              "to": "e8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push the pawn behind the king and aim for the bridge you know from the main line.",
+        "them": "Black's king is stuck on the other side of the e-file, and that decides the game."
+      },
+      "intro": "We have a pawn and Black has none. Whether this wins depends on Black's king. Our rook on e1 is a wall: as long as it stays on the e-file, the king can't get in front of the pawn."
+    }
+  ]
+}

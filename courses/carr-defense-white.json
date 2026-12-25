@@ -1,0 +1,204 @@
+{
+  "id": "carr-defense-white",
+  "title": "Carr Defense: 1...h6 (as White)",
+  "opening": "Carr Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...h6 does nothing for the center. We take it with e4 and d4 and develop fast. If Black gambits with ...e5, we take the pawn and keep it.",
+    "suits": "Anyone who wants an easy plan against a strange first move.",
+    "keyIdeas": [
+      "Take the center with e4 and d4.",
+      "Develop knights before bishops, and castle.",
+      "A slow pawn move like ...h6 gives us extra time: use it.",
+      "Against the ...e5 gambit, take the pawn and guard it with Nf3."
+    ]
+  },
+  "lines": [
+    {
+      "id": "carr-d5",
+      "title": "1...h6 2.d4 d5 3.exd5 Qxd5 4.Nc3",
+      "kind": "main",
+      "opening": "Carr Defense",
+      "intro": "Black plays ...d5, like a Scandinavian, but has wasted a move on ...h6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "h6",
+          "text": "The Carr Defense. A slow move that does not fight for the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4 a move late."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn. Black must spend a queen move to win it back.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop with a threat to the queen. This is why an early queen move is bad.",
+          "hint": "Develop your knight to c3 and hit the queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qa5",
+          "text": "The queen steps aside to a5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop the other knight. We are two moves ahead in development.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 or Bd3, O-O and Re1. We are ahead in development.",
+        "them": "Black will play ...Nf6, ...Bf5 and ...e6."
+      }
+    },
+    {
+      "id": "carr",
+      "title": "1...h6 2.d4 (Carr)",
+      "kind": "variation",
+      "opening": "Carr Defense: Zilbermints Gambit",
+      "intro": "Black plays 1...h6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "h6",
+          "text": "The Carr Defense. A slow move."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Zilbermints Gambit. Black gives a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Bf4 and Qd2. Keep the extra pawn.",
+        "them": "Black will play ...Nge7 and ...Ng6."
+      }
+    },
+    {
+      "id": "carr-e6",
+      "title": "1...h6 2.d4 e6 3.Nf3 d5 4.e5 c5 5.c3",
+      "kind": "variation",
+      "opening": "Carr Defense",
+      "intro": "Black plays ...e6 and ...d5, a French with an extra ...h6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "h6",
+          "text": "The Carr Defense."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black plays like a French Defense."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard d4.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: push past. Our e5 pawn takes space and keeps Black's knight off f6.",
+          "hint": "Push your e-pawn to e5.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits our d4 pawn, the base of our pawn chain."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with another pawn, so our chain stays strong.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, O-O and Re1. Our e5 pawn gives us space on the kingside.",
+        "them": "Black will play ...Nc6 and ...Qb6 to hit d4."
+      }
+    }
+  ]
+}

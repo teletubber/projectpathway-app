@@ -1,0 +1,288 @@
+{
+  "id": "amsterdam-attack-black",
+  "title": "Amsterdam Attack: 1.e3 and c4 (as Black)",
+  "opening": "Amsterdam Attack",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White plays 1.e3 and 2.c4, like an English Opening. We take the center with ...e5 and get an easy, equal game.",
+    "suits": "Everyone who meets 1.e3.",
+    "keyIdeas": [
+      "Take space with 1...e5.",
+      "Either hit back with ...d5 or build with ...d6 and ...g6.",
+      "Develop and castle on the king side.",
+      "White's c1 bishop is slow to come out."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.c4 d6 3.Nc3 Nc6 4.b3 Nf6 5.Bb2 g6",
+      "kind": "main",
+      "opening": "Amsterdam Attack",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e3",
+          "text": "White plays modestly."
+        },
+        {
+          "san": "e5",
+          "text": "Take the center.",
+          "hint": "Take space in the center."
+        },
+        {
+          "san": "c4",
+          "text": "White controls d5."
+        },
+        {
+          "san": "d6",
+          "text": "Support e5.",
+          "hint": "Support e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Develop your queen-side knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White prepares Bb2."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        },
+        {
+          "san": "Bb2",
+          "text": "White looks at e5."
+        },
+        {
+          "san": "g6",
+          "text": "Face the bishop with our own.",
+          "hint": "Prepare to meet the bishop on the same diagonal.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Guard e5 from behind.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White prepares to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 or ...Re8 and ...e4.",
+        "them": "White hits our center with d4."
+      }
+    },
+    {
+      "id": "d5",
+      "title": "2.c4 Nf6 3.Nc3 d5 4.cxd5 Nxd5",
+      "kind": "variation",
+      "group": "A more open game",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "Nf6",
+          "text": "Prepare ...d5.",
+          "hint": "Develop and prepare to open the center.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White looks at d5."
+        },
+        {
+          "san": "d5",
+          "text": "Open the center.",
+          "hint": "Hit the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxd5",
+          "text": "A Sicilian with colors reversed.",
+          "hint": "Take back.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Guard it.",
+          "hint": "Guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "White pins the knight."
+        },
+        {
+          "san": "Nxc3",
+          "text": "Swap before White adds pressure.",
+          "hint": "Swap knights.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bd6",
+          "text": "Guard e5 and prepare to castle.",
+          "hint": "Develop and guard e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and attack on the king side.",
+        "them": "White plays d4 with a firm center."
+      }
+    },
+    {
+      "id": "d4",
+      "title": "2.d4 exd4 3.exd4 d5",
+      "kind": "variation",
+      "group": "White plays d4",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "d4",
+          "text": "White swaps the center."
+        },
+        {
+          "san": "exd4",
+          "text": "Take.",
+          "hint": "Take in the center."
+        },
+        {
+          "san": "exd4",
+          "text": "This is the same position as an Exchange French."
+        },
+        {
+          "san": "d5",
+          "text": "Take our share.",
+          "hint": "Take your share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "text": "Match White.",
+          "hint": "Develop your bishop actively.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "h2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, then ...Bg4 and ...Re8.",
+        "them": "White does the same. The game is even."
+      }
+    }
+  ]
+}

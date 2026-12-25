@@ -1,0 +1,136 @@
+{
+  "id": "basque-opening-black",
+  "title": "Basque Opening: 1.d4 Nf6 2.b3 (as Black)",
+  "opening": "Basque Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White plays b3 and Bb2 early. We hit d4 with ...c5 and take the center with ...d5. It is a calm game.",
+    "suits": "Players who face quiet 1.d4 lines.",
+    "keyIdeas": [
+      "Hit d4 with ...c5.",
+      "Take the center with ...d5.",
+      "Develop and castle."
+    ]
+  },
+  "lines": [
+    {
+      "id": "basque",
+      "title": "2.b3 c5 3.e3 cxd4 4.exd4 d5 (Basque Opening)",
+      "kind": "main",
+      "opening": "Basque Opening",
+      "intro": "White plays 2.b3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White will put a bishop on b2."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "exd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6, ...Bg4 and ...e6, then castle.",
+        "them": "White will play Nf3, Bb2 and Bd3."
+      }
+    },
+    {
+      "id": "basque-g6",
+      "title": "2.b3 g6 3.Bb2 Bg7 4.Nf3 O-O",
+      "kind": "variation",
+      "opening": "Basque Opening",
+      "intro": "We set up a King's Indian.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White prepares Bb2."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put our bishop on g7, facing White's bishop.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Bb2",
+          "text": "White's bishop aims at the long diagonal."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: block the diagonal with our own bishop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...c5 and ...Nc6.",
+        "them": "White will play e3, Be2 and c4."
+      }
+    }
+  ]
+}

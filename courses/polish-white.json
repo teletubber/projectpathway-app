@@ -1,0 +1,1728 @@
+{
+  "id": "polish-white",
+  "title": "Polish Opening (as White)",
+  "opening": "Polish Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.b4 grabs space on the queenside and gets the bishop to b2. This course covers 1...e5, 1...d5, 1...Nf6 and every other reply.",
+    "suits": "Players who like surprises and queenside space.",
+    "keyIdeas": [
+      "Put the bishop on b2 and aim it at Black's kingside.",
+      "If Black takes b4, take something back, like e5.",
+      "Push b5 when the b-pawn is attacked.",
+      "Watch for Bxh8 tricks when Black's knight leaves f6.",
+      "Play e3, Nf3, Be2 and castle, then c4 or d4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "e5",
+      "title": "1...e5 2.Bb2 Bxb4 3.Bxe5",
+      "kind": "main",
+      "group": "1...e5",
+      "opening": "Polish Opening",
+      "intro": "Against 1...e5 we hit e5 with Bb2. If Black takes b4, we take e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5 at once.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bxb4",
+          "text": "Black takes our b-pawn."
+        },
+        {
+          "san": "Bxe5",
+          "text": "The idea: take the e-pawn back. Pawns are even.",
+          "hint": "Take on e5.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space on d5.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits c4."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, O-O and Bb2. Our bishop is strong on the long diagonal.",
+        "them": "Black will play ...c5 and ...Nc6."
+      }
+    },
+    {
+      "id": "czech",
+      "title": "2...d6 3.c4 (Czech Defense)",
+      "kind": "variation",
+      "group": "1...e5",
+      "opening": "Polish Opening: Czech Defense",
+      "intro": "Black guards e5 with 2...d6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5 at once.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5. This is the Czech Defense."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "a5",
+          "text": "Black hits b4."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: push past and keep the queenside closed.",
+          "hint": "Push your b-pawn to b5."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and d4.",
+        "them": "Black will play ...Nbd7 and ...Nc5."
+      }
+    },
+    {
+      "id": "bugayev-advance",
+      "title": "2...f6 3.b5 (Bugayev Advance)",
+      "kind": "variation",
+      "group": "1...e5",
+      "opening": "Polish Opening: Bugayev Advance Variation",
+      "intro": "Black plays 2...f6. We can push 3.b5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5 at once.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "f6",
+          "text": "Black guards e5 with a pawn and blocks our bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: push past to stop ...Bxb4 and grab space.",
+          "hint": "Push your b-pawn to b5."
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "Black hits b5."
+        },
+        {
+          "san": "bxa6",
+          "text": "The idea: take.",
+          "hint": "Take on a6."
+        },
+        {
+          "san": "Nxa6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on e5."
+        }
+      ],
+      "plans": {
+        "us": "Play e3, Nf3 and Be2.",
+        "them": "Black will play ...Nc5 and ...c6."
+      }
+    },
+    {
+      "id": "tartakower",
+      "title": "2...f6 3.e4 Bxb4 4.Bc4 (Tartakower Gambit)",
+      "kind": "variation",
+      "group": "1...e5",
+      "opening": "Polish Opening: Tartakower Gambit",
+      "intro": "We can also give a pawn with 3.e4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5 at once.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "f6",
+          "text": "Black guards e5 with a pawn and blocks our bishop."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: block Black's center and give a pawn. This is the Tartakower Gambit.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Bxb4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and stop Black from castling.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "g8"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: kick the bishop.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play d4 and O-O. Our center is our pay for the pawn.",
+        "them": "Black will play ...Ba5 and ...d6."
+      }
+    },
+    {
+      "id": "wolferts",
+      "title": "2...c5 3.Bxe5 (Wolferts Gambit)",
+      "kind": "variation",
+      "group": "1...e5",
+      "opening": "Polish Opening: Wolferts Gambit",
+      "intro": "Black offers a pawn with 2...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5 at once.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black offers the e-pawn to hit b4. This is the Wolferts Gambit."
+        },
+        {
+          "san": "Bxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: bring the bishop back.",
+          "hint": "Move your bishop back to b2."
+        },
+        {
+          "san": "cxb4",
+          "text": "Black wins the pawn back."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: offer a pawn to open the a-file.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Take on b4 and play Nf3 and Be2.",
+        "them": "Black will play ...d5 and ...a6."
+      }
+    },
+    {
+      "id": "bugayev-attack",
+      "title": "2.a3 (Bugayev Attack)",
+      "kind": "variation",
+      "group": "1...e5",
+      "opening": "Polish Opening: Bugayev Attack",
+      "intro": "We can guard b4 with 2.a3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: guard b4 with a pawn. This is the Bugayev Attack.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nd7",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "a5",
+          "text": "Black hits b4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on d5 and play Nf3.",
+        "them": "Black will play ...axb4 and ...Ngf6."
+      }
+    },
+    {
+      "id": "with-d5",
+      "title": "1...d5 2.Bb2 Nf6 3.Nf3 e6 4.b5",
+      "kind": "variation",
+      "group": "1...d5",
+      "opening": "Polish Opening, with d5",
+      "intro": "Against 1...d5 we develop calmly.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space.",
+          "hint": "Push your b-pawn to b5."
+        },
+        {
+          "san": "a6",
+          "text": "Black hits b5."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: guard b5.",
+          "hint": "Push your a-pawn two squares."
+        },
+        {
+          "san": "c6",
+          "text": "Black hits b5 again."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play c4 and Be2.",
+        "them": "Black will play ...Bd6 and ...O-O."
+      }
+    },
+    {
+      "id": "baltic",
+      "title": "2...Bf5 3.c4 (Baltic Defense)",
+      "kind": "variation",
+      "group": "1...d5",
+      "opening": "Polish Opening: Baltic Defense",
+      "intro": "Black plays 2...Bf5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "Black's bishop comes out. This is the Baltic Defense."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black guards d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "exd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: guard b4.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "Nd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and O-O.",
+        "them": "Black will play ...Ngf6 and ...Bd6."
+      }
+    },
+    {
+      "id": "german",
+      "title": "2...Qd6 3.a3 (German Defense)",
+      "kind": "variation",
+      "group": "1...d5",
+      "opening": "Polish Opening: German Defense",
+      "intro": "Black hits b4 with the queen.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Qd6",
+          "text": "Black's queen hits b4. This is the German Defense."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: guard b4.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "a5",
+          "text": "Black hits b4 again."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: push past.",
+          "hint": "Push your b-pawn to b5."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, c4 and Be2.",
+        "them": "Black will play ...Nf6 and ...Be7."
+      }
+    },
+    {
+      "id": "myers",
+      "title": "2...c6 3.a4 (Myers Variation)",
+      "kind": "variation",
+      "group": "1...d5",
+      "opening": "Polish Opening: Myers Variation",
+      "intro": "Black plays 2...c6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...Qb6 or ...a5."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: guard b5 and get ready for b5. This is the Myers Variation.",
+          "hint": "Push your a-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: grab space.",
+          "hint": "Push your b-pawn to b5."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and c4.",
+        "them": "Black will play ...Be7 and ...O-O."
+      }
+    },
+    {
+      "id": "santasiere",
+      "title": "1...d5 2.Nf3 e5 (Santasiere's Folly)",
+      "kind": "variation",
+      "group": "1...d5",
+      "opening": "Zukertort Opening: Santasiere's Folly",
+      "intro": "2.Nf3 lets Black play ...e5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. This is Santasiere's Folly.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e5",
+          "text": "Black offers a pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take it.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Bxb4",
+          "text": "Black takes our b-pawn."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nd7",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: bring the knight back.",
+          "hint": "Move your knight back to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, O-O and Bb2.",
+        "them": "Black will castle and play ...c5."
+      }
+    },
+    {
+      "id": "sokolsky-attack",
+      "title": "2...g6 3.c4 Bg7 4.e3 d6 5.Nf3 O-O 6.d4 (Sokolsky Attack)",
+      "kind": "variation",
+      "group": "1...Nf6 and 1...e6",
+      "opening": "Polish Opening: King's Indian Variation, Sokolsky Attack",
+      "intro": "Against the King's Indian set-up we build a big center with c4 and d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7. This is the King's Indian Variation."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d6",
+          "text": "Black gets ready for ...e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits our center."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: guard b4.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, O-O and Nbd2.",
+        "them": "Black will play ...cxd4 and ...Bg4."
+      }
+    },
+    {
+      "id": "schiffler",
+      "title": "3.e4 Bg7 4.d3 (Schiffler Attack)",
+      "kind": "variation",
+      "group": "1...Nf6 and 1...e6",
+      "opening": "Polish Opening: King's Indian Variation, Schiffler Attack",
+      "intro": "3.e4 grabs the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7. This is the King's Indian Variation."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center. The knight can't take e4, because Bxh8 wins the rook.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black blocks the long diagonal."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: guard e4.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, O-O and a4.",
+        "them": "Black will play ...d6 and ...e5."
+      }
+    },
+    {
+      "id": "schiffler-trap",
+      "title": "3.e4 Nxe4? 4.Bxh8",
+      "kind": "variation",
+      "group": "1...Nf6 and 1...e6",
+      "trapFor": "us",
+      "opening": "Polish Opening: King's Indian Variation, Schiffler Attack",
+      "intro": "A trap: 3...Nxe4? loses the rook on h8.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7. This is the King's Indian Variation."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center. The knight can't take e4, because Bxh8 wins the rook.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes on e4 and forgets the rook."
+        },
+        {
+          "san": "Bxh8",
+          "text": "The idea: take the rook.",
+          "hint": "Take on h8.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "f6",
+          "text": "Black traps our bishop."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: hit the knight on e4 and get ready for d3.",
+          "hint": "Move your queen to e2.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play d3 to win the knight back or chase it, then free the bishop with h4-h5. We are an exchange up at least.",
+        "them": "Black will try to win the bishop on h8 with ...Kf7 and ...Bg7."
+      }
+    },
+    {
+      "id": "queens-indian",
+      "title": "1...e6 2.Bb2 Nf6 3.b5 b6 (Queen's Indian Variation)",
+      "kind": "variation",
+      "group": "1...Nf6 and 1...e6",
+      "opening": "Polish Opening: Queen's Indian Variation",
+      "intro": "Against 1...e6 we push b5 so the pawn is safe.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop and eyes b4."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: push past so the b-pawn is safe.",
+          "hint": "Push your b-pawn to b5."
+        },
+        {
+          "san": "b6",
+          "text": "Black will put a bishop on b7. This is the Queen's Indian Variation."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "a6",
+          "text": "Black hits b5."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: guard b5.",
+          "hint": "Push your a-pawn two squares."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play e3, Be2 and O-O.",
+        "them": "Black will play ...Bb7 and ...O-O."
+      }
+    },
+    {
+      "id": "rooks-swap",
+      "title": "3...a6 4.a4 axb5 5.axb5 Rxa1 6.Bxa1 (Rooks Swap Line)",
+      "kind": "variation",
+      "group": "1...Nf6 and 1...e6",
+      "opening": "Polish Opening: Rooks Swap Line",
+      "intro": "Black hits b5 with 3...a6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop and eyes b4."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: push past so the b-pawn is safe.",
+          "hint": "Push your b-pawn to b5."
+        },
+        {
+          "san": "a6",
+          "text": "Black hits b5. This is the Queenside Defense."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: guard b5.",
+          "hint": "Push your a-pawn two squares."
+        },
+        {
+          "san": "axb5",
+          "text": "Black takes."
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: take back. The a-file opens.",
+          "hint": "Take back with your a-pawn."
+        },
+        {
+          "san": "Rxa1",
+          "text": "Black swaps rooks."
+        },
+        {
+          "san": "Bxa1",
+          "text": "The idea: take back.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play c4, Nf3 and Be2.",
+        "them": "Black will play ...Bd6 and ...O-O."
+      }
+    },
+    {
+      "id": "schiffler-sokolsky",
+      "title": "3...d5 4.e3 (Schiffler-Sokolsky)",
+      "kind": "variation",
+      "group": "1...Nf6 and 1...e6",
+      "opening": "Polish Opening: Schiffler-Sokolsky Variation",
+      "intro": "Black plays 3...d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop and eyes b4."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: push past so the b-pawn is safe.",
+          "hint": "Push your b-pawn to b5."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, O-O and d4.",
+        "them": "Black will play ...Nbd7 and ...a6."
+      }
+    },
+    {
+      "id": "schuehler",
+      "title": "1...c6 2.Bb2 a5 3.b5 cxb5 4.e4 (Schuehler Gambit)",
+      "kind": "variation",
+      "group": "Other first moves",
+      "opening": "Polish Opening: Schuehler Gambit",
+      "intro": "Black plays 1...c6 and ...a5. We give a pawn for fast play.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...Qb6 or ...a5. This is the Outflank Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "a5",
+          "text": "Black hits b4."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: push past and offer a pawn.",
+          "hint": "Push your b-pawn to b5."
+        },
+        {
+          "san": "cxb5",
+          "text": "Black takes."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: offer another pawn. This is the Schuehler Gambit.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "b4",
+          "text": "Black keeps the pawn."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: open the a-file.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Take on b4 and play Bc4 and Nf3.",
+        "them": "Black will play ...Nf6 and ...e6."
+      }
+    },
+    {
+      "id": "birmingham",
+      "title": "1...c5 2.bxc5 (Birmingham Gambit)",
+      "kind": "variation",
+      "group": "Other first moves",
+      "opening": "Polish Opening: Birmingham Gambit",
+      "intro": "Black plays 1...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "c5",
+          "text": "Black offers a pawn. This is the Birmingham Gambit."
+        },
+        {
+          "san": "bxc5",
+          "text": "The idea: take.",
+          "hint": "Take on c5."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bxc5",
+          "text": "Black wins the pawn back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play d4 or Be2 and O-O.",
+        "them": "Black will play ...d6 and ...Nf6."
+      }
+    },
+    {
+      "id": "dutch",
+      "title": "1...f5 2.Bb2 Nf6 3.e3",
+      "kind": "variation",
+      "group": "Other first moves",
+      "opening": "Polish Opening: Dutch Defense",
+      "intro": "Black plays 1...f5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "f5",
+          "text": "Black plays a Dutch."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: guard b4.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, c4 and Be2.",
+        "them": "Black will play ...b6 and ...Bb7."
+      }
+    },
+    {
+      "id": "grigorian",
+      "title": "1...Nc6 2.b5 Na5 3.e4 e5 4.Bb2 (Grigorian Variation)",
+      "kind": "variation",
+      "group": "Other first moves",
+      "opening": "Polish Opening: Grigorian Variation",
+      "intro": "Black plays 1...Nc6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black's knight hits b4. This is the Grigorian Variation."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: push past and kick the knight.",
+          "hint": "Push your b-pawn to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Na5",
+          "text": "The knight goes to the edge."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3 and take on e5 if we can.",
+        "them": "Black will play ...Nf6 and ...d5."
+      }
+    },
+    {
+      "id": "karniewski",
+      "title": "1...Nh6 2.d4 (Karniewski Variation)",
+      "kind": "variation",
+      "group": "Other first moves",
+      "opening": "Polish Opening: Karniewski Variation",
+      "intro": "Black plays 1...Nh6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "Nh6",
+          "text": "Black puts a knight on the edge. This is the Karniewski Variation."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center and open our dark bishop.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "h6"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...Qb6."
+        },
+        {
+          "san": "Bxh6",
+          "text": "The idea: take the knight and break up Black's pawns.",
+          "hint": "Take on h6."
+        },
+        {
+          "san": "gxh6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, O-O and c4.",
+        "them": "Black will play ...Nd7 and ...e5."
+      }
+    },
+    {
+      "id": "symmetrical",
+      "title": "1...b5 2.a4 (Symmetrical Variation)",
+      "kind": "variation",
+      "group": "Other first moves",
+      "opening": "Polish Opening: Symmetrical Variation",
+      "intro": "Black copies with 1...b5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside and get ready for Bb2. This is the Polish (or Sokolsky) Opening.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 1.b4 a little below 1.e4 or 1.d4, because the b-pawn can be hit. It is still a real opening with lots of theory."
+        },
+        {
+          "san": "b5",
+          "text": "Black copies us. This is the Symmetrical Variation."
+        },
+        {
+          "san": "a4",
+          "text": "The idea: hit b5.",
+          "hint": "Push your a-pawn two squares.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "bxa4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Rxa4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take on a4 with your rook."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and O-O.",
+        "them": "Black will play ...d5 and ...Nbd7."
+      }
+    },
+    {
+      "id": "nf3-sidelines-polish-zukertort",
+      "title": "1...Nf6 2.b4 g6 3.Bb2 (Polish, Zukertort System)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Polish Opening: Zukertort System",
+      "intro": "We play 2.b4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "The idea: develop a knight and keep our options open.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops too."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: grab space on the queenside. This is the Polish Opening.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open our light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "b6",
+          "text": "Black will put a bishop on b7."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Castle and push b5 or d4.",
+        "them": "Black will play ...c5 and ...Bb7."
+      }
+    }
+  ]
+}

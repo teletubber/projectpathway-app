@@ -1,0 +1,166 @@
+{
+  "id": "robatsch-defense-black",
+  "title": "Robatsch Defense: 1.d4 d6 2.Nf3 g6 (as Black)",
+  "opening": "Robatsch Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "We fianchetto the bishop and play a Modern Defense against 1.d4. In the Rossolimo line we pin with ...Bg4 and swap on f3 to hit d4.",
+    "suits": "Modern and King's Indian players.",
+    "keyIdeas": [
+      "Put the bishop on g7 to hit d4.",
+      "Pin or swap White's f3 knight with ...Bg4 to weaken d4.",
+      "Develop knights to c6 and f6 and castle."
+    ]
+  },
+  "lines": [
+    {
+      "id": "rossolimo",
+      "title": "1...d6 2.Nf3 g6 3.c4 Bg7 4.e4 Bg4 (Rossolimo)",
+      "kind": "main",
+      "opening": "Robatsch Defense: Rossolimo Variation",
+      "intro": "You can also start with 1...d6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: start with ...d6. It keeps White guessing.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put our bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on its long diagonal.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the knight that guards d4.",
+          "hint": "Develop your bishop to g4.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White unpins."
+        },
+        {
+          "san": "Bxf3",
+          "text": "The idea: take the knight. Now d4 has one less guard.",
+          "hint": "Take on f3."
+        },
+        {
+          "san": "Bxf3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit d4 again.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 or ...Nd4, then ...Nf6 and castle.",
+        "them": "White will play d5 and Nc3."
+      }
+    },
+    {
+      "id": "robatsch-nc3",
+      "title": "5.Nc3 c5",
+      "kind": "variation",
+      "opening": "Queen's Pawn Game: Rossolimo Variation",
+      "intro": "White develops Nc3. We hit d4 with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: a flexible move that keeps ...e5 and ...c5 ideas.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: get ready to put the bishop on g7.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Develop your bishop to g7.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 with the pawn and the bishop.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Nf6, or ...cxd4 and ...Nc6.",
+        "them": "White will play d5 or dxc5."
+      }
+    }
+  ]
+}

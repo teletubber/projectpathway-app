@@ -1,0 +1,1535 @@
+{
+  "id": "london-system",
+  "title": "London System",
+  "opening": "London System",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The London System starts 1.d4 and 2.Bf4. We get the bishop out first, then build a solid pyramid of pawns with e3 and c3, and develop the same way against almost anything Black plays.",
+    "suits": "Players who want a simple, low-theory system with White. You can play the same moves in most games and focus on the middlegame plans.",
+    "keyIdeas": [
+      "Bishop to f4 before e3, so it isn't shut in.",
+      "Build the pyramid: c3, d4, e3. The d4 pawn is then very hard to attack.",
+      "Develop Nf3, Nbd2, Bd3 and castle. Against a fianchetto, use Be2 and h3.",
+      "If Black offers ...Bd6, keep your bishop with Bg3.",
+      "If Black hits b2 with ...Qb6, guard it with Qb3, or set the Nc3 trap."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3...c5 4.e3 Nc6 5.Nbd2 e6 6.c3",
+      "kind": "main",
+      "group": "Main line: 1...d5 2.Bf4 Nf6 3.Nf3",
+      "opening": "Queen's Pawn Game: London System",
+      "intro": "This is the classic London set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. The idea: get the bishop out before e3 shuts it in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard d4 and e5.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4 with a pawn."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black adds pressure on d4."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop the knight to d2, not c3. The c-pawn is free to go to c3.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: finish the pyramid. Pawns on c3, d4 and e3 make d4 very hard to attack.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bd6",
+          "text": "Black offers to swap bishops."
+        },
+        {
+          "san": "Bg3",
+          "text": "The idea: keep our good bishop. If Black takes on g3, we take back with the h-pawn and get the open h-file.",
+          "hint": "Move your bishop back to g3."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop the bishop to aim at h7.",
+          "hint": "Develop your bishop to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "h7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Ne5 and f4, or Qe2 and e4.",
+        "them": "Black will play ...b6 and ...Bb7, or ...Qc7 and ...e5."
+      }
+    },
+    {
+      "id": "qb6",
+      "title": "3...e6 4.e3 c5 5.c3 Nc6 6.Nbd2 Qb6 7.Qb3",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Bf4 Nf6 3.Nf3",
+      "opening": "Queen's Pawn Game: London System, with e6",
+      "intro": "Black hits b2 with the queen.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. The idea: get the bishop out before e3 shuts it in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard d4 and e5.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with a pawn.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d2."
+        },
+        {
+          "san": "Qb6",
+          "text": "Black's queen hits b2. Our bishop left the c1 square, so b2 is weak."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: guard b2 and offer a queen swap. If Black swaps, we take back with the a-pawn and get the open a-file.",
+          "hint": "Move your queen to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b6"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "Black chases our queen."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: the queen goes to c2, where it eyes h7.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "h7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, O-O and later b3 or e4 to break up Black's c4 pawn.",
+        "them": "Black will play ...Nh5 to chase our bishop, or ...Bd7 and ...b5."
+      }
+    },
+    {
+      "id": "bd6",
+      "title": "3...e6 4.e3 Bd6 5.Bg3 (keep the bishop)",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Bf4 Nf6 3.Nf3",
+      "opening": "Queen's Pawn Game: London System, with e6",
+      "intro": "Black offers to swap bishops.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. The idea: get the bishop out before e3 shuts it in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard d4 and e5.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black offers to swap bishops."
+        },
+        {
+          "san": "Bg3",
+          "text": "The idea: keep our bishop. It is the best piece in the London.",
+          "hint": "Move your bishop back to g3."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop toward Black's king.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: build the pyramid.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight to d2."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Ne5 and f4.",
+        "them": "Black will play ...b6 or ...Qe7 and ...e5."
+      }
+    },
+    {
+      "id": "nh5",
+      "title": "3...e6 4.e3 Nh5 5.Bg5",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Bf4 Nf6 3.Nf3",
+      "opening": "Queen's Pawn Game: London System, with e6",
+      "intro": "Black's knight chases our bishop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. The idea: get the bishop out before e3 shuts it in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard d4 and e5.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nh5",
+          "text": "Black's knight chases our bishop."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: step to g5 and hit the queen. Now ...Be7 swaps bishops, but Black's knight sits badly on h5.",
+          "hint": "Move your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Bxe7",
+          "text": "The idea: swap.",
+          "hint": "Take on e7."
+        },
+        {
+          "san": "Qxe7",
+          "text": "Black takes back."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5. Black's knight on h5 is far from the center.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Qb3 and Bd3.",
+        "them": "Black will bring the knight back with ...Nf6."
+      }
+    },
+    {
+      "id": "e6-first",
+      "title": "2...e6 3.Nf3 c5 4.e3 Nc6 5.c3",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Bf4 Nf6 3.Nf3",
+      "opening": "Queen's Pawn Game: London System, with e6",
+      "intro": "Black plays ...e6 before ...Nf6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. The idea: get the bishop out before e3 shuts it in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop first."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: build the pyramid.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nbd2, Bd3 and castle, as in the main line.",
+        "them": "Black will play ...Nf6 and ...Bd6."
+      }
+    },
+    {
+      "id": "poisoned",
+      "title": "Trap: 3...c5 4.e3 Qb6 5.Nc3 Qxb2? (Poisoned Pawn)",
+      "kind": "trap",
+      "group": "Main line: 1...d5 2.Bf4 Nf6 3.Nf3",
+      "trapFor": "us",
+      "opening": "London System: Poisoned Pawn Variation",
+      "intro": "A trap after ...Qb6. If Black grabs b2, our knight and rook chase the queen.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. The idea: get the bishop out before e3 shuts it in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard d4 and e5.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4 with a pawn."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 and open the f1 bishop.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qb6",
+          "text": "Black's queen hits b2."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Poisoned Pawn Variation. The idea: give the b2 pawn. If Black takes, our knight jumps to b5 and Black's queen gets into trouble.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Qxb2",
+          "text": "The mistake: Black grabs the pawn. Now Nb5 threatens Nc7+, and our rook will chase the queen.",
+          "mistake": true
+        },
+        {
+          "san": "Nb5",
+          "text": "The idea: threaten Nc7+, which forks king and rook.",
+          "hint": "Jump your knight to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "Na6",
+          "text": "Black guards c7."
+        },
+        {
+          "san": "Rb1",
+          "text": "The idea: chase the queen with gain of time.",
+          "hint": "Move your rook to b1.",
+          "arrows": [
+            {
+              "from": "b1",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Qxa2",
+          "text": "Black grabs another pawn."
+        },
+        {
+          "san": "dxc5",
+          "text": "The idea: take a pawn back and open lines. Black's queen is far away and Black's king is stuck in the middle.",
+          "hint": "Take on c5."
+        }
+      ],
+      "plans": {
+        "us": "Play Ra1 to chase the queen, then Bd3 and castle. Black's knight on a6 is loose.",
+        "them": "Black will try ...e6 and ...Qb2."
+      }
+    },
+    {
+      "id": "bf5",
+      "title": "3...Bf5 4.e3 e6 5.c4",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Bf4 Nf6 3.Nf3",
+      "opening": "Queen's Pawn Game: London System",
+      "intro": "Black copies us with the bishop.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. The idea: get the bishop out before e3 shuts it in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard d4 and e5.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bf5",
+          "text": "Black develops the bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5. With Black's bishop gone from c8, b7 can be weak.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block and develop.",
+          "hint": "Block with your knight on c3."
+        }
+      ],
+      "plans": {
+        "us": "Play Qb3 to hit b7, or Bd3 to swap bishops.",
+        "them": "Black will castle and play ...c5."
+      }
+    },
+    {
+      "id": "g6",
+      "title": "3...g6 4.e3 Bg7 5.h3 O-O 6.Be2",
+      "kind": "variation",
+      "group": "Main line: 1...d5 2.Bf4 Nf6 3.Nf3",
+      "opening": "Queen's Pawn Game: London System",
+      "intro": "Black fianchettoes.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. The idea: get the bishop out before e3 shuts it in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard d4 and e5.",
+          "hint": "Develop your kingside knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: give our bishop a home on h2, safe from ...Nh5.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: against a fianchetto, the bishop is safer on e2.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play c3 and Nbd2.",
+        "them": "Black will play ...c5 and ...Nc6."
+      }
+    },
+    {
+      "id": "steinitz",
+      "title": "2...c5 3.e3 Nc6 4.c3 Qb6 5.Qb3",
+      "kind": "variation",
+      "group": "Black hits d4 at once: 2...c5",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+      "intro": "Black hits d4 with ...c5 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. The idea: get the bishop out before e3 shuts it in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Steinitz Countergambit. Black hits d4 at once."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black adds pressure on d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with a pawn.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Qb6",
+          "text": "Black hits b2."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: guard b2 and offer a queen swap.",
+          "hint": "Move your queen to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b6"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "Black chases the queen."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: the queen eyes h7.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "h7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Nbd2 and Be2. Later b3 or e4 breaks up c4.",
+        "them": "Black will play ...Nf6 and ...e6. If Black plays ...Bf5 with no pawn on e6, take it: Qxf5 wins a piece."
+      }
+    },
+    {
+      "id": "trap-qxb2",
+      "title": "Trap: 2...c5 3.e3 Qb6 4.Nc3 Qxb2?",
+      "kind": "trap",
+      "group": "Black hits d4 at once: 2...c5",
+      "trapFor": "us",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+      "intro": "If Black grabs b2 too early, our knight jumps into d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center too."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. The idea: get the bishop out before e3 shuts it in.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "The Steinitz Countergambit. Black hits d4 at once."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Qb6",
+          "text": "Black hits b2 at once."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and set a trap. If Black takes b2, our knight takes on d5.",
+          "hint": "Develop your queenside knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Qxb2",
+          "text": "The mistake: Black grabs the pawn.",
+          "mistake": true
+        },
+        {
+          "san": "Nxd5",
+          "text": "The idea: take d5 and threaten Nc7+, forking king and rook. Rb1 is also coming to trap the queen.",
+          "hint": "Take on d5 with your knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "cxd4",
+          "text": "Black hits back in the center."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back and offer a queen swap. If Black swaps, our knight forks king and rook.",
+          "hint": "Take back with your queen.",
+          "engineNote": "Stockfish's 6.Bb5+ is even stronger, but 6.Qxd4 is simpler and still wins."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Black swaps queens."
+        },
+        {
+          "san": "Nc7+",
+          "text": "The idea: the fork. King and rook are both hit.",
+          "hint": "Fork with your knight on c7."
+        },
+        {
+          "san": "Kd8",
+          "text": "Black's king moves."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take back the queen. Next Nxa8 wins the rook.",
+          "hint": "Take back on d4."
+        }
+      ],
+      "plans": {
+        "us": "Take the a8 rook next. We are winning.",
+        "them": "Black is losing a rook."
+      }
+    },
+    {
+      "id": "kid-be2",
+      "title": "1...Nf6 2.Bf4 g6: 5.h3 c5 6.Be2 (with Be2)",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6",
+      "opening": "London System, with Be2",
+      "intro": "Black plays a King's Indian set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Accelerated London. The idea: the same plan as always, bishop first.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto, King's Indian style."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d6",
+          "text": "Black gets ready for ...e5."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: give our bishop a home on h2.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop safely. Against a fianchetto, the bishop is fine on e2.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with a pawn.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Nbd2 and Bh2. Keep the center solid.",
+        "them": "Black will play ...O-O and ...e5."
+      }
+    },
+    {
+      "id": "kid-bd3",
+      "title": "1...Nf6 2.Bf4 g6: 5.Bd3 (with Bd3)",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6",
+      "opening": "London System, with Bd3",
+      "intro": "Another way: the bishop goes to d3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Accelerated London. The idea: the same plan as always, bishop first.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto, King's Indian style."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d6",
+          "text": "Black gets ready for ...e5."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: put the bishop on its best diagonal, aiming at h7.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play c3, Nbd2 and h3. If Black plays ...e5, think about dxe5.",
+        "them": "Black will play ...c5 and ...Nc6."
+      }
+    },
+    {
+      "id": "kid-oo",
+      "title": "1...Nf6 2.Bf4 g6: 4...d6 5.Be2 O-O 6.h3",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6",
+      "opening": "London System, with Be2",
+      "intro": "The bishop goes straight to e2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Accelerated London. The idea: the same plan as always, bishop first.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will fianchetto, King's Indian style."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d6",
+          "text": "Black gets ready for ...e5."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and get ready to castle. Against a fianchetto, the bishop is safe on e2.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: give our bishop a home on h2.",
+          "hint": "Push your h-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play c3, Nbd2 and a4.",
+        "them": "Black will play ...b6, ...c5 or ...e5."
+      }
+    },
+    {
+      "id": "indian-e6",
+      "title": "1...Nf6 2.Bf4 e6 3.Nf3 c5 4.e3 Nc6 5.c3",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6",
+      "opening": "Indian Defense: London System",
+      "intro": "Black plays ...e6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Accelerated London. The idea: the same plan as always, bishop first.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: build the pyramid.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nbd2, Bd3 and castle.",
+        "them": "Black will play ...d5 and ...Bd6, which is our main line."
+      }
+    },
+    {
+      "id": "indian-b6",
+      "title": "1...Nf6 2.Bf4 e6 3.Nf3 b6 4.e3 Bb7 5.h3",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6",
+      "opening": "Indian Defense: London System",
+      "intro": "Black plays a Queen's Indian set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Accelerated London. The idea: the same plan as always, bishop first.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "b6",
+          "text": "Black will put the bishop on b7."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black develops."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: give our bishop a home on h2 and stop ...Nh5 tricks.",
+          "hint": "Push your h-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, O-O and c4 or c3.",
+        "them": "Black will play ...Be7 or ...Bd6 and ...c5."
+      }
+    },
+    {
+      "id": "indian-c5",
+      "title": "1...Nf6 2.Bf4 c5 3.e3",
+      "kind": "variation",
+      "group": "Black plays 1...Nf6",
+      "opening": "Indian Defense: Accelerated London System",
+      "intro": "Black hits d4 with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The Accelerated London. The idea: the same plan as always, bishop first.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4 at once."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4. We stay calm.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. We are back in our main line.",
+          "hint": "Develop your kingside knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nbd2, c3 and Bd3, as in the main line.",
+        "them": "Black will play ...Nc6 and ...e6."
+      }
+    },
+    {
+      "id": "pterodactyl",
+      "title": "1...g6 2.Nf3 Bg7 3.Bf4 c5 4.c3",
+      "kind": "variation",
+      "group": "Other Black set-ups",
+      "opening": "Queen's Pawn Game: London System, Pterodactyl Variation",
+      "intro": "Black plays ...g6 and ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center. The London plan is to put the bishop on f4 next, then build a pawn pyramid with e3 and c3.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black fianchettoes first."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight to f3."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: the London bishop.",
+          "hint": "Develop your bishop to f4."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: guard d4 with a pawn.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take back.",
+          "hint": "Take back on d4."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The Pterodactyl Variation. Black's queen checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block and develop.",
+          "hint": "Block with your knight on c3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd2 if needed, then e3 and Be2.",
+        "them": "Black will play ...Nf6 and ...d5."
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "portuguese-opening-black",
+  "title": "Portuguese Opening: 1.e4 e5 2.Bb5 (as Black)",
+  "opening": "Portuguese Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White puts the bishop on b5 before any knight. We hit e4 with ...Nf6 and develop with ...c6 or ...Bc5. White has nothing to attack on b5, so the bishop is often wasting time.",
+    "suits": "Players who want a clear answer to 2.Bb5.",
+    "keyIdeas": [
+      "Hit e4 with ...Nf6.",
+      "...c6 kicks the b5 bishop and prepares ...d5.",
+      "Develop and castle; White's bishop has no target."
+    ]
+  },
+  "lines": [
+    {
+      "id": "portuguese",
+      "title": "2.Bb5 c6 (Portuguese)",
+      "kind": "main",
+      "opening": "Portuguese Opening",
+      "intro": "White plays 2.Bb5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "The Portuguese Opening. White's bishop comes out early."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: chase the bishop with tempo.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Be2",
+          "text": "The bishop steps back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...Bd6 and ...O-O. We have the center.",
+        "them": "White will play exd5 and d4."
+      }
+    },
+    {
+      "id": "portuguese-miguel",
+      "title": "2.Bb5 Bc5 3.b4 (Miguel Gambit)",
+      "kind": "variation",
+      "opening": "Portuguese Opening: Miguel Gambit",
+      "intro": "White offers the b-pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "The Portuguese Opening. White's bishop comes out early."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to c5."
+        },
+        {
+          "san": "b4",
+          "text": "The Miguel Gambit. White offers the b-pawn."
+        },
+        {
+          "san": "Bxb4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the b4 pawn."
+        },
+        {
+          "san": "Bb2",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4. If Bxe5, we castle and play ...Re8.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O and ...c6. We are a pawn up.",
+        "them": "White will play Bxe5 and Nf3."
+      }
+    },
+    {
+      "id": "portuguese-gambit",
+      "title": "2.Bb5 Nf6 3.d4 (Portuguese Gambit)",
+      "kind": "variation",
+      "opening": "Portuguese Opening: Portuguese Gambit",
+      "intro": "White pushes d4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "The Portuguese Opening. White's bishop comes out early."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "d4",
+          "text": "The Portuguese Gambit. White hits e5."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: take.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "e5",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump to the center.",
+          "hint": "Jump your knight to e4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc5 and ...Nc6. Keep the extra pawn.",
+        "them": "White will play Qxd4 and Nf3."
+      }
+    }
+  ]
+}

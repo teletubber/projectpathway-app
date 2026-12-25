@@ -1,0 +1,209 @@
+{
+  "id": "blumenfeld-countergambit",
+  "title": "Blumenfeld Countergambit (as Black)",
+  "opening": "Blumenfeld Countergambit",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "After 1.d4 Nf6 2.c4 e6 3.Nf3 c5 4.d5, we offer the b-pawn with 4...b5. If White takes, we build a big center with ...e6 and ...d5. It is a fighting gambit; the engine gives White an edge, but Black gets active play.",
+    "suits": "Players who like gambits and big pawn centers.",
+    "keyIdeas": [
+      "Hit White's d5 pawn with ...b5 and ...exd5.",
+      "If White takes on b5, build a center with ...fxe6 and ...d5.",
+      "Our bishops on d6 and b7 aim at White's king.",
+      "Against Bg5, break the pin with ...h6."
+    ]
+  },
+  "lines": [
+    {
+      "id": "blumenfeld",
+      "title": "1.d4 Nf6 2.c4 e6 3.Nf3 c5 4.d5 b5 (Blumenfeld)",
+      "kind": "main",
+      "opening": "Blumenfeld Countergambit: Spielmann Variation",
+      "intro": "A close cousin of the Benko. We give the b-pawn after ...e6. The engine likes White a bit.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Blumenfeld Countergambit. The idea: give the b-pawn to get a big center with ...exd5 and ...d5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "The Duz-Khotimirsky Variation. White pins our knight."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: swap in the center.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "cxd5",
+          "text": "White takes back."
+        },
+        {
+          "san": "h6",
+          "text": "The Spielmann Variation. The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxf6",
+          "text": "White takes our knight."
+        },
+        {
+          "san": "Qxf6",
+          "text": "The idea: take back with the queen. We have the two bishops.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen guards e4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: guard e5 and open the c8 bishop.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...a6, ...Nd7 and ...Be7.",
+        "them": "White will push e4 and a4."
+      }
+    },
+    {
+      "id": "blumenfeld-accepted",
+      "title": "Blumenfeld: 5.dxe6 fxe6 6.cxb5 d5 (Accepted)",
+      "kind": "variation",
+      "opening": "Blumenfeld Countergambit Accepted",
+      "intro": "White takes on e6, then on b5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "b5",
+          "text": "The Blumenfeld Countergambit.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "dxe6",
+          "text": "White takes on e6 first."
+        },
+        {
+          "san": "fxe6",
+          "text": "The idea: take back toward the center. Our pawns on e6 and c5 will support ...d5.",
+          "hint": "Take back with the f-pawn."
+        },
+        {
+          "san": "cxb5",
+          "text": "White takes the b-pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: build a big pawn center with d5, e6 and c5. This is what we gave the pawn for.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White opens the bishop."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and get ready to castle. Later ...e5 and ...e4 can push White back.",
+          "hint": "Develop your bishop to d6."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play ...Bb7, ...Nbd7 and ...e5.",
+        "them": "White will play b3, Bb2 and castle."
+      }
+    }
+  ]
+}

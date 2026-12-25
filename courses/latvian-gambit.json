@@ -1,0 +1,1883 @@
+{
+  "id": "latvian-gambit",
+  "title": "Latvian Gambit (beat it as White)",
+  "opening": "Latvian Gambit",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Latvian Gambit is 1.e4 e5 2.Nf3 f5, played by Black. It is very risky for Black. This course shows how to beat it as White: take on e5, keep the knight safe and use Black's weak king.",
+    "suits": "Players who meet the Latvian Gambit online and want a simple way to punish it.",
+    "keyIdeas": [
+      "Take on e5 with the knight.",
+      "If Black kicks the knight with ...d6 or ...Nc6, check on h5 first.",
+      "Against ...Qf6, retreat to c4 and develop with Nc3 and d3.",
+      "Open lines: Black's king is stuck in the middle."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3...Qf6 4.Nc4",
+      "kind": "main",
+      "opening": "Latvian Gambit Accepted: Foltys-Leonhardt Variation",
+      "intro": "The main line. We take e5, keep our knight safe, and end up a pawn ahead.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop and attack e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. Black attacks e4 and ignores the threat to e5. It is risky: Stockfish rates it as close to losing for Black."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the free pawn. Our knight in the center also eyes f7 and g6, and Black's king is now weak on the e8-h5 diagonal.",
+          "hint": "Take the e5 pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f7"
+            },
+            {
+              "from": "e5",
+              "to": "g6"
+            }
+          ]
+        },
+        {
+          "san": "Qf6",
+          "text": "Black attacks our knight and supports ...fxe4."
+        },
+        {
+          "san": "Nc4",
+          "text": "The idea: the knight steps back to a safe square and can go to e3, where it blocks the e-file and watches d5 and f5.",
+          "hint": "Retreat your knight to a safe square.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "e3"
+            }
+          ]
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nc3",
+          "text": "We develop with an attack on e4.",
+          "hint": "Develop your knight with an attack on e4.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qg6",
+          "text": "Black defends e4 and eyes g2."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: open lines towards Black's king and attack e4 again.",
+          "hint": "Attack e4 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "dxe4",
+          "text": "We take the pawn. We are a pawn up and Black's king is stuck in the middle.",
+          "hint": "Take the e4 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, Bd2 and castle. Black's king is weak, so open lines.",
+        "them": "Black will try ...Nf6 and ...O-O."
+      }
+    },
+    {
+      "id": "d6",
+      "title": "Black kicks the knight: 3...d6?",
+      "kind": "variation",
+      "opening": "Latvian Gambit",
+      "intro": "After 3...d6 the check on h5 wins material.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop and attack e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. Black attacks e4 and ignores the threat to e5. It is risky: Stockfish rates it as close to losing for Black."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the free pawn. Our knight in the center also eyes f7 and g6, and Black's king is now weak on the e8-h5 diagonal.",
+          "hint": "Take the e5 pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f7"
+            },
+            {
+              "from": "e5",
+              "to": "g6"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "The mistake: Black kicks our knight, but opens the e8-h5 diagonal."
+        },
+        {
+          "san": "Qh5+",
+          "text": "The idea: check on the diagonal. If ...g6, our knight takes g6.",
+          "hint": "Check Black's king with your queen.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Nxg6",
+          "text": "We take on g6. If ...hxg6, our queen takes the h8 rook.",
+          "hint": "Take the g6 pawn with your knight.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black attacks our queen."
+        },
+        {
+          "san": "Qh4",
+          "text": "The queen steps back but keeps the knight protected.",
+          "hint": "Move your queen back while protecting the knight.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Rg8",
+          "text": "Black attacks our knight."
+        }
+      ],
+      "plans": {
+        "us": "Take the f8 bishop with Nxf8 or bring the knight back with Ne5. We are winning.",
+        "them": "Black is lost."
+      }
+    },
+    {
+      "id": "nc6",
+      "title": "Black plays 3...Nc6",
+      "kind": "variation",
+      "opening": "Latvian Gambit: Fraser Defense",
+      "intro": "Against 3...Nc6 we check on h5 and grab the g6 pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop and attack e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. Black attacks e4 and ignores the threat to e5. It is risky: Stockfish rates it as close to losing for Black."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the free pawn. Our knight in the center also eyes f7 and g6, and Black's king is now weak on the e8-h5 diagonal.",
+          "hint": "Take the e5 pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f7"
+            },
+            {
+              "from": "e5",
+              "to": "g6"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black challenges our knight."
+        },
+        {
+          "san": "Qh5+",
+          "text": "The idea: check first. Black's king is weak on the diagonal.",
+          "hint": "Check Black's king with your queen.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Nxg6",
+          "text": "We take on g6.",
+          "hint": "Take the g6 pawn with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black attacks our queen."
+        },
+        {
+          "san": "Qh4",
+          "text": "The queen steps back and protects the knight.",
+          "hint": "Move your queen back while protecting the knight."
+        }
+      ],
+      "plans": {
+        "us": "Bring the knight back to safety and take on f5. We are two pawns up.",
+        "them": "Black has some development, but no compensation."
+      }
+    },
+    {
+      "id": "greco",
+      "title": "3...Qe7 4.Qh5+ (Greco)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Latvian Gambit: Greco Variation",
+      "intro": "Black's queen goes to e7.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Qe7",
+          "text": "The Greco Variation. Black's queen hits the e5 knight and e4."
+        },
+        {
+          "san": "Qh5+",
+          "text": "The idea: check first. Black's king side is wide open.",
+          "hint": "Check with your queen on h5."
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Nxg6",
+          "text": "The idea: take g6. Our knight hits the h8 rook.",
+          "hint": "Take the g6 pawn with your knight."
+        },
+        {
+          "san": "Qxe4+",
+          "text": "Black grabs e4 with check."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: block the check.",
+          "hint": "Block with your bishop on e2."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our queen."
+        },
+        {
+          "san": "Qh3",
+          "text": "The idea: step back and keep the g6 knight guarded.",
+          "hint": "Move your queen to h3."
+        }
+      ],
+      "plans": {
+        "us": "Take the h8 rook next. We are winning material.",
+        "them": "Black will play ...hxg6 and ...Qxg2 and hope for an attack."
+      }
+    },
+    {
+      "id": "corkscrew",
+      "title": "3...Nf6 4.Bc4 fxe4 5.Nf7 (Corkscrew Gambit)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Latvian Gambit: Corkscrew Gambit",
+      "intro": "Black develops with ...Nf6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and lets the e5 knight live."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at g8 and f7.",
+          "hint": "Develop your bishop to c4."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes e4."
+        },
+        {
+          "san": "Nf7",
+          "text": "The idea: fork the queen and the h8 rook.",
+          "hint": "Jump your knight to f7."
+        },
+        {
+          "san": "Qe7",
+          "text": "The queen steps away."
+        },
+        {
+          "san": "Nxh8",
+          "text": "The idea: take the rook.",
+          "hint": "Take the h8 rook."
+        },
+        {
+          "san": "d5",
+          "text": "The Corkscrew Gambit. Black hits our bishop."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: step back. We are a whole rook up.",
+          "hint": "Move your bishop back to e2."
+        }
+      ],
+      "plans": {
+        "us": "Play d4 and O-O. Then free the h8 knight or trade it.",
+        "them": "Black will play ...Nc6 and ...Be6 and try to trap the h8 knight."
+      }
+    },
+    {
+      "id": "nimzo-attack",
+      "title": "4.d4 d6 5.Nc4 fxe4 6.Ne3 (Nimzowitsch Attack)",
+      "kind": "variation",
+      "group": "Other ways after 3...Qf6",
+      "opening": "Latvian Gambit Accepted: Nimzowitsch Attack",
+      "intro": "We play 4.d4 instead.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Qf6",
+          "text": "Black's queen hits the e5 knight."
+        },
+        {
+          "san": "d4",
+          "text": "The Main Line. The idea: guard the knight with a pawn and take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black chases our knight."
+        },
+        {
+          "san": "Nc4",
+          "text": "The Bilguer Variation. The idea: step back to c4.",
+          "hint": "Move your knight back to c4."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes e4."
+        },
+        {
+          "san": "Ne3",
+          "text": "The Nimzowitsch Attack. The idea: the knight heads for d5.",
+          "hint": "Move your knight to e3."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: chase the c6 knight.",
+          "hint": "Push your d-pawn one more square."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Be2 and O-O. Win the e4 pawn.",
+        "them": "Black will play ...Ne5 and ...Qg6."
+      }
+    },
+    {
+      "id": "bronstein-attack",
+      "title": "6.Be2 (Bronstein Attack)",
+      "kind": "variation",
+      "group": "Other ways after 3...Qf6",
+      "opening": "Latvian Gambit Accepted: Bronstein Attack",
+      "intro": "We develop with Be2.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Qf6",
+          "text": "Black's queen hits the e5 knight."
+        },
+        {
+          "san": "d4",
+          "text": "The Main Line. The idea: guard the knight with a pawn and take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black chases our knight."
+        },
+        {
+          "san": "Nc4",
+          "text": "The Bilguer Variation. The idea: step back to c4.",
+          "hint": "Move your knight back to c4."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes e4."
+        },
+        {
+          "san": "Be2",
+          "text": "The Bronstein Attack. The idea: develop and castle.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: chase the c6 knight.",
+          "hint": "Push your d-pawn one more square."
+        },
+        {
+          "san": "Ne5",
+          "text": "The knight jumps to e5."
+        }
+      ],
+      "plans": {
+        "us": "Play O-O, Nc3 and f3. Open lines at Black's king.",
+        "them": "Black will play ...Nxc4 and ...Qg6."
+      }
+    },
+    {
+      "id": "foltys",
+      "title": "4.Nc4 fxe4 5.d3 (Foltys)",
+      "kind": "variation",
+      "group": "Other ways after 3...Qf6",
+      "opening": "Latvian Gambit Accepted: Foltys Variation",
+      "intro": "We open the center with d3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Qf6",
+          "text": "Black's queen hits the e5 knight."
+        },
+        {
+          "san": "Nc4"
+        },
+        {
+          "san": "fxe4"
+        },
+        {
+          "san": "d3",
+          "text": "The Foltys Variation. The idea: open the center at once.",
+          "hint": "Push your d-pawn one square.",
+          "engineNote": "Stockfish prefers 5.Ne3. 5.d3 is the named Foltys Variation and keeps an edge."
+        },
+        {
+          "san": "d5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "Ne3",
+          "text": "The idea: hit d5.",
+          "hint": "Move your knight to e3."
+        },
+        {
+          "san": "Be6",
+          "text": "Black guards d5."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take.",
+          "hint": "Take on e4 with your d-pawn."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes back."
+        }
+      ],
+      "plans": {
+        "us": "Play Qh5+ to swap queens, then Nc3 and Bd2. Black's e4 pawn is weak.",
+        "them": "Black will play ...Nc6 and ...O-O-O."
+      }
+    },
+    {
+      "id": "mayet-morgado",
+      "title": "3.Bc4 Nf6 (Morgado)",
+      "kind": "variation",
+      "group": "Another way: 3.Bc4 (Mayet Attack)",
+      "opening": "Latvian Gambit: Mayet Attack, Morgado Defense",
+      "intro": "Black develops with ...Nf6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Bc4",
+          "text": "The Mayet Attack. The idea: aim at g8 and f7 before taking anything.",
+          "hint": "Develop your bishop to c4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Morgado Defense. Black develops."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take e5.",
+          "hint": "Take the e5 pawn with your knight."
+        },
+        {
+          "san": "Qe7",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: guard the knight.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits the knight again."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Bf4 and Nc3. Black's king is stuck.",
+        "them": "Black will play ...fxe4 and ...d5."
+      }
+    },
+    {
+      "id": "mayet-strautins",
+      "title": "3.Bc4 b5 (Strautins Gambit)",
+      "kind": "variation",
+      "group": "Another way: 3.Bc4 (Mayet Attack)",
+      "opening": "Latvian Gambit: Mayet Attack, Strautins Gambit",
+      "intro": "Black hits the bishop with ...b5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Bc4",
+          "text": "The Mayet Attack. The idea: aim at g8 and f7 before taking anything.",
+          "hint": "Develop your bishop to c4."
+        },
+        {
+          "san": "b5",
+          "text": "The Strautins Gambit. Black hits our bishop."
+        },
+        {
+          "san": "Bb3",
+          "text": "The idea: keep the bishop on the a2-g8 diagonal.",
+          "hint": "Move your bishop back to b3."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes e4."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: open lines.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play dxe4, O-O and Ng5.",
+        "them": "Black will play ...Nc6 and ...Nf6."
+      }
+    },
+    {
+      "id": "mayet-polerio",
+      "title": "3.Bc4 fxe4 4.Nxe5 d5 (Polerio-Svedenborg)",
+      "kind": "variation",
+      "group": "Another way: 3.Bc4 (Mayet Attack)",
+      "opening": "Latvian Gambit: Mayet Attack, Polerio-Svedenborg Variation",
+      "intro": "Black hits the bishop with ...d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Bc4",
+          "text": "The Mayet Attack. The idea: aim at g8 and f7 before taking anything.",
+          "hint": "Develop your bishop to c4."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes e4."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take back a pawn. The knight hits f7.",
+          "hint": "Take the e5 pawn with your knight."
+        },
+        {
+          "san": "d5",
+          "text": "The Polerio-Svedenborg Variation. Black hits our bishop."
+        },
+        {
+          "san": "Qh5+",
+          "text": "The idea: check! Black's king side is open.",
+          "hint": "Check with your queen on h5."
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Nxg6",
+          "text": "The idea: take g6.",
+          "hint": "Take the g6 pawn with your knight."
+        },
+        {
+          "san": "hxg6",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxh8",
+          "text": "The idea: take the rook.",
+          "hint": "Take the h8 rook."
+        }
+      ],
+      "plans": {
+        "us": "Play Bb3 and d3. We are an exchange up.",
+        "them": "Black will play ...Kf7 and ...Be6."
+      }
+    },
+    {
+      "id": "mayet-corkscrew",
+      "title": "3.Bc4 fxe4 4.Nxe5 Nf6 (Corkscrew Countergambit)",
+      "kind": "variation",
+      "group": "Another way: 3.Bc4 (Mayet Attack)",
+      "opening": "Latvian Gambit: Corkscrew Countergambit",
+      "intro": "Black develops with ...Nf6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Bc4",
+          "text": "The Mayet Attack. The idea: aim at g8 and f7 before taking anything.",
+          "hint": "Develop your bishop to c4."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes e4."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take back a pawn. The knight hits f7.",
+          "hint": "Take the e5 pawn with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Corkscrew Countergambit. Black develops."
+        },
+        {
+          "san": "Nf7",
+          "text": "The idea: fork the queen and the h8 rook.",
+          "hint": "Jump your knight to f7."
+        },
+        {
+          "san": "Qe7",
+          "text": "The queen steps away."
+        },
+        {
+          "san": "Nxh8",
+          "text": "The idea: take the rook.",
+          "hint": "Take the h8 rook."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: step back. We are a rook up.",
+          "hint": "Move your bishop back to e2."
+        }
+      ],
+      "plans": {
+        "us": "Play d4 and O-O.",
+        "them": "Black will play ...Nc6 and ...Be6."
+      }
+    },
+    {
+      "id": "trap-exd3",
+      "title": "Trap: 6...exd3?? 7.Bxd3",
+      "kind": "trap",
+      "trapFor": "us",
+      "opening": "Latvian Gambit Accepted: Foltys-Leonhardt Variation",
+      "intro": "Opening the center when your king is weak is fatal.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop and attack e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. Black attacks e4 and ignores the threat to e5. It is risky: Stockfish rates it as close to losing for Black."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the free pawn. Our knight in the center also eyes f7 and g6, and Black's king is now weak on the e8-h5 diagonal.",
+          "hint": "Take the e5 pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f7"
+            },
+            {
+              "from": "e5",
+              "to": "g6"
+            }
+          ]
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "Nc4"
+        },
+        {
+          "san": "fxe4"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Qg6"
+        },
+        {
+          "san": "d3"
+        },
+        {
+          "san": "exd3",
+          "text": "The mistake: Black takes on d3 and opens lines."
+        },
+        {
+          "san": "Bxd3",
+          "text": "We take back with a developing move and attack Black's queen.",
+          "hint": "Take back with your bishop and hit the queen.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "g6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Re1+. Black's king can't hide.",
+        "them": "Black is lost."
+      }
+    },
+    {
+      "id": "z-bronw",
+      "title": "3.Nxe5 Qf6 4.d4 d6 5.Nc4 fxe4 6.Qh5+ g6 7.Qe2 (Bronstein Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit Accepted: Bronstein Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Nxe5",
+          "text": "Take the pawn.",
+          "hint": "Take the e-pawn.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qf6",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "d4",
+          "text": "Guard it.",
+          "hint": "Guard the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black asks."
+        },
+        {
+          "san": "Nc4",
+          "text": "Step back.",
+          "hint": "Step back to a good square.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "e3"
+            }
+          ]
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qh5+",
+          "text": "Check to loosen the king side.",
+          "hint": "Give a check that weakens the king side.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "e8"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Qe2",
+          "text": "Pin and hit e4.",
+          "hint": "Hit e4 with the queen.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qxd4",
+          "text": "Black can grab d4."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop and hit e4.",
+          "hint": "Develop and hit e4.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win e4 with Be3 and long castling.",
+        "them": "Black has a pawn and must catch up in development."
+      }
+    },
+    {
+      "id": "z-acc",
+      "title": "3.exf5 (Latvian Gambit Accepted)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit Accepted",
+      "intro": "A simple way to be better.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "exf5",
+          "text": "Take the f-pawn.",
+          "hint": "Take the f-pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops. 3...e4 is met by Ne5."
+        },
+        {
+          "san": "d4",
+          "text": "Open the center while Black's king is weak.",
+          "hint": "Open the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Take back.",
+          "hint": "Take back with the knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop.",
+          "hint": "Develop your other knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold f5 with Be2 or Bd3 and castle.",
+        "them": "Black tries to win f5 back."
+      }
+    },
+    {
+      "id": "z-beht",
+      "title": "3.Bc4 fxe4 4.Nxe5 Qg5 5.Nf7 Qxg2 6.Rf1 d5 7.Nxh8 (Behting)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Behting Variation",
+      "intro": "Very wild. 3.Nxe5 is the safer choice.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Bc4",
+          "text": "Aim at f7.",
+          "hint": "Develop toward f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Hit f7.",
+          "hint": "Take and hit f7.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Qg5",
+          "text": "Black hits e5 and g2."
+        },
+        {
+          "san": "Nf7",
+          "text": "Fork queen and rook.",
+          "hint": "Fork two big pieces.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "g5"
+            },
+            {
+              "from": "f7",
+              "to": "h8"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Qxg2",
+          "text": "Black counterattacks."
+        },
+        {
+          "san": "Rf1",
+          "text": "Guard.",
+          "hint": "Save the rook.",
+          "arrows": [
+            {
+              "from": "f1",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black shuts out our bishop."
+        },
+        {
+          "san": "Nxh8",
+          "text": "Take the rook.",
+          "hint": "Take the rook.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops with attack."
+        },
+        {
+          "san": "Be2",
+          "text": "Get the king ready to be safe.",
+          "hint": "Bring the bishop back to guard.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "h5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play d3 and get the king to safety.",
+        "them": "Black attacks with ...Bh3 and ...Bc5."
+      }
+    },
+    {
+      "id": "z-poison",
+      "title": "3.Bc4 fxe4 4.Nxe5 Qg5 5.d4 Qxg2 (Poisoned Pawn)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Mayet Attack, Poisoned Pawn Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "fxe4"
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Qg5"
+        },
+        {
+          "san": "d4",
+          "text": "Open the c1 bishop onto the queen.",
+          "hint": "Open your bishop onto the queen.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Qxg2",
+          "text": "Black grabs a pawn."
+        },
+        {
+          "san": "Qh5+",
+          "text": "Check.",
+          "hint": "Give a check on the open diagonal.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "e8"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Bf7+",
+          "text": "Drive the king out.",
+          "hint": "Give a check that stops castling.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "e8"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "Black steps aside."
+        },
+        {
+          "san": "Bxg6",
+          "text": "Open the king side.",
+          "hint": "Take g6 and threaten the queen's path.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "g6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Attack with Bg5+ and Nc3.",
+        "them": "Black takes h1 with check."
+      }
+    },
+    {
+      "id": "z-clam",
+      "title": "2...Nc6 3.d3 f5 4.exf5 (Clam Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Clam Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops first."
+        },
+        {
+          "san": "d3",
+          "text": "A quiet move.",
+          "hint": "Support e4 quietly.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "Black strikes."
+        },
+        {
+          "san": "exf5",
+          "text": "Take.",
+          "hint": "Take the f-pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "Hit e5 at once.",
+          "hint": "Hit e5 at once.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "Black pushes."
+        },
+        {
+          "san": "Ne5",
+          "text": "Jump in.",
+          "hint": "Jump into the center.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold f5 with g4 or Bf4.",
+        "them": "Black takes f5 and develops."
+      }
+    },
+    {
+      "id": "z-diep",
+      "title": "3.c4 (Diepstraten Countergambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Diepstraten Countergambit",
+      "intro": "3.Nxe5 is stronger.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "c4",
+          "text": "Leave the pawns and take d5.",
+          "hint": "Take control of d5.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "Open the center.",
+          "hint": "Open the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Take back.",
+          "hint": "Take back with the knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take f5 and develop fast.",
+        "them": "Black checks on b4 and castles."
+      }
+    },
+    {
+      "id": "z-lobst",
+      "title": "3.g4? (Lobster Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Lobster Gambit",
+      "intro": "A joke. Don't answer one gambit with a worse one.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "g4",
+          "text": "Attack f5 from the wrong side.",
+          "hint": "Attack f5 with the g-pawn.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Take.",
+          "hint": "Take the e-pawn.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black asks."
+        },
+        {
+          "san": "Nc4",
+          "text": "Step back.",
+          "hint": "Step back to safety.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "e3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold on with Bg2 and Nc3.",
+        "them": "Black takes the center with ...d5."
+      }
+    },
+    {
+      "id": "z-mason",
+      "title": "3.d4 (Mason Countergambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Mason Countergambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "d4",
+          "text": "Open the center at once.",
+          "hint": "Open the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Take.",
+          "hint": "Take the e-pawn.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bc4",
+          "text": "Aim at f7.",
+          "hint": "Develop toward f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Be2",
+          "text": "Keep the bishop.",
+          "hint": "Keep the bishop.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "h5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and hit e4 with f3 and c4.",
+        "them": "Black develops with ...Bd6."
+      }
+    },
+    {
+      "id": "z-mlot",
+      "title": "3.Nc3 (Mlotkowski)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Mlotkowski Variation",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "Nc3",
+          "text": "Simply develop.",
+          "hint": "Develop your other knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "exf5",
+          "text": "Take now.",
+          "hint": "Take the f-pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "Open the center.",
+          "hint": "Open the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle long or play Bb5 with strong play.",
+        "them": "Black tries to win f5 back."
+      }
+    },
+    {
+      "id": "z-senl",
+      "title": "3.b4? (Senechaud Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Senechaud Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "b4",
+          "text": "A wing move that ignores the center.",
+          "hint": "Push the b-pawn.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "b5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Take.",
+          "hint": "Take the e-pawn.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c3",
+          "text": "Guard b4 and support d4.",
+          "hint": "Guard b4 with a pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b4"
+            },
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and hit the center.",
+        "them": "Black plays ...d6 and is better."
+      }
+    }
+  ]
+}

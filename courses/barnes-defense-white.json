@@ -1,0 +1,182 @@
+{
+  "id": "barnes-defense-white",
+  "title": "Barnes Defense: 1...f6 (as White)",
+  "opening": "Barnes Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...f6 takes away the knight's best square and weakens Black's king. We take the center and develop. Watch for Qh5+ tricks along the open diagonal to e8.",
+    "suits": "Anyone who wants to punish a weakening first move.",
+    "keyIdeas": [
+      "Take the center with e4 and d4.",
+      "1...f6 opens the e8-h5 diagonal: Qh5+ can be a strong check.",
+      "If Black also plays ...g5, Qh5 is mate.",
+      "Develop fast and castle."
+    ]
+  },
+  "lines": [
+    {
+      "id": "barnes-def-d5",
+      "title": "1...f6 2.d4 d5 3.exd5 Qxd5 4.Nc3",
+      "kind": "main",
+      "opening": "Barnes Defense",
+      "intro": "Black hits the center with ...d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "f6",
+          "text": "The Barnes Defense. A weakening move."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4 a move late."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn. Black must spend a queen move to win it back.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop with a threat to the queen. This is why an early queen move is bad.",
+          "hint": "Develop your knight to c3 and hit the queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qa5",
+          "text": "The queen steps aside to a5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop the other knight. We are two moves ahead in development.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 or Bd3, O-O and Re1. We are ahead in development.",
+        "them": "Black will play ...e5 and ...Nc6."
+      }
+    },
+    {
+      "id": "barnes",
+      "title": "1...f6 2.d4 e6 (Barnes)",
+      "kind": "variation",
+      "opening": "Barnes Defense",
+      "intro": "Black plays 1...f6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "f6",
+          "text": "The Barnes Defense. It weakens Black's king."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the f8 bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your knight to c3."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins the knight."
+        },
+        {
+          "san": "Qg4",
+          "text": "The idea: hit g7 and e6. Black's king side is weak.",
+          "hint": "Move your queen to g4."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd2, Nge2 and O-O-O.",
+        "them": "Black will play ...Qe7 and ...Nc6."
+      }
+    },
+    {
+      "id": "barnes-def-mate",
+      "title": "1...f6 2.d4 g5?? 3.Qh5# (mate)",
+      "kind": "trap",
+      "trapFor": "us",
+      "opening": "Barnes Defense",
+      "intro": "Black pushes both kingside pawns. This is the fastest mate for White.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "f6",
+          "text": "The Barnes Defense."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the whole center with two pawns.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g5",
+          "text": "A big mistake. The diagonal to Black's king is wide open."
+        },
+        {
+          "san": "Qh5#",
+          "text": "The idea: checkmate. The queen checks along the open diagonal and the king has no square.",
+          "hint": "Move your queen to h5. It's mate.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Game over.",
+        "them": "Black should never play ...f6 and ...g5 together."
+      }
+    }
+  ]
+}

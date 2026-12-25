@@ -1,0 +1,571 @@
+{
+  "id": "ware-opening-black",
+  "title": "Ware Opening: 1.a4 (as Black)",
+  "opening": "Ware Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1.a4 does nothing for the center. We take it with ...e5 and ...Nf6 and develop. If White pushes e4 later, we have an easy game.",
+    "suits": "Players who want a simple answer to 1.a4.",
+    "keyIdeas": [
+      "Answer a rare first move by taking the center with ...d5 or ...e5.",
+      "Develop knights and bishops, then castle.",
+      "Don't copy odd moves: play normal chess and you get a good game.",
+      "Watch out for Ra3 tricks: a rook on a3 can be hit by our f8 bishop."
+    ]
+  },
+  "lines": [
+    {
+      "id": "ware",
+      "title": "1.a4 e5 2.e4 Nf6 3.Nc3 Bb4",
+      "kind": "main",
+      "opening": "Ware Opening",
+      "intro": "Against 1.a4 we take the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "a4",
+          "text": "The Ware Opening."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center with a pawn.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center too."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the knight that guards e4.",
+          "hint": "Develop your bishop to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...d6 or ...d5.",
+        "them": "White will play Nd5 or Bd3."
+      }
+    },
+    {
+      "id": "ware-d4",
+      "title": "1.a4 d5 2.d4 Nf6 3.Nf3 Bf5",
+      "kind": "variation",
+      "opening": "Ware Opening",
+      "intro": "White plays d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "a4",
+          "text": "The Ware Opening."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: bring the bishop out before playing ...e6.",
+          "hint": "Develop your bishop to f5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6, ...Bd6 and ...O-O.",
+        "them": "White will play e3 and c4."
+      }
+    },
+    {
+      "id": "ware-ra3",
+      "title": "1.a4 e5 2.Ra3?? Bxa3 (Meadow Hay Trap)",
+      "kind": "trap",
+      "trapFor": "us",
+      "opening": "Ware Opening: Meadow Hay Trap",
+      "intro": "White's rook walks onto our bishop's diagonal.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a4",
+          "text": "The Ware Opening."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take the center and open the way for our f8 bishop.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "a3"
+            }
+          ]
+        },
+        {
+          "san": "Ra3",
+          "text": "White brings the rook out early. It stands on our bishop's diagonal."
+        },
+        {
+          "san": "Bxa3",
+          "text": "The idea: take the rook for free.",
+          "hint": "Take the rook on a3 with your bishop.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "a3",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We are a rook for a bishop up. Develop and win.",
+        "them": "White can take the bishop back, but is still far behind."
+      }
+    },
+    {
+      "id": "z-cologne",
+      "title": "1.a4 b6 2.d4 d5 3.Nc3 Nd7 (Cologne Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Ware Opening: Cologne Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "a4"
+        },
+        {
+          "san": "b6",
+          "text": "Plan ...Bb7.",
+          "hint": "Prepare to fianchetto on the queenside.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "Stop e4.",
+          "hint": "Put a pawn in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and hits d5."
+        },
+        {
+          "san": "Nd7",
+          "text": "Offer the pawn.",
+          "hint": "Develop and let d5 hang.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "f6"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nxd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Bb7",
+          "text": "Hit the knight.",
+          "hint": "Develop and hit the knight.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White steps back."
+        },
+        {
+          "san": "Ngf6",
+          "text": "Develop and stop e4.",
+          "hint": "Develop and cover e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold e4 and play ...e6.",
+        "them": "White is a pawn up."
+      }
+    },
+    {
+      "id": "z-waregam",
+      "title": "1.a4 e5 2.a5 d5 3.e3 f5 4.a6 (Ware Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Ware Opening: Ware Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "a5",
+          "text": "White keeps pushing the edge pawn."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Put a second pawn in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White is modest."
+        },
+        {
+          "san": "f5",
+          "text": "Take even more.",
+          "hint": "Take more space with the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "White hits b7."
+        },
+        {
+          "san": "Nxa6",
+          "text": "Take it.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "b8",
+              "to": "a6"
+            }
+          ]
+        },
+        {
+          "san": "Bxa6",
+          "text": "White trades."
+        },
+        {
+          "san": "bxa6",
+          "text": "Take back.",
+          "hint": "Take back with the pawn.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "a6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use the big center and two bishops.",
+        "them": "White hits the weak a-pawns."
+      }
+    },
+    {
+      "id": "z-warew",
+      "title": "1.a4 b5 2.axb5 Bb7 (Wing Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Ware Opening: Wing Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "a4"
+        },
+        {
+          "san": "b5",
+          "text": "Offer a pawn for quick play.",
+          "hint": "Hit a4 with the b-pawn.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "a4"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "axb5",
+          "text": "White takes."
+        },
+        {
+          "san": "Bb7",
+          "text": "Take the long diagonal.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "a6",
+          "text": "Open the a-file, like the Benko Gambit.",
+          "hint": "Challenge the b5 pawn.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "bxa6",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxa6",
+          "text": "Take back and develop.",
+          "hint": "Take back with the knight.",
+          "arrows": [
+            {
+              "from": "b8",
+              "to": "a6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 and ...e6 and use the open files.",
+        "them": "White is a clean pawn up."
+      }
+    },
+    {
+      "id": "n-wocr",
+      "title": "1...e5 2.h4 (Crab)",
+      "kind": "variation",
+      "group": "White's other tries",
+      "opening": "Ware Opening: Crab Variation",
+      "intro": "Two rook pawns look like the claws of a crab. We take the center.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "h4",
+          "text": "White pushes the other rook pawn."
+        },
+        {
+          "san": "d5",
+          "text": "Take the whole center.",
+          "hint": "Take the center with a second pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White tries to block."
+        },
+        {
+          "san": "exd4",
+          "text": "Take.",
+          "hint": "Take the d-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and hit the queen.",
+          "hint": "Develop with gain of time.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qd1",
+          "text": "White goes home."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We are far ahead in development. Castle and attack.",
+        "them": "White tries to catch up."
+      }
+    },
+    {
+      "id": "n-wosy",
+      "title": "1...a5 (Symmetric)",
+      "kind": "variation",
+      "group": "White's other tries",
+      "opening": "Ware Opening: Symmetric Variation",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "a4"
+        },
+        {
+          "san": "a5",
+          "text": "Copy White.",
+          "hint": "Make the same move.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "Take our share.",
+          "hint": "Copy the center move too.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Guard it.",
+          "hint": "Develop and guard e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "White pins the knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Hit e4.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bc5",
+          "text": "Develop.",
+          "hint": "Bring out the bishop.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...d6. The b4 and b5 squares are open for both sides.",
+        "them": "White plays c3 and d4."
+      }
+    }
+  ]
+}

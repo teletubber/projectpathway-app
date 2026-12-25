@@ -1,0 +1,333 @@
+{
+  "id": "polish-defense",
+  "title": "Polish Defense (as Black)",
+  "opening": "Polish Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Polish Defense is 1.d4 b5. We grab space on the queenside and put a bishop on b7 to hit e4.",
+    "suits": "Players who want a rare, surprising set-up against 1.d4.",
+    "keyIdeas": [
+      "Put the bishop on b7 to hit e4.",
+      "If White takes on b5, take e4 back.",
+      "Hit d4 with ...c5.",
+      "Guard b5 with ...a6 if White plays calmly.",
+      "Castle when your pieces are out."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "2.e4 Bb7 3.Bd3 Nf6 4.Nd2 c5",
+      "kind": "main",
+      "group": "Main line: 2.e4 Bb7",
+      "opening": "Polish Defense",
+      "intro": "This is the main line. White guards e4 with Bd3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "b5",
+          "text": "The Polish Defense. The idea: grab space on the queenside and put the bishop on b7.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...b5 is the named Polish Defense: White keeps a small edge."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: hit e4. If White takes on b5, we take e4.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: hit e4 again.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nd2",
+          "text": "White guards e4 again."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop and get ready to castle.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7 and castle, then ...Nc6-b4.",
+        "them": "White will play Ngf3 and castle."
+      }
+    },
+    {
+      "id": "spassky",
+      "title": "3.Bxb5 Bxe4 4.Nf3 c6 5.Ba4 Qa5+ (Spassky Gambit Accepted)",
+      "kind": "variation",
+      "group": "Main line: 2.e4 Bb7",
+      "opening": "Polish Defense: Spassky Gambit Accepted",
+      "intro": "White takes on b5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "b5",
+          "text": "The Polish Defense. The idea: grab space on the queenside and put the bishop on b7.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...b5 is the named Polish Defense: White keeps a small edge."
+        },
+        {
+          "san": "e4",
+          "text": "White builds a big center."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: hit e4. If White takes on b5, we take e4.",
+          "hint": "Develop your bishop to b7.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bxb5",
+          "text": "White takes b5."
+        },
+        {
+          "san": "Bxe4",
+          "text": "The idea: take e4 back. Material is level.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: chase the bishop.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b5"
+            }
+          ]
+        },
+        {
+          "san": "Ba4",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "Qa5+",
+          "text": "The idea: check, so White must block.",
+          "hint": "Give a check with your queen on a5."
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Bxf3",
+          "text": "The idea: take the knight so White's pawns get worse.",
+          "hint": "Take on f3."
+        },
+        {
+          "san": "Qxf3",
+          "text": "White takes back."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...Bb4 and castle.",
+        "them": "White will play Bd2 and O-O-O."
+      }
+    },
+    {
+      "id": "nf3",
+      "title": "2.Nf3 Bb7 3.e3 a6",
+      "kind": "variation",
+      "group": "White's other second moves",
+      "opening": "Polish Defense",
+      "intro": "White plays the calm 2.Nf3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "b5",
+          "text": "The Polish Defense. The idea: grab space on the queenside and put the bishop on b7.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...b5 is the named Polish Defense: White keeps a small edge."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: guard b5 so it is not a target.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...c5 and ...Be7, then castle.",
+        "them": "White will castle and play a4."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "2.c4 bxc4 3.e4 Ba6",
+      "kind": "variation",
+      "group": "White's other second moves",
+      "opening": "Polish Defense",
+      "intro": "White plays 2.c4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "b5",
+          "text": "The Polish Defense. The idea: grab space on the queenside and put the bishop on b7.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ],
+          "engineNote": "The engine prefers 1...d5 or 1...Nf6. 1...b5 is the named Polish Defense: White keeps a small edge."
+        },
+        {
+          "san": "c4",
+          "text": "White hits b5."
+        },
+        {
+          "san": "bxc4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "e4",
+          "text": "White builds the center."
+        },
+        {
+          "san": "Ba6",
+          "text": "The idea: guard the c4 pawn.",
+          "hint": "Develop your bishop to a6.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and ...c6. Hold c4 if you can.",
+        "them": "White will play Qa4 and Bxc4."
+      }
+    }
+  ]
+}

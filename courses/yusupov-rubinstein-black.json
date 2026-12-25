@@ -1,0 +1,364 @@
+{
+  "id": "yusupov-rubinstein-black",
+  "title": "Yusupov-Rubinstein System: 3.e3 (as Black)",
+  "opening": "Yusupov-Rubinstein System",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White plays 1.d4 Nf6 2.Nf3 e6 3.e3: a quiet set-up without c4 or Bg5. We put a bishop on b7, castle and take our share of the center with ...d5 or ...c5.",
+    "suits": "Everyone who plays ...Nf6 and ...e6 against 1.d4.",
+    "keyIdeas": [
+      "White's quiet play gives us time: develop freely.",
+      "Bishop to b7, watching e4.",
+      "Castle, then choose ...d5 or ...c5.",
+      "Stop White's e4 push, which is the whole point of Bd3 and Nbd2.",
+      "Once you are castled, ...Ne4 is a great square for a knight."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3...b6 4.Bd3 Bb7 5.O-O d5 6.b3 Bd6",
+      "kind": "main",
+      "group": "3...b6",
+      "opening": "Yusupov-Rubinstein System",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop a knight that stops e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop and control d5.",
+          "hint": "Open a bishop and control d5."
+        },
+        {
+          "san": "e3",
+          "text": "White plays quietly."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: our bishop goes to b7 to control e4.",
+          "hint": "Your light-squared bishop needs a diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White aims at our king side and e4."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: control e4.",
+          "hint": "Put it on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: stop e4 for good.",
+          "hint": "Stop e4 with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "White will put the bishop on b2."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: aim at h2, next to White's king.",
+          "hint": "Aim your bishop at White's king.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "h2"
+            }
+          ]
+        },
+        {
+          "san": "Bb2",
+          "text": "White's bishop looks at e5."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7 and ...Ne4, and break with ...c5.",
+        "them": "White jumps to e5 and plays c4."
+      }
+    },
+    {
+      "id": "nbd2",
+      "title": "4.Bd3 Bb7 5.Nbd2 c5 6.O-O Be7 7.c3 d5",
+      "kind": "variation",
+      "group": "3...b6",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "b6"
+        },
+        {
+          "san": "Bd3"
+        },
+        {
+          "san": "Bb7"
+        },
+        {
+          "san": "Nbd2",
+          "text": "White prepares e4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Hit the center from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: get ready to castle.",
+          "hint": "Clear the way to castle."
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: stop e4.",
+          "hint": "White is ready for e4. Stop it.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, play ...Nc6 or ...Nbd7 and ...Rc8.",
+        "them": "White jumps to e5 and plays f4."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "4.c4 Bb7 5.Bd3 Be7 6.O-O O-O 7.Nc3 d5",
+      "kind": "variation",
+      "group": "3...b6",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "b6"
+        },
+        {
+          "san": "c4",
+          "text": "White takes more space after all."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: control e4.",
+          "hint": "Put your bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: get ready to castle.",
+          "hint": "Clear the way to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Nc3",
+          "text": "White wants e4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: stop it.",
+          "hint": "Stop e4 with a pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 and ...Nbd7. Take back on d5 with the pawn if White swaps.",
+        "them": "White plays b3 and Bb2."
+      }
+    },
+    {
+      "id": "b3",
+      "title": "4.b3 Bb7 5.Bb2 Be7 6.Bd3 O-O 7.O-O d5",
+      "kind": "variation",
+      "group": "3...b6",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "b6"
+        },
+        {
+          "san": "b3",
+          "text": "White copies our set-up."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: control e4.",
+          "hint": "Put your bishop on the long diagonal."
+        },
+        {
+          "san": "Bb2",
+          "text": "White's bishop looks at e5."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: get ready to castle.",
+          "hint": "Clear the way to castle."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center and stop e4.",
+          "hint": "Take your share of the center, and stop e4."
+        },
+        {
+          "san": "Nbd2",
+          "text": "White prepares Ne5."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Hit the center from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Rc8.",
+        "them": "White plays Ne5 and f4 for a king-side attack."
+      }
+    }
+  ]
+}

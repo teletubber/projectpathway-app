@@ -1,0 +1,1171 @@
+{
+  "id": "nimzo-larsen-white",
+  "title": "Nimzo-Larsen Attack (as White)",
+  "opening": "Nimzo-Larsen Attack",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.b3 puts our bishop on b2, where it hits the whole long diagonal. This course covers 1...e5, 1...d5 and every other reply.",
+    "suits": "Players who like a quiet, flexible start and a long-range bishop.",
+    "keyIdeas": [
+      "Put the bishop on b2 and keep the long diagonal open.",
+      "Against 1...e5, pin the knight on c6 with Bb5 and hit e5.",
+      "Watch for tricks on h8: if Black's knight leaves f6 and g7 is empty, Bxh8 wins a rook.",
+      "Play e3, Nf3, Be2 and castle, then c4 or d4.",
+      "Take on f6 when it breaks up Black's pawns."
+    ]
+  },
+  "lines": [
+    {
+      "id": "modern",
+      "title": "1...e5 2.Bb2 Nc6 3.e3 d5 4.Bb5",
+      "kind": "main",
+      "group": "1...e5: Modern Variation",
+      "opening": "Nimzo-Larsen Attack: Modern Variation",
+      "intro": "Our main plan against 1...e5: pin the knight on c6 with Bb5 and hit e5 again and again.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center. This is the Modern Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5 at once.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop and get ready for Bb5.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the knight that guards e5.",
+          "hint": "Develop your bishop to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Bd6",
+          "text": "Black guards e5 again."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "f6",
+          "text": "Black guards e5 with a pawn."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Ne7",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5. Black's center gets in trouble.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play c4 and Nc3 to keep hitting the center.",
+        "them": "Black will push ...e4 and castle."
+      }
+    },
+    {
+      "id": "modern-c4",
+      "title": "3.c4 Nf6 4.e3 d5 5.cxd5",
+      "kind": "variation",
+      "group": "1...e5: Modern Variation",
+      "opening": "Nimzo-Larsen Attack: Modern Variation",
+      "intro": "We can play 3.c4, a Sicilian with colors reversed.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center. This is the Modern Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5 at once.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space, like an English.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: stop ...Bb4 and get ready for b4.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Qc2, Nf3 and Bb5.",
+        "them": "Black will play ...Bf5 and ...Bd6."
+      }
+    },
+    {
+      "id": "pachman-gambit",
+      "title": "3.f4? (Pachman Gambit)",
+      "kind": "variation",
+      "group": "1...e5: Modern Variation",
+      "opening": "Nimzo-Larsen Attack: Pachman Gambit",
+      "intro": "3.f4 is a wild gambit. Don't play it.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center. This is the Modern Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5 at once.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: offer a pawn to open the f-file. This is the Pachman Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "engineNote": "The engine rates 3.f4 as a big mistake. It's here so you know the name."
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: hit f4.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "fxe3",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: hit e3 to win a pawn back.",
+          "hint": "Move your queen to e2."
+        }
+      ],
+      "plans": {
+        "us": "Take on e3 and castle long. Hope for play on the long diagonal.",
+        "them": "Black will play ...Bc5 and ...d5 and keep the extra pawn."
+      }
+    },
+    {
+      "id": "classical",
+      "title": "1...d5 2.Bb2 c5 3.e3 Nf6 4.Nf3 e6 5.Be2",
+      "kind": "variation",
+      "group": "1...d5: Classical Variation",
+      "opening": "Nimzo-Larsen Attack: Classical Variation",
+      "intro": "Against 1...d5 we keep it calm: Bb2, e3, Nf3, Be2 and c4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center. This is the Classical Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take a share of the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play c4 or Nbd2 and Ne5.",
+        "them": "Black will castle and play ...b6 or ...Qc7."
+      }
+    },
+    {
+      "id": "graz",
+      "title": "1...d5 2.Ba3 (Graz Attack)",
+      "kind": "variation",
+      "group": "1...d5: Classical Variation",
+      "opening": "Nimzo-Larsen Attack: Graz Attack",
+      "intro": "2.Ba3 swaps the dark bishops at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center. This is the Classical Variation."
+        },
+        {
+          "san": "Ba3",
+          "text": "The idea: offer a swap of dark bishops so Black can't castle easily. This is the Graz Attack.",
+          "hint": "Develop your bishop to a3.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "f8"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center and lets us swap bishops."
+        },
+        {
+          "san": "Bxf8",
+          "text": "The idea: swap bishops.",
+          "hint": "Take on f8."
+        },
+        {
+          "san": "Kxf8",
+          "text": "Black takes back with the king and loses the right to castle."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit d5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2, Nf3 and O-O-O.",
+        "them": "Black will play ...Nf6 and ...Qe7."
+      }
+    },
+    {
+      "id": "indian",
+      "title": "1...Nf6 2.Bb2 c5 3.Nf3 Nc6 4.e3 g6 5.c4",
+      "kind": "variation",
+      "group": "1...Nf6, 1...c5, 1...f5 and other moves",
+      "opening": "Nimzo-Larsen Attack: Indian Variation",
+      "intro": "Against 1...Nf6 we develop calmly.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops. This is the Indian Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7 to fight ours."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space on d5.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play d4 or Nc3 and d3.",
+        "them": "Black will play ...d5 or ...b6."
+      }
+    },
+    {
+      "id": "spike",
+      "title": "2...g6 3.g4 Bg7 4.g5 (Spike Variation)",
+      "kind": "variation",
+      "group": "1...Nf6, 1...c5, 1...f5 and other moves",
+      "opening": "Nimzo-Larsen Attack: Spike Variation",
+      "intro": "The Spike: 3.g4 attacks at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops. This is the Indian Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to kick the knight on f6. This is the Spike Variation. The knight can't take on g4, because then Bxh8 wins the rook.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f6"
+            },
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black blocks the long diagonal so the rook is safe."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: kick the knight.",
+          "hint": "Push your g-pawn to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nh5",
+          "text": "The knight goes to the edge."
+        },
+        {
+          "san": "Bxg7",
+          "text": "The idea: swap bishops.",
+          "hint": "Take on g7."
+        },
+        {
+          "san": "Nxg7",
+          "text": "Black takes back."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2, Nc3 and h4.",
+        "them": "Black will play ...d5 and ...c6."
+      }
+    },
+    {
+      "id": "spike-nxg4",
+      "title": "3...Nxg4? 4.Bxh8",
+      "kind": "variation",
+      "group": "1...Nf6, 1...c5, 1...f5 and other moves",
+      "trapFor": "us",
+      "opening": "Nimzo-Larsen Attack: Spike Variation",
+      "intro": "A trap: Black takes on g4 and loses the rook.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops. This is the Indian Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to kick the knight on f6. This is the Spike Variation. The knight can't take on g4, because then Bxh8 wins the rook.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f6"
+            },
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nxg4",
+          "text": "Black takes the pawn, but forgets about the rook on h8."
+        },
+        {
+          "san": "Bxh8",
+          "text": "The idea: take the rook.",
+          "hint": "Take on h8.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "f6",
+          "text": "Black traps our bishop on h8."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g2."
+        },
+        {
+          "san": "Kf7",
+          "text": "Black's king hunts our bishop."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: get ready for h3 to chase the knight.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play h3, then Bxf6 if the bishop is trapped. We are a whole rook ahead before that.",
+        "them": "Black will win our bishop, but stay an exchange down."
+      }
+    },
+    {
+      "id": "spike-d6",
+      "title": "3...d6? 4.g5",
+      "kind": "variation",
+      "group": "1...Nf6, 1...c5, 1...f5 and other moves",
+      "trapFor": "us",
+      "opening": "Nimzo-Larsen Attack: Spike Variation",
+      "intro": "A trap: 3...d6 lets us win the knight.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops. This is the Indian Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: push the g-pawn to kick the knight on f6. This is the Spike Variation. The knight can't take on g4, because then Bxh8 wins the rook.",
+          "hint": "Push your g-pawn two squares.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f6"
+            },
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black plays a normal move, but the knight has no safe square."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: kick the knight. If it goes to h5 or d7, Bxh8 wins the rook.",
+          "hint": "Push your g-pawn to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nbd7",
+          "text": "Black gives up the knight."
+        },
+        {
+          "san": "gxf6",
+          "text": "The idea: take the knight.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "Nxf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Qd2 and O-O-O. We are a piece up.",
+        "them": "Black will play ...Bg7 and ...c6."
+      }
+    },
+    {
+      "id": "english",
+      "title": "1...c5 2.Bb2 Nf6 3.e3 g6 4.Bxf6",
+      "kind": "variation",
+      "group": "1...Nf6, 1...c5, 1...f5 and other moves",
+      "opening": "Nimzo-Larsen Attack: English Variation",
+      "intro": "Against 1...c5 we can take on f6 to break up Black's pawns.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space. This is the English Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "Bxf6",
+          "text": "The idea: take the knight to wreck Black's pawns.",
+          "hint": "Take on f6."
+        },
+        {
+          "san": "exf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play g3, Bg2 and Nge2. Black's doubled pawns are a long-term weakness.",
+        "them": "Black will play ...f5 and ...Nc6."
+      }
+    },
+    {
+      "id": "dutch",
+      "title": "1...f5 2.Bb2 Nf6 3.e3 e6 4.Be2",
+      "kind": "variation",
+      "group": "1...Nf6, 1...c5, 1...f5 and other moves",
+      "opening": "Nimzo-Larsen Attack: Dutch Variation",
+      "intro": "Against 1...f5 we develop and keep the long diagonal pointed at Black's king.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "f5",
+          "text": "Black plays a Dutch. This is the Dutch Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open the light bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play Nc3 and Qc2.",
+        "them": "Black will play ...d6 and ...Qe8."
+      }
+    },
+    {
+      "id": "ringelbach",
+      "title": "2...e6 3.e4 (Ringelbach Gambit)",
+      "kind": "variation",
+      "group": "1...Nf6, 1...c5, 1...f5 and other moves",
+      "opening": "Nimzo-Larsen Attack: Ringelbach Gambit",
+      "intro": "Black plays 2...e6, and we strike with 3.e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "f5",
+          "text": "Black plays a Dutch. This is the Dutch Variation."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: offer a pawn to open lines. This is the Ringelbach Gambit.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops instead of taking."
+        },
+        {
+          "san": "exf5",
+          "text": "The idea: take.",
+          "hint": "Take on f5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the knight.",
+          "hint": "Develop your bishop to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on e6, castle and play Re1.",
+        "them": "Black will play ...exf5 and ...Bd6."
+      }
+    },
+    {
+      "id": "polish",
+      "title": "1...b5 2.e4 Bb7 3.Bxb5",
+      "kind": "variation",
+      "group": "1...Nf6, 1...c5, 1...f5 and other moves",
+      "opening": "Nimzo-Larsen Attack: Polish Variation",
+      "intro": "Black plays 1...b5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "b5",
+          "text": "Black pushes the b-pawn. This is the Polish Variation."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Bb7",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Bxb5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on b5 with your bishop."
+        },
+        {
+          "san": "Bxe4",
+          "text": "Black takes on e4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play d4, Re1 and Nbd2 to chase the bishop.",
+        "them": "Black will play ...e6 and ...Be7."
+      }
+    },
+    {
+      "id": "symmetrical",
+      "title": "1...b6 2.e4",
+      "kind": "variation",
+      "group": "1...Nf6, 1...c5, 1...f5 and other moves",
+      "opening": "Nimzo-Larsen Attack: Symmetrical Variation",
+      "intro": "Black copies with 1...b6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "b3",
+          "text": "The idea: get ready to put the bishop on b2, where it hits the long diagonal. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "b6",
+          "text": "Black copies us. This is the Symmetrical Variation."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4, O-O and d3.",
+        "them": "Black will play ...e5 and ...Bd6."
+      }
+    },
+    {
+      "id": "nf3-sidelines-norfolk-c5",
+      "title": "1...d5 2.b3 c5 3.e4 (Norfolk Gambit)",
+      "kind": "variation",
+      "group": "Reached from other openings",
+      "opening": "Nimzo-Larsen Attack: Norfolk Gambit",
+      "intro": "We play the Norfolk Gambit with 3.e4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "The idea: develop a knight and keep our options open.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: get ready for Bb2. This is the Nimzo-Larsen Attack.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: offer a pawn to open lines. This is the Norfolk Gambit.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine prefers 3.Bb2 or 3.e3. 3.e4 is the named Norfolk Gambit."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: hit the pawn on e4.",
+          "hint": "Jump your knight to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take on e4 with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Bb2, Bb5 and O-O.",
+        "them": "Black will play ...f5 and ...e6."
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'self' blob:; script-src 'self' blob: 'wasm-unsafe-eval'" />
+    <title>ProjectPathway</title>
+    <style>
+      html, body { margin: 0; background: #1e1e24; }
+      .boot { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; font-family: system-ui, "Segoe UI", sans-serif; color: #e8e6e3; }
+      .boot-title { font-size: 28px; font-weight: 600; letter-spacing: 0.5px; }
+      .boot-text { font-size: 14px; color: #8f8b93; }
+      .boot-bar { width: 260px; height: 6px; border-radius: 3px; background: #2f2f3a; overflow: hidden; }
+      .boot-bar span { display: block; width: 40%; height: 100%; border-radius: 3px; background: #4a9168; animation: boot-slide 1.2s ease-in-out infinite; will-change: transform; }
+      @keyframes boot-slide { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Shown while the app and its opening library load; React replaces it. -->
+      <div class="boot" role="status" aria-live="polite">
+        <div class="boot-title">ProjectPathway</div>
+        <div class="boot-bar"><span></span></div>
+        <div class="boot-text">Loading the opening library…</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

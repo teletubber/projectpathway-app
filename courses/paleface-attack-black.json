@@ -1,0 +1,381 @@
+{
+  "id": "paleface-attack-black",
+  "title": "Paleface Attack: 1.d4 Nf6 2.f3 (as Black)",
+  "opening": "Paleface Attack",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "2.f3 wants to push e4 right away. We answer 2...d5. If White gives up a pawn with 3.e4, we take it and develop calmly. White's f3 takes the best square from the knight and weakens the king.",
+    "suits": "Everyone who answers 1.d4 with 1...Nf6.",
+    "keyIdeas": [
+      "Answer 2.f3 with 2...d5.",
+      "If White gives a pawn on e4, take it.",
+      "Then develop fast: ...g6, ...Bg7 and castle.",
+      "f3 took the g1 knight's best square. Hit the center with ...c5.",
+      "When you are a pawn up, swap pieces."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2...d5 3.e4 dxe4 4.Nc3 exf3 5.Nxf3 g6",
+      "kind": "main",
+      "group": "White gives a pawn: 3.e4",
+      "opening": "Paleface Attack",
+      "intro": "This is a Blackmar-Diemer Gambit. We are a pawn up and safe.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop a knight that stops e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "The Paleface: White insists on e4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: stop it again.",
+          "hint": "Stop e4 with a pawn too.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White plays it anyway and gives a pawn."
+        },
+        {
+          "san": "dxe4",
+          "text": "Take it.",
+          "hint": "A pawn is on offer."
+        },
+        {
+          "san": "Nc3",
+          "text": "White attacks e4."
+        },
+        {
+          "san": "exf3",
+          "text": "Take a second time. Now we are a pawn up.",
+          "hint": "Take again."
+        },
+        {
+          "san": "Nxf3",
+          "text": "White has quick development for the pawn."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: a bishop on g7 blunts White's attack and protects our king.",
+          "hint": "Build a safe home for your king."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: guard the king and hit d4.",
+          "hint": "Finish the fianchetto.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "We are safe and a pawn up.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 or ...c5, and swap pieces.",
+        "them": "White swings the queen to h4 and attacks."
+      }
+    },
+    {
+      "id": "fxe4",
+      "title": "3.e4 dxe4 4.fxe4 Nxe4",
+      "kind": "variation",
+      "group": "White gives a pawn: 3.e4",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "dxe4"
+        },
+        {
+          "san": "fxe4",
+          "text": "White takes back, but the pawn has no guard."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Just take it.",
+          "hint": "Is e4 guarded?"
+        }
+      ],
+      "plans": {
+        "us": "Go back to f6 or d6 when attacked, then develop.",
+        "them": "White gains some time with Nc3 or Bd3, but not enough for a pawn."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "3.c4 e6 4.Nc3 c5",
+      "kind": "variation",
+      "group": "White keeps the pawn",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "c4",
+          "text": "White attacks d5."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: support d5.",
+          "hint": "Support d5 and open a bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "White attacks d5 again."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. White's king side is behind because of f3.",
+          "hint": "White is slow on the king side. Open the center.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "cxd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take first, and hit the knight.",
+          "hint": "Take something with an attack.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qxd4",
+          "text": "White's queen comes out."
+        },
+        {
+          "san": "exd5",
+          "text": "Take back. Next ...Nc6 will hit the queen.",
+          "hint": "Take back and open your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 with gain of time, ...Be7 and castle.",
+        "them": "White pushes e4, but the king is still in the center."
+      }
+    },
+    {
+      "id": "nc3",
+      "title": "3.Nc3 c5 4.e4 e6 5.e5 Nfd7",
+      "kind": "variation",
+      "group": "White keeps the pawn",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nc3",
+          "text": "White supports e4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit the center first.",
+          "hint": "Hit d4 before White is ready.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White pushes."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: support d5. It's like a French Defense where White has spent a move on f3.",
+          "hint": "Support d5."
+        },
+        {
+          "san": "e5",
+          "text": "White gains space."
+        },
+        {
+          "san": "Nfd7",
+          "text": "The idea: step back and support ...c5.",
+          "hint": "Step back to a square that supports ...c5."
+        },
+        {
+          "san": "f4",
+          "text": "White supports e5. The f-pawn has now moved twice."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take on d4 with an attack on the knight.",
+          "hint": "Take with an attack.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nb5",
+          "text": "White wants d4 back and looks at d6."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard d4.",
+          "hint": "Develop, and guard your extra pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bc5 and ...a6, and keep up the pressure on White's center.",
+        "them": "White wins d4 back and develops."
+      }
+    },
+    {
+      "id": "bg5",
+      "title": "3.Bg5 c5 4.Bxf6 gxf6",
+      "kind": "variation",
+      "group": "White keeps the pawn",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "f3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Bg5",
+          "text": "White attacks the knight that stops e4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. b2 is weak now too.",
+          "hint": "The bishop left the queen side. Hit there.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bxf6",
+          "text": "White takes."
+        },
+        {
+          "san": "gxf6",
+          "text": "The idea: take toward the center and open the g-file.",
+          "hint": "Take back with the pawn that opens a file."
+        },
+        {
+          "san": "e3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and press d4.",
+          "hint": "Add pressure on d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qb6 against b2 and d4. We have two bishops.",
+        "them": "White develops slowly because f3 is in the way."
+      }
+    }
+  ]
+}

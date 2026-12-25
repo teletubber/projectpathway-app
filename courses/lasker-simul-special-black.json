@@ -1,0 +1,232 @@
+{
+  "id": "lasker-simul-special-black",
+  "title": "Lasker Simul Special: 1.g3 h5 (as Black)",
+  "opening": "Lasker Simul Special",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "Black answers 1.g3 with 1...h5, planning ...h4 to open the h-file. It is not best, but it isn't terrible either. White is only a little better.",
+    "suits": "Players who want an attacking surprise against 1.g3.",
+    "keyIdeas": [
+      "Threaten ...h4 to open the h-file.",
+      "Take the center with ...d5 as well.",
+      "If White stops ...h4, just develop.",
+      "Don't give up the h-pawn for nothing."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.Nf3 d5 3.d4 Nf6 4.Bg2 c6 5.O-O Bf5",
+      "kind": "main",
+      "opening": "Lasker Simul Special",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "White prepares Bg2."
+        },
+        {
+          "san": "h5",
+          "text": "The idea: open the h-file with ...h4.",
+          "hint": "Push the pawn at the far right.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "h4"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nf3",
+          "text": "White stops ...h4."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center instead.",
+          "hint": "The h-pawn is stopped, so play in the center."
+        },
+        {
+          "san": "d4",
+          "text": "White does the same."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "c6",
+          "text": "Blunt the g2 bishop.",
+          "hint": "Support d5 against the bishop.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles into our h-pawn."
+        },
+        {
+          "san": "Bf5",
+          "text": "Get the bishop out.",
+          "hint": "Bring the bishop out before ...e6.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "c2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6, ...Nbd7 and prepare ...h4.",
+        "them": "White hits the center with c4."
+      }
+    },
+    {
+      "id": "h4",
+      "title": "2.h4 e5 3.Bg2 d5",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3"
+        },
+        {
+          "san": "h5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "h4",
+          "text": "White stops the h-pawn for good."
+        },
+        {
+          "san": "e5",
+          "text": "Take the center. White's king side has holes.",
+          "hint": "Take the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "Take all of it.",
+          "hint": "Take the rest of the center."
+        },
+        {
+          "san": "d3",
+          "text": "White plays small."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Develop and support e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White attacks e5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your other knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7 and castle, or castle queen side.",
+        "them": "White hits the center with c4."
+      }
+    },
+    {
+      "id": "bg2",
+      "title": "2.Bg2 h4 3.d4 d5",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3"
+        },
+        {
+          "san": "h5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Bg2",
+          "text": "White ignores the plan."
+        },
+        {
+          "san": "h4",
+          "text": "Go on.",
+          "hint": "Continue with your plan.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "g3"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "Do the same.",
+          "hint": "Take your share of the center."
+        },
+        {
+          "san": "c4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "e6",
+          "text": "Hold it.",
+          "hint": "Support d5.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits the h-pawn."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: push past and annoy the bishop.",
+          "hint": "Don't open the file for White's rook. Push on.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Nf6 and ...c5. The h3 pawn bothers White's king.",
+        "them": "White attacks h3 and the center."
+      }
+    }
+  ]
+}

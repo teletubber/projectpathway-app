@@ -1,0 +1,397 @@
+{
+  "id": "elephant-gambit",
+  "title": "Elephant Gambit (beat it as White)",
+  "opening": "Elephant Gambit",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Elephant Gambit is 1.e4 e5 2.Nf3 d5, played by Black. It is dubious for Black. This course shows how to beat it as White: take on d5, attack e4 and keep the extra pawn.",
+    "suits": "Players who meet the Elephant Gambit online and want a simple way to punish it.",
+    "keyIdeas": [
+      "Take on d5.",
+      "Against ...e4, attack it with Qe2 and d3.",
+      "Against ...Qxd5, attack the queen with Nc3.",
+      "Develop with checks and keep the extra pawn."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3...e4 4.Qe2",
+      "kind": "main",
+      "opening": "Elephant Gambit: Paulsen Countergambit",
+      "intro": "The main line. We hold on to our extra pawn with the queen on e2.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop and attack e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "The Elephant Gambit. Black strikes in the center and ignores the threat to e5. Stockfish rates it as about a pawn worse for Black."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn. Black has to spend time getting it back.",
+          "hint": "Capture on d5."
+        },
+        {
+          "san": "e4",
+          "text": "Black kicks our knight."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: attack e4 with the queen, so Black can't take on d5 straight away.",
+          "hint": "Attack the e4 pawn with your queen.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black defends e4."
+        },
+        {
+          "san": "d3",
+          "text": "We attack e4 again and open our c1 bishop.",
+          "hint": "Attack e4 with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back on d5."
+        },
+        {
+          "san": "Nfd2",
+          "text": "The knight steps back and attacks e4 a third time.",
+          "hint": "Retreat your knight so it attacks e4.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "dxe4",
+          "text": "We win the e4 pawn. We are a pawn up.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "Qe5",
+          "text": "Black pins our e4 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and Nf3, then castle. Keep the extra pawn.",
+        "them": "Black will try ...O-O and ...Re8 to win e4 back."
+      }
+    },
+    {
+      "id": "bd6",
+      "title": "Black plays 3...Bd6",
+      "kind": "variation",
+      "opening": "Elephant Gambit: Maróczy Gambit",
+      "intro": "Black develops the bishop. We take the center and check.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop and attack e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "The Elephant Gambit. Black strikes in the center and ignores the threat to e5. Stockfish rates it as about a pawn worse for Black."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn. Black has to spend time getting it back.",
+          "hint": "Capture on d5."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black develops instead of taking back."
+        },
+        {
+          "san": "d4",
+          "text": "We take the center and stop ...e4 from being strong.",
+          "hint": "Push your d-pawn into the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "Black kicks our knight."
+        },
+        {
+          "san": "Ne5",
+          "text": "The knight jumps into the center.",
+          "hint": "Move your knight to the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bb5+",
+          "text": "The idea: check and develop. Black has to block.",
+          "hint": "Develop your bishop with check.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "dxc6",
+          "text": "We take.",
+          "hint": "Capture on c6."
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        }
+      ],
+      "plans": {
+        "us": "Move the bishop to a4 or c4 and castle. We are a pawn up.",
+        "them": "Black will play ...O-O and ...Qc7."
+      }
+    },
+    {
+      "id": "qxd5",
+      "title": "Black takes back: 3...Qxd5",
+      "kind": "variation",
+      "opening": "Elephant Gambit",
+      "intro": "If Black takes back with the queen, we gain time by attacking it.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "We take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "We develop and attack e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "The Elephant Gambit. Black strikes in the center and ignores the threat to e5. Stockfish rates it as about a pawn worse for Black."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take the pawn. Black has to spend time getting it back.",
+          "hint": "Capture on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "We develop with an attack on the queen.",
+          "hint": "Develop your knight with an attack on the queen.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qe6",
+          "text": "The queen steps away."
+        },
+        {
+          "san": "Bb5+",
+          "text": "We develop with check.",
+          "hint": "Develop your bishop with check."
+        },
+        {
+          "san": "c6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Ba4",
+          "text": "The bishop steps back but keeps the pin idea. We are ahead in development.",
+          "hint": "Move your bishop back along the diagonal."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Re1 to attack the queen on the e-file.",
+        "them": "Black's queen is exposed in the middle."
+      }
+    },
+    {
+      "id": "wasp",
+      "title": "2...d5 3.Nxe5 dxe4 4.Bc4 Qg5 (Wasp Variation)",
+      "kind": "variation",
+      "opening": "Elephant Gambit: Wasp Variation",
+      "intro": "Black's queen comes out to g5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: grab the e5 pawn. We are a pawn up, and f7 is a target.",
+          "hint": "Take the e5 pawn with your knight."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes back a pawn."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4."
+        },
+        {
+          "san": "Qg5",
+          "text": "The Wasp Variation. Black's queen hits e5 and g2."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: guard e5 and open the c1 bishop. We let g2 go for a big attack.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Qxg2",
+          "text": "Black takes g2 and hits the h1 rook."
+        },
+        {
+          "san": "Bxf7+",
+          "text": "The idea: check! Black's king must move.",
+          "hint": "Take on f7 with check."
+        },
+        {
+          "san": "Ke7",
+          "text": "The king steps up."
+        },
+        {
+          "san": "Rf1",
+          "text": "The idea: save the rook. Black's king is stuck in the middle.",
+          "hint": "Move your rook to f1."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4, Be3 and Qh5+. Hunt the king.",
+        "them": "Black will play ...Nf6 and ...Bh3 and try to hide the king."
+      }
+    }
+  ]
+}

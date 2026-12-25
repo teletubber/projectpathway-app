@@ -1,0 +1,130 @@
+{
+  "id": "canard-opening-black",
+  "title": "Canard Opening: 1.d4 Nf6 2.f4 (as Black)",
+  "opening": "Canard Opening",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White plays f4 early, a Stonewall-style move that leaves e4 and the e1-h4 diagonal weak. We take the center with ...d5, develop the bishop to f5, and aim at e4.",
+    "suits": "Players who face early f4 set-ups.",
+    "keyIdeas": [
+      "Take the center with ...d5.",
+      "Bring the bishop to f5 before ...e6.",
+      "Aim pieces at e4, the hole in White's camp."
+    ]
+  },
+  "lines": [
+    {
+      "id": "canard",
+      "title": "2.f4 d5 3.Nf3 Bf5 (Canard Opening)",
+      "kind": "main",
+      "opening": "Canard Opening",
+      "intro": "White plays 2.f4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White takes e5 under control, like a Dutch with colors reversed."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center. White's e4 square is now ours.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bf5",
+          "text": "The idea: develop the bishop outside the pawns.",
+          "hint": "Develop your bishop to f5."
+        },
+        {
+          "san": "e3",
+          "text": "White opens the f1 bishop."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open our bishop and get ready to castle.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5, ...Nc6 and ...Be7, then castle.",
+        "them": "White will play Bd3 and Ne5."
+      }
+    },
+    {
+      "id": "canard-g6",
+      "title": "2.f4 g6 3.Nf3 Bg7 4.e3 d6",
+      "kind": "variation",
+      "opening": "Canard Opening",
+      "intro": "We set up a King's Indian.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "White plays f4 early. This is the Canard."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to g7."
+        },
+        {
+          "san": "e3",
+          "text": "White opens the f1 bishop."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: get ready for ...e5 or ...c5.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O, ...c5 and ...Nc6.",
+        "them": "White will play Be2 and O-O."
+      }
+    }
+  ]
+}

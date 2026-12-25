@@ -1,0 +1,628 @@
+{
+  "id": "three-knights-opening",
+  "title": "Three Knights Opening: 1.e4 e5 2.Nf3 Nc6 3.Nc3 (as White)",
+  "opening": "Three Knights Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "We develop both knights before the bishops. If Black plays 3...Nf6 it becomes the Four Knights (see that course). Here we learn Black's other third moves: ...Bb4, ...g6, ...f5 and ...Bc5, and how to answer each in the center.",
+    "suits": "Players who like quick, natural development.",
+    "keyIdeas": [
+      "Develop knights before bishops.",
+      "Hit the center with d4 when Black is slow.",
+      "Against ...Bc5, the Nxe5 fork trick wins material.",
+      "Against ...f5, take the center and develop with tempo."
+    ]
+  },
+  "lines": [
+    {
+      "id": "bb4-3",
+      "title": "3...Bb4",
+      "kind": "main",
+      "opening": "Three Knights Opening: Schlechter Variation",
+      "intro": "Black pins first. We jump to d5 and win the bishop pair.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the other knight towards the center too. Simple, safe development: knights before bishops.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight first."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: jump to d5 and hit the bishop.",
+          "hint": "Jump your knight to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "b4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nxb4",
+          "text": "The idea: take the bishop. We have the bishop pair.",
+          "hint": "Take the b4 bishop."
+        },
+        {
+          "san": "Nxb4",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the e5 pawn.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "Qe7",
+          "text": "Black hits our knight and e4."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: guard the knight.",
+          "hint": "Guard the knight with your d-pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Black kicks the knight."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: kick the b4 knight first.",
+          "hint": "Kick the b4 knight with your a-pawn.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "b4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Then move the e5 knight to f3. We have the bishop pair.",
+        "them": "Black will win back e4."
+      }
+    },
+    {
+      "id": "g6-3",
+      "title": "3...g6",
+      "kind": "variation",
+      "opening": "Three Knights Opening: Steinitz Defense",
+      "intro": "Black fianchettoes. We open the center and kick the knight.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the other knight towards the center too. Simple, safe development: knights before bishops.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black fianchettoes."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 at once.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black fianchettoes."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: guard d4.",
+          "hint": "Develop your bishop to e3."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: swap. Black takes back away from the center.",
+          "hint": "Take the c6 knight."
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: kick the knight. It has to go back to g8.",
+          "hint": "Push your e-pawn to kick the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play f4, Bd4 and Qd2. Black is cramped.",
+        "them": "Black will try ...d6 to break our center."
+      }
+    },
+    {
+      "id": "steinitz-rosenthal",
+      "title": "3...g6 4.d4 exd4 5.Nd5 (Steinitz-Rosenthal)",
+      "kind": "variation",
+      "opening": "Three Knights Opening: Steinitz-Rosenthal Variation",
+      "intro": "A sharp knight jump against 3...g6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the other knight towards the center too. Simple, safe development: knights before bishops.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "g6",
+          "text": "Black fianchettoes."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: open the center before Black's bishop reaches g7.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nd5",
+          "text": "The Steinitz-Rosenthal Variation. The idea: jump to d5 to eye f6 and c7.",
+          "hint": "Jump your knight to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "f6",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 5.Nxd4, winning the pawn back at once. 5.Nd5 is the named line and keeps the game level."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black fianchettoes."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: hit the e7 and d8 squares. Black can't play ...Nge7 easily.",
+          "hint": "Develop your bishop to g5."
+        },
+        {
+          "san": "Nce7",
+          "text": "Black challenges the d5 knight."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take the d4 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play c3 and Bc4. Our pieces are very active.",
+        "them": "Black will play ...c6 and ...d5."
+      }
+    },
+    {
+      "id": "winawer-f5",
+      "title": "3...f5 4.d4 (Winawer Defense)",
+      "kind": "variation",
+      "opening": "Three Knights Opening: Winawer Defense",
+      "intro": "A risky pawn push by Black. Open the center and punish it.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the other knight towards the center too. Simple, safe development: knights before bishops.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "f5",
+          "text": "The Winawer Defense. Black hits e4 with the f-pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: open the center. Black's king side is loose.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the pawn. Our knight eyes f7 and c6.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: develop and pin the f6 knight.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 and O-O. Black's king is open.",
+        "them": "Black will try ...d5 and ...Be7."
+      }
+    },
+    {
+      "id": "bc5-3-bxf2",
+      "title": "3...Bc5 4.Nxe5 Bxf2+",
+      "kind": "variation",
+      "opening": "Three Knights Opening",
+      "intro": "Black gives a bishop on f2. We take it and build a big center.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the other knight towards the center too. Simple, safe development: knights before bishops.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "Black develops the bishop before the knight."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: the fork trick.",
+          "hint": "Take the e5 pawn with your knight."
+        },
+        {
+          "san": "Bxf2+",
+          "text": "Black gives the bishop for a pawn and checks."
+        },
+        {
+          "san": "Kxf2",
+          "text": "The idea: take the bishop. Our king is safe enough.",
+          "hint": "Take the bishop with your king."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black takes our knight."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center and kick the knight.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ng6",
+          "text": "The knight steps back."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop. Next Rf1 and Kg1 tuck our king away.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Play Rf1, Kg1 and Be3. We have the bishop pair and the center.",
+        "them": "Black gave up a bishop for one pawn."
+      }
+    },
+    {
+      "id": "trap-bc5",
+      "title": "Trap: 3...Bc5? 4.Nxe5",
+      "kind": "trap",
+      "trapFor": "us",
+      "opening": "Three Knights Opening",
+      "intro": "If Black plays ...Bc5 before ...Nf6, the fork trick gives us the better game.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and attack the e5 pawn.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop the other knight towards the center too. Simple, safe development: knights before bishops.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "The mistake: Black develops the bishop before the knight, so e5 is guarded only once.",
+          "mistake": true
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: the fork trick. We take e5, and if Black takes back, d4 forks the bishop and knight.",
+          "hint": "Take the e5 pawn with your knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black takes."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: the fork. Our pawn hits Black's bishop and knight together.",
+          "hint": "Fork Black's bishop and knight with a pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5",
+              "color": "red"
+            },
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd6",
+          "text": "Black's bishop guards the knight."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the knight.",
+          "hint": "Take the knight."
+        },
+        {
+          "san": "Bxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop. We have won the center and a lead in development, and we can push f4 next.",
+          "hint": "Develop your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Castle and push f4 to kick the e5 bishop.",
+        "them": "Black has lost time and has a weaker center."
+      }
+    }
+  ]
+}

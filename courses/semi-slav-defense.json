@@ -1,0 +1,4444 @@
+{
+  "id": "semi-slav-defense",
+  "title": "Semi-Slav Defense (as Black)",
+  "opening": "Semi-Slav Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Semi-Slav starts 1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 e6. We hold d5 with two pawns, so our center is very solid. Then we take on c4 and gain space with ...b5 (the Meran), or hit the center with ...e5 or ...c5.",
+    "suits": "Players who want a solid center but also chances to win. The Meran and Botvinnik lines are sharp; the ...Bd6 and ...e5 lines are calmer.",
+    "keyIdeas": [
+      "Hold d5 with ...c6 and ...e6.",
+      "Take on c4 only when White's bishop has moved: then it must move again.",
+      "Gain space with ...b5, ...Bb7 and ...c5 (the Meran).",
+      "Free the c8 bishop with ...e5 or ...c5.",
+      "In the Botvinnik, be ready for wild play: pieces for pawns."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: the Meran, Wade Variation",
+      "kind": "main",
+      "opening": "Semi-Slav Defense: Meran Variation, Wade Variation, Kaidanov Gambit",
+      "intro": "The Meran: we take on c4 and gain space with ...b5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take now. White's bishop has to move a second time.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The Meran Variation. The idea: gain space with tempo on the bishop and get ready for ...Bb7 and ...c5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "Bb7",
+          "text": "The Wade Variation. The idea: put the bishop on the long diagonal first.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: chase the c3 knight away from e4.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Na4",
+          "text": "The knight goes to the edge."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4. The a4 knight does not guard it.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "Nd5",
+          "text": "The Larsen Variation. The idea: jump to a strong central square.",
+          "hint": "Move your knight to d5."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take on d4.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The Kaidanov Gambit. White takes back with the knight."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7, where it hits e5.",
+          "hint": "Push your g-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7 and ...O-O, then hit e5 with ...Qc7 or ...Nxe5.",
+        "them": "White will play Re1 and Bh6, and attack our king."
+      }
+    },
+    {
+      "id": "meran-sozin",
+      "title": "8...a6 9.e4 c5 10.e5 cxd4 11.Nxb5 Nxe5 (Sozin)",
+      "kind": "variation",
+      "group": "White plays 5.e3: the Meran (...dxc4 and ...b5)",
+      "opening": "Semi-Slav Defense: Meran Variation, Rellstab Attack",
+      "intro": "Black takes on e5 in the Meran.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take now. White's bishop has to move a second time.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The Meran Variation. The idea: gain space with tempo on the bishop and get ready for ...Bb7 and ...c5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: support b5 and get ready for ...c5.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Old Variation. White chases our f6 knight."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take on d4 first.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxb5",
+          "text": "The Blumenfeld Variation. White takes on b5."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The Sozin Variation. The idea: take the e5 pawn.",
+          "hint": "Take the e5 pawn with your knight."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes back."
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: take the b5 knight.",
+          "hint": "Take the b5 knight."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Qd5",
+          "text": "The idea: centralize the queen. It guards b5 and hits e5.",
+          "hint": "Move your queen to d5."
+        },
+        {
+          "san": "Qe2",
+          "text": "White hits b5."
+        },
+        {
+          "san": "Ba6",
+          "text": "The idea: guard b5 with the bishop.",
+          "hint": "Move your bishop to a6."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Rellstab Attack. White pins our knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd6 and ...O-O. We have an extra pawn on the queen side.",
+        "them": "White will play f4 and attack our king."
+      }
+    },
+    {
+      "id": "meran-stahlberg",
+      "title": "13.Qf3 (Stahlberg Variation)",
+      "kind": "variation",
+      "group": "White plays 5.e3: the Meran (...dxc4 and ...b5)",
+      "opening": "Semi-Slav Defense: Meran Variation, Stahlberg Variation",
+      "intro": "White hits a8 with Qf3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take now. White's bishop has to move a second time.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The Meran Variation. The idea: gain space with tempo on the bishop and get ready for ...Bb7 and ...c5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: support b5 and get ready for ...c5.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "cxd4"
+        },
+        {
+          "san": "Nxb5"
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "axb5"
+        },
+        {
+          "san": "Qf3",
+          "text": "The Stahlberg Variation. White hits a8 and f7."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check first, so White's king has to move.",
+          "hint": "Check with your bishop on b4."
+        },
+        {
+          "san": "Ke2",
+          "text": "White's king steps up."
+        },
+        {
+          "san": "Rb8",
+          "text": "The idea: move the rook out of the bishop's way.",
+          "hint": "Move your rook to b8."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and ...Qd5. White's king is stuck in the middle.",
+        "them": "White will play Nc6 and Qg3."
+      }
+    },
+    {
+      "id": "meran-rabinovich",
+      "title": "11...Ng4 (Rabinovich Variation)",
+      "kind": "variation",
+      "group": "White plays 5.e3: the Meran (...dxc4 and ...b5)",
+      "opening": "Semi-Slav Defense: Meran Variation, Rabinovich Variation",
+      "intro": "A sharp side line.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take now. White's bishop has to move a second time.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The Meran Variation. The idea: gain space with tempo on the bishop and get ready for ...Bb7 and ...c5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: support b5 and get ready for ...c5.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "cxd4"
+        },
+        {
+          "san": "Nxb5"
+        },
+        {
+          "san": "Ng4",
+          "text": "The Rabinovich Variation. The idea: jump toward e5 and keep the b5 knight for later.",
+          "hint": "Move your knight to g4."
+        },
+        {
+          "san": "Nd6+",
+          "text": "White checks."
+        },
+        {
+          "san": "Bxd6",
+          "text": "The idea: take the knight.",
+          "hint": "Take the d6 knight."
+        },
+        {
+          "san": "exd6",
+          "text": "White takes back. The pawn on d6 is strong."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qb6 and ...O-O. Try to win the d6 pawn.",
+        "them": "White will play Qa4 and O-O. White is a bit better."
+      }
+    },
+    {
+      "id": "meran-blumenfeld-axb5",
+      "title": "11...axb5 12.exf6",
+      "kind": "variation",
+      "group": "White plays 5.e3: the Meran (...dxc4 and ...b5)",
+      "opening": "Semi-Slav Defense: Meran Variation, Blumenfeld Variation",
+      "intro": "We take the knight on b5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take now. White's bishop has to move a second time.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The Meran Variation. The idea: gain space with tempo on the bishop and get ready for ...Bb7 and ...c5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: support b5 and get ready for ...c5.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "cxd4"
+        },
+        {
+          "san": "Nxb5"
+        },
+        {
+          "san": "axb5",
+          "text": "The idea: take the knight at once.",
+          "hint": "Take the b5 knight."
+        },
+        {
+          "san": "exf6",
+          "text": "White takes our knight."
+        },
+        {
+          "san": "gxf6",
+          "text": "The idea: take back. Our pawns look odd, but we have the bishop pair and open lines.",
+          "hint": "Take back with your g-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qb6 and ...Bb7. Our king can stay in the middle.",
+        "them": "White will castle and play Qe2 and a4."
+      }
+    },
+    {
+      "id": "meran-reynolds",
+      "title": "10.d5 (Reynolds' Variation)",
+      "kind": "variation",
+      "group": "White plays 5.e3: the Meran (...dxc4 and ...b5)",
+      "opening": "Semi-Slav Defense: Meran Variation, Reynolds' Variation",
+      "intro": "White pushes d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take now. White's bishop has to move a second time.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The Meran Variation. The idea: gain space with tempo on the bishop and get ready for ...Bb7 and ...c5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: support b5 and get ready for ...c5.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Reynolds' Variation. White pushes past."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit the d3 bishop.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Bc2",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "Qc7",
+          "text": "The idea: guard e5 and get ready for ...Bd6 or ...Bc5.",
+          "hint": "Move your queen to c7."
+        },
+        {
+          "san": "dxe6",
+          "text": "White takes."
+        },
+        {
+          "san": "fxe6",
+          "text": "The idea: take back. Our center pawns are strong.",
+          "hint": "Take back with your f-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bc5 and ...O-O. Use the open f-file.",
+        "them": "White will play O-O and Ng5 to hit e6."
+      }
+    },
+    {
+      "id": "meran-pirc",
+      "title": "9.e4 b4 (Pirc Variation)",
+      "kind": "variation",
+      "group": "White plays 5.e3: the Meran (...dxc4 and ...b5)",
+      "opening": "Semi-Slav Defense: Meran Variation, Pirc Variation",
+      "intro": "We push ...b4 first.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take now. White's bishop has to move a second time.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The Meran Variation. The idea: gain space with tempo on the bishop and get ready for ...Bb7 and ...c5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "a6"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "b4",
+          "text": "The Pirc Variation. The idea: chase the knight before playing ...c5.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Na4",
+          "text": "The knight goes to the edge."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: jump to d5.",
+          "hint": "Move your knight to d5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...cxd4 and ...Be7. Get the king safe.",
+        "them": "White will play Ng5 or O-O. White has a small edge."
+      }
+    },
+    {
+      "id": "meran-lundin",
+      "title": "8...b4 (Lundin Variation)",
+      "kind": "variation",
+      "group": "White plays 5.e3: the Meran (...dxc4 and ...b5)",
+      "opening": "Semi-Slav Defense: Meran Variation, Lundin Variation",
+      "intro": "We push ...b4 at once.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take now. White's bishop has to move a second time.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The Meran Variation. The idea: gain space with tempo on the bishop and get ready for ...Bb7 and ...c5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "b4",
+          "text": "The Lundin Variation. The idea: chase the c3 knight at once.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Ne4",
+          "text": "The knight goes to e4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: swap knights.",
+          "hint": "Take the e4 knight."
+        },
+        {
+          "san": "Bxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal, facing White's e4 bishop.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and castle.",
+          "hint": "Develop your bishop to e7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O and ...c5. Our position is solid.",
+        "them": "White will play a3 to open the queen side."
+      }
+    },
+    {
+      "id": "acc-meran",
+      "title": "5...a6 ... 9.O-O Bb7 10.Qe2 Nbd7",
+      "kind": "variation",
+      "group": "White plays 5.e3: the Accelerated Meran (...a6)",
+      "opening": "Semi-Slav Defense: Meran Variation",
+      "intro": "We play ...a6 before ...Nbd7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly."
+        },
+        {
+          "san": "a6",
+          "text": "The Accelerated Meran. The idea: get ready for ...dxc4 and ...b5 before developing the knight.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take, so the bishop must move again.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: gain space with tempo.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once. Our knight can still go to c6 or d7.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "Qe2",
+          "text": "White gets ready for Rd1 and e4."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Rd1",
+          "text": "White puts a rook on the d-file."
+        },
+        {
+          "san": "Qc7",
+          "text": "The idea: connect the rooks and watch e5.",
+          "hint": "Move your queen to c7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7, ...O-O and ...Rfd8.",
+        "them": "White will play e4 and d5."
+      }
+    },
+    {
+      "id": "acc-meran-a4",
+      "title": "9.a4 (Accelerated Meran)",
+      "kind": "variation",
+      "group": "White plays 5.e3: the Accelerated Meran (...a6)",
+      "opening": "Semi-Slav Defense: Meran Variation",
+      "intro": "White hits b5 with a4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly."
+        },
+        {
+          "san": "a6",
+          "text": "The Accelerated Meran. The idea: get ready for ...dxc4 and ...b5 before developing the knight.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take, so the bishop must move again.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: gain space with tempo.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once. Our knight can still go to c6 or d7.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "a4",
+          "text": "White hits b5."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: push past and chase the c3 knight.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "Ne4",
+          "text": "The knight goes to e4."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "Nxf6+",
+          "text": "White swaps knights."
+        },
+        {
+          "san": "Qxf6",
+          "text": "The idea: take back with the queen. It eyes b2 and d4.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nd7 and ...Be7. We have space on the queen side.",
+        "them": "White will play O-O and Qe2."
+      }
+    },
+    {
+      "id": "chigorin-qc2",
+      "title": "6.Bd3 Bd6 7.Qc2 (Chigorin Defense)",
+      "kind": "variation",
+      "group": "White plays 5.e3: White's other 6th moves",
+      "opening": "Semi-Slav Defense: Chigorin Defense",
+      "intro": "We put the bishop on d6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "Bd6",
+          "text": "The Chigorin Defense. The idea: put the bishop on d6 and get ready for ...e5.",
+          "hint": "Develop your bishop to d6."
+        },
+        {
+          "san": "Qc2",
+          "text": "White stops ...e5 for now."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take, so the bishop must move again.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the center and free the c8 bishop.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...exd4 and ...Ne5. Our pieces are active.",
+        "them": "White will play Rd1 and h3."
+      }
+    },
+    {
+      "id": "chigorin-b5",
+      "title": "6.Bd3 dxc4 7.Bxc4 b5 8.Bd3 Bd6 (Chigorin)",
+      "kind": "variation",
+      "group": "White plays 5.e3: White's other 6th moves",
+      "opening": "Semi-Slav Defense: Chigorin Defense",
+      "intro": "We put the bishop on d6 in the Meran.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take now. White's bishop has to move a second time.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The Meran Variation. The idea: gain space with tempo on the bishop and get ready for ...Bb7 and ...c5.",
+          "hint": "Push your b-pawn two squares.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: put the bishop on d6 and get ready for ...e5.",
+          "hint": "Develop your bishop to d6."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "a3",
+          "text": "White stops ...b4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qc2",
+          "text": "White eyes h7."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: support b5 and get ready for ...c5.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 or ...e5 to free the game.",
+        "them": "White will play Ng5 to hit h7."
+      }
+    },
+    {
+      "id": "chigorin-nf3",
+      "title": "3.Nf3 e6 4.e3 Nf6 5.Nc3 Bd6 (Chigorin)",
+      "kind": "variation",
+      "group": "White plays 5.e3: White's other 6th moves",
+      "opening": "Semi-Slav Defense: Chigorin Defense",
+      "intro": "A different move order.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: support d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop the bishop to d6.",
+          "hint": "Develop your bishop to d6."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take, so the bishop must move again.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: gain space with tempo.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Qc2",
+          "text": "White eyes h7."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 or ...c5 to free the game.",
+        "them": "White will play e4."
+      }
+    },
+    {
+      "id": "romih",
+      "title": "6.Bd3 Bb4 (Romih Variation)",
+      "kind": "variation",
+      "group": "White plays 5.e3: White's other 6th moves",
+      "opening": "Semi-Slav Defense: Romih Variation",
+      "intro": "We pin with ...Bb4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "Bb4",
+          "text": "The Romih Variation. The idea: pin the c3 knight.",
+          "hint": "Develop your bishop to b4."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bd2",
+          "text": "White breaks the pin."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take, so the bishop must move again.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: step back to d6 and get ready for ...e5.",
+          "hint": "Move your bishop to d6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e5 to free the c8 bishop.",
+        "them": "White will play Qc2 and e4."
+      }
+    },
+    {
+      "id": "bogoljubow",
+      "title": "6.Bd3 Be7 (Bogoljubow Variation)",
+      "kind": "variation",
+      "group": "White plays 5.e3: White's other 6th moves",
+      "opening": "Semi-Slav Defense: Bogoljubow Variation",
+      "intro": "A quiet set-up with ...Be7.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "The Bogoljubow Variation. The idea: a calm move. The bishop guards f6 and our king.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take, so the bishop must move again.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: gain space with tempo.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Bd3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O and ...c5.",
+        "them": "White will play e4 and e5."
+      }
+    },
+    {
+      "id": "rubinstein-ne5",
+      "title": "6.Ne5 (Rubinstein System)",
+      "kind": "variation",
+      "group": "White plays 5.e3: White's other 6th moves",
+      "opening": "Semi-Slav Defense: Rubinstein System",
+      "intro": "White plays Ne5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Ne5",
+          "text": "The Rubinstein System. White's knight jumps to e5."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: swap the knight at once.",
+          "hint": "Take the e5 knight."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: hit the e5 pawn.",
+          "hint": "Move your knight to d7."
+        },
+        {
+          "san": "f4",
+          "text": "White guards e5."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the c4 pawn.",
+          "hint": "Take on c4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b5 and ...Bb7, or ...f6 to break up e5.",
+        "them": "White will play a4 and Bxc4."
+      }
+    },
+    {
+      "id": "stonewall",
+      "title": "5...Ne4 6.Bd3 f5 (Stonewall Defense)",
+      "kind": "variation",
+      "group": "White plays 5.e3: White's other 6th moves",
+      "opening": "Semi-Slav Defense: Stonewall Defense",
+      "intro": "We build a Stonewall.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: put the knight on e4 and hold it with ...f5.",
+          "hint": "Move your knight to e4."
+        },
+        {
+          "san": "Bd3",
+          "text": "White hits the knight."
+        },
+        {
+          "san": "f5",
+          "text": "The Stonewall Defense. The idea: guard e4. Our pawns on c6, d5, e6 and f5 form a wall.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop the bishop to its best square in the Stonewall.",
+          "hint": "Develop your bishop to d6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nd7, ...O-O and ...Qf6. Attack on the king side.",
+        "them": "White will play Ne2 and Ne5, and use the hole on e5."
+      }
+    },
+    {
+      "id": "stoltz-b3",
+      "title": "6.Qc2 Bd6 7.b3 O-O 8.Bb2 Re8 9.Bd3 e5",
+      "kind": "variation",
+      "group": "White plays 5.e3 Nbd7 6.Qc2 or 6.b3",
+      "opening": "Semi-Slav Defense: Chigorin Defense",
+      "intro": "White plays b3 and Bb2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Qc2",
+          "text": "The Stoltz Variation. White's queen eyes h7 and stops ...e5 for now."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: put the bishop on d6 and get ready for ...e5.",
+          "hint": "Develop your bishop to d6."
+        },
+        {
+          "san": "b3",
+          "text": "White plays b3 and Bb2."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bb2",
+          "text": "White's bishop goes to b2."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook behind the e-pawn, ready for ...e5.",
+          "hint": "Move your rook to e8."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the center. The c8 bishop is free.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...exd4 and ...Ne5 or ...Nf8. Our pieces are active.",
+        "them": "White will play cxd5 and O-O-O, or Nxe5."
+      }
+    },
+    {
+      "id": "stoltz-qe7",
+      "title": "8...Qe7 9.Bd3",
+      "kind": "variation",
+      "group": "White plays 5.e3 Nbd7 6.Qc2 or 6.b3",
+      "opening": "Semi-Slav Defense: Chigorin Defense",
+      "intro": "Our queen goes to e7.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Qc2",
+          "text": "The Stoltz Variation. White's queen eyes h7 and stops ...e5 for now."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: put the bishop on d6 and get ready for ...e5.",
+          "hint": "Develop your bishop to d6."
+        },
+        {
+          "san": "b3"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "Bb2"
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: put the queen on e7, behind the e-pawn.",
+          "hint": "Move your queen to e7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take first, so ...e5 comes with more force.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "bxc4",
+          "text": "White takes back with the pawn."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the center.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Re8 and ...Nf8.",
+        "them": "White will castle and push d5. White has a small edge."
+      }
+    },
+    {
+      "id": "stoltz-b6",
+      "title": "6.Qc2 b6 7.b3 Bb7 8.Bd3 Be7 9.O-O O-O 10.Bb2",
+      "kind": "variation",
+      "group": "White plays 5.e3 Nbd7 6.Qc2 or 6.b3",
+      "opening": "Semi-Slav Defense: Main Line",
+      "intro": "We play ...b6 and ...Bb7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Qc2",
+          "text": "The Stoltz Variation. White's queen eyes h7 and stops ...e5 for now."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: put the bishop on b7.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "b3",
+          "text": "White plays b3."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: develop the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and castle.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bb2",
+          "text": "White's bishop goes to b2."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: give our king some air and stop Ng5.",
+          "hint": "Push your h-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Rc8 and ...c5 to free the game.",
+        "them": "White will play Rad1 and e4."
+      }
+    },
+    {
+      "id": "stoltz-center",
+      "title": "7.e4 dxe4 (Center Variation, Mikhalchishin Line)",
+      "kind": "variation",
+      "group": "White plays 5.e3 Nbd7 6.Qc2 or 6.b3",
+      "opening": "Semi-Slav Defense: Stoltz Variation, Center Variation, Mikhalchishin Line",
+      "intro": "White pushes e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Qc2",
+          "text": "The Stoltz Variation. White's queen eyes h7 and stops ...e5 for now."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: put the bishop on d6 and get ready for ...e5.",
+          "hint": "Develop your bishop to d6."
+        },
+        {
+          "san": "e4",
+          "text": "The Center Variation. White pushes e4 at once."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take on e4.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: swap knights.",
+          "hint": "Take the e4 knight."
+        },
+        {
+          "san": "Qxe4",
+          "text": "White takes back with the queen."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit d4 and free the c8 bishop.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "dxe5",
+          "text": "The Mikhalchishin Line. White takes."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: get ready for ...Bb4+ or ...Nxe5.",
+          "hint": "Move your queen to e7."
+        },
+        {
+          "san": "Bg5",
+          "text": "White hits our queen."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check with tempo.",
+          "hint": "Check with your bishop on b4."
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "The idea: swap bishops.",
+          "hint": "Take the d2 bishop."
+        },
+        {
+          "san": "Nxd2",
+          "text": "White takes back."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxe5 and ...O-O. The game is level.",
+        "them": "White will play O-O-O and f4."
+      }
+    },
+    {
+      "id": "shabalov",
+      "title": "7.g4 (Shabalov Attack)",
+      "kind": "variation",
+      "group": "White plays 5.e3 Nbd7 6.Qc2 or 6.b3",
+      "opening": "Semi-Slav Defense: Stoltz Variation, Shabalov Attack",
+      "intro": "White throws the g-pawn forward.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Qc2",
+          "text": "The Stoltz Variation. White's queen eyes h7 and stops ...e5 for now."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: put the bishop on d6 and get ready for ...e5.",
+          "hint": "Develop your bishop to d6."
+        },
+        {
+          "san": "g4",
+          "text": "The Shabalov Attack. White pushes the g-pawn to chase our f6 knight."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take a pawn and open the diagonal for our bishop.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the center at once.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "g5",
+          "text": "White chases the knight."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: jump to a strong central square.",
+          "hint": "Move your knight to d5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb4 and ...exd4. Counter-attack in the center.",
+        "them": "White will play Ne4 and push the king side pawns."
+      }
+    },
+    {
+      "id": "b3-be2",
+      "title": "6.b3 Bd6 7.Bb2 O-O 8.Be2 (Normal Variation)",
+      "kind": "variation",
+      "group": "White plays 5.e3 Nbd7 6.Qc2 or 6.b3",
+      "opening": "Semi-Slav Defense: Normal Variation",
+      "intro": "White plays b3 and Be2.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "b3",
+          "text": "White plays b3 and Bb2."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and get ready for ...e5.",
+          "hint": "Develop your bishop to d6."
+        },
+        {
+          "san": "Bb2",
+          "text": "White's bishop goes to b2."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops quietly."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: put the queen behind the e-pawn.",
+          "hint": "Move your queen to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the center.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...exd4 and ...Re8.",
+        "them": "White will swap on e5 and d5."
+      }
+    },
+    {
+      "id": "b3-bd3",
+      "title": "6.b3 Bd6 7.Bb2 O-O 8.Bd3 (Chigorin)",
+      "kind": "variation",
+      "group": "White plays 5.e3 Nbd7 6.Qc2 or 6.b3",
+      "opening": "Semi-Slav Defense: Chigorin Defense",
+      "intro": "White plays b3 and Bd3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly and opens the f1 bishop. Now the c1 bishop is stuck inside."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop and support ...e5 or ...c5 later.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "b3"
+        },
+        {
+          "san": "Bd6"
+        },
+        {
+          "san": "Bb2"
+        },
+        {
+          "san": "O-O"
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops the bishop to d3."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: get ready for ...e5.",
+          "hint": "Move your queen to e7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the center.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e4 or ...exd4, and ...Re8.",
+        "them": "White will play Nh4 or cxd5."
+      }
+    },
+    {
+      "id": "moscow",
+      "title": "5.Bg5 h6 6.Bxf6 Qxf6 (Moscow Variation)",
+      "kind": "variation",
+      "group": "White plays 5.Bg5: the Moscow and the Botvinnik",
+      "opening": "Semi-Slav Defense: Moscow Variation",
+      "intro": "White swaps on f6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop: swap on f6, or step back.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bxf6",
+          "text": "White swaps on f6."
+        },
+        {
+          "san": "Qxf6",
+          "text": "The Moscow Variation. The idea: take back with the queen. We get the two bishops.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "e3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take, so the bishop must move again.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bxc4",
+          "text": "White takes back."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: put the bishop on g7, where it bites on the long diagonal.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Bg7",
+          "text": "The idea: develop the bishop.",
+          "hint": "Develop your bishop to g7."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...e5. Our two bishops will be strong.",
+        "them": "White will play e4 and Qe2."
+      }
+    },
+    {
+      "id": "hastings",
+      "title": "7.Qb3 (Hastings Variation)",
+      "kind": "variation",
+      "group": "White plays 5.Bg5: the Moscow and the Botvinnik",
+      "opening": "Semi-Slav Defense: Hastings Variation",
+      "intro": "White hits b7 with the queen.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop: swap on f6, or step back.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bxf6"
+        },
+        {
+          "san": "Qxf6"
+        },
+        {
+          "san": "Qb3",
+          "text": "The Hastings Variation. White hits b7."
+        },
+        {
+          "san": "Qd8",
+          "text": "The idea: step back and guard b6 and d5.",
+          "hint": "Move your queen back to d8."
+        },
+        {
+          "san": "e3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and castle.",
+          "hint": "Develop your bishop to d6."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...e5. We have the two bishops.",
+        "them": "White will castle and play Rfd1."
+      }
+    },
+    {
+      "id": "anti-moscow",
+      "title": "6.Bh4 dxc4 (Anti-Moscow Gambit)",
+      "kind": "variation",
+      "group": "White plays 5.Bg5: the Moscow and the Botvinnik",
+      "opening": "Semi-Slav Defense: Anti-Moscow Gambit",
+      "intro": "White keeps the pin and gambits a pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop: swap on f6, or step back.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bh4",
+          "text": "The Anti-Moscow Gambit. White keeps the pin and gives a pawn."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: break the pin.",
+          "hint": "Push your g-pawn two squares."
+        },
+        {
+          "san": "Bg3",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: hold on to the c4 pawn.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to d7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg7, ...Qe7 and ...O-O-O. We are a pawn up.",
+        "them": "White will play Ne5 and h4 to break up our king side."
+      }
+    },
+    {
+      "id": "botvinnik",
+      "title": "5.Bg5 dxc4 (Botvinnik Variation)",
+      "kind": "variation",
+      "group": "White plays 5.Bg5: the Moscow and the Botvinnik",
+      "opening": "Semi-Slav Defense: Botvinnik Variation",
+      "intro": "The sharpest line of all.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the c4 pawn. This leads to the sharp Botvinnik Variation.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "e4",
+          "text": "The Botvinnik Variation. White takes the center."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: hold the c4 pawn.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bh4",
+          "text": "White keeps the pin."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: break the pin.",
+          "hint": "Push your g-pawn two squares."
+        },
+        {
+          "san": "Nxg5",
+          "text": "White gives a knight to keep the attack."
+        },
+        {
+          "san": "hxg5",
+          "text": "The idea: take the knight.",
+          "hint": "Take the g5 knight."
+        },
+        {
+          "san": "Bxg5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: guard the f6 knight.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "exf6",
+          "text": "White takes our knight."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "g3",
+          "text": "White fianchettoes."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 and open the long diagonal.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "White pushes past."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: hit b2 and get ready for ...O-O-O.",
+          "hint": "Move your queen to b6."
+        }
+      ],
+      "plans": {
+        "us": "Castle long and play ...b4. Our queen side pawns roll.",
+        "them": "White will play Bg2 and O-O. The game is very sharp."
+      }
+    },
+    {
+      "id": "bot-lilienthal",
+      "title": "11.g3 (Lilienthal Variation)",
+      "kind": "variation",
+      "group": "White plays 5.Bg5: the Moscow and the Botvinnik",
+      "opening": "Semi-Slav Defense: Botvinnik Variation, Lilienthal Variation",
+      "intro": "White plays g3 first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the c4 pawn. This leads to the sharp Botvinnik Variation.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "e4",
+          "text": "The Botvinnik Variation. White takes the center."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: hold the c4 pawn.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bh4",
+          "text": "White keeps the pin."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: break the pin.",
+          "hint": "Push your g-pawn two squares."
+        },
+        {
+          "san": "Nxg5",
+          "text": "White gives a knight to keep the attack."
+        },
+        {
+          "san": "hxg5",
+          "text": "The idea: take the knight.",
+          "hint": "Take the g5 knight."
+        },
+        {
+          "san": "Bxg5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: guard the f6 knight.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "g3",
+          "text": "The Lilienthal Variation. White fianchettoes first."
+        },
+        {
+          "san": "Rg8",
+          "text": "The idea: hit g5 with the rook.",
+          "hint": "Move your rook to g8."
+        },
+        {
+          "san": "Bxf6",
+          "text": "White takes our knight."
+        },
+        {
+          "san": "Nxf6",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "exf6",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to b7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qxf6 and ...O-O-O. We are a piece for some pawns.",
+        "them": "White will play Bg2 and O-O."
+      }
+    },
+    {
+      "id": "bot-szabo",
+      "title": "11.Qf3 (Szabo Variation)",
+      "kind": "variation",
+      "group": "White plays 5.Bg5: the Moscow and the Botvinnik",
+      "opening": "Semi-Slav Defense: Botvinnik Variation, Szabo Variation",
+      "intro": "White plays Qf3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the c4 pawn. This leads to the sharp Botvinnik Variation.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "e4",
+          "text": "The Botvinnik Variation. White takes the center."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: hold the c4 pawn.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bh4",
+          "text": "White keeps the pin."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: break the pin.",
+          "hint": "Push your g-pawn two squares."
+        },
+        {
+          "san": "Nxg5",
+          "text": "White gives a knight to keep the attack."
+        },
+        {
+          "san": "hxg5",
+          "text": "The idea: take the knight.",
+          "hint": "Take the g5 knight."
+        },
+        {
+          "san": "Bxg5",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: guard the f6 knight.",
+          "hint": "Develop your knight to d7."
+        },
+        {
+          "san": "Qf3",
+          "text": "The Szabo Variation. White hits f6 again."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Qc7",
+          "text": "The idea: connect and get ready to castle long. The queen also eyes e5.",
+          "hint": "Move your queen to c7."
+        }
+      ],
+      "plans": {
+        "us": "Castle long, then play ...c5 to open the long diagonal.",
+        "them": "White will play Bxf6 or O-O-O."
+      }
+    },
+    {
+      "id": "bot-alatortsev",
+      "title": "9...Nd5 (Alatortsev System)",
+      "kind": "variation",
+      "group": "White plays 5.Bg5: the Moscow and the Botvinnik",
+      "opening": "Semi-Slav Defense: Botvinnik Variation, Alatortsev System",
+      "intro": "A tricky side line.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the c4 pawn. This leads to the sharp Botvinnik Variation.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "e4",
+          "text": "The Botvinnik Variation. White takes the center."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: hold the c4 pawn.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bh4",
+          "text": "White keeps the pin."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: break the pin.",
+          "hint": "Push your g-pawn two squares."
+        },
+        {
+          "san": "Nxg5"
+        },
+        {
+          "san": "Nd5",
+          "text": "The Alatortsev System. The idea: block the h4-d8 diagonal and save the queen.",
+          "hint": "Move your knight to d5.",
+          "engineNote": "Stockfish prefers 9...hxg5. 9...Nd5 is the named Alatortsev System, but White gets a clear edge."
+        },
+        {
+          "san": "Nxf7",
+          "text": "White sacrifices on f7."
+        },
+        {
+          "san": "Qxh4",
+          "text": "The idea: take the bishop.",
+          "hint": "Take the h4 bishop."
+        },
+        {
+          "san": "Nxh8",
+          "text": "White takes the rook."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: develop with a pin. We want to trap the h8 knight later.",
+          "hint": "Develop your bishop to b4."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxc3 and ...Qe4+. Try to win the h8 knight.",
+        "them": "White will play a3 and Qf3. White is better."
+      }
+    },
+    {
+      "id": "bot-ekstrom",
+      "title": "9.exf6 gxh4 10.Ne5 (Ekstrom Variation)",
+      "kind": "variation",
+      "group": "White plays 5.Bg5: the Moscow and the Botvinnik",
+      "opening": "Semi-Slav Defense: Botvinnik Variation, Ekstrom Variation",
+      "intro": "White takes the knight on f6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: hold d5 with the c-pawn, like in the Slav.",
+          "hint": "Support d5 with your c-pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5 again.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "text": "The Semi-Slav. The idea: support d5 with both the c- and e-pawns. Our center is like a rock. Later we take on c4 and play ...b5, or hit the center with ...c5 or ...e5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the c4 pawn. This leads to the sharp Botvinnik Variation.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "e4",
+          "text": "The Botvinnik Variation. White takes the center."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: hold the c4 pawn.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "White chases our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bh4",
+          "text": "White keeps the pin."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: break the pin.",
+          "hint": "Push your g-pawn two squares."
+        },
+        {
+          "san": "exf6",
+          "text": "White takes our knight instead."
+        },
+        {
+          "san": "gxh4",
+          "text": "The idea: take the bishop.",
+          "hint": "Take the h4 bishop."
+        },
+        {
+          "san": "Ne5",
+          "text": "The Ekstrom Variation. White's knight jumps to e5."
+        },
+        {
+          "san": "Qxf6",
+          "text": "The idea: take the f6 pawn.",
+          "hint": "Take the f6 pawn with your queen."
+        },
+        {
+          "san": "a4",
+          "text": "White hits b5."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to b7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb4 and ...Nd7. We are a pawn up.",
+        "them": "White will play axb5 and Qh5."
+      }
+    },
+    {
+      "id": "marshall-gambit",
+      "title": "4.e4 dxe4 5.Nxe4 Bb4+ 6.Bd2 (Marshall Gambit)",
+      "kind": "variation",
+      "group": "Move order 2...e6 3.Nc3 c6: the Marshall Gambit and others",
+      "opening": "Semi-Slav Defense: Marshall Gambit, Tolush Variation",
+      "intro": "White gambits a pawn with e4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: support d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: support d5 with the c-pawn too.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "The Marshall Gambit. White pushes e4 at once."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check with tempo.",
+          "hint": "Check with your bishop on b4."
+        },
+        {
+          "san": "Bd2",
+          "text": "The Main Line. White blocks and offers the d4 pawn."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take the d4 pawn.",
+          "hint": "Take the d4 pawn with your queen."
+        },
+        {
+          "san": "Bxb4",
+          "text": "White takes our bishop."
+        },
+        {
+          "san": "Qxe4+",
+          "text": "The idea: take the e4 knight with check.",
+          "hint": "Take the e4 knight with check."
+        },
+        {
+          "san": "Be2",
+          "text": "White blocks."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit the b4 bishop.",
+          "hint": "Push your c-pawn two squares.",
+          "engineNote": "Stockfish prefers 8...Na6. 8...c5 leads to the named Tolush Variation, where White gets the better game."
+        },
+        {
+          "san": "Bxc5",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxg2",
+          "text": "The Tolush Variation. The idea: grab the g2 pawn and hit the h1 rook.",
+          "hint": "Take the g2 pawn with your queen."
+        },
+        {
+          "san": "Qd6",
+          "text": "White's queen comes to d6."
+        },
+        {
+          "san": "Nd7",
+          "text": "The idea: develop and guard f6 and e5.",
+          "hint": "Develop your knight to d7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qg5 and ...Ngf6. We are two pawns up, but White's pieces are very active.",
+        "them": "White will play O-O-O and attack our king in the middle."
+      }
+    },
+    {
+      "id": "marshall-forgotten",
+      "title": "6.Nc3 (Forgotten Variation)",
+      "kind": "variation",
+      "group": "Move order 2...e6 3.Nc3 c6: the Marshall Gambit and others",
+      "opening": "Semi-Slav Defense: Marshall Gambit, Forgotten Variation",
+      "intro": "White blocks with the knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: support d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: support d5 with the c-pawn too.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "The Marshall Gambit. White pushes e4 at once."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: check with tempo.",
+          "hint": "Check with your bishop on b4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Forgotten Variation. White blocks with the knight."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "a3",
+          "text": "White asks our bishop."
+        },
+        {
+          "san": "Ba5",
+          "text": "The idea: keep the pin.",
+          "hint": "Move your bishop to a5."
+        },
+        {
+          "san": "Ne2",
+          "text": "White guards c3."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: swap the bishop and break up White's pawns.",
+          "hint": "Take the c3 knight with check."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and ...O-O.",
+        "them": "White will play Ng3 and Be2."
+      }
+    },
+    {
+      "id": "gunderam",
+      "title": "4.e4 dxe4 5.f3 (Gunderam Gambit)",
+      "kind": "variation",
+      "group": "Move order 2...e6 3.Nc3 c6: the Marshall Gambit and others",
+      "opening": "Semi-Slav Defense: Gunderam Gambit",
+      "intro": "White gambits with f3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: support d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: support d5 with the c-pawn too.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "dxe4"
+        },
+        {
+          "san": "f3",
+          "text": "The Gunderam Gambit. White gives a pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins our knight."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop.",
+          "hint": "Push your h-pawn one square."
+        },
+        {
+          "san": "Bh4",
+          "text": "White keeps the pin."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: break the pin. If White swaps bishops, we have a strong knight jump.",
+          "hint": "Develop your bishop to e7."
+        },
+        {
+          "san": "fxe4",
+          "text": "White takes back the pawn."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: take the e4 pawn. Our knight hits c3, and the e7 bishop is guarded by our queen.",
+          "hint": "Take the e4 pawn with your knight."
+        },
+        {
+          "san": "Bxe7",
+          "text": "White swaps bishops and hits our queen."
+        },
+        {
+          "san": "Nxc3",
+          "text": "The idea: take the c3 knight first. Now our knight hits White's queen too.",
+          "hint": "Take the c3 knight."
+        },
+        {
+          "san": "Bxd8",
+          "text": "White takes our queen."
+        },
+        {
+          "san": "Nxd1",
+          "text": "The idea: take White's queen back. Queens are off.",
+          "hint": "Take White's queen."
+        },
+        {
+          "san": "Bc7",
+          "text": "White's bishop escapes."
+        },
+        {
+          "san": "Ne3",
+          "text": "The idea: our knight escapes too. We are a pawn up.",
+          "hint": "Move your knight to e3."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nd7 and ...Ke7. Without queens, the extra pawn counts.",
+        "them": "White will try to trap our e3 knight."
+      }
+    },
+    {
+      "id": "anti-noteboom-stonewall",
+      "title": "4.e3 f5 5.g4 (Portisch Gambit)",
+      "kind": "variation",
+      "group": "Move order 2...e6 3.Nc3 c6: the Marshall Gambit and others",
+      "opening": "Semi-Slav Defense: Anti-Noteboom, Stonewall Variation, Portisch Gambit",
+      "intro": "We build a Stonewall.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: support d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: support d5 with the c-pawn too.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "e3",
+          "text": "White plays solidly."
+        },
+        {
+          "san": "f5",
+          "text": "The Stonewall Variation. The idea: build a wall of pawns on c6, d5, e6 and f5.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "g4",
+          "text": "The Portisch Gambit. White hits f5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and don't take.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "g5",
+          "text": "White chases the knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump to e4, a strong square.",
+          "hint": "Move your knight to e4."
+        },
+        {
+          "san": "f4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: develop and hit g5.",
+          "hint": "Develop your bishop to e7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...O-O and ...Nxc3. Our pawn wall is solid.",
+        "them": "White will play Nxe4 and Nf3."
+      }
+    },
+    {
+      "id": "noteboom-bxc3",
+      "title": "5.a4 Bb4 6.e3 Bxc3+ (Noteboom, Abrahams)",
+      "kind": "variation",
+      "group": "Move order 2...e6 3.Nc3 c6: the Marshall Gambit and others",
+      "opening": "Semi-Slav Defense: Noteboom Variation, Abrahams Variation",
+      "intro": "We swap on c3 and hold c4.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: support d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: support d5 with the c-pawn too.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the c4 pawn and try to hold it with ...b5. This is the Noteboom.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "a4",
+          "text": "White stops ...b5."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the knight.",
+          "hint": "Develop your bishop to b4."
+        },
+        {
+          "san": "e3",
+          "text": "White opens the f1 bishop."
+        },
+        {
+          "san": "Bxc3+",
+          "text": "The idea: swap the knight first, then play ...b5.",
+          "hint": "Take the c3 knight with check.",
+          "engineNote": "Stockfish prefers 6...b5. 6...Bxc3+ is the named Abrahams Variation; White gets an edge."
+        },
+        {
+          "san": "bxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: hold the c4 pawn.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "axb5",
+          "text": "White hits b5."
+        },
+        {
+          "san": "cxb5",
+          "text": "The idea: take back. We have two pawns on the queen side.",
+          "hint": "Take back with your c-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and ...Nf6. Keep the queen side pawns.",
+        "them": "White will play Ne5 and Ba3. White has a strong center."
+      }
+    },
+    {
+      "id": "anti-noteboom-g3",
+      "title": "5.g3 (Anti-Noteboom Gambit)",
+      "kind": "variation",
+      "group": "Move order 2...e6 3.Nc3 c6: the Marshall Gambit and others",
+      "opening": "Semi-Slav Defense: Noteboom Variation, Anti-Noteboom Gambit",
+      "intro": "White fianchettoes.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: support d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: support d5 with the c-pawn too.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the c4 pawn and try to hold it with ...b5. This is the Noteboom.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "g3",
+          "text": "The Anti-Noteboom Gambit. White fianchettoes."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop goes to g2."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: hold the c4 pawn.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "Ne5",
+          "text": "White's knight jumps to e5."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: support b5.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and ...Nbd7. Keep the pawn.",
+        "them": "White will play O-O and b3."
+      }
+    },
+    {
+      "id": "anti-noteboom-bg5",
+      "title": "5.Bg5 f6 (Belyavsky Line)",
+      "kind": "variation",
+      "group": "Move order 2...e6 3.Nc3 c6: the Marshall Gambit and others",
+      "opening": "Semi-Slav Defense: Noteboom Variation, Anti-Noteboom Variation, Belyavsky Line",
+      "intro": "White hits our queen with Bg5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c4",
+          "text": "The Queen's Gambit. White attacks d5 from the side."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: support d5 with the e-pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nc3",
+          "text": "White adds pressure on d5."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: support d5 with the c-pawn too.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "dxc4",
+          "text": "The idea: take the c4 pawn and try to hold it with ...b5. This is the Noteboom.",
+          "hint": "Take on c4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The Anti-Noteboom. White hits our queen."
+        },
+        {
+          "san": "f6",
+          "text": "The Belyavsky Line. The idea: block the bishop with a pawn.",
+          "hint": "Push your f-pawn one square."
+        },
+        {
+          "san": "Bd2",
+          "text": "White's bishop steps back."
+        },
+        {
+          "san": "b5",
+          "text": "The idea: hold the c4 pawn.",
+          "hint": "Push your b-pawn two squares."
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "a5",
+          "text": "The idea: support b5.",
+          "hint": "Push your a-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and ...Ne7. Keep the extra pawn.",
+        "them": "White will play Be2 and O-O."
+      }
+    }
+  ]
+}

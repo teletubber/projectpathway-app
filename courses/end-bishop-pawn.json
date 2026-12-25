@@ -1,0 +1,452 @@
+{
+  "id": "end-bishop-pawn",
+  "title": "King, Bishop and Pawn",
+  "opening": "",
+  "section": "endgame",
+  "topic": "With pieces",
+  "order": 16,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "A king and bishop can't checkmate, so everything depends on the pawn. This course shows how to win with a bishop and one pawn, how to push a defending bishop off its diagonal, and how a bishop stops a pawn.",
+    "suits": "Players who trade down to a bishop and a pawn and want to be sure of the win.",
+    "keyIdeas": [
+      "A bishop alone can't checkmate. Your last pawn is worth a queen.",
+      "Your king leads, and the bishop covers the squares the king can't.",
+      "With an a-pawn or h-pawn, the bishop must control the corner where the pawn becomes a queen. If it can't, it's usually a draw.",
+      "Against another bishop of the same color, offer a trade on the diagonal that stops your pawn."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "King, bishop and pawn against a king",
+      "kind": "main",
+      "start": "8/8/8/3k4/3P4/3K4/8/4B3 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bc3",
+          "text": "The idea: protect the pawn with the bishop, so our king is free to move.",
+          "hint": "Give the bishop the job of protecting the pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd6",
+          "text": "Black has to step back, because every other square is worse."
+        },
+        {
+          "san": "Kc4",
+          "text": "The idea: the king comes up beside the pawn.",
+          "hint": "Your king is free now. Bring it beside the pawn.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc6",
+          "text": "Black keeps us out of d5 and c5."
+        },
+        {
+          "san": "d5+",
+          "text": "The idea: push with check and gain space.",
+          "hint": "Your king protects d5.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd6",
+          "text": "Black stands in front again."
+        },
+        {
+          "san": "Bb4+",
+          "text": "The idea: the bishop pushes the king off the dark square in front of the pawn. A king and pawn can't do that alone.",
+          "hint": "The king stands on a dark square. Your bishop can chase it away.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "d6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kd7",
+          "text": "Back again."
+        },
+        {
+          "san": "Kc5",
+          "text": "The idea: our king comes further up and gets d6 ready for the pawn.",
+          "hint": "Move your king up beside the pawn.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc7",
+          "text": "Black tries to hold d6."
+        },
+        {
+          "san": "d6+",
+          "text": "Push again, protected by our king.",
+          "hint": "And push.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd7",
+          "text": "Blocking again."
+        },
+        {
+          "san": "Kd5",
+          "text": "The idea: a quiet move. The pawn stays protected, and Black has to give way.",
+          "hint": "Black has to move. Just stay behind your pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "d6",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "Black steps back."
+        },
+        {
+          "san": "Kc6",
+          "text": "The idea: our king gets in front and covers d7 and c7.",
+          "hint": "Go up beside the pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d7",
+              "color": "green"
+            },
+            {
+              "from": "c6",
+              "to": "c7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "Black tries the other side."
+        },
+        {
+          "san": "d7+",
+          "text": "The idea: only one step to go.",
+          "hint": "Push.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "The last block."
+        },
+        {
+          "san": "Ba5+",
+          "text": "The idea: the bishop drives the king away from the pawn's square.",
+          "hint": "The king is on a dark square again.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "d8",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "The king has to leave d8, and the pawn becomes a queen.",
+        "them": "Black can only block, and the bishop breaks every block on a dark square."
+      },
+      "intro": "Black's king blocks our pawn. The pawn is safe and we have a bishop more. Step by step, we push the king back."
+    },
+    {
+      "id": "right-corner",
+      "title": "The a-pawn with the right bishop",
+      "kind": "variation",
+      "start": "1k6/8/8/PK6/8/8/4B3/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kb6",
+          "text": "The idea: the king first. It takes a7 and b7 away.",
+          "hint": "Your king leads.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "a7",
+              "color": "green"
+            },
+            {
+              "from": "b6",
+              "to": "b7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ka8",
+          "text": "Black goes into the corner and hopes for a draw."
+        },
+        {
+          "san": "Bf3+",
+          "text": "The idea: the bishop controls the corner. This check is only possible with the right bishop.",
+          "hint": "The corner is a light square.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "a8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb8",
+          "text": "The king has to leave."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: now the pawn moves up. The bishop keeps a8 under control.",
+          "hint": "The corner is closed. Bring the pawn.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "a8",
+              "color": "green"
+            }
+          ],
+          "engineNote": "This is still completely winning, so the difference is only in the number of moves. It's the clearest way to play."
+        },
+        {
+          "san": "Kc8",
+          "text": "Black can't get back."
+        },
+        {
+          "san": "a7",
+          "text": "Next the pawn becomes a queen.",
+          "hint": "Push again.",
+          "arrows": [
+            {
+              "from": "a7",
+              "to": "a8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Make a queen and win with king and queen.",
+        "them": "Black needs a bishop of the other color on our side to draw."
+      },
+      "intro": "With an a-pawn, the corner decides. a8 is a light square, and our bishop moves on light squares, so it can chase the king out. With a dark-squared bishop this would be a draw, as you can see in \"Saving a Lost Position\"."
+    },
+    {
+      "id": "bishop-duel",
+      "title": "Bishop against bishop: offering a trade",
+      "kind": "variation",
+      "start": "2K5/1P6/2k5/8/7B/8/7b/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Bf2",
+          "text": "The idea: go to a7 next, and from there to b8, to block the diagonal from the other end.",
+          "hint": "Your bishop wants to reach b8. Which way leads there?",
+          "arrows": [
+            {
+              "from": "f2",
+              "to": "a7",
+              "color": "blue"
+            },
+            {
+              "from": "a7",
+              "to": "b8",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Kb5",
+          "text": "Black's king hurries to attack a7."
+        },
+        {
+          "san": "Ba7",
+          "text": "The idea: next to b8. We threaten to close the diagonal.",
+          "hint": "One more step toward b8.",
+          "arrows": [
+            {
+              "from": "a7",
+              "to": "b8",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Ka6",
+          "text": "Black attacks our bishop."
+        },
+        {
+          "san": "Bb8",
+          "text": "The idea: attack Black's bishop on h2. It has to leave the diagonal or be traded.",
+          "hint": "Move along to the diagonal of Black's bishop.",
+          "arrows": [
+            {
+              "from": "b8",
+              "to": "h2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg1",
+          "text": "The bishop leaves and wants to guard b8 from a7."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: get out of the pawn's way and get ready for the next trade offer.",
+          "hint": "Your bishop stands on the pawn's square. Move it away, but stay close to the diagonal from g1 to a7.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e3",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Ba7",
+          "text": "Now Black's bishop guards b8 from the short diagonal."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: offer a trade again. If Black takes, nobody guards b8. If Black doesn't, we take on a7.",
+          "hint": "Offer a trade on this diagonal too.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "a7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxe3",
+          "text": "Black takes, but the bishop has left b8."
+        },
+        {
+          "san": "b8=Q",
+          "text": "The pawn becomes a queen.",
+          "hint": "Nobody guards b8 now.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Queen against bishop is a win. See \"Queen Against Knight or Bishop\".",
+        "them": "Black's bishop needs room on both diagonals to hold, and it doesn't have it here."
+      },
+      "intro": "Our pawn only needs one more step, but Black's bishop guards b8 from h2. We have to push it off the diagonal from h2 to b8. Bishops of the same color can do that by offering a trade."
+    },
+    {
+      "id": "stop-pawn",
+      "title": "A bishop stops a pawn",
+      "kind": "variation",
+      "start": "8/8/8/8/1p1k4/8/B7/6K1 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Kf2",
+          "text": "The idea: the bishop already watches b3 from far away, so the king has time to come closer.",
+          "hint": "Your bishop guards the pawn's path. Bring your king."
+        },
+        {
+          "san": "Kc3",
+          "text": "Black's king comes to help its pawn."
+        },
+        {
+          "san": "Ke2",
+          "text": "The idea: closer again.",
+          "hint": "Keep walking."
+        },
+        {
+          "san": "Kb2",
+          "text": "Black attacks our bishop."
+        },
+        {
+          "san": "Bg8",
+          "text": "The idea: go far away on the same diagonal. The bishop still guards b3.",
+          "hint": "Your bishop is attacked. Stay on the same diagonal, but far away.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "b3",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "b3",
+          "text": "Black pushes anyway."
+        },
+        {
+          "san": "Bxb3",
+          "text": "The idea: give the bishop for the last pawn. A lone king can't win.",
+          "hint": "Take the pawn, whatever it costs.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "b3",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kxb3",
+          "text": "Only the kings are left. Draw."
+        }
+      ],
+      "plans": {
+        "us": "A bishop can guard a pawn's path from the other side of the board. Use the time it gives you.",
+        "them": "Without another pawn, Black can't win."
+      },
+      "intro": "Black has the last pawn, and we have the bishop. We don't need to win. If we give the bishop for the pawn, the game is a draw."
+    }
+  ]
+}

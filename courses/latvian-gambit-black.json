@@ -1,0 +1,1710 @@
+{
+  "id": "latvian-gambit-black",
+  "title": "Latvian Gambit",
+  "opening": "Latvian Gambit",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Latvian Gambit is 1.e4 e5 2.Nf3 f5. Black hits e4 at once and plays for a sharp, open fight. Stockfish thinks it is risky, but it has a long history and White must know the lines.",
+    "suits": "Players who love sharp gambits and want to surprise White early.",
+    "keyIdeas": [
+      "Hit e4 with ...f5 and take on e4 when you can.",
+      "After 3.Nxe5, play ...Qf6 to hit the knight.",
+      "Against 3.Bc4, take e4 and play ...Qg5.",
+      "Your king may stay in the middle: open lines fast."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3.Nxe5 Qf6 4.Nc4 fxe4 5.Nc3 Qf7",
+      "kind": "main",
+      "opening": "Latvian Gambit Accepted: Leonhardt Variation",
+      "intro": "The Latvian Gambit is a fighting choice. Play it when you want sharp, open games.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. The idea: hit e4 at once and attack White's center. It is very sharp.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "Qf6",
+          "text": "The idea: hit the e5 knight. If it leaves, we take e4.",
+          "hint": "Move your queen to f6."
+        },
+        {
+          "san": "Nc4",
+          "text": "White steps back to c4."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take e4. Our pawn on e4 cramps White.",
+          "hint": "Take on e4 with your f-pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "White hits e4."
+        },
+        {
+          "san": "Qf7",
+          "text": "The idea: keep the queen safe. From f7 it guards our king and eyes the c4 knight.",
+          "hint": "Move your queen to f7."
+        },
+        {
+          "san": "Ne3",
+          "text": "White's knight heads for d5 and g4."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: stop Nd5 and get ready for ...d5.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes the e4 pawn."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: chase the knight and take the center with a pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Ng5",
+          "text": "The knight hits our queen."
+        },
+        {
+          "san": "Qf6",
+          "text": "The idea: step to f6, where the queen eyes f2 and d4.",
+          "hint": "Move your queen to f6."
+        },
+        {
+          "san": "Nf3",
+          "text": "The knight steps back."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to d6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ne7, ...O-O and ...Ng6. Our pawn on d5 gives us space.",
+        "them": "White will play d4, Bd3 and O-O. White is better, but we have play."
+      }
+    },
+    {
+      "id": "bronstein-gambit",
+      "title": "4.d4 d6 5.Nc4 fxe4 6.Qh5+ g6 7.Qe2 (Bronstein Gambit)",
+      "kind": "variation",
+      "group": "White's 4th to 7th moves",
+      "opening": "Latvian Gambit Accepted: Bronstein Gambit",
+      "intro": "White checks on h5 first.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. The idea: hit e4 at once and attack White's center. It is very sharp.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "Qf6",
+          "text": "The idea: hit the e5 knight. If it leaves, we take e4.",
+          "hint": "Move your queen to f6."
+        },
+        {
+          "san": "d4",
+          "text": "The Main Line. White guards the knight with a pawn."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: chase the knight.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nc4",
+          "text": "White steps back to c4."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take e4.",
+          "hint": "Take on e4 with your f-pawn."
+        },
+        {
+          "san": "Qh5+",
+          "text": "White checks."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: block.",
+          "hint": "Block with your g-pawn."
+        },
+        {
+          "san": "Qe2",
+          "text": "The Bronstein Gambit. White hits e4."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit the c4 knight and guard e4.",
+          "hint": "Push your d-pawn one more square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Ne7, ...Nbc6 and ...Bg7. Our center is big.",
+        "them": "White will play Ne3 and c4 to break up our center."
+      }
+    },
+    {
+      "id": "mayet-poisoned",
+      "title": "3.Bc4 fxe4 4.Nxe5 Qg5 5.d4 Qxg2 (Poisoned Pawn)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Latvian Gambit: Mayet Attack, Poisoned Pawn Variation",
+      "intro": "White plays 3.Bc4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. The idea: hit e4 at once and attack White's center. It is very sharp.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Bc4",
+          "text": "The Mayet Attack. White aims at g8."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take e4.",
+          "hint": "Take on e4 with your f-pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "Qg5",
+          "text": "The idea: hit the e5 knight and g2 at once.",
+          "hint": "Move your queen to g5."
+        },
+        {
+          "san": "d4",
+          "text": "White guards the knight and lets g2 go."
+        },
+        {
+          "san": "Qxg2",
+          "text": "The Poisoned Pawn. The idea: grab g2 and hit the h1 rook.",
+          "hint": "Take the g2 pawn with your queen."
+        },
+        {
+          "san": "Qh5+",
+          "text": "White checks."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: block.",
+          "hint": "Block with your g-pawn."
+        },
+        {
+          "san": "Bf7+",
+          "text": "White checks again."
+        },
+        {
+          "san": "Kd8",
+          "text": "The idea: step to d8. The king is safe enough.",
+          "hint": "Move your king to d8."
+        },
+        {
+          "san": "Qg5+",
+          "text": "White offers a queen swap with check."
+        },
+        {
+          "san": "Qxg5",
+          "text": "The idea: swap queens.",
+          "hint": "Take the queen."
+        },
+        {
+          "san": "Bxg5+",
+          "text": "White takes back with check."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: block the check.",
+          "hint": "Block with your bishop on e7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bxg5 and ...d6. The ending is about equal.",
+        "them": "White will try Nf7+ to win material back."
+      }
+    },
+    {
+      "id": "mayet-behting",
+      "title": "5.Nf7 Qxg2 6.Rf1 d5 7.Nxh8 Nf6 (Behting)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Latvian Gambit: Behting Variation",
+      "intro": "White grabs the rook.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. The idea: hit e4 at once and attack White's center. It is very sharp.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Bc4",
+          "text": "The Mayet Attack. White aims at g8."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take e4.",
+          "hint": "Take on e4 with your f-pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "Qg5",
+          "text": "The idea: hit the e5 knight and g2 at once.",
+          "hint": "Move your queen to g5."
+        },
+        {
+          "san": "Nf7",
+          "text": "White's knight hits the h8 rook."
+        },
+        {
+          "san": "Qxg2",
+          "text": "The idea: grab g2 first. The h1 rook is attacked.",
+          "hint": "Take the g2 pawn with your queen."
+        },
+        {
+          "san": "Rf1",
+          "text": "White saves the rook."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: hit the c4 bishop and open the c8 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nxh8",
+          "text": "White takes the rook."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Behting Variation. The idea: develop. White's king is stuck in the middle.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bh3, ...Nc6 and ...O-O-O. Attack White's king.",
+        "them": "White will play Be2 and d4 and try to free the h8 knight."
+      }
+    },
+    {
+      "id": "accepted",
+      "title": "3.exf5 e4 4.Ne5 Nf6 (Latvian Gambit Accepted)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Latvian Gambit Accepted",
+      "intro": "White takes on f5. This is White's best try.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. The idea: hit e4 at once and attack White's center. It is very sharp.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "exf5",
+          "text": "White takes."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: chase the f3 knight.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Ne5",
+          "text": "The knight jumps to e5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The mistake: chasing the knight opens the e8-h5 diagonal. White checks on h5 at once. 5...Be7 was safer.",
+          "hint": "Push your d-pawn one square.",
+          "mistake": true
+        },
+        {
+          "san": "Bh5+",
+          "text": "White checks."
+        },
+        {
+          "san": "Ke7",
+          "text": "The idea: step up. ...Nxh5 is not possible because Qxh5+ comes.",
+          "hint": "Move your king to e7."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nxh5 and ...Kd8 next move. Get the king to safety.",
+        "them": "White will play Nf7 to fork the queen and rook. This line is hard for Black."
+      }
+    },
+    {
+      "id": "diepstraten",
+      "title": "3.c4 (Diepstraten Countergambit)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Latvian Gambit: Diepstraten Countergambit",
+      "intro": "White plays 3.c4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. The idea: hit e4 at once and attack White's center. It is very sharp.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "c4",
+          "text": "The Diepstraten Countergambit. White grabs d5."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take e4.",
+          "hint": "Take on e4 with your f-pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 and ...Nc6. Our pawn on e4 cramps White.",
+        "them": "White will play d4 and Nc3."
+      }
+    },
+    {
+      "id": "lobster",
+      "title": "3.g4 (Lobster Gambit)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Latvian Gambit: Lobster Gambit",
+      "intro": "White plays 3.g4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. The idea: hit e4 at once and attack White's center. It is very sharp.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "g4",
+          "text": "The Lobster Gambit. White hits f5."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take e4 and hit the f3 knight.",
+          "hint": "Take on e4 with your f-pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: hit the e5 knight, and pin it to White's king on the e-file.",
+          "hint": "Move your queen to e7."
+        },
+        {
+          "san": "Nc4",
+          "text": "The knight steps back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: chase the knight with a pawn and take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Ne3",
+          "text": "The knight steps back again."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: chase it once more. White's pieces get pushed around.",
+          "hint": "Push your d-pawn one more square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Nf6. White's g4 pawn is a weakness.",
+        "them": "White will play Nf5 to hit our queen."
+      }
+    },
+    {
+      "id": "mason",
+      "title": "3.d4 (Mason Countergambit)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Latvian Gambit: Mason Countergambit",
+      "intro": "White plays 3.d4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. The idea: hit e4 at once and attack White's center. It is very sharp.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "d4",
+          "text": "The Mason Countergambit. White hits e5."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take e4.",
+          "hint": "Take on e4 with your f-pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at g8."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: block the bishop and guard e4.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bb3",
+          "text": "White steps back."
+        },
+        {
+          "san": "Be6",
+          "text": "The idea: guard d5.",
+          "hint": "Develop your bishop to e6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7 and ...O-O.",
+        "them": "White will play O-O and f3 to hit e4."
+      }
+    },
+    {
+      "id": "mlotkowski",
+      "title": "3.Nc3 (Mlotkowski)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Latvian Gambit: Mlotkowski Variation",
+      "intro": "White plays 3.Nc3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. The idea: hit e4 at once and attack White's center. It is very sharp.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Mlotkowski Variation. White guards e4."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take e4.",
+          "hint": "Take on e4 with your f-pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6 or ...c6, then ...d5.",
+        "them": "White will play Ng4 to swap our f6 knight."
+      }
+    },
+    {
+      "id": "senechaud",
+      "title": "3.b4 (Senechaud Gambit)",
+      "kind": "variation",
+      "group": "White's 3rd moves",
+      "opening": "Latvian Gambit: Senechaud Gambit",
+      "intro": "White plays 3.b4.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take an equal share of the center.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "f5",
+          "text": "The Latvian Gambit. The idea: hit e4 at once and attack White's center. It is very sharp.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "b4",
+          "text": "The Senechaud Gambit. White offers the b-pawn."
+        },
+        {
+          "san": "fxe4",
+          "text": "The idea: take e4.",
+          "hint": "Take on e4 with your f-pawn."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes e5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bxb4 and ...O-O.",
+        "them": "White will play Be2 and O-O."
+      }
+    },
+    {
+      "id": "clam",
+      "title": "2...Nc6 3.d3 f5 (Clam Gambit)",
+      "kind": "variation",
+      "group": "The same idea one move later",
+      "opening": "Latvian Gambit: Clam Gambit",
+      "intro": "Against a slow 3.d3, play ...f5 a move later.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: guard e5 first.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "d3",
+          "text": "White plays quietly."
+        },
+        {
+          "san": "f5",
+          "text": "The Clam Gambit. The idea: play the Latvian push when White is slow.",
+          "hint": "Push your f-pawn two squares."
+        },
+        {
+          "san": "exf5",
+          "text": "White takes."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bxf5",
+          "text": "The idea: take back. We have a big center.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f6."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qd7 and ...O-O-O.",
+        "them": "White will play Bg5 and c4."
+      }
+    },
+    {
+      "id": "g-fraser",
+      "title": "Fraser Defense: 3.Nxe5 Nc6",
+      "kind": "variation",
+      "group": "Other 3rd moves for Black",
+      "opening": "Latvian Gambit: Fraser Defense",
+      "intro": "A trappy move that loses by force if White knows it.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5",
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: offer more for quick development.",
+          "hint": "Develop and offer a swap.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Qh5+",
+          "text": "White's best reply, and it wins material."
+        },
+        {
+          "san": "g6",
+          "text": "The only block.",
+          "hint": "Block the check.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "Nxg6",
+          "text": "White takes, because h7 is pinned to the rook."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit the queen.",
+          "hint": "Attack the queen with gain of time.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "Qh4",
+          "text": "White pins and keeps everything."
+        },
+        {
+          "san": "Rg8",
+          "text": "Attack the knight.",
+          "hint": "Hit the knight with your rook.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "g6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Open lines toward White's king and hope.",
+        "them": "White takes on f8 and stays far ahead."
+      }
+    },
+    {
+      "id": "g-greco",
+      "title": "Greco Variation: 3.Nxe5 Qe7",
+      "kind": "variation",
+      "group": "Other 3rd moves for Black",
+      "opening": "Latvian Gambit: Greco Variation",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5",
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Qe7",
+          "text": "It attacks the knight, but 3...Qf6 does it better.",
+          "hint": "Attack the knight with your queen.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Qh5+",
+          "text": "White checks on the open diagonal."
+        },
+        {
+          "san": "g6",
+          "text": "Block.",
+          "hint": "Block the check."
+        },
+        {
+          "san": "Nxg6",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxe4+",
+          "text": "The idea: check and win a pawn back.",
+          "hint": "Your queen has a check of its own.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White blocks."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit the queen.",
+          "hint": "Attack the queen.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "h5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on g6 or c2 and hope for tricks.",
+        "them": "White keeps an extra piece."
+      }
+    },
+    {
+      "id": "z-bron",
+      "title": "3.Nxe5 Qf6 4.d4 d6 5.Nc4 fxe4 6.Be2 (Bronstein Attack)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit Accepted: Bronstein Attack",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5",
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nc4"
+        },
+        {
+          "san": "fxe4"
+        },
+        {
+          "san": "Be2",
+          "text": "White prepares to castle and check on h5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Hit d4.",
+          "hint": "Develop and hit d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "White gains space."
+        },
+        {
+          "san": "Ne5",
+          "text": "Offer a swap.",
+          "hint": "Put the knight in the center.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nxc4",
+          "text": "Swap.",
+          "hint": "Swap the active knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qg6 and ...Nf6.",
+        "them": "White breaks with f3 or c3."
+      }
+    },
+    {
+      "id": "z-folt",
+      "title": "3.Nxe5 Qf6 4.Nc4 fxe4 5.d3 (Foltys)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit Accepted: Foltys Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5",
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "Nc4",
+          "text": "White steps back at once."
+        },
+        {
+          "san": "fxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White breaks."
+        },
+        {
+          "san": "d5",
+          "text": "Hit the knight.",
+          "hint": "Take the center and hit the knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Qh5+",
+          "text": "White checks."
+        },
+        {
+          "san": "Qf7",
+          "text": "Offer queens.",
+          "hint": "Block and offer a swap.",
+          "arrows": [
+            {
+              "from": "f7",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "Qxf7+",
+          "text": "White swaps."
+        },
+        {
+          "san": "Kxf7",
+          "text": "Take back.",
+          "hint": "Take back with the king.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "f7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hold the endgame with ...Nf6 and ...Bf5.",
+        "them": "White is a little better."
+      }
+    },
+    {
+      "id": "z-nimzl",
+      "title": "5.Nc4 fxe4 6.Ne3 (Nimzowitsch)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit Accepted: Nimzowitsch Attack",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5",
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Qf6"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Nc4"
+        },
+        {
+          "san": "fxe4"
+        },
+        {
+          "san": "Ne3",
+          "text": "White blocks our e-pawn and eyes d5."
+        },
+        {
+          "san": "c6",
+          "text": "Take d5 away.",
+          "hint": "Guard d5 with a pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White develops."
+        },
+        {
+          "san": "Qd8",
+          "text": "Make room for the knight.",
+          "hint": "Bring the queen home to free your knight.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "f6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and ...d5.",
+        "them": "White hits our center with c4 and f3."
+      }
+    },
+    {
+      "id": "z-cork1",
+      "title": "3.Bc4 fxe4 4.Nxe5 Nf6 (Corkscrew Countergambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Corkscrew Countergambit",
+      "intro": "4...d5 or 4...Qg5 are the real tries. This loses a rook.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5",
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "fxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "White hits f7."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and give the rook.",
+          "hint": "Develop and let White take on f7.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nf7",
+          "text": "White forks queen and rook."
+        },
+        {
+          "san": "Qe7",
+          "text": "Guard and prepare ...d5.",
+          "hint": "Move the queen and stay active.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nxh8",
+          "text": "White takes."
+        },
+        {
+          "san": "d5",
+          "text": "Trap the knight in the corner.",
+          "hint": "Block the bishop and open yours.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the h8 knight with ...g6 and ...Bg7.",
+        "them": "White escapes with an extra rook for a knight."
+      }
+    },
+    {
+      "id": "z-cork2",
+      "title": "3.Nxe5 Nf6 4.Bc4 fxe4 5.Nf7 (Corkscrew Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Corkscrew Gambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5",
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "Nf6",
+          "text": "3...Qf6 is the real move. This gives a rook.",
+          "hint": "Develop instead of hitting the knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "fxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nf7",
+          "text": "White forks."
+        },
+        {
+          "san": "Qe7",
+          "text": "Move the queen.",
+          "hint": "Move the queen and stay active.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nxh8",
+          "text": "White takes."
+        },
+        {
+          "san": "d5",
+          "text": "Shut out the bishop.",
+          "hint": "Block the bishop and open yours.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the h8 knight later.",
+        "them": "White is far ahead in material."
+      }
+    },
+    {
+      "id": "z-morg",
+      "title": "3.Bc4 Nf6 (Morgado Defense)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Mayet Attack, Morgado Defense",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5",
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop, but e5 falls.",
+          "hint": "Develop and hit e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes and hits f7."
+        },
+        {
+          "san": "Qe7",
+          "text": "Hit the knight.",
+          "hint": "Hit the knight with the queen.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White guards."
+        },
+        {
+          "san": "Nc6",
+          "text": "Hit it again.",
+          "hint": "Develop and hit the knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Swap knights and take e4.",
+        "them": "White castles and is much better."
+      }
+    },
+    {
+      "id": "z-poler",
+      "title": "3.Bc4 fxe4 4.Nxe5 d5 (Polerio-Svedenborg)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Mayet Attack, Polerio-Svedenborg Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5",
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "fxe4"
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "d5",
+          "text": "Block the bishop.",
+          "hint": "Shut out the bishop.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Qh5+",
+          "text": "White checks."
+        },
+        {
+          "san": "g6",
+          "text": "Block.",
+          "hint": "Block with a pawn.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "Nxg6",
+          "text": "White takes."
+        },
+        {
+          "san": "Nf6",
+          "text": "Hit the queen.",
+          "hint": "Develop and hit the queen.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "h5"
+            }
+          ]
+        },
+        {
+          "san": "Qe5+",
+          "text": "White checks again."
+        },
+        {
+          "san": "Be7",
+          "text": "Block.",
+          "hint": "Block with the bishop.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take g6 next and develop fast.",
+        "them": "White swaps on e7 and stays a pawn up."
+      }
+    },
+    {
+      "id": "z-straut",
+      "title": "3.Bc4 b5? (Strautins Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Latvian Gambit: Mayet Attack, Strautins Gambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f5",
+          "engineNote": "Stockfish thinks 2...f5 gives White a clear edge (about +1.5). It is a real gambit with a long history, but you must know the lines."
+        },
+        {
+          "san": "Bc4"
+        },
+        {
+          "san": "b5",
+          "text": "Chase the bishop with a pawn.",
+          "hint": "Hit the bishop with the b-pawn.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Bb3",
+          "text": "White keeps the diagonal."
+        },
+        {
+          "san": "fxe4",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White opens lines."
+        },
+        {
+          "san": "Qe7",
+          "text": "Guard e5 and prepare to castle long.",
+          "hint": "Guard e5 with the queen.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop fast and hope for tricks.",
+        "them": "White attacks f7 with big threats."
+      }
+    }
+  ]
+}

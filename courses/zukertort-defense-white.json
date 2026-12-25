@@ -1,0 +1,157 @@
+{
+  "id": "zukertort-defense-white",
+  "title": "Zukertort Defense: 1.Nf3 Nh6 / 1...Na6 (as White)",
+  "opening": "Zukertort Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black puts a knight on the edge on move one. We take the center with d4 and e4 and develop. Black's knight is slow.",
+    "suits": "Players who start with 1.Nf3.",
+    "keyIdeas": [
+      "Take the center with d4 and e4.",
+      "Develop bishops and knights quickly.",
+      "A knight on the edge takes time to come back."
+    ]
+  },
+  "lines": [
+    {
+      "id": "zukertort-defense",
+      "title": "1...Nh6 2.d4 g6 (Zukertort Defense)",
+      "kind": "main",
+      "opening": "Zukertort Defense: Kingside Variation",
+      "intro": "Black plays 1...Nh6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "The idea: develop a knight and wait to see what Black does. This is the Zukertort Opening.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nh6",
+          "text": "Black develops a knight to the edge. This is the Zukertort Defense."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center while Black wastes time.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...d5."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to f4."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2 and Bxh6 to swap off the knight, then O-O-O.",
+        "them": "Black will play ...Bg7 and ...dxe4."
+      }
+    },
+    {
+      "id": "sicilian-knight",
+      "title": "1...Na6 2.e4 c5 3.d4",
+      "kind": "variation",
+      "opening": "Zukertort Defense: Sicilian Knight Variation",
+      "intro": "Black plays 1...Na6 and 2...c5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "The idea: develop a knight and wait to see what Black does. This is the Zukertort Opening.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Na6",
+          "text": "Black puts a knight on the edge."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center while Black wastes time.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back. The knight on a6 can't hit our queen from c6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nb8",
+          "text": "Black's knight goes back home."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to f4."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play O-O-O and Bc4. We are far ahead in development.",
+        "them": "Black will play ...Nc6 and ...Nf6."
+      }
+    }
+  ]
+}

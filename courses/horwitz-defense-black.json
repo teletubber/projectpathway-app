@@ -1,0 +1,541 @@
+{
+  "id": "horwitz-defense-black",
+  "title": "Horwitz Defense: 1.d4 e6 (as Black)",
+  "opening": "Horwitz Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1.d4 e6 is a flexible first move. We keep the choice between a Queen's Gambit Declined, a French Defense and other set-ups. This course gives one simple answer to each of White's second moves: almost always ...d5.",
+    "suits": "Players who like the French Defense, or who want a solid set-up with ...d5.",
+    "keyIdeas": [
+      "Answer 2.c4 with 2...d5: a Queen's Gambit Declined.",
+      "Answer 2.e4 with 2...d5: a French Defense.",
+      "Answer quiet moves with ...d5, ...Nf6, ...Bd6 and ...c5.",
+      "Castle early, then hit d4 with ...c5.",
+      "The c8 bishop is our problem piece. Think about b7 for it."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.c4 d5 3.Nc3 Nf6 4.Bg5 Be7",
+      "kind": "main",
+      "group": "2.c4: the Queen's Gambit",
+      "opening": "Horwitz Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: prepare ...d5 and keep our options open.",
+          "hint": "Prepare ...d5 with a pawn behind it.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White takes more space."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Now take the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White attacks d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: guard d5 and develop.",
+          "hint": "Guard d5 with a knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins the knight."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: break the pin and get ready to castle.",
+          "hint": "Break the pin while developing."
+        },
+        {
+          "san": "e3",
+          "text": "White opens the f1 bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Ask the bishop to decide.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bh4",
+          "text": "The bishop stays on the line."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: a new home on b7 for our shut-in bishop.",
+          "hint": "Your last bishop is shut in. Make another door.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7, ...Nbd7 and ...c5. See the Queen's Gambit Declined course for more.",
+        "them": "White swaps on d5 and plays Rc1."
+      }
+    },
+    {
+      "id": "french",
+      "title": "2.e4 d5 3.e5 c5 (a French Defense)",
+      "kind": "variation",
+      "group": "2.e4: the French",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "e4",
+          "text": "White takes the full center. It's a French Defense now."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: challenge e4 at once.",
+          "hint": "Challenge the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "White gains space."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: attack the bottom of the pawn chain.",
+          "hint": "Attack the pawn that holds the chain together.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: another attacker on d4.",
+          "hint": "Add an attacker on d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: attack d4 and b2 at once.",
+          "hint": "Your queen can attack two pawns.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "d4"
+            },
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "a3",
+          "text": "White plans b4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: stop b4 and get a grip on b3.",
+          "hint": "Stop White's queenside push."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Na5 and ...Bd7, and castle queenside.",
+        "them": "White attacks on the king side."
+      }
+    },
+    {
+      "id": "french-exchange",
+      "title": "2.e4 d5 3.exd5 exd5",
+      "kind": "variation",
+      "group": "2.e4: the French",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "exd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "exd5",
+          "text": "Our c8 bishop is free.",
+          "hint": "Take back and free your bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop toward the center.",
+          "hint": "Develop toward the center."
+        },
+        {
+          "san": "Bd3",
+          "text": "White looks at our king side."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: the same for us. Our bishop looks at h2.",
+          "hint": "Put your bishop on the same strong diagonal."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 and ...Re8.",
+        "them": "White pins with Bg5."
+      }
+    },
+    {
+      "id": "nc3",
+      "title": "2.e4 d5 3.Nc3 Nf6 4.Bg5 dxe4",
+      "kind": "variation",
+      "group": "2.e4: the French",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: attack e4 again.",
+          "hint": "Add pressure on e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White pins the knight."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: clear up the center and make it simple.",
+          "hint": "Swap to make things simple."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: break the pin.",
+          "hint": "Break the pin while developing."
+        }
+      ],
+      "plans": {
+        "us": "Castle, play ...Nbd7 and ...c5.",
+        "them": "White has a little more space."
+      }
+    },
+    {
+      "id": "london",
+      "title": "2.Bf4 d5 3.e3 Bd6 (the London)",
+      "kind": "variation",
+      "group": "Quiet moves",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Take the center."
+        },
+        {
+          "san": "e3",
+          "text": "White builds the pawn wall."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: challenge White's best bishop.",
+          "hint": "Challenge the bishop on f4.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bg3",
+          "text": "White keeps the bishop."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your knight."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c5 and ...Nc6, then ...b6. See the London System course for Black.",
+        "them": "White plays Bd3 and Nbd2."
+      }
+    },
+    {
+      "id": "colle",
+      "title": "2.Nf3 d5 3.e3 Nf6 4.Bd3 c5 (the Colle)",
+      "kind": "variation",
+      "group": "Quiet moves",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center.",
+          "hint": "Take the center."
+        },
+        {
+          "san": "e3",
+          "text": "A quiet Colle set-up."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop, and control e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White plans e4."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 from the side.",
+          "hint": "Hit White's center from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: add pressure on d4.",
+          "hint": "Add pressure on d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nbd2",
+          "text": "White prepares e4."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: be ready to push ...e5 ourselves.",
+          "hint": "Develop your bishop so that it supports ...e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "We castle.",
+          "hint": "Get your king safe."
+        }
+      ],
+      "plans": {
+        "us": "Get ...e5 in before White's e4.",
+        "them": "White swaps on c5 or pushes e4."
+      }
+    },
+    {
+      "id": "zilbermints",
+      "title": "Trap to avoid: 2.c4 e5? (Zilbermints Gambit)",
+      "kind": "trap",
+      "trapFor": "them",
+      "opening": "Horwitz Defense: Zilbermints Gambit",
+      "intro": "A gambit that has a name but doesn't work.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "c4"
+        },
+        {
+          "san": "e5",
+          "text": "Moving the e-pawn twice gives White a pawn for nothing.",
+          "mistake": true
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "Nc6",
+          "text": "We attack e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards it."
+        },
+        {
+          "san": "Nge7",
+          "text": "We try to win it back with ...Ng6, but White is simply better."
+        }
+      ],
+      "plans": {
+        "us": "Play 2...d5 instead.",
+        "them": "White develops and keeps the pawn or the center."
+      }
+    }
+  ]
+}

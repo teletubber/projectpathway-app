@@ -1,0 +1,250 @@
+{
+  "id": "zukertort-defense-black",
+  "title": "Zukertort Defense: 1.Nf3 Nh6 (as Black)",
+  "opening": "Zukertort Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "A Hippo-style set-up against 1.Nf3: ...Nh6, ...g6, ...Bg7, ...d6, castle, then ...f5. White has more space and is a bit better.",
+    "suits": "Players who want the same set-up against everything.",
+    "keyIdeas": [
+      "Set-up: ...g6, ...Bg7, ...d6, castle.",
+      "Then push ...f5.",
+      "If White takes on h6, enjoy the two bishops.",
+      "Against a quiet g3, take the center with ...d5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.d4 g6 3.e4 d6 4.Nc3 Bg7 5.Be2 O-O 6.O-O f5",
+      "kind": "main",
+      "opening": "Zukertort Defense",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "White develops first."
+        },
+        {
+          "san": "Nh6",
+          "text": "The idea: keep the f-pawn free.",
+          "hint": "A knight goes to the edge.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center and looks at h6."
+        },
+        {
+          "san": "g6",
+          "text": "Make a home for the bishop.",
+          "hint": "Prepare to develop your king's bishop.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the full center."
+        },
+        {
+          "san": "d6",
+          "text": "Stop e5.",
+          "hint": "Hold back White's e-pawn.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "text": "Hit d4 and guard the knight.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White prepares to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "King to safety.",
+          "hint": "Castle."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "f5",
+          "text": "Hit e4.",
+          "hint": "Now use the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on e4, then ...Nf7 and ...e5.",
+        "them": "White plays Bc4+ and e5 to use the holes."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "3.c4 Bg7 4.Nc3 O-O 5.e4 d6 6.Be2 f5",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nh6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "c4",
+          "text": "White takes space."
+        },
+        {
+          "san": "Bg7",
+          "text": "Aim at d4.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "e4",
+          "text": "White takes everything."
+        },
+        {
+          "san": "d6",
+          "text": "Stop e5.",
+          "hint": "Hold back White's e-pawn."
+        },
+        {
+          "san": "Be2",
+          "text": "White prepares to castle."
+        },
+        {
+          "san": "f5",
+          "text": "Hit e4.",
+          "hint": "Use the f-pawn.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take back on f5 with the bishop, then ...Nf7 and ...e5.",
+        "them": "White has more space."
+      }
+    },
+    {
+      "id": "g3",
+      "title": "3.g3 Bg7 4.Bg2 d5 5.O-O Nf5",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nh6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "g3",
+          "text": "White plays quietly."
+        },
+        {
+          "san": "Bg7",
+          "text": "Aim at d4.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop looks at d5."
+        },
+        {
+          "san": "d5",
+          "text": "White left us the center, so take some.",
+          "hint": "Take your share of the center."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nf5",
+          "text": "The idea: hit d4.",
+          "hint": "Bring the edge knight to a good square.",
+          "arrows": [
+            {
+              "from": "f5",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...c5 or ...Nd7.",
+        "them": "White prepares e4."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1544 @@
+{
+  "id": "london-system-black",
+  "title": "London System (as Black)",
+  "opening": "London System",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "How to face the London System (White plays d4, Bf4 and e3 against almost anything). Our main answer is 1...d5 and 2...c5, hitting d4 before White builds the pawn wall. The bishop has left c1, so ...Qb6 can hit b2. You also get a solid set-up with ...e6 and ...Bd6, and a King's Indian set-up with ...g6. Pick the one that suits you.",
+    "suits": "Everyone who plays Black against 1.d4. The London is one of the most popular openings at club level.",
+    "keyIdeas": [
+      "Hit d4 early with ...c5 and ...Nc6.",
+      "White's bishop left c1, so ...Qb6 against b2 is often strong.",
+      "Want it simple? Play ...e6 and ...Bd6 to challenge the f4 bishop, then castle.",
+      "With ...g6, play ...d6 and push ...e5 to hit the f4 bishop.",
+      "Don't grab b2 when White's knight can jump to b5 or take on d5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.Nf3 Bg4 5.c3 e6",
+      "kind": "main",
+      "group": "Main line: 2.Bf4 c5 3.e3 Nc6",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+      "intro": "This is the main way to meet the London with ...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. White's bishop comes out first."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once, before White can build the pawn pyramid. The bishop left c1, so b2 is weak and ...Qb6 can hit it.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: add a second attacker on d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the knight that guards d4.",
+          "hint": "Develop your bishop to g4.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4 with a pawn."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop. Our bishop on g4 is already outside the pawn chain.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "Nbd2",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Qb3",
+          "text": "White's queen hits b7."
+        },
+        {
+          "san": "Qc8",
+          "text": "The idea: guard b7 with the queen.",
+          "hint": "Move your queen to c8.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7 or ...Bd6, castle, and think about ...c4 and ...b5.",
+        "them": "White will play h3, Be2 and Ne5."
+      }
+    },
+    {
+      "id": "c3-qb6",
+      "title": "4.c3 Qb6 5.Qb3 c4 6.Qc2 Nf6",
+      "kind": "variation",
+      "group": "Main line: 2.Bf4 c5 3.e3 Nc6",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+      "intro": "White builds the pyramid with c3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. White's bishop comes out first."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once, before White can build the pawn pyramid. The bishop left c1, so b2 is weak and ...Qb6 can hit it.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: add a second attacker on d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4 with a pawn."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: hit b2. The bishop left c1, so b2 has no guard.",
+          "hint": "Move your queen to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Qb3",
+          "text": "White guards b2 and offers a swap."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: chase the queen with gain of space.",
+          "hint": "Push your c-pawn to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "b3"
+            }
+          ]
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen steps back and eyes h7."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop. Don't play ...Bf5 yet: the queen on c2 would just take it.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 or ...e6 and ...Be7, then castle. ...Nh5 can chase White's bishop. Later ...b5 gains space.",
+        "them": "White will play Nf3, Be2 and b3 to break up c4."
+      }
+    },
+    {
+      "id": "bf5-trap",
+      "title": "Trap to avoid: 6.Qc2 Bf5?? 7.Qxf5",
+      "kind": "trap",
+      "group": "Main line: 2.Bf4 c5 3.e3 Nc6",
+      "trapFor": "them",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+      "intro": "A trap to avoid. A bishop on f5 with no guard just hangs to the queen on c2.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. White's bishop comes out first."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once, before White can build the pawn pyramid. The bishop left c1, so b2 is weak and ...Qb6 can hit it.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: add a second attacker on d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4 with a pawn."
+        },
+        {
+          "san": "Qb6",
+          "text": "Our queen hits b2."
+        },
+        {
+          "san": "Qb3",
+          "text": "White offers a swap."
+        },
+        {
+          "san": "c4",
+          "text": "We chase the queen."
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen steps back. It looks along the diagonal to f5 and h7."
+        },
+        {
+          "san": "Bf5",
+          "text": "The mistake: the bishop wants to hit the queen, but nothing guards f5.",
+          "mistake": true
+        },
+        {
+          "san": "Qxf5",
+          "text": "White's queen simply takes the bishop."
+        }
+      ],
+      "plans": {
+        "us": "After 6.Qc2, develop with ...Nf6. Play ...Bf5 only when a pawn on e6 guards it.",
+        "them": "White is a piece up."
+      }
+    },
+    {
+      "id": "nc3",
+      "title": "4.Nc3 cxd4 5.exd4 a6",
+      "kind": "variation",
+      "group": "Main line: 2.Bf4 c5 3.e3 Nc6",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+      "intro": "White develops the knight to c3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. White's bishop comes out first."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once, before White can build the pawn pyramid. The bishop left c1, so b2 is weak and ...Qb6 can hit it.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: add a second attacker on d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and eyes b5."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap first, so White's knight can't use b5 to hit c7 with ...c5 still there.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "exd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: take b5 away from White's knights.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bf5 or ...Bg4, then ...e6 and ...Nf6.",
+        "them": "White will play Nf3, Be2 and castle."
+      }
+    },
+    {
+      "id": "nc3-trap",
+      "title": "Trap to avoid: 4.Nc3 Nf6? 5.Nb5",
+      "kind": "trap",
+      "group": "Main line: 2.Bf4 c5 3.e3 Nc6",
+      "trapFor": "them",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+      "intro": "A trap to avoid. Against Nc3, watch the b5 square.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. White's bishop comes out first."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once, before White can build the pawn pyramid. The bishop left c1, so b2 is weak and ...Qb6 can hit it.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: add a second attacker on d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The mistake: this natural move leaves c7 weak.",
+          "mistake": true
+        },
+        {
+          "san": "Nb5",
+          "text": "White's knight jumps to b5. Nc7+ forks king and rook, and our c7 has only the queen to guard it."
+        }
+      ],
+      "plans": {
+        "us": "After 4.Nc3, swap with ...cxd4 and play ...a6 first.",
+        "them": "White threatens Nc7+."
+      }
+    },
+    {
+      "id": "qxb2-trap",
+      "title": "Trap to avoid: 3.e3 Qb6 4.Nc3 Qxb2?",
+      "kind": "trap",
+      "group": "Main line: 2.Bf4 c5 3.e3 Nc6",
+      "trapFor": "them",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+      "intro": "A trap to avoid. Grabbing b2 too early can lose a lot.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. White's bishop comes out first."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once, before White can build the pawn pyramid. The bishop left c1, so b2 is weak and ...Qb6 can hit it.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Qb6",
+          "text": "Our queen hits b2."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and sets a trap."
+        },
+        {
+          "san": "Qxb2",
+          "text": "The mistake: grabbing b2 lets the knight into d5.",
+          "mistake": true
+        },
+        {
+          "san": "Nxd5",
+          "text": "White's knight takes d5. It threatens Nc7+, forking king and rook, and Rb1 will chase our queen."
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Nc6 first. Don't grab b2 when Nxd5 is possible.",
+        "them": "White is winning."
+      }
+    },
+    {
+      "id": "accepted",
+      "title": "3.dxc5 e6 4.e4 Bxc5 (Accepted)",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted",
+      "intro": "White takes the pawn.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. White's bishop comes out first."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once, before White can build the pawn pyramid. The bishop left c1, so b2 is weak and ...Qb6 can hit it.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxc5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop. It will take back on c5.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "f8",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White hits our center."
+        },
+        {
+          "san": "Bxc5",
+          "text": "The idea: take back the pawn. Material is equal.",
+          "hint": "Take back on c5 with your bishop."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Ne7",
+          "text": "The idea: develop the knight to e7, so it can take back on d5 and a pin on the a4-e8 diagonal is harmless.",
+          "hint": "Develop your kingside knight to e7."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then play ...Nbc6 and ...d4 if it gains space.",
+        "them": "White will play Nf3, Bd3 and castle."
+      }
+    },
+    {
+      "id": "morris",
+      "title": "3.e4 dxe4 4.Nc3 cxd4 (Morris Countergambit)",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit, Morris Countergambit Accepted",
+      "intro": "White gives the e-pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. White's bishop comes out first."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once, before White can build the pawn pyramid. The bishop left c1, so b2 is weak and ...Qb6 can hit it.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "The Morris Countergambit. White gives a pawn."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and hits e4."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take a second pawn and hit the knight.",
+          "hint": "Take on d4.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Nb5",
+          "text": "White's knight jumps to b5 and eyes c7 and d4."
+        },
+        {
+          "san": "Na6",
+          "text": "The idea: guard c7.",
+          "hint": "Develop your knight to a6.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "c7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Nf6 and ...Bd7. We are a pawn up.",
+        "them": "White will take on d4 with the queen and swap queens."
+      }
+    },
+    {
+      "id": "c3",
+      "title": "3.c3 Nc6 4.e3 Qb6 5.Qb3 c4",
+      "kind": "variation",
+      "group": "White's other 3rd moves",
+      "opening": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+      "intro": "White plays c3 first.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System. White's bishop comes out first."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4 at once, before White can build the pawn pyramid. The bishop left c1, so b2 is weak and ...Qb6 can hit it.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White guards d4 with a pawn first."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: hit b2.",
+          "hint": "Move your queen to b6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Qb3",
+          "text": "White offers a swap."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: chase the queen.",
+          "hint": "Push your c-pawn to c4."
+        },
+        {
+          "san": "Qc2",
+          "text": "White's queen steps back."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 or ...e6 and ...Be7, then castle.",
+        "them": "White will play Nf3 and b3."
+      }
+    },
+    {
+      "id": "nf3",
+      "title": "2.Nf3 Nf6 3.Bf4 c5 4.e3 Nc6 5.Nbd2 e6",
+      "kind": "variation",
+      "group": "White plays 2.Nf3 first",
+      "opening": "Queen's Pawn Game: London System",
+      "intro": "White plays Nf3 before Bf4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops the knight first."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "e3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6."
+        },
+        {
+          "san": "Nbd2",
+          "text": "White develops."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: open the f8 bishop.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c3",
+          "text": "White builds the pyramid."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: offer to swap White's best bishop.",
+          "hint": "Develop your bishop to d6.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bg3",
+          "text": "White keeps the bishop."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bd3",
+          "text": "White aims at h7."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: put the bishop on b7, aiming at e4.",
+          "hint": "Push your b-pawn one square.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "b7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bb7 and ...Qc7 or ...Qe7. If White plays Ne5, swap it off.",
+        "them": "White will castle and push e4, or play Ne5 and f4."
+      }
+    },
+    {
+      "id": "kid",
+      "title": "3.Bf4 Bg7 4.e3 d6 5.Be2 O-O 6.h3 c5",
+      "kind": "variation",
+      "group": "King's Indian set-up: 1...Nf6 and 2...g6",
+      "opening": "London System, with Be2",
+      "intro": "A good choice if you play the King's Indian. White's bishop on f4 has nothing to attack.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and stop e4.",
+          "hint": "Develop a knight that stops White's e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "g6",
+          "text": "The idea: a bishop on g7 aims straight at d4 and b2.",
+          "hint": "Prepare the long diagonal for your bishop.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "The London System."
+        },
+        {
+          "san": "Bg7",
+          "text": "Control the long diagonal.",
+          "hint": "Finish the fianchetto.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: take e5 away from White's knight and bishop.",
+          "hint": "Take the e5 square away from White.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be2",
+          "text": "White prepares to castle."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "h3",
+          "text": "White makes a hole on h2 for the bishop, because ...Nh5 was a threat."
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4 and open the g7 bishop's line.",
+          "hint": "Hit White's pawn wall from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Qb6",
+          "text": "The idea: attack b2, which the f4 bishop no longer guards.",
+          "hint": "White's bishop left the queen side. Which pawn misses it?",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nc6 and ...Be6 or ...Bf5. Pushing ...e5 later hits the f4 bishop.",
+        "them": "White castles and offers queens with Qb3."
+      }
+    },
+    {
+      "id": "kid-fork",
+      "title": "Trap: 5.Bd3 Nc6 6.O-O e5 7.Bh2?? e4",
+      "kind": "trap",
+      "trapFor": "us",
+      "group": "King's Indian set-up: 1...Nf6 and 2...g6",
+      "opening": "London System, with Bd3",
+      "intro": "White puts the bishop on d3 by habit. Then ...e4 forks two pieces.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Bf4"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops as usual, but the bishop stands on a square where a pawn can fork it."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: support ...e5.",
+          "hint": "Which knight move supports ...e5?",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White makes room for the bishop."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: hit the bishop on f4 and prepare ...e4.",
+          "hint": "Attack the f4 bishop with a pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bh2",
+          "text": "White saves the bishop and misses the point. Taking on e5 was needed."
+        },
+        {
+          "san": "e4",
+          "text": "The fork: one pawn attacks the bishop and the knight.",
+          "hint": "One pawn move attacks two pieces.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d3"
+            },
+            {
+              "from": "e4",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win a piece, then swap down and win.",
+        "them": "White has lost a piece."
+      }
+    },
+    {
+      "id": "solid",
+      "title": "3.Bf4 e6 4.e3 Bd6 5.Bg3 O-O 6.Bd3 c5",
+      "kind": "variation",
+      "group": "Solid set-up: ...e6 and ...Bd6",
+      "opening": "Queen's Pawn Game: London System",
+      "intro": "The simplest way to play. We offer to swap White's best bishop and then develop everything.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bf4"
+        },
+        {
+          "san": "e6",
+          "text": "Open the f8 bishop.",
+          "hint": "Open the bishop that will challenge White's."
+        },
+        {
+          "san": "e3",
+          "text": "White builds the pawn wall."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: challenge the f4 bishop, White's proudest piece.",
+          "hint": "Challenge White's best piece.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bg3",
+          "text": "White keeps it and hopes we swap."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle. We don't take on g3, because that opens the h-file for White's rook.",
+          "hint": "Don't open lines for White. Get your king safe."
+        },
+        {
+          "san": "Bd3",
+          "text": "White aims at h7."
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4.",
+          "hint": "Hit the pawn wall from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and press on d4 and e5.",
+          "hint": "Develop your knight, and watch e5.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nbd2",
+          "text": "White prepares Ne5."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: develop the last bishop to b7.",
+          "hint": "Your last bishop needs a way out.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "The knight jumps to White's favorite square."
+        },
+        {
+          "san": "Bb7",
+          "text": "Don't panic. Finish developing and guard c6.",
+          "hint": "Finish developing.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "c6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Swap on e5 at the right moment, or play ...Ne7 and ...Ne4.",
+        "them": "White plays f4 and tries to attack our king."
+      }
+    },
+    {
+      "id": "solid-swap",
+      "title": "5.Bxd6 Qxd6 6.Bd3 O-O 7.Nbd2 c5 8.c3 Nc6 9.O-O e5",
+      "kind": "variation",
+      "group": "Solid set-up: ...e6 and ...Bd6",
+      "opening": "Queen's Pawn Game: London System",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Bf4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "e3"
+        },
+        {
+          "san": "Bd6"
+        },
+        {
+          "san": "Bxd6",
+          "text": "White swaps the bishops."
+        },
+        {
+          "san": "Qxd6",
+          "text": "Our queen is well placed and supports ...e5.",
+          "hint": "Take back with the piece that supports ...e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe."
+        },
+        {
+          "san": "Nbd2",
+          "text": "White prepares e4."
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4.",
+          "hint": "Hit the pawn wall.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "Get ready for ...e5.",
+          "hint": "Support the big push.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: the push that solves all our problems. The c8 bishop is free and the center is ours.",
+          "hint": "Which push frees your last bishop?",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "dxe5",
+          "text": "White swaps."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Take back.",
+          "hint": "Take back with the knight."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White swaps knights."
+        },
+        {
+          "san": "Qxe5",
+          "text": "Our queen is strong in the center.",
+          "hint": "Take back."
+        }
+      ],
+      "plans": {
+        "us": "Play ...b6, ...Bb7 and put rooks on d8 and e8.",
+        "them": "White plays against the d5 pawn."
+      }
+    },
+    {
+      "id": "e6-order",
+      "title": "2.Nf3 e6 3.Bf4 c5 4.c3 Qb6 5.Qb3 d5",
+      "kind": "variation",
+      "group": "Solid set-up: ...e6 and ...Bd6",
+      "opening": "Indian Defense: London System",
+      "intro": "For players who start with 1...Nf6 and 2...e6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "e6",
+          "text": "Open the f8 bishop.",
+          "hint": "Open a bishop and control d5."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London."
+        },
+        {
+          "san": "c5",
+          "text": "Hit d4 at once.",
+          "hint": "Hit d4 from the side.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Qb6",
+          "text": "Attack b2.",
+          "hint": "The f4 bishop left b2 alone.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Qb3",
+          "text": "White guards b2 and offers queens."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center. We don't swap: White's a1 rook would get an open file.",
+          "hint": "Leave the queens where they are, and take the center."
+        },
+        {
+          "san": "e3",
+          "text": "White opens the bishop."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Develop toward d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7, ...Bd7 and castle. If White swaps on b6, our a8 rook gets the open file.",
+        "them": "White plays Nbd2 and Be2."
+      }
+    },
+    {
+      "id": "rook-trap",
+      "title": "Trap: 3.c3 Qb6 4.Qb3 cxd4 5.Qxb6 axb6 6.Bxb8? dxc3!",
+      "kind": "trap",
+      "trapFor": "us",
+      "group": "Traps",
+      "intro": "One of the prettiest traps in the London. A pawn runs through and makes a queen.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Bf4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Qb6",
+          "text": "Attack b2.",
+          "hint": "The f4 bishop left b2 alone.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Qb3",
+          "text": "White offers queens."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: let White swap queens, because our a-file will open.",
+          "hint": "Take in the center, and let White take your queen's place."
+        },
+        {
+          "san": "Qxb6",
+          "text": "White swaps."
+        },
+        {
+          "san": "axb6",
+          "text": "Our a8 rook now attacks a2.",
+          "hint": "Take back and open a file for your rook.",
+          "arrows": [
+            {
+              "from": "a8",
+              "to": "a2"
+            }
+          ]
+        },
+        {
+          "san": "Bxb8",
+          "text": "White takes the knight and thinks the rook must take back."
+        },
+        {
+          "san": "dxc3",
+          "text": "The idea: ignore the bishop! The pawn attacks b2 and is close to queening.",
+          "hint": "Don't take back. Which pawn can run?",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Be5",
+          "text": "White tries to stop the pawn."
+        },
+        {
+          "san": "Rxa2",
+          "text": "The rook joins in, and White's rook can't take without losing control of b1 and c1.",
+          "hint": "Give up your rook to pull White's rook away.",
+          "arrows": [
+            {
+              "from": "a2",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Rxa2",
+          "text": "White takes."
+        },
+        {
+          "san": "c2",
+          "text": "The pawn can't be stopped. It will become a queen.",
+          "hint": "Push. Who can stop it?",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "c1"
+            },
+            {
+              "from": "c2",
+              "to": "b1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Make a queen on c1 or b1 and win.",
+        "them": "White loses a rook or more."
+      }
+    },
+    {
+      "id": "poisoned",
+      "title": "Trap to avoid: 4.e3 Qb6 5.Nc3 Qxb2?? 6.Nb5 (Poisoned Pawn)",
+      "kind": "trap",
+      "trapFor": "them",
+      "group": "Traps",
+      "opening": "London System: Poisoned Pawn Variation",
+      "intro": "The b2 pawn is poisoned when White's knight can jump to b5.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nf6",
+          "text": "We develop."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "We take the center."
+        },
+        {
+          "san": "Bf4",
+          "text": "The London."
+        },
+        {
+          "san": "c5",
+          "text": "We hit d4."
+        },
+        {
+          "san": "e3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Qb6",
+          "text": "We attack b2."
+        },
+        {
+          "san": "Nc3",
+          "text": "White ignores it and sets a trap."
+        },
+        {
+          "san": "Qxb2",
+          "text": "The greedy move. 5...a6 first would take away b5.",
+          "mistake": true
+        },
+        {
+          "san": "Nb5",
+          "text": "White threatens Nc7+, winning the rook. Our queen is also in danger behind the lines."
+        }
+      ],
+      "plans": {
+        "us": "Play ...a6 before you ever take on b2. If the knight can reach b5, leave b2 alone.",
+        "them": "White forks on c7 or traps the queen with Rb1 and Ra1."
+      }
+    }
+  ]
+}

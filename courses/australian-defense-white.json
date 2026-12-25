@@ -1,0 +1,117 @@
+{
+  "id": "australian-defense-white",
+  "title": "Australian Defense: 1.d4 Na6 (as White)",
+  "opening": "Australian Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1...Na6 puts a knight on the edge. We take the whole center with e4 and develop. Black has a slow, cramped game.",
+    "suits": "Anyone who wants a simple answer to a strange move.",
+    "keyIdeas": [
+      "Take the center with d4 and e4.",
+      "Develop knights and bishops, then castle.",
+      "Black's a6 knight needs time to get back into play."
+    ]
+  },
+  "lines": [
+    {
+      "id": "australian",
+      "title": "1...Na6 2.e4 c6 3.Nf3 (Australian Defense)",
+      "kind": "main",
+      "opening": "Australian Defense",
+      "intro": "Black plays 1...Na6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Na6",
+          "text": "The Australian Defense. Black's knight goes to the edge."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "c6",
+          "text": "Black gets ready for ...Nc7."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "d6",
+          "text": "Black plays ...d6."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 and castle. We have a big center.",
+        "them": "Black will play ...Nc7 and ...g6."
+      }
+    },
+    {
+      "id": "australian-d5",
+      "title": "1.d4 Na6 2.e4 d5 3.exd5 Qxd5 4.Nc3",
+      "kind": "variation",
+      "opening": "Australian Defense",
+      "intro": "Black hits e4 with ...d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Na6",
+          "text": "The Australian Defense."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the whole center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back with the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit the queen.",
+          "hint": "Develop your knight to c3.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and O-O.",
+        "them": "Black will play ...Qa5 and ...Nf6."
+      }
+    }
+  ]
+}

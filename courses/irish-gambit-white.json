@@ -1,0 +1,243 @@
+{
+  "id": "irish-gambit-white",
+  "title": "Irish Gambit: 1.e4 e5 2.Nf3 Nc6 3.Nxe5 (as White)",
+  "opening": "Irish Gambit",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "We give a knight for one pawn and a big center. Honest warning: it is unsound. In a very fast game the center can still be annoying for Black.",
+    "suits": "Only for fun in fast games.",
+    "keyIdeas": [
+      "Push d4 and chase the knight.",
+      "Build a wide center with c4 or f4.",
+      "Never swap queens. We need an attack.",
+      "Develop fast, then push the pawns."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3...Nxe5 4.d4 Ng6 5.c4",
+      "kind": "main",
+      "opening": "Irish Gambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "Take the center.",
+          "hint": "Take the center."
+        },
+        {
+          "san": "e5",
+          "text": "Black does the same."
+        },
+        {
+          "san": "Nf3",
+          "text": "Attack e5.",
+          "hint": "Develop and attack e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: give a knight for the whole center.",
+          "hint": "Take the guarded pawn anyway.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nxe5",
+          "text": "Black takes."
+        },
+        {
+          "san": "d4",
+          "text": "Gain time.",
+          "hint": "Hit the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Ng6",
+          "text": "The knight steps back."
+        },
+        {
+          "san": "c4",
+          "text": "Three pawns in the center.",
+          "hint": "Make your center even wider."
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks and develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "Block and develop.",
+          "hint": "Block with a developing move."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, castle and push f4.",
+        "them": "Black hits the center with ...c5 or ...d5."
+      }
+    },
+    {
+      "id": "nc6",
+      "title": "4...Nc6 5.d5",
+      "kind": "variation",
+      "group": "Other retreats",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "Nxe5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nc6",
+          "text": "Black goes back."
+        },
+        {
+          "san": "d5",
+          "text": "Chase it again.",
+          "hint": "Keep pushing the knight around.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "The knight returns to the center."
+        },
+        {
+          "san": "f4",
+          "text": "And again.",
+          "hint": "Hit it with another pawn.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Ng6",
+          "text": "Black finally rests."
+        },
+        {
+          "san": "Nc3",
+          "text": "Develop behind the pawns.",
+          "hint": "Now develop.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push e5 and f5.",
+        "them": "Black plays ...Bc5 or ...Bb4 and attacks the loose king."
+      }
+    },
+    {
+      "id": "trap",
+      "title": "Trap: 4...Ng4? 5.Qxg4",
+      "kind": "trap",
+      "trapFor": "us",
+      "group": "Other retreats",
+      "intro": "Not every retreat is safe.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "Nxe5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "Nxe5"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Ng4",
+          "text": "Black forgets our queen.",
+          "mistake": true
+        },
+        {
+          "san": "Qxg4",
+          "text": "We win the knight back and keep the center.",
+          "hint": "Look at the open line of your queen.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black opens the c8 bishop against our queen."
+        },
+        {
+          "san": "Qg3",
+          "text": "Step away and hit c7.",
+          "hint": "Save the queen with a threat.",
+          "arrows": [
+            {
+              "from": "g3",
+              "to": "c7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Finish developing. We are a pawn up.",
+        "them": "Black takes on e4 and tries to catch up."
+      }
+    }
+  ]
+}

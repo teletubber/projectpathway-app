@@ -1,0 +1,1263 @@
+{
+  "id": "vienna-gambit-black",
+  "title": "Vienna Gambit after 2...Nc6 (as Black)",
+  "opening": "Vienna Gambit, with Max Lange Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "After 1.e4 e5 2.Nc3 Nc6 3.f4 White offers a pawn for an attack. We take it, hold it with ...g5, and give material back at the right moment. (Our Vienna Game course plays 2...Nf6, which avoids all of this. This course is for players who like 2...Nc6.)",
+    "suits": "Players who answer 2.Nc3 with 2...Nc6 and aren't afraid of an attack.",
+    "keyIdeas": [
+      "Take on f4. White's king side gets loose.",
+      "Keep the pawn with ...g5, and push ...g4 to hit the knight.",
+      "If White gives up a knight, take it, then hit back with ...d5.",
+      "When you are a piece ahead, giving back a pawn or two is fine.",
+      "A check on h4 is strong whenever White has no knight on f3."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.Nf3 g5 5.d4 g4 6.Bc4 gxf3 (Pierce Gambit)",
+      "kind": "main",
+      "group": "4.Nf3 g5: we keep the pawn",
+      "opening": "Vienna Gambit, with Max Lange Defense: Pierce Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Stop White from owning the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna: White guards e4 and keeps the f-pawn free to move."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop a knight and guard your e-pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. White wants to remove our e5 pawn and attack on the f-file."
+        },
+        {
+          "san": "exf4",
+          "text": "The idea: take the pawn. It opens a line toward White's king, and White must work to get it back.",
+          "hint": "White offers a pawn and weakens the king. Accept."
+        },
+        {
+          "san": "Nf3",
+          "text": "White stops ...Qh4+ and develops."
+        },
+        {
+          "san": "g5",
+          "text": "The idea: guard f4 and get ready to kick the knight with ...g4.",
+          "hint": "Hold on to your extra pawn with another pawn.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White builds a center and looks at f4."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: chase the knight, the piece that protects White's king.",
+          "hint": "Kick the knight that guards White's king.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White gives up the knight to attack f7."
+        },
+        {
+          "san": "gxf3",
+          "text": "Take the piece. White has to prove the attack is worth it.",
+          "hint": "White left a knight. Is there a good reason not to take it?"
+        },
+        {
+          "san": "Qxf3",
+          "text": "White attacks down the f-file."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: give a pawn back to open our c8 bishop and block the c4 bishop's path to f7.",
+          "hint": "You are a piece up. Give a pawn to shut off the bishop on c4.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ],
+          "engineNote": "Stockfish likes 7...Qh4+ even more. 7...d5 is the easy human way: it blocks the attack on f7 and still keeps an edge."
+        }
+      ],
+      "plans": {
+        "us": "Develop fast, take on d4 when you can and get the king to safety.",
+        "them": "White must attack at once, or the lost piece will tell."
+      }
+    },
+    {
+      "id": "muzio",
+      "title": "5.Bc4 g4 6.O-O gxf3 7.Qxf3 Ne5 (Hamppe-Muzio)",
+      "kind": "variation",
+      "group": "4.Nf3 g5: we keep the pawn",
+      "opening": "Vienna Gambit, with Max Lange Defense: Hamppe-Muzio Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g5"
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7, the weakest point near our king."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: kick the knight.",
+          "hint": "Which pawn move attacks the knight?",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White gives up the knight to open the f-file."
+        },
+        {
+          "san": "gxf3",
+          "text": "We take a full piece.",
+          "hint": "Take the piece."
+        },
+        {
+          "san": "Qxf3",
+          "text": "White lines up the queen and rook against f7."
+        },
+        {
+          "san": "Ne5",
+          "text": "The idea: attack the queen and the bishop at once. White loses more time.",
+          "hint": "One knight jump attacks two pieces.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f3"
+            },
+            {
+              "from": "e5",
+              "to": "c4"
+            }
+          ],
+          "engineNote": "7...Bc5+ is even stronger, but only if you find several exact moves after it. 7...Ne5 is simple and still keeps us ahead."
+        }
+      ],
+      "plans": {
+        "us": "Swap pieces. We are a piece up, so every swap helps us. Then develop with ...Bg7.",
+        "them": "White takes f4 and looks for checks."
+      }
+    },
+    {
+      "id": "allgaier",
+      "title": "5.h4 g4 6.Ng5 h6 7.Nxf7 Kxf7 8.Bc4+ d5 (Hamppe-Allgaier)",
+      "kind": "variation",
+      "group": "4.Nf3 g5: we keep the pawn",
+      "opening": "Vienna Gambit, with Max Lange Defense: Hamppe-Allgaier Gambit",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g5"
+        },
+        {
+          "san": "h4",
+          "text": "White attacks our pawn chain."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: push past and hit the knight.",
+          "hint": "Don't let the chain be broken. Push on.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Ng5",
+          "text": "The knight goes forward. It has no way back."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: the g5 knight is trapped, so attack it.",
+          "hint": "That knight has no safe squares. Attack it.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nxf7",
+          "text": "White gives the knight for our king's cover."
+        },
+        {
+          "san": "Kxf7",
+          "text": "We take. Our king is a bit exposed, but we have a whole extra piece.",
+          "hint": "Take the knight."
+        },
+        {
+          "san": "Bc4+",
+          "text": "White checks, hoping for an attack."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: give one pawn back to block the check and open our bishop.",
+          "hint": "Block the check in a way that opens lines for your own pieces.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Bxd5+",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Kg7",
+          "text": "The idea: step off the bishop's diagonal, behind our pawns.",
+          "hint": "Where can the king hide from the bishop?"
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Bd6 or ...Nf6. We are a piece up.",
+        "them": "White plays d4 and tries to open the f-file."
+      }
+    },
+    {
+      "id": "thorold",
+      "title": "7.Nxf7 Kxf7 8.d4 f3 (Thorold Variation)",
+      "kind": "variation",
+      "group": "4.Nf3 g5: we keep the pawn",
+      "opening": "Vienna Gambit, with Max Lange Defense: Hamppe-Allgaier Gambit, Thorold Variation",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g5"
+        },
+        {
+          "san": "h4"
+        },
+        {
+          "san": "g4"
+        },
+        {
+          "san": "Ng5"
+        },
+        {
+          "san": "h6"
+        },
+        {
+          "san": "Nxf7"
+        },
+        {
+          "san": "Kxf7"
+        },
+        {
+          "san": "d4",
+          "text": "White opens the c1 bishop toward f4."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: push the f4 pawn before White's bishop takes it with an attack. The f-file stays closed.",
+          "hint": "Your f4 pawn is about to fall. Push it so it stays annoying.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "g2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...d5 or ...Bb4, then bring the king to g7.",
+        "them": "White needs open lines and will play Bc4+ or gxf3."
+      }
+    },
+    {
+      "id": "g3",
+      "title": "5.g3 g4 6.Nh4 f3",
+      "kind": "variation",
+      "group": "4.Nf3 g5: we keep the pawn",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g5"
+        },
+        {
+          "san": "g3",
+          "text": "White tries to break our chain calmly. This is White's most careful move."
+        },
+        {
+          "san": "g4",
+          "text": "The idea: hit the knight again.",
+          "hint": "The knight is a target.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Nh4",
+          "text": "The knight goes to the edge."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: keep the pawn. On f3 it cuts White's king side in two.",
+          "hint": "Save the pawn by moving it forward."
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6, ...Be7 to hit the h4 knight, and develop.",
+        "them": "White plays d4 and Bf4 with a good center."
+      }
+    },
+    {
+      "id": "steinitz",
+      "title": "4.d4 Qh4+ 5.Ke2 d6 (Steinitz Gambit)",
+      "kind": "variation",
+      "group": "White leaves f3 empty",
+      "opening": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Paulsen Defense",
+      "intro": "White lets the king get checked on purpose. It looks strange, but the king is not easy to catch.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "d4",
+          "text": "White takes the center and allows the check."
+        },
+        {
+          "san": "Qh4+",
+          "text": "The idea: make the king move, so White can't castle.",
+          "hint": "There is no knight on f3. Which check does that allow?",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Ke2",
+          "text": "The king steps out. White hopes the strong center protects it."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: open the c8 bishop, which wants to pin on g4.",
+          "hint": "Let your light-squared bishop out with a small move.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits the queen."
+        },
+        {
+          "san": "Bg4",
+          "text": "The idea: pin the knight to the king. A pinned piece can't move, so our queen isn't really attacked.",
+          "hint": "Your queen is attacked, but you can pin the attacker.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e2"
+            }
+          ]
+        },
+        {
+          "san": "Bxf4",
+          "text": "White wins the pawn back."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle, and put a rook in the center where White's king stands.",
+          "hint": "Get your king safe and bring a rook to the center."
+        }
+      ],
+      "plans": {
+        "us": "Hit the center with ...Nf6 and ...d5. White's king is still in the middle.",
+        "them": "White plays Be3 and tries to hide the king."
+      }
+    },
+    {
+      "id": "bc4",
+      "title": "4.Bc4 Qh4+ 5.Kf1 Bc5",
+      "kind": "variation",
+      "group": "White leaves f3 empty",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "Bc4",
+          "text": "White develops, but again allows the check."
+        },
+        {
+          "san": "Qh4+",
+          "text": "Check, and White can't castle any more.",
+          "hint": "f3 is empty. Use it.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Kf1",
+          "text": "The king moves."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: aim at f2, right beside the king. We threaten mate there.",
+          "hint": "Which square next to White's king can you attack twice?",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            },
+            {
+              "from": "h4",
+              "to": "f2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Bring the queen back safely, play ...Nge7 and castle. We are a pawn up.",
+        "them": "White plays Qe1 or Nh3 to push the queen away."
+      }
+    },
+    {
+      "id": "z-cunn",
+      "title": "3.f4 exf4 4.Nf3 Be7 (Cunningham)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Gambit, with Max Lange Defense: Cunningham Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Be7",
+          "text": "Look at h4.",
+          "hint": "Develop and look at h4.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "h4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Bc4",
+          "text": "White makes room for the king."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit e4.",
+          "hint": "Develop and attack e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White guards."
+        },
+        {
+          "san": "d5",
+          "text": "Strike.",
+          "hint": "Strike in the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and use the open lines.",
+        "them": "White takes f4 back."
+      }
+    },
+    {
+      "id": "z-alapallg",
+      "title": "4...g5 5.h4 g4 6.Ng5 d6 (Alapin)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Gambit, with Max Lange Defense: Hamppe-Allgaier Gambit, Alapin Variation",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g5",
+          "text": "Hold f4.",
+          "hint": "Guard f4 with a pawn.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "h4",
+          "text": "White hits the chain."
+        },
+        {
+          "san": "g4",
+          "text": "Hit the knight.",
+          "hint": "Push past and hit the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Ng5",
+          "text": "White goes in and can't get out."
+        },
+        {
+          "san": "d6",
+          "text": "Open the queen's path to g5.",
+          "hint": "Uncover an attack on the knight.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White guards with the c1 bishop."
+        },
+        {
+          "san": "h6",
+          "text": "Trap the knight.",
+          "hint": "Trap the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "h6",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nxf7",
+          "text": "White gives it."
+        },
+        {
+          "san": "Kxf7",
+          "text": "Take.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "f7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Nf6 and ...Kg7. We are a piece up.",
+        "them": "White attacks with Bc4+ and Bxf4."
+      }
+    },
+    {
+      "id": "z-quelle",
+      "title": "3.f4 Bc5 4.fxe5 d6 (Quelle Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Gambit, with Max Lange Defense: Quelle Gambit",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "Bc5",
+          "text": "Stop White from castling.",
+          "hint": "Aim at g1.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "g1"
+            }
+          ]
+        },
+        {
+          "san": "fxe5",
+          "text": "White takes."
+        },
+        {
+          "san": "d6",
+          "text": "Give a pawn for quick play.",
+          "hint": "Open lines for your pieces.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd6",
+          "text": "White takes."
+        },
+        {
+          "san": "Qxd6",
+          "text": "Take back and prepare long castling.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "d6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bg4 or ...Bd7 and castle long.",
+        "them": "White tries to finish developing."
+      }
+    },
+    {
+      "id": "z-fraser",
+      "title": "Steinitz Gambit: 5.Ke2 b6 (Fraser-Minckwitz)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Fraser-Minckwitz Defense",
+      "intro": "Wilhelm Steinitz walked the king to e2 on purpose.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "d4",
+          "text": "White allows the check."
+        },
+        {
+          "san": "Qh4+",
+          "text": "Check.",
+          "hint": "Give a check that moves the king.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "e1"
+            }
+          ]
+        },
+        {
+          "san": "Ke2",
+          "text": "White steps up."
+        },
+        {
+          "san": "b6",
+          "text": "Prepare ...Ba6+.",
+          "hint": "Prepare a check from a6.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "a6"
+            }
+          ]
+        },
+        {
+          "san": "Nb5",
+          "text": "White blocks the diagonal and hits c7."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit e4.",
+          "hint": "Develop and attack e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Check on a6 and attack in the center.",
+        "them": "White takes c7 with check."
+      }
+    },
+    {
+      "id": "z-sorens",
+      "title": "Steinitz Gambit: 5.Ke2 g5 (Sörensen)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Sörensen Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Qh4+"
+        },
+        {
+          "san": "Ke2"
+        },
+        {
+          "san": "g5",
+          "text": "Hold f4.",
+          "hint": "Guard f4 with a pawn.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits the queen."
+        },
+        {
+          "san": "Qh5",
+          "text": "Pin the knight.",
+          "hint": "Step back and keep the knight pinned.",
+          "arrows": [
+            {
+              "from": "h5",
+              "to": "e2"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "White hits c7."
+        },
+        {
+          "san": "Kd8",
+          "text": "Guard c7.",
+          "hint": "Guard c7 with the king.",
+          "arrows": [
+            {
+              "from": "d8",
+              "to": "c7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...g4 and win the knight or gain time.",
+        "them": "White breaks with h4."
+      }
+    },
+    {
+      "id": "z-zukd",
+      "title": "Steinitz Gambit: 5.Ke2 d5 (Zukertort)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Zukertort Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Qh4+"
+        },
+        {
+          "san": "Ke2"
+        },
+        {
+          "san": "d5",
+          "text": "Open lines at the king.",
+          "hint": "Open your light-squared bishop.",
+          "arrows": [
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White takes."
+        },
+        {
+          "san": "Bg4+",
+          "text": "Check.",
+          "hint": "Give a check with the bishop.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "e2"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White blocks."
+        },
+        {
+          "san": "Nce7",
+          "text": "Step back and hit d5.",
+          "hint": "Save the knight and hit d5.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bxf4",
+          "text": "White takes a pawn."
+        }
+      ],
+      "plans": {
+        "us": "Castle long, develop with ...Nf6 and win d5.",
+        "them": "White has an extra pawn but an open king."
+      }
+    },
+    {
+      "id": "n-vidb",
+      "title": "4.Nf3 g5 5.Bc4 g4 6.O-O gxf3 7.Qxf3 Ne5 8.Qxf4 Qf6 (Hamppe-Muzio, Dubois)",
+      "kind": "variation",
+      "group": "4.Nf3 g5: we keep the pawn",
+      "opening": "Vienna Game: Hamppe-Muzio, Dubois Variation",
+      "intro": "White gives a whole knight for an attack. Trading queens is the calm answer.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nc3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "f4"
+        },
+        {
+          "san": "exf4"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "g5"
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at f7."
+        },
+        {
+          "san": "g4",
+          "text": "Hit the knight.",
+          "hint": "Push the pawn at the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White gives up the knight."
+        },
+        {
+          "san": "gxf3",
+          "text": "Take it.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "g4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Qxf3",
+          "text": "White lines up on f7."
+        },
+        {
+          "san": "Ne5",
+          "text": "Hit the queen and the bishop.",
+          "hint": "Jump in with a double attack.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c4"
+            }
+          ],
+          "engineNote": "7...Bc5+ is even stronger, but only if you find several exact moves after it. 7...Ne5 is simple and still keeps us ahead."
+        },
+        {
+          "san": "Qxf4",
+          "text": "White takes the pawn and hits the knight."
+        },
+        {
+          "san": "Qf6",
+          "text": "Guard the knight and offer queens.",
+          "hint": "Offer to trade queens.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Qxf6",
+          "text": "White trades."
+        },
+        {
+          "san": "Nxf6",
+          "text": "Take back.",
+          "hint": "Take with the knight.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Rxf6",
+          "text": "White wins a piece back."
+        },
+        {
+          "san": "Bc5+",
+          "text": "Check before you take.",
+          "hint": "Develop with check.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "g1"
+            }
+          ]
+        },
+        {
+          "san": "Kf1",
+          "text": "White steps next to the rook to guard it."
+        },
+        {
+          "san": "Nxc4",
+          "text": "Take the bishop.",
+          "hint": "Take the loose bishop.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "White threatens a fork on c7."
+        },
+        {
+          "san": "c6",
+          "text": "Hit the knight and let it come.",
+          "hint": "Hit the knight with a pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nc7+",
+          "text": "White forks the king and the rook."
+        },
+        {
+          "san": "Ke7",
+          "text": "Step up and hit the rook on f6.",
+          "hint": "Attack the rook with the king.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "We are far ahead: the rook on f6 is hanging.",
+        "them": "White hopes to win the rook on a8."
+      }
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "id": "barnes-defense-black",
+  "title": "Barnes Defense: 1...f6 (as Black)",
+  "opening": "Barnes Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1...f6 takes a good square from our knight and weakens our king. The best repair is ...e6 and ...d5. Honest warning: White is clearly better.",
+    "suits": "Players who enjoy a challenge in casual games.",
+    "keyIdeas": [
+      "Play ...e6 and ...d5 at once.",
+      "The knight goes to e7, since f6 is taken.",
+      "Castle as soon as you can.",
+      "Never play ...g5: Qh5 is mate."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.d4 e6 3.Nf3 d5 4.Nc3 Bb4",
+      "kind": "main",
+      "opening": "Barnes Defense",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "f6",
+          "text": "It guards e5 but takes f6 from the knight.",
+          "hint": "Move the pawn beside your king one step.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the full center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: prepare ...d5.",
+          "hint": "Support a push in the center.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "Hit e4.",
+          "hint": "Hit White's e-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "Pin the guard.",
+          "hint": "Pin the knight that guards e4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "exd5",
+          "text": "Free the c8 bishop.",
+          "hint": "Take back."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Ne7",
+          "text": "Prepare to castle.",
+          "hint": "Develop the knight to the free square."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "O-O",
+          "text": "Our king is safe.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbc6 and ...Bf5.",
+        "them": "White uses the e-file and the hole on e6."
+      }
+    },
+    {
+      "id": "e5",
+      "title": "4.e5 fxe5 5.Nxe5 Nf6",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "f6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e5",
+          "text": "White gains space."
+        },
+        {
+          "san": "fxe5",
+          "text": "The idea: now the f6 square is free again.",
+          "hint": "Take, and get your knight's square back.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nxe5",
+          "text": "White's knight lands on e5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop the knight at last."
+        },
+        {
+          "san": "Nd2",
+          "text": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "text": "Attack the strong knight.",
+          "hint": "Challenge the knight on e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play ...c5.",
+        "them": "White holds e5 with Nf3."
+      }
+    },
+    {
+      "id": "bd3",
+      "title": "3.Bd3 Nc6 4.Nf3 d5",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "f6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops, and d4 has lost a guard."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: attack d4.",
+          "hint": "Attack d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards d4."
+        },
+        {
+          "san": "d5",
+          "text": "Hit e4.",
+          "hint": "Hit the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd6 and ...Nge7 and castle.",
+        "them": "White castles and presses on the e-file."
+      }
+    },
+    {
+      "id": "mate",
+      "title": "Trap to avoid: 2...g5?? 3.Qh5 mate",
+      "kind": "trap",
+      "trapFor": "them",
+      "intro": "The f- and g-pawns must not both move.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "f6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g5",
+          "text": "It opens the last door to our king.",
+          "mistake": true
+        },
+        {
+          "san": "Qh5#",
+          "text": "Checkmate."
+        }
+      ],
+      "plans": {
+        "us": "After ...f6, keep the g-pawn at home.",
+        "them": "White looks for Qh5+ all the time."
+      }
+    },
+    {
+      "id": "n-owun",
+      "title": "2.d4 b6 3.c4 Bb7 (Owen, Unicorn)",
+      "kind": "variation",
+      "group": "White's other moves",
+      "opening": "Owen Defense: Unicorn Variation",
+      "intro": "Two odd moves at once. White takes the whole center.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "f6",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "b6",
+          "text": "Plan ...Bb7.",
+          "hint": "This line adds a second odd move.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b7"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "c4",
+          "text": "White takes a third center square."
+        },
+        {
+          "san": "Bb7",
+          "text": "Hit e4.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White guards it."
+        },
+        {
+          "san": "e6",
+          "text": "Open the other bishop.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bb4",
+          "text": "Pin the guard of e4.",
+          "hint": "Pin the knight.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White guards e4 again."
+        },
+        {
+          "san": "Ne7",
+          "text": "Develop.",
+          "hint": "Bring out a knight.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and hit the center with ...c5 or ...d5.",
+        "them": "White has much more space."
+      }
+    }
+  ]
+}

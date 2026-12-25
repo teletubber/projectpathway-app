@@ -1,0 +1,1311 @@
+{
+  "id": "englund-white",
+  "title": "Englund Gambit (as White)",
+  "opening": "Englund Gambit",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "After 1.d4 e5 we take the pawn and keep it. The Englund has some nasty traps, so this course shows the safe moves and the two mistakes to avoid.",
+    "suits": "Anyone who plays 1.d4 and wants to punish 1...e5.",
+    "keyIdeas": [
+      "Take the pawn with 2.dxe5 and guard it with Nf3 and Bf4.",
+      "After ...Qb4+, block with Bd2. Any other block loses the f4 bishop.",
+      "After ...Qxb2, play Nc3, never Bc3.",
+      "Chase Black's queen with tempo and develop fast.",
+      "Against ...f6, play e4 and aim the bishop at Black's king."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.Bf4 Qb4+ 5.Bd2 Qxb2 6.Nc3 Bb4 7.Rb1 Qa3 8.Nd5",
+      "kind": "main",
+      "group": "Main line: 3...Qe7",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "This is the main line. Learn it well: one wrong move in it loses at once.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black has no quick way to win it back if we are careful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 and develop.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "Black hits e5 a third time."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: guard e5 again with a developing move.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qb4+",
+          "text": "Black checks. The queen hits b2 and f4."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop. It is the only block that keeps our bishop. Any other block loses the bishop on f4.",
+          "hint": "Block the check with your bishop on d2."
+        },
+        {
+          "san": "Qxb2",
+          "text": "Black grabs b2 and hits our rook on a1."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. With the knight gone from b1, our queen on d1 now guards the rook on a1. Never play Bc3 here!",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Rb1",
+          "text": "The idea: move the rook off a1 and hit the queen.",
+          "hint": "Move your rook to b1.",
+          "arrows": [
+            {
+              "from": "b1",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Qa3",
+          "text": "Black's queen steps back."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: jump into d5 and hit b4 and c7.",
+          "hint": "Jump your knight to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "b4"
+            },
+            {
+              "from": "d5",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "Ba5",
+          "text": "Black's bishop steps back."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open our bishop.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e2."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. We are a pawn up with more space.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Swap on d5 if Black allows, then push our extra pawn. Use the b-file for the rook.",
+        "them": "Black will try ...Nxd5 and ...Ng6 to win back the e5 pawn."
+      }
+    },
+    {
+      "id": "rb3",
+      "title": "8.Rb3 Qa5 9.e4 Nge7 10.a3",
+      "kind": "variation",
+      "group": "Main line: 3...Qe7",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "A safe way: chase the queen with 8.Rb3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black has no quick way to win it back if we are careful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 and develop.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "Black hits e5 a third time."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: guard e5 again with a developing move.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qb4+",
+          "text": "Black checks. The queen hits b2 and f4."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop. It is the only block that keeps our bishop. Any other block loses the bishop on f4.",
+          "hint": "Block the check with your bishop on d2."
+        },
+        {
+          "san": "Qxb2",
+          "text": "Black grabs b2 and hits our rook on a1."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. With the knight gone from b1, our queen on d1 now guards the rook on a1. Never play Bc3 here!",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Rb1",
+          "text": "The idea: move the rook off a1 and hit the queen.",
+          "hint": "Move your rook to b1.",
+          "arrows": [
+            {
+              "from": "b1",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Qa3",
+          "text": "Black's queen steps back."
+        },
+        {
+          "san": "Rb3",
+          "text": "The idea: hit the queen again.",
+          "hint": "Move your rook to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "a3"
+            }
+          ]
+        },
+        {
+          "san": "Qa5",
+          "text": "Black's queen steps back and keeps the pin."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: ask the bishop. It must take on c3 or go back.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Bxc3",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Bxc3",
+          "text": "The idea: take back. Now our bishop hits g7 and Black's queen.",
+          "hint": "Take back with the bishop.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "a5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3 and castle. We are a pawn up with the two bishops.",
+        "them": "Black will try ...Ng6 to win back e5."
+      }
+    },
+    {
+      "id": "trap-bc3",
+      "title": "6.Bc3?? Bb4 7.Qd2 Bxc3 8.Qxc3 Qc1#",
+      "kind": "trap",
+      "group": "Traps to avoid",
+      "trapFor": "them",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "This is the famous Englund trap. After 5...Qxb2, play 6.Nc3, never 6.Bc3.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black has no quick way to win it back if we are careful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 and develop.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "Black hits e5 a third time."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: guard e5 again with a developing move.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qb4+",
+          "text": "Black checks. The queen hits b2 and f4."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with the bishop. It is the only block that keeps our bishop. Any other block loses the bishop on f4.",
+          "hint": "Block the check with your bishop on d2."
+        },
+        {
+          "san": "Qxb2",
+          "text": "Black grabs b2 and hits our rook on a1."
+        },
+        {
+          "san": "Bc3",
+          "text": "The mistake: this looks like it chases the queen, but the bishop gets pinned.",
+          "mistake": true
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins the bishop."
+        },
+        {
+          "san": "Qd2",
+          "text": "We guard the bishop."
+        },
+        {
+          "san": "Bxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxc3",
+          "text": "We take back."
+        },
+        {
+          "san": "Qc1#",
+          "text": "Checkmate. Our king cannot go to d2, and nothing can block on d1."
+        }
+      ],
+      "plans": {
+        "us": "-",
+        "them": "-"
+      }
+    },
+    {
+      "id": "trap-c3",
+      "title": "5.c3?? Qxf4",
+      "kind": "trap",
+      "group": "Traps to avoid",
+      "trapFor": "them",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "After 4...Qb4+ you must block with 5.Bd2. Blocking with 5.c3, 5.Qd2 or 5.Nbd2 loses the bishop.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black has no quick way to win it back if we are careful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 and develop.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Bf4",
+          "text": "We guard e5.",
+          "hint": "Develop your bishop to f4."
+        },
+        {
+          "san": "Qb4+",
+          "text": "Black checks. The queen hits b2 and f4."
+        },
+        {
+          "san": "c3",
+          "text": "The mistake: this blocks the check, but the f4 bishop is left alone.",
+          "mistake": true
+        },
+        {
+          "san": "Qxf4",
+          "text": "Black takes our bishop. The check was a fork."
+        }
+      ],
+      "plans": {
+        "us": "-",
+        "them": "-"
+      }
+    },
+    {
+      "id": "felbecker",
+      "title": "3...Bc5 4.Nc3 Nge7 5.Na4 (Felbecker Gambit)",
+      "kind": "variation",
+      "group": "Black's other third moves",
+      "opening": "Englund Gambit: Felbecker Gambit",
+      "intro": "Black plays 3...Bc5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black has no quick way to win it back if we are careful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 and develop.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "The Felbecker Gambit. Black aims at f2."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and get ready for Na4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Na4",
+          "text": "The idea: chase the bishop off its good diagonal.",
+          "hint": "Move your knight to a4.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "c5"
+            }
+          ]
+        },
+        {
+          "san": "Bb6",
+          "text": "Black's bishop steps back."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: make room so Black's ...Nb4 or ...Bb4 tricks do not work, and get ready for b4.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play b4, Bb2 and e3. Swap the b6 bishop with Nxb6 when you can.",
+        "them": "Black will try ...Ng6 to win back e5."
+      }
+    },
+    {
+      "id": "zilbermints",
+      "title": "3...Nge7 4.Nc3 Ng6 5.Bg5 (Zilbermints Gambit)",
+      "kind": "variation",
+      "group": "Black's other third moves",
+      "opening": "Englund Gambit: Zilbermints Gambit",
+      "intro": "Black plays 3...Nge7.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black has no quick way to win it back if we are careful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 and develop.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nge7",
+          "text": "The Zilbermints Gambit. Black wants ...Ng6 to hit e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Ng6",
+          "text": "Black hits e5 again."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: hit the e7 square and develop with tempo.",
+          "hint": "Develop your bishop to g5."
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Bxe7",
+          "text": "The idea: swap bishops so Black's knight is pulled away from e5.",
+          "hint": "Take on e7."
+        },
+        {
+          "san": "Qxe7",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: jump in and hit the queen and c7.",
+          "hint": "Jump your knight to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e7"
+            },
+            {
+              "from": "d5",
+              "to": "c7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Qd3 and O-O-O. We are a pawn up and lead in development.",
+        "them": "Black will try to win back e5."
+      }
+    },
+    {
+      "id": "soller-def",
+      "title": "3...f6 4.e4 fxe5 5.Bc4 (Soller Gambit Deferred)",
+      "kind": "variation",
+      "group": "Black's other third moves",
+      "opening": "Englund Gambit: Soller Gambit Deferred",
+      "intro": "Black plays 3...f6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black has no quick way to win it back if we are careful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: guard e5 and develop.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "f6",
+          "text": "The Soller Gambit Deferred. Black offers another pawn."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center. Do not take on f6: it helps Black develop.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "fxe5",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at g8 and f7. Black's king is weak now.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "g8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black blocks the diagonal."
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: hit f7 twice.",
+          "hint": "Jump your knight to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black blocks the bishop."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take. Black's king is still in the middle.",
+          "hint": "Take on d5."
+        }
+      ],
+      "plans": {
+        "us": "Castle and bring the rook to e1. Black's king is weak.",
+        "them": "Black will play ...Na5 and ...Qxd5 to free the game."
+      }
+    },
+    {
+      "id": "hartlaub",
+      "title": "2...d6 3.Nf3 Nc6 4.Bg5 (Hartlaub-Charlick Gambit)",
+      "kind": "variation",
+      "group": "Black's other second moves",
+      "opening": "Englund Gambit: Hartlaub-Charlick Gambit",
+      "intro": "Black plays 2...d6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black has no quick way to win it back if we are careful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "d6",
+          "text": "The Hartlaub-Charlick Gambit. Black offers another pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: develop with a threat on d8.",
+          "hint": "Develop your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Bxe7",
+          "text": "The idea: swap bishops.",
+          "hint": "Take on e7."
+        },
+        {
+          "san": "Qxe7",
+          "text": "Black takes back."
+        },
+        {
+          "san": "exd6",
+          "text": "The idea: take a second pawn. It also hits the queen.",
+          "hint": "Take on d6.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e7"
+            }
+          ]
+        },
+        {
+          "san": "cxd6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: open our other bishop and get ready to castle.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, Nc3 and castle. We are a pawn up and Black's d6 pawn is weak.",
+        "them": "Black will develop with ...Nf6 and ...O-O."
+      }
+    },
+    {
+      "id": "mosquito",
+      "title": "2...Qh4 3.Nf3 Qb4+ 4.Nc3 (Mosquito Gambit)",
+      "kind": "variation",
+      "group": "Black's other second moves",
+      "opening": "Englund Gambit: Mosquito Gambit",
+      "intro": "Black plays 2...Qh4. Chase the queen with tempo.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black has no quick way to win it back if we are careful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Qh4",
+          "text": "The Mosquito Gambit. Black's queen comes out early."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit the queen.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "Qb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block the check with a developing move.",
+          "hint": "Block with your queenside knight."
+        },
+        {
+          "san": "d6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: chase the queen again.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Qg4",
+          "text": "Black's queen moves again."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: chase the queen again. Every queen move is a free move for us.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Qe6",
+          "text": "Black's queen steps back."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: guard e5 and develop.",
+          "hint": "Develop your bishop to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play e3, Nd4 or Nb5, and castle. We are far ahead.",
+        "them": "Black will try to win back e5."
+      }
+    },
+    {
+      "id": "soller",
+      "title": "2...f6 3.e4 Nc6 4.Nf3 fxe5 5.Bc4 (Soller Gambit)",
+      "kind": "variation",
+      "group": "Black's other second moves",
+      "opening": "Englund Gambit: Soller Gambit",
+      "intro": "Black plays 2...f6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn. Black has no quick way to win it back if we are careful.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "f6",
+          "text": "The Soller Gambit. Black offers another pawn."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: take the center. Do not take on f6: it helps Black develop.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "fxe5",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at g8 and f7. Black's king is weak now.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "g8"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black blocks the diagonal."
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: hit f7 twice.",
+          "hint": "Jump your knight to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and bring the rook to e1. Black's king is weak.",
+        "them": "Black will play ...d5 to block."
+      }
+    },
+    {
+      "id": "z-diem",
+      "title": "2.d5 Bc5 3.e4 Qh4 (Diemer Counterattack)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Englund Gambit Declined: Diemer Counterattack",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "d5",
+          "text": "Decline and take space.",
+          "hint": "Push past and gain space.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e6"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black aims at f2."
+        },
+        {
+          "san": "e4",
+          "text": "Support d5.",
+          "hint": "Support d5 with a pawn.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Qh4",
+          "text": "Black hits e4 and f2."
+        },
+        {
+          "san": "Qe2",
+          "text": "Guard both.",
+          "hint": "Guard both weak points with the queen.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4"
+            },
+            {
+              "from": "e2",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "Hit the queen.",
+          "hint": "Develop and hit the queen.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "h4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and use our space.",
+        "them": "Black steps back and plays ...f5."
+      }
+    },
+    {
+      "id": "z-brook",
+      "title": "2.Nf3 e4 3.Ng1 (Reversed Brooklyn)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Englund Gambit Declined: Reversed Brooklyn",
+      "intro": "A joke with a point: Black's e4 pawn becomes a target.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3",
+          "text": "Decline and hit e5.",
+          "hint": "Develop and hit e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "e4",
+          "text": "Black pushes past."
+        },
+        {
+          "san": "Ng1",
+          "text": "Go home. We can attack e4 later.",
+          "hint": "Bring the knight back home.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "h3"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black supports."
+        },
+        {
+          "san": "c4",
+          "text": "Hit d5.",
+          "hint": "Hit the center from the side.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with Nc3, Bf4 and e3.",
+        "them": "Black has a small lead in space."
+      }
+    },
+    {
+      "id": "z-mokele",
+      "title": "2.Nf3 e4 3.Ne5 (Reversed Mokele Mbembe)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Englund Gambit Declined: Reversed Mokele Mbembe",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3",
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "Ne5",
+          "text": "Jump forward.",
+          "hint": "Move the knight forward.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black asks."
+        },
+        {
+          "san": "Nc4",
+          "text": "Step to a safe square.",
+          "hint": "Find a safe square for the knight.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "e3"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black gains more time."
+        },
+        {
+          "san": "Ne3",
+          "text": "Step back and hit d5.",
+          "hint": "Retreat and hit d5.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hit the center with c4 and develop.",
+        "them": "Black gains space with tempo."
+      }
+    },
+    {
+      "id": "z-stock",
+      "title": "2.dxe5 Nc6 3.Nf3 Qe7 4.Qd5 f6 (Stockholm)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Englund Gambit: Stockholm Variation",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "dxe5",
+          "text": "Take the pawn.",
+          "hint": "Take the free pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "Guard it.",
+          "hint": "Develop and guard e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qe7",
+          "text": "Black hits it again."
+        },
+        {
+          "san": "Qd5",
+          "text": "Hold the pawn.",
+          "hint": "Guard e5 with the queen.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "f6",
+          "text": "Black opens lines."
+        },
+        {
+          "san": "exf6",
+          "text": "Take.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6"
+            }
+          ]
+        },
+        {
+          "san": "Nxf6",
+          "text": "Black hits our queen."
+        },
+        {
+          "san": "Qb3",
+          "text": "Step back to safety.",
+          "hint": "Bring the queen to safety.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Develop with Nc3 and e3. We are a pawn up.",
+        "them": "Black plays ...d5 with quick development."
+      }
+    }
+  ]
+}

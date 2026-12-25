@@ -1,0 +1,602 @@
+{
+  "id": "old-benoni-white",
+  "title": "Old Benoni (as White)",
+  "opening": "Benoni Defense: Old Benoni",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Against 1.d4 c5 we push past with d5 and build a big center with e4. Black's pieces will be cramped.",
+    "suits": "Players who meet 1...c5 and want a simple, strong plan.",
+    "keyIdeas": [
+      "Push d5 and grab space.",
+      "Build the center with e4 and Nc3.",
+      "If Black closes the center with ...e5, play h3, Bb5+ and a4.",
+      "Push f4 later to open the kingside."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.d5 e5 3.e4 d6",
+      "kind": "main",
+      "group": "Main line: 2.d5",
+      "opening": "Benoni Defense: Semi-Benoni",
+      "intro": "Black closes the center. We have more space and the two bishops.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. Black hits d4 at once."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "e5",
+          "text": "Black closes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: build a big center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bxf3",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: take back. We have the two bishops.",
+          "hint": "Take back with your queen."
+        }
+      ],
+      "plans": {
+        "us": "Play Bb5+, a4 and castle. Later push f4.",
+        "them": "Black will play ...Bg5 and ...Nd7."
+      }
+    },
+    {
+      "id": "schmid",
+      "title": "2...d6 (Schmid Variation)",
+      "kind": "variation",
+      "group": "Main line: 2.d5",
+      "opening": "Benoni Defense: Old Benoni, Schmid Variation",
+      "intro": "Black plays ...d6 and ...g6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. Black hits d4 at once."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "d6",
+          "text": "Black keeps the center flexible."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "g6",
+          "text": "The Schmid Variation. Black gets ready for ...Bg7."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: grab the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Be2, O-O and a4.",
+        "them": "Black will play ...Nf6 and ...O-O."
+      }
+    },
+    {
+      "id": "staunton",
+      "title": "2...f5 3.e4 (Benoni-Staunton Gambit)",
+      "kind": "variation",
+      "group": "Main line: 2.d5",
+      "opening": "Benoni Defense: Benoni-Staunton Gambit",
+      "intro": "Black pushes ...f5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. Black hits d4 at once."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "f5",
+          "text": "The Mujannah Formation. Black pushes the f-pawn."
+        },
+        {
+          "san": "e4",
+          "text": "The Benoni-Staunton Gambit. The idea: give a pawn to open lines.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the knight that guards e4.",
+          "hint": "Move your bishop to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on e4 and play Nge2-f4.",
+        "them": "Black will play ...d6 and ...g6."
+      }
+    },
+    {
+      "id": "snail",
+      "title": "2...Na6 (Snail Variation)",
+      "kind": "variation",
+      "group": "Main line: 2.d5",
+      "opening": "Benoni Defense: Snail Variation",
+      "intro": "Black puts the knight on a6.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. Black hits d4 at once."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Na6",
+          "text": "The Snail Variation. Black's knight heads for c7."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: grab the center.",
+          "hint": "Push your e-pawn two squares."
+        },
+        {
+          "san": "Nc7",
+          "text": "Black's knight hits d5."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard d5.",
+          "hint": "Develop your queenside knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3, Be2 and O-O.",
+        "them": "Black will play ...d6 and ...g6."
+      }
+    },
+    {
+      "id": "benoni-indian",
+      "title": "2...Nf6 3.Nf3 (Benoni-Indian)",
+      "kind": "variation",
+      "group": "Main line: 2.d5",
+      "opening": "Benoni Defense: Benoni-Indian Defense, Kingside Move Order",
+      "intro": "Black develops the knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. Black hits d4 at once."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The Benoni-Indian Defense. Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "g6",
+          "text": "Black gets ready for ...Bg7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: grab more space. We are in a Benoni with an extra move.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, e4 and Be2.",
+        "them": "Black will play ...Bg7 and ...d6."
+      }
+    },
+    {
+      "id": "woozle",
+      "title": "Another try: 3.Nc3 Qa5 (Woozle)",
+      "kind": "variation",
+      "group": "Main line: 2.d5",
+      "opening": "Benoni Defense: Woozle",
+      "intro": "Black brings the queen out early.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. Black hits d4 at once."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push past and grab space.",
+          "hint": "Push your d-pawn to d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Qa5",
+          "text": "The Woozle. Black's queen pins the knight."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: break the pin.",
+          "hint": "Develop your bishop to d2."
+        }
+      ],
+      "plans": {
+        "us": "Push e4 and a4.",
+        "them": "Black will play ...d6 and ...e5."
+      }
+    },
+    {
+      "id": "schlenker",
+      "title": "Another try: 2.dxc5 Na6 (Schlenker Defense)",
+      "kind": "variation",
+      "group": "Another try: 2.dxc5",
+      "opening": "Benoni Defense: Benoni Gambit, Schlenker Defense",
+      "intro": "We take on c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. Black hits d4 at once."
+        },
+        {
+          "san": "dxc5",
+          "text": "The idea: take the pawn and see if Black can win it back.",
+          "hint": "Take on c5."
+        },
+        {
+          "san": "Na6",
+          "text": "The Schlenker Defense. Black will take back with the knight."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: grab the center while Black wins the pawn back.",
+          "hint": "Push your e-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Qd4 and Be3.",
+        "them": "Black will take on c5."
+      }
+    },
+    {
+      "id": "cormorant",
+      "title": "2.dxc5 b6 (Cormorant Gambit)",
+      "kind": "variation",
+      "group": "Another try: 2.dxc5",
+      "opening": "Benoni Defense: Cormorant Gambit",
+      "intro": "Black gives a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center with the queen's pawn.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "c5",
+          "text": "The Old Benoni. Black hits d4 at once."
+        },
+        {
+          "san": "dxc5",
+          "text": "The idea: take the pawn and see if Black can win it back.",
+          "hint": "Take on c5."
+        },
+        {
+          "san": "b6",
+          "text": "The Cormorant Gambit. Black offers a pawn."
+        },
+        {
+          "san": "cxb6",
+          "text": "The idea: take.",
+          "hint": "Take on b6."
+        },
+        {
+          "san": "Qxb6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. We are a pawn up.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play g3, Bg2 and O-O.",
+        "them": "Black will play ...Nf6 and ...e5."
+      }
+    },
+    {
+      "id": "z-zilbben",
+      "title": "1.d4 c5 2.b4 (Zilbermints-Benoni Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Benoni Defense: Zilbermints-Benoni Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "b4",
+          "text": "Offer a wing pawn.",
+          "hint": "Hit c5 with the b-pawn.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes the center pawn."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Take back.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the bishop onto b4."
+        },
+        {
+          "san": "Qb2",
+          "text": "Guard b4 and take the long diagonal.",
+          "hint": "Guard b4 with the queen.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "b4"
+            },
+            {
+              "from": "b2",
+              "to": "g7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf3 and e4 and hold b4.",
+        "them": "Black hits b4 with ...a5."
+      }
+    },
+    {
+      "id": "z-tamark",
+      "title": "1.d4 c5 2.Nf3 cxd4 3.b4 e5 (Tamarkin Countergambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Benoni Defense: Zilbermints-Benoni Gambit, Tamarkin Countergambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "c5"
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop and guard d4.",
+          "hint": "Bring out a knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "b4",
+          "text": "Don't take back. Offer more.",
+          "hint": "Push the b-pawn instead of taking back.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "b5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "e5",
+          "text": "Black holds d4 and hits b4."
+        },
+        {
+          "san": "a3",
+          "text": "Guard b4.",
+          "hint": "Support the b-pawn.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "b4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c3",
+          "text": "Offer to open the c-file.",
+          "hint": "Challenge the d4 pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Use open lines on the queenside.",
+        "them": "Black has a strong center."
+      }
+    }
+  ]
+}

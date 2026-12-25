@@ -1,0 +1,1657 @@
+{
+  "id": "englund-gambit",
+  "title": "Englund Gambit (as Black)",
+  "opening": "Englund Gambit",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Englund Gambit starts 1.d4 e5. We give a pawn to get our pieces out fast. The engine says White is better with good play, but White must know the traps, and many players do not.",
+    "suits": "Players who want a surprise weapon and quick tricks against 1.d4.",
+    "keyIdeas": [
+      "Hit the e5 pawn with ...Nc6 and ...Qe7.",
+      "Against 4.Bf4, give the check ...Qb4+. It hits b2 and f4 at once.",
+      "If White blocks the check with anything but Bd2, take the f4 bishop.",
+      "After 5.Bd2 Qxb2 6.Bc3?? Bb4! we can mate on c1.",
+      "If White declines, take the center with ...d5 and develop."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4.Bf4 Qb4+ 5.Bd2 Qxb2 6.Nc3 Bb4 7.Rb1 Qa3 8.Rb3 Qa5",
+      "kind": "main",
+      "group": "Main line: 3...Qe7",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "This is the main line. We win back a pawn on b2, but White gets fast development. Play carefully.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit the pawn on e5 and develop.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards e5."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: hit e5 a third time. Our queen also gets ready for ...Qb4+.",
+          "hint": "Move your queen to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White guards e5 again."
+        },
+        {
+          "san": "Qb4+",
+          "text": "The idea: check! The queen hits b2 and f4 at the same time.",
+          "hint": "Give a check with your queen on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "b2"
+            },
+            {
+              "from": "b4",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks with the bishop. Now b2 is loose."
+        },
+        {
+          "san": "Qxb2",
+          "text": "The idea: grab the b2 pawn. Our queen now hits the rook on a1.",
+          "hint": "Take on b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops. Now White's queen guards the rook on a1."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the knight and pile up on c3.",
+          "hint": "Develop your bishop to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Rb1",
+          "text": "White's rook steps out of the way."
+        },
+        {
+          "san": "Qa3",
+          "text": "The idea: step back to a safe square and keep the pin.",
+          "hint": "Move your queen to a3."
+        },
+        {
+          "san": "Rb3",
+          "text": "White hits our queen."
+        },
+        {
+          "san": "Qa5",
+          "text": "The idea: keep the pin on the c3 knight.",
+          "hint": "Move your queen to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White grabs the center."
+        },
+        {
+          "san": "Nge7",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your other knight to e7."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then try ...Ng6 and ...d6 to open lines. Look for tricks on the pinned knight.",
+        "them": "White will play a3 and Bd3, then castle. White is a pawn up."
+      }
+    },
+    {
+      "id": "nd5",
+      "title": "8.Nd5 Ba5 (instead of 8.Rb3)",
+      "kind": "variation",
+      "group": "Main line: 3...Qe7",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "White plays 8.Nd5.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit the pawn on e5 and develop.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards e5."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: hit e5 a third time. Our queen also gets ready for ...Qb4+.",
+          "hint": "Move your queen to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White guards e5 again."
+        },
+        {
+          "san": "Qb4+",
+          "text": "The idea: check! The queen hits b2 and f4 at the same time.",
+          "hint": "Give a check with your queen on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "b2"
+            },
+            {
+              "from": "b4",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks with the bishop. Now b2 is loose."
+        },
+        {
+          "san": "Qxb2",
+          "text": "The idea: grab the b2 pawn. Our queen now hits the rook on a1.",
+          "hint": "Take on b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops. Now White's queen guards the rook on a1."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the knight and pile up on c3.",
+          "hint": "Develop your bishop to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Rb1",
+          "text": "White's rook steps out of the way."
+        },
+        {
+          "san": "Qa3",
+          "text": "The idea: step back to a safe square and keep the pin.",
+          "hint": "Move your queen to a3."
+        },
+        {
+          "san": "Nd5",
+          "text": "White's knight jumps to d5 and hits c7."
+        },
+        {
+          "san": "Ba5",
+          "text": "The idea: keep the pin on the d2 bishop and guard c7.",
+          "hint": "Move your bishop back to a5.",
+          "arrows": [
+            {
+              "from": "a5",
+              "to": "d2"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White grabs the center."
+        },
+        {
+          "san": "Nge7",
+          "text": "The idea: develop and challenge the d5 knight.",
+          "hint": "Develop your other knight to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Swap the d5 knight, then castle.",
+        "them": "White will play Be2 and castle, with more space."
+      }
+    },
+    {
+      "id": "bg5",
+      "title": "4.Bg5 Qb4+ 5.Nc3 Qxb2 6.Bd2 Bb4",
+      "kind": "variation",
+      "group": "Main line: 3...Qe7",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "White plays 4.Bg5 to hit our queen.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit the pawn on e5 and develop.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards e5."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: hit e5 a third time. Our queen also gets ready for ...Qb4+.",
+          "hint": "Move your queen to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White hits our queen."
+        },
+        {
+          "san": "Qb4+",
+          "text": "The idea: check, and hit b2.",
+          "hint": "Give a check with your queen on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "b2"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White blocks with the knight."
+        },
+        {
+          "san": "Qxb2",
+          "text": "The idea: grab the b2 pawn.",
+          "hint": "Take on b2."
+        },
+        {
+          "san": "Bd2",
+          "text": "White guards the knight."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the knight to the bishop.",
+          "hint": "Develop your bishop to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Rb1",
+          "text": "White hits our queen."
+        },
+        {
+          "san": "Qa3",
+          "text": "The idea: step back and keep the pin.",
+          "hint": "Move your queen to a3."
+        }
+      ],
+      "plans": {
+        "us": "Develop with ...Nge7, then castle.",
+        "them": "White will play e4 and Bd3. White is a pawn up."
+      }
+    },
+    {
+      "id": "nc3",
+      "title": "4.Nc3 Nxe5",
+      "kind": "variation",
+      "group": "Main line: 3...Qe7",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "White plays 4.Nc3. We get the pawn back, but White leads in development.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit the pawn on e5 and develop.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards e5."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: hit e5 a third time. Our queen also gets ready for ...Qb4+.",
+          "hint": "Move your queen to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops instead."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: win back the pawn at once.",
+          "hint": "Take on e5 with your knight."
+        },
+        {
+          "san": "Bf4",
+          "text": "White hits our knight."
+        },
+        {
+          "san": "Nxf3+",
+          "text": "The idea: swap knights with check. White's pawns get split.",
+          "hint": "Take on f3 with check."
+        },
+        {
+          "san": "gxf3",
+          "text": "White takes back."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: keep White's knight off d5 and b5.",
+          "hint": "Push your c-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and ...d5, then castle.",
+        "them": "White will castle long and push e4."
+      }
+    },
+    {
+      "id": "e3",
+      "title": "4.e3 Nxe5",
+      "kind": "variation",
+      "group": "Main line: 3...Qe7",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "White plays the quiet 4.e3. We win the pawn back, though White keeps a small edge.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit the pawn on e5 and develop.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards e5."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: hit e5 a third time. Our queen also gets ready for ...Qb4+.",
+          "hint": "Move your queen to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White opens the f1 bishop."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: win back the pawn. Material is level.",
+          "hint": "Take on e5 with your knight."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: keep White's knight off d5 and b5.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "e4",
+          "text": "White grabs the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...d6 and ...Be7, then castle.",
+        "them": "White will play Be2 and castle."
+      }
+    },
+    {
+      "id": "stockholm",
+      "title": "4.Qd5 f6 5.exf6 Nxf6 (Stockholm Variation)",
+      "kind": "variation",
+      "group": "Main line: 3...Qe7",
+      "opening": "Englund Gambit: Stockholm Variation",
+      "intro": "White plays 4.Qd5.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit the pawn on e5 and develop.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards e5."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: hit e5 a third time. Our queen also gets ready for ...Qb4+.",
+          "hint": "Move your queen to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Qd5",
+          "text": "The Stockholm Variation. White's queen guards e5."
+        },
+        {
+          "san": "f6",
+          "text": "The idea: hit e5 with a pawn.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exf6",
+          "text": "White takes."
+        },
+        {
+          "san": "Nxf6",
+          "text": "The idea: take back and hit the queen.",
+          "hint": "Take on f6 with your knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Qb3",
+          "text": "White's queen steps away."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take the center and open the c8 bishop.",
+          "hint": "Push your d-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Develop fast with ...Bd6 and castle. Our pieces are active.",
+        "them": "White will develop and try to use the extra pawn."
+      }
+    },
+    {
+      "id": "trap-bc3",
+      "title": "6.Bc3?? Bb4 7.Qd2 Bxc3 8.Qxc3 Qc1#",
+      "kind": "trap",
+      "group": "Traps you can set",
+      "trapFor": "us",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "This is the famous Englund trap. After 6.Bc3?? we can mate in three.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit the pawn on e5 and develop.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards e5."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: hit e5 a third time. Our queen also gets ready for ...Qb4+.",
+          "hint": "Move your queen to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White guards e5 again."
+        },
+        {
+          "san": "Qb4+",
+          "text": "The idea: check! The queen hits b2 and f4 at the same time.",
+          "hint": "Give a check with your queen on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "b2"
+            },
+            {
+              "from": "b4",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "Bd2",
+          "text": "White blocks with the bishop. Now b2 is loose."
+        },
+        {
+          "san": "Qxb2",
+          "text": "The idea: grab the b2 pawn. Our queen now hits the rook on a1.",
+          "hint": "Take on b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "a1"
+            }
+          ]
+        },
+        {
+          "san": "Bc3",
+          "text": "White hits our queen. This is the big mistake."
+        },
+        {
+          "san": "Bb4",
+          "text": "The idea: pin the bishop. White cannot block easily.",
+          "hint": "Develop your bishop to b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "Qd2",
+          "text": "White guards the bishop."
+        },
+        {
+          "san": "Bxc3",
+          "text": "The idea: take, so the queen must take back.",
+          "hint": "Take on c3."
+        },
+        {
+          "san": "Qxc3",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qc1#",
+          "text": "The idea: checkmate! The queen checks the king along the first rank. The king cannot run to d2, and nothing can block on d1.",
+          "hint": "Checkmate with your queen on c1."
+        }
+      ],
+      "plans": {
+        "us": "Checkmate.",
+        "them": "-"
+      }
+    },
+    {
+      "id": "trap-c3",
+      "title": "5.c3?? Qxf4",
+      "kind": "trap",
+      "group": "Traps you can set",
+      "trapFor": "us",
+      "opening": "Englund Gambit: Main Line",
+      "intro": "After 4...Qb4+ White must block with 5.Bd2. Any other block, like 5.c3, 5.Qd2 or 5.Nbd2, loses the f4 bishop.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: hit the pawn on e5 and develop.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards e5."
+        },
+        {
+          "san": "Qe7",
+          "text": "The idea: hit e5 a third time. Our queen also gets ready for ...Qb4+.",
+          "hint": "Move your queen to e7.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bf4",
+          "text": "White guards e5 again."
+        },
+        {
+          "san": "Qb4+",
+          "text": "The idea: check! The queen hits b2 and f4 at the same time.",
+          "hint": "Give a check with your queen on b4.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "b2"
+            },
+            {
+              "from": "b4",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White blocks with a pawn. This is a mistake: the f4 bishop is loose."
+        },
+        {
+          "san": "Qxf4",
+          "text": "The idea: take the bishop. The check was a fork.",
+          "hint": "Take the bishop on f4."
+        }
+      ],
+      "plans": {
+        "us": "We are a piece up. Develop and castle.",
+        "them": "-"
+      }
+    },
+    {
+      "id": "dec-d5",
+      "title": "2.d5 Bc5 3.e4 Qh4 (Diemer Counterattack)",
+      "kind": "variation",
+      "group": "When White declines",
+      "opening": "Englund Gambit Declined: Diemer Counterattack",
+      "intro": "White declines with 2.d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "d5",
+          "text": "White declines and pushes past."
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: develop and aim at f2.",
+          "hint": "Develop your bishop to c5.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Qh4",
+          "text": "The Diemer Counterattack. The idea: hit e4 and f2 at once.",
+          "hint": "Move your queen to h4.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "e4"
+            },
+            {
+              "from": "h4",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Qe2",
+          "text": "White guards both."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: open the c8 bishop and guard e5.",
+          "hint": "Push your d-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Bring the queen back to d8 if pushed, then play ...Nf6 and castle.",
+        "them": "White will play Nc3, Be3 and Nf3."
+      }
+    },
+    {
+      "id": "dec-krebs",
+      "title": "2.Nf3 e4 3.Nfd2 d5 (Reversed Krebs)",
+      "kind": "variation",
+      "group": "When White declines",
+      "opening": "Englund Gambit Declined: Reversed Krebs",
+      "intro": "White declines with 2.Nf3. We push 2...e4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "Nf3",
+          "text": "White declines and hits e5. This is the Reversed Alekhine."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: push on and chase the knight.",
+          "hint": "Push your e-pawn to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Nfd2",
+          "text": "White's knight steps back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: guard e4 with a pawn.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: guard d5 again. Our pawns hold the center.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...Bd6 and castle. We have more space.",
+        "them": "White will play Nc3 and e3, then hit our center with f3."
+      }
+    },
+    {
+      "id": "dec-mokele",
+      "title": "3.Ne5 d6 4.Nc4 d5 (Reversed Mokele Mbembe)",
+      "kind": "variation",
+      "group": "When White declines",
+      "opening": "Englund Gambit Declined: Reversed Mokele Mbembe",
+      "intro": "White plays 3.Ne5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: push on and chase the knight.",
+          "hint": "Push your e-pawn to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "White's knight jumps forward instead."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: chase the knight again.",
+          "hint": "Push your d-pawn one square.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nc4",
+          "text": "White's knight steps back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: chase it once more and take the center.",
+          "hint": "Push your d-pawn again.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c4"
+            }
+          ]
+        },
+        {
+          "san": "Ne3",
+          "text": "White's knight goes to e3."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop and hit d4.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6 and ...Be6, then castle. We have more space.",
+        "them": "White will hit our center with c4."
+      }
+    },
+    {
+      "id": "dec-brooklyn",
+      "title": "3.Ng1 d5 (Reversed Brooklyn)",
+      "kind": "variation",
+      "group": "When White declines",
+      "opening": "Englund Gambit Declined: Reversed Brooklyn",
+      "intro": "White plays 3.Ng1.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "Nf3",
+          "text": "White hits e5."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: push on and chase the knight.",
+          "hint": "Push your e-pawn to e4.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Ng1",
+          "text": "White's knight goes all the way home."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: guard e4 and take the center. We are ahead in development.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and guard d5.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...c6 or ...dxc4, then ...Bb4 and castle.",
+        "them": "White will play Nc3 and e3."
+      }
+    },
+    {
+      "id": "dec-e3",
+      "title": "2.e3 exd4 3.exd4 d5 (Reversed French)",
+      "kind": "variation",
+      "group": "When White declines",
+      "opening": "Englund Gambit Declined: Reversed French",
+      "intro": "White declines with 2.e3.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "e5",
+          "text": "The Englund Gambit. The idea: give a pawn to get our pieces out fast and set traps.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "e3",
+          "text": "White declines and guards d4."
+        },
+        {
+          "san": "exd4",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "exd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bd6 and castle, then ...Bg4.",
+        "them": "White will play Bd3 and castle."
+      }
+    },
+    {
+      "id": "g-hartlaub",
+      "title": "Hartlaub-Charlick Gambit: 2...d6",
+      "kind": "variation",
+      "group": "Other gambits after 2.dxe5",
+      "opening": "Englund Gambit: Hartlaub-Charlick Gambit",
+      "intro": "We offer a real pawn for open lines. White is clearly better, but must accept being attacked.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5"
+        },
+        {
+          "san": "d6",
+          "text": "The idea: open lines for the bishops and the queen.",
+          "hint": "Offer another pawn to open the center.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops and doesn't grab more."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and attack e5.",
+          "hint": "Attack e5 again.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White hits our queen."
+        },
+        {
+          "san": "Be7",
+          "text": "Block and develop.",
+          "hint": "Block with a developing move.",
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Bxe7",
+          "text": "White swaps."
+        },
+        {
+          "san": "Qxe7",
+          "text": "Now every piece looks at e5.",
+          "hint": "Take back and keep looking at e5.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win back a pawn on e5, then castle queen side.",
+        "them": "White takes on d6 and stays a pawn up."
+      }
+    },
+    {
+      "id": "g-mosquito",
+      "title": "Mosquito Gambit: 2...Qh4",
+      "kind": "variation",
+      "group": "Other gambits after 2.dxe5",
+      "opening": "Englund Gambit: Mosquito Gambit",
+      "intro": "This is a joke move: the queen comes out and gets chased.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5"
+        },
+        {
+          "san": "Qh4",
+          "text": "It hopes for ...Qe4 or a check on b4.",
+          "hint": "The queen comes out to the side.",
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nf3",
+          "text": "White gains time by attacking the queen."
+        },
+        {
+          "san": "Qe4",
+          "text": "Attack e5 at least.",
+          "hint": "Keep the queen active and look at e5.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nc3",
+          "text": "White gains time again."
+        },
+        {
+          "san": "Qf5",
+          "text": "Step away.",
+          "hint": "Save the queen.",
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        }
+      ],
+      "plans": {
+        "us": "Win back e5 with ...Nc6 if White is careless.",
+        "them": "White plays e4 with another hit on the queen."
+      }
+    },
+    {
+      "id": "g-soller",
+      "title": "Soller Gambit: 2...f6",
+      "kind": "variation",
+      "group": "Other gambits after 2.dxe5",
+      "opening": "Englund Gambit: Soller Gambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5"
+        },
+        {
+          "san": "f6",
+          "text": "The idea: open the f-file.",
+          "hint": "Offer a pawn to open a file.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "e4",
+          "text": "White ignores it and takes the center."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop and attack e5.",
+          "hint": "Attack e5 with a piece.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards it."
+        },
+        {
+          "san": "fxe5",
+          "text": "Take the pawn back.",
+          "hint": "Now take.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at our open king."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and hit e4.",
+          "hint": "Develop and attack something.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qe7 and ...d6 and castle queen side.",
+        "them": "White plays Ng5 at once and hits f7."
+      }
+    },
+    {
+      "id": "g-zilbermints",
+      "title": "Zilbermints Gambit: 2...Nc6 3.Nf3 Nge7",
+      "kind": "variation",
+      "group": "Other gambits after 2.dxe5",
+      "opening": "Englund Gambit: Zilbermints Gambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nge7",
+          "text": "The idea: bring this knight to g6 to attack e5.",
+          "hint": "Bring a second knight toward e5.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "g6"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "Ng6",
+          "text": "Now two knights look at e5.",
+          "hint": "Attack e5 a second time.",
+          "arrows": [
+            {
+              "from": "g6",
+              "to": "e5"
+            },
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bg5",
+          "text": "White hits the queen."
+        },
+        {
+          "san": "Be7",
+          "text": "Block and develop.",
+          "hint": "Block with your bishop."
+        },
+        {
+          "san": "Bxe7",
+          "text": "White swaps."
+        },
+        {
+          "san": "Qxe7",
+          "text": "Three pieces now attack e5.",
+          "hint": "Take back with the queen.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take e5 and castle.",
+        "them": "White jumps to d5 and hits our queen and c7."
+      }
+    },
+    {
+      "id": "g-felbecker",
+      "title": "Felbecker Gambit: 2...Nc6 3.Nf3 Bc5",
+      "kind": "variation",
+      "group": "Other gambits after 2.dxe5",
+      "opening": "Englund Gambit: Felbecker Gambit",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bc5",
+          "text": "The idea: aim at f2.",
+          "hint": "Point your bishop at f2.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d6",
+          "text": "The idea: open lines for our pieces.",
+          "hint": "Offer a pawn to get your pieces out.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "The gambit gives up material on purpose. The course says how good or bad it really is."
+        },
+        {
+          "san": "exd6",
+          "text": "White takes."
+        },
+        {
+          "san": "cxd6",
+          "text": "The idea: keep queens on and open the c-file.",
+          "hint": "Take back without swapping queens.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, castle and use the open c- and e-files.",
+        "them": "White swaps queens and keeps the extra pawn."
+      }
+    },
+    {
+      "id": "z-sollerd",
+      "title": "3.Nf3 f6 (Soller Gambit Deferred)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Englund Gambit: Soller Gambit Deferred",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e5",
+          "engineNote": "The engine says White is better after 1...e5. White can keep the extra pawn with good play. We play it because White must know some traps, and many players at our level do not."
+        },
+        {
+          "san": "dxe5"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "f6",
+          "text": "Offer a pawn for open lines.",
+          "hint": "Attack e5 from the side.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "White returns the pawn and builds."
+        },
+        {
+          "san": "fxe5",
+          "text": "Take.",
+          "hint": "Take the pawn back.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White aims at our weak king."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop and hit e4.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Bc5 or ...d6.",
+        "them": "White plays Ng5 against f7."
+      }
+    }
+  ]
+}

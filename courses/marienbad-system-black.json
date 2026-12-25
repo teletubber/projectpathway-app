@@ -1,0 +1,196 @@
+{
+  "id": "marienbad-system-black",
+  "title": "Marienbad System: 1.d4 Nf6 2.Nf3 b6 3.g3 Bb7 4.Bg2 c5 (as Black)",
+  "opening": "Marienbad System",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "We fianchetto the queen's bishop and hit d4 with ...c5. Our b7 bishop fights White's g2 bishop for the long diagonal.",
+    "suits": "Players who like the Queen's Indian set-up.",
+    "keyIdeas": [
+      "Put the bishop on b7 and fight for the long diagonal.",
+      "Hit d4 with ...c5.",
+      "Swap bishops on g2 if White allows it."
+    ]
+  },
+  "lines": [
+    {
+      "id": "marienbad",
+      "title": "2.Nf3 b6 3.g3 Bb7 4.Bg2 c5 5.c4 cxd4 6.Qxd4 (Marienbad System)",
+      "kind": "main",
+      "opening": "Marienbad System: Berg Variation",
+      "intro": "Another way: ...b6 and ...Bb7.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: put our bishop on b7.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White will put a bishop on g2."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: our bishop fights White's g2 bishop.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "Bg2",
+          "text": "White develops."
+        },
+        {
+          "san": "c5",
+          "text": "The Marienbad System. The idea: hit d4.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White grabs space."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The Berg Variation. White takes back with the queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "The idea: develop with a hit on the queen.",
+          "hint": "Develop your knight to c6.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Qd1",
+          "text": "White's queen goes home."
+        },
+        {
+          "san": "Ne5",
+          "text": "The idea: offer to swap White's good f3 knight.",
+          "hint": "Jump your knight to e5."
+        }
+      ],
+      "plans": {
+        "us": "Play ...e6, ...Be7 and castle.",
+        "them": "White will play b3 and castle."
+      }
+    },
+    {
+      "id": "marienbad-oo",
+      "title": "5.O-O cxd4 6.Nxd4 Bxg2 7.Kxg2 Qc8",
+      "kind": "variation",
+      "opening": "Marienbad System",
+      "intro": "White castles and we swap bishops.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and stop e4.",
+          "hint": "Develop your knight to f6.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: get ready to put the bishop on b7.",
+          "hint": "Push your b-pawn one square."
+        },
+        {
+          "san": "g3",
+          "text": "White prepares Bg2."
+        },
+        {
+          "san": "Bb7",
+          "text": "The idea: fight for the long diagonal.",
+          "hint": "Develop your bishop to b7."
+        },
+        {
+          "san": "Bg2",
+          "text": "White's bishop faces ours."
+        },
+        {
+          "san": "c5",
+          "text": "The idea: hit d4.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Nxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Bxg2",
+          "text": "The idea: swap bishops.",
+          "hint": "Take the bishop on g2."
+        },
+        {
+          "san": "Kxg2",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qc8",
+          "text": "The idea: hit c4-c2 and get ready for ...Qb7+ along the long diagonal.",
+          "hint": "Move your queen to c8."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Qb7+, ...e6 and ...Be7.",
+        "them": "White will play c4, Nc3 and e4."
+      }
+    }
+  ]
+}

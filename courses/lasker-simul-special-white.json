@@ -1,0 +1,137 @@
+{
+  "id": "lasker-simul-special-white",
+  "title": "Lasker Simul Special: 1.g3 h5 (as White)",
+  "opening": "Lasker Simul Special",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Black pushes the h-pawn at once to hit our fianchetto. We develop with Nf3 and Bg2 and take the center. If Black pushes ...h4, we can take it.",
+    "suits": "Players who start with 1.g3.",
+    "keyIdeas": [
+      "Develop with Nf3 and Bg2.",
+      "Take the center with d4 and e4.",
+      "Take an h-pawn on h4 when it is safe."
+    ]
+  },
+  "lines": [
+    {
+      "id": "lasker-nf3",
+      "title": "1.g3 h5 2.Nf3 c5 3.Bg2 Nc6 4.O-O",
+      "kind": "main",
+      "opening": "Lasker Simul Special",
+      "intro": "We develop calmly.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2.",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "h5",
+          "text": "Black pushes the h-pawn at once. This is the Lasker Simul Special."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. The knight also guards h4.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "h4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black takes some space."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: put the bishop on the long diagonal.",
+          "hint": "Develop your bishop to g2."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle kingside."
+        }
+      ],
+      "plans": {
+        "us": "Play d3 and e4, or c4 and Nc3.",
+        "them": "Black will play ...g6 and ...Bg7."
+      }
+    },
+    {
+      "id": "van-kuijk",
+      "title": "1...h5 2.Nf3 h4 3.Nxh4 (Van Kuijk Gambit)",
+      "kind": "variation",
+      "opening": "Hungarian Opening: Van Kuijk Gambit",
+      "intro": "Black plays 1...h5 and offers a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "h5",
+          "text": "Black pushes the h-pawn. This is the Lasker Simul Special."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "h4",
+          "text": "Black offers a pawn. This is the Van Kuijk Gambit."
+        },
+        {
+          "san": "Nxh4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on h4."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and win d4 back with Qxd4 or c3.",
+        "them": "Black will play ...Nc6 and ...Bc5."
+      }
+    }
+  ]
+}

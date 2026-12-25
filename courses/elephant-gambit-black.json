@@ -1,0 +1,565 @@
+{
+  "id": "elephant-gambit-black",
+  "title": "Elephant Gambit (as Black)",
+  "opening": "Elephant Gambit",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "The Elephant Gambit is 1.e4 e5 2.Nf3 d5. We hit back in the center on move two instead of guarding e5. Honest warning: with good play White keeps an extra pawn. But most club players have never studied it, and it leads to open, active games.",
+    "suits": "Players who want a surprise weapon and don't mind being a pawn down.",
+    "keyIdeas": [
+      "Hit the center right away with ...d5.",
+      "After exd5, play ...Bd6: guard e5, develop and get ready to castle.",
+      "Castle quickly. Activity is what we get for the pawn.",
+      "If White's knight retreats or wanders, take back on d5 with the queen.",
+      "It is objectively worse for us. Use it for fun games, not for every game."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3.exd5 Bd6 4.d3 Nf6 5.c4 O-O",
+      "kind": "main",
+      "group": "Main line: 3.exd5 Bd6",
+      "opening": "Elephant Gambit: Maróczy Gambit",
+      "intro": "White guards the extra pawn and plays quietly. This is what you will often meet.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center and opens lines for the queen and bishop."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: take our share of the center.",
+          "hint": "Stop White from having the center alone."
+        },
+        {
+          "san": "Nf3",
+          "text": "White attacks e5."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: instead of guarding e5, hit e4 at once and open lines for our pieces.",
+          "hint": "Don't defend. Hit back in the center with your other center pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ],
+          "engineNote": "This is the gambit itself. It costs most of a pawn, and the course says so openly."
+        },
+        {
+          "san": "exd5",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: guard e5, develop, and get ready to castle. We don't rush to take on d5.",
+          "hint": "Your e-pawn is attacked. Guard it with a developing move.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White plays safely and stops ...e4."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and attack the d5 pawn.",
+          "hint": "Develop a knight and attack the extra pawn.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "c4",
+          "text": "White holds on to d5, but leaves a hole on d4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: get the king safe so the rook can use the e-file.",
+          "hint": "Get your king safe first."
+        },
+        {
+          "san": "Be2",
+          "text": "White prepares to castle."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: open more lines. We are ahead in development, so open positions help us.",
+          "hint": "You are ahead in development. Which pawn opens more lines?",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take back on c6 with the knight, put a rook on e8 and push ...e4 when it works.",
+        "them": "White castles and tries to keep the extra pawn."
+      }
+    },
+    {
+      "id": "nc3",
+      "title": "3.exd5 Bd6 4.Nc3 Nf6 5.Bc4",
+      "kind": "variation",
+      "group": "Main line: 3.exd5 Bd6",
+      "opening": "Elephant Gambit: Maróczy Gambit",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5",
+          "engineNote": "This is the gambit itself. It costs most of a pawn, and the course says so openly."
+        },
+        {
+          "san": "exd5"
+        },
+        {
+          "san": "Bd6"
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops and guards d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and add pressure on d5.",
+          "hint": "Develop, and look at d5."
+        },
+        {
+          "san": "Bc4",
+          "text": "White guards d5 again."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle, so ...e4 will come with more force.",
+          "hint": "Safety first, then the attack."
+        },
+        {
+          "san": "d3",
+          "text": "White stops ...e4."
+        },
+        {
+          "san": "h6",
+          "text": "The idea: stop Bg5, which would pin our f6 knight.",
+          "hint": "Which annoying pin can you prevent?"
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nbd7-b6 to win d5 back, or ...a6 and ...b5 to gain space.",
+        "them": "White castles and keeps the pawn as long as possible."
+      }
+    },
+    {
+      "id": "d4",
+      "title": "3.exd5 Bd6 4.d4 e4 5.Ne5 Nf6 (White's best)",
+      "kind": "variation",
+      "group": "Main line: 3.exd5 Bd6",
+      "opening": "Elephant Gambit: Maróczy Gambit",
+      "intro": "White's strongest reply. We are worse here, but still have a game.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5",
+          "engineNote": "This is the gambit itself. It costs most of a pawn, and the course says so openly."
+        },
+        {
+          "san": "exd5"
+        },
+        {
+          "san": "Bd6"
+        },
+        {
+          "san": "d4",
+          "text": "White opens the center. This is the best move."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: gain space and time by hitting the knight.",
+          "hint": "Push past, and make the knight move.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "The knight jumps to a strong square."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: develop and hit d5.",
+          "hint": "Develop and attack the pawn on d5."
+        },
+        {
+          "san": "Bb5+",
+          "text": "White checks to swap pieces."
+        },
+        {
+          "san": "Nbd7",
+          "text": "The idea: block the check while developing, and challenge the e5 knight.",
+          "hint": "Block the check with a piece that also bothers the knight on e5.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, challenge the e5 knight and win back d5.",
+        "them": "White castles and keeps a healthy extra pawn."
+      }
+    },
+    {
+      "id": "paulsen-ng1",
+      "title": "3.exd5 e4 4.Ng1 Qxd5 (White retreats)",
+      "kind": "variation",
+      "group": "Sharper choice: 3...e4",
+      "opening": "Elephant Gambit: Paulsen Countergambit",
+      "intro": "3...e4 is trickier, but 4.Qe2 is a good answer, so 3...Bd6 is our main choice.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5",
+          "engineNote": "This is the gambit itself. It costs most of a pawn, and the course says so openly."
+        },
+        {
+          "san": "exd5"
+        },
+        {
+          "san": "e4",
+          "text": "The idea: chase the knight before White gets organized.",
+          "hint": "Make White's only developed piece move again.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "Ng1",
+          "text": "White goes all the way home. That loses time."
+        },
+        {
+          "san": "Qxd5",
+          "text": "We have the pawn back and more space.",
+          "hint": "White lost time. Now collect the pawn."
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops with an attack on the queen."
+        },
+        {
+          "san": "Qe5",
+          "text": "The idea: step aside and guard e4.",
+          "hint": "Move the queen so that it guards your e-pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf6, ...Bf5 and castle queenside.",
+        "them": "White hits e4 with d3 or d4."
+      }
+    },
+    {
+      "id": "paulsen-qe2",
+      "title": "3.exd5 e4 4.Qe2 Nf6 5.Nc3 Be7",
+      "kind": "variation",
+      "group": "Sharper choice: 3...e4",
+      "opening": "Elephant Gambit: Paulsen Countergambit",
+      "intro": "This is why 3...e4 is risky: White's queen pins our e-pawn.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5",
+          "engineNote": "This is the gambit itself. It costs most of a pawn, and the course says so openly."
+        },
+        {
+          "san": "exd5"
+        },
+        {
+          "san": "e4"
+        },
+        {
+          "san": "Qe2",
+          "text": "White pins our e4 pawn: if it takes on f3, the queen gives check."
+        },
+        {
+          "san": "Nf6",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Guard the e4 pawn with a knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nc3",
+          "text": "White attacks e4 once more."
+        },
+        {
+          "san": "Be7",
+          "text": "The idea: put a piece between the queen and our king, so the e-file is no longer scary.",
+          "hint": "Your king is on the same file as White's queen. Block the file."
+        },
+        {
+          "san": "Nxe4",
+          "text": "White takes the pawn."
+        },
+        {
+          "san": "Nxd5",
+          "text": "We win one pawn back.",
+          "hint": "Which pawn can you take in return?"
+        }
+      ],
+      "plans": {
+        "us": "Castle and use the e-file against White's queen and king.",
+        "them": "White castles and stays a pawn up."
+      }
+    },
+    {
+      "id": "nxe5",
+      "title": "3.Nxe5 dxe4 4.d4 Bd6",
+      "kind": "variation",
+      "group": "White doesn't take on d5",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5",
+          "engineNote": "This is the gambit itself. It costs most of a pawn, and the course says so openly."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes the other pawn."
+        },
+        {
+          "san": "dxe4",
+          "text": "Take back. Material is even.",
+          "hint": "One pawn was taken. Take one back."
+        },
+        {
+          "san": "d4",
+          "text": "White supports the strong knight."
+        },
+        {
+          "san": "Bd6",
+          "text": "The idea: challenge the e5 knight, White's best piece.",
+          "hint": "Challenge White's best piece while developing.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Swap on e5, develop with ...Nf6 and castle.",
+        "them": "White plays Bc4 and aims at f7."
+      }
+    },
+    {
+      "id": "d3",
+      "title": "3.d3 dxe4 4.dxe4 Qxd1+ (White plays safe)",
+      "kind": "variation",
+      "group": "White doesn't take on d5",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5",
+          "engineNote": "This is the gambit itself. It costs most of a pawn, and the course says so openly."
+        },
+        {
+          "san": "d3",
+          "text": "White just guards e4. We have no problems now."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: swap, so that the queens come off and White's king loses castling.",
+          "hint": "Open the d-file. Look at what stands on it."
+        },
+        {
+          "san": "dxe4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Qxd1+",
+          "text": "White's king must take, and then it can't castle.",
+          "hint": "Make White's king move."
+        },
+        {
+          "san": "Kxd1",
+          "text": "White's king is stuck in the center."
+        },
+        {
+          "san": "f6",
+          "text": "The idea: guard e5 with a pawn, so our pieces are free.",
+          "hint": "Guard your e-pawn in a simple, solid way.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be6, ...Nc6 and castle queenside. It's an easy, equal game.",
+        "them": "White plays Be3 and brings the king to c1."
+      }
+    },
+    {
+      "id": "z-wasp",
+      "title": "3.Nxe5 dxe4 4.Bc4 Qg5 (Wasp)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Elephant Gambit: Wasp Variation",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5",
+          "engineNote": "This is the gambit itself. It costs most of a pawn, and the course says so openly."
+        },
+        {
+          "san": "Nxe5",
+          "text": "White takes this pawn."
+        },
+        {
+          "san": "dxe4",
+          "text": "Take too.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bc4",
+          "text": "White hits f7."
+        },
+        {
+          "san": "Qg5",
+          "text": "Hit e5 and g2.",
+          "hint": "One queen move, two targets.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "e5"
+            },
+            {
+              "from": "g5",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "White guards."
+        },
+        {
+          "san": "Qxg2",
+          "text": "Take.",
+          "hint": "Take the g-pawn.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "g2"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Hit h1 and develop with ...Bg4.",
+        "them": "White takes f7 with check and attacks."
+      }
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "id": "end-pawn-tricks",
+  "title": "Pawn Power: Breakthroughs and Passed Pawns",
+  "opening": "",
+  "section": "endgame",
+  "topic": "King and pawn",
+  "order": 4,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Pawn endings are full of small tactics that decide the game at once. This course shows how to break through a wall of pawns, how to use a passed pawn (a pawn with no enemy pawns in front of it or beside its path) as a decoy, and why two connected pawns can look after themselves.",
+    "suits": "Players who know the basic king and pawn endings and want to win more of the equal ones.",
+    "keyIdeas": [
+      "A passed pawn is a small army of its own: your opponent has to use a piece to watch it.",
+      "The further away your passed pawn is, the better it works as a decoy.",
+      "Connected passed pawns protect each other, even without their king.",
+      "When kings are far away, look for a pawn sacrifice that clears the path for another pawn."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "The breakthrough",
+      "kind": "main",
+      "start": "8/ppp5/8/PPP5/6k1/8/8/6K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "b6",
+          "text": "The idea: start with the middle pawn. It attacks both neighbors, so Black has to take, and whichever way Black takes, another pawn gets through.",
+          "hint": "Sacrifice the pawn that attacks two enemy pawns.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "b6",
+              "color": "green"
+            },
+            {
+              "from": "b6",
+              "to": "a7",
+              "color": "red"
+            },
+            {
+              "from": "b6",
+              "to": "c7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "axb6",
+          "text": "Black takes with the a-pawn, so the a-file is almost free for us."
+        },
+        {
+          "san": "c6",
+          "text": "The idea: a second sacrifice, to pull the b7 pawn off the a6 square.",
+          "hint": "Your a-pawn wants to run, but b7 guards a6. Pull that guard away.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "b7",
+              "color": "red"
+            },
+            {
+              "from": "b7",
+              "to": "a6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes and the way is free."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: nothing can stop this pawn. Two pawns were a small price for a queen.",
+          "hint": "Run!",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "a8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "The pawn needs two more moves to become a queen. Black's king and pawns are too slow.",
+        "them": "Black had to stop this earlier, with the king close to the pawns or with ...b6 first."
+      },
+      "group": "Breakthrough",
+      "intro": "Three pawns against three. It looks blocked. But our pawns are further up the board, and Black's king is far away. One of them will become a queen by force."
+    },
+    {
+      "id": "breakthrough-c",
+      "title": "The breakthrough: Black takes the other way",
+      "kind": "variation",
+      "start": "8/ppp5/8/PPP5/6k1/8/8/6K1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "b6"
+        },
+        {
+          "san": "cxb6",
+          "text": "Black takes with the c-pawn, so now our c-pawn is the runner."
+        },
+        {
+          "san": "a6",
+          "text": "The idea: pull the b7 pawn away from guarding c6. The mirror image of the main line.",
+          "hint": "Now the c-pawn wants to run, but b7 guards c6.",
+          "arrows": [
+            {
+              "from": "a6",
+              "to": "b7",
+              "color": "red"
+            },
+            {
+              "from": "b7",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "bxa6",
+          "text": "Black takes."
+        },
+        {
+          "san": "c6",
+          "text": "The c-pawn runs home.",
+          "hint": "Run!",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "c8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Two more moves and we have a queen. Remember: middle pawn first, then the one on the other side of the runner.",
+        "them": "Black's king is too far away."
+      },
+      "group": "Breakthrough",
+      "intro": "The same idea, but this time Black takes with the c-pawn. The trick works on the other side too."
+    },
+    {
+      "id": "outside-pawn",
+      "title": "The outside passed pawn",
+      "kind": "variation",
+      "start": "8/5ppp/8/3k4/P7/3K4/5PPP/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a5",
+          "text": "The idea: send the bait. Black's king has to go after it, away from the other pawns.",
+          "hint": "Your a-pawn is a decoy. Use it."
+        },
+        {
+          "san": "Kc5",
+          "text": "Black has to go and catch it."
+        },
+        {
+          "san": "a6",
+          "text": "Further away from the kingside.",
+          "hint": "Pull the king even further away."
+        },
+        {
+          "san": "Kb6",
+          "text": "The king goes to the edge."
+        },
+        {
+          "san": "Kd4",
+          "text": "The idea: leave the pawn and go the other way. While Black eats one pawn, we get three.",
+          "hint": "Black's king is busy. Which pawns are left without a guard?",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "blue"
+            },
+            {
+              "from": "e5",
+              "to": "f7",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "san": "Kxa6",
+          "text": "Black takes the bait."
+        },
+        {
+          "san": "Kd5",
+          "text": "Our king is three files closer to the pawns that matter.",
+          "hint": "Keep going toward the kingside, staying between Black's king and the pawns."
+        },
+        {
+          "san": "Kb6",
+          "text": "Black hurries back, too late."
+        },
+        {
+          "san": "Kd6",
+          "text": "The idea: block Black's king on its way back.",
+          "hint": "Keep Black's king out.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "c6",
+              "color": "green"
+            },
+            {
+              "from": "d6",
+              "to": "c7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kb5",
+          "text": "Black can't get past us."
+        },
+        {
+          "san": "Ke7",
+          "text": "The idea: eat the pawns.",
+          "hint": "Attack the pawns from behind.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The pawn runs."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: stop the pawn, so it stays a target.",
+          "hint": "Block the pawn so it can't run any further.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "f5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Go to f7, take g7 and h7, and make a queen.",
+        "them": "Black's king is on the wrong side of the board."
+      },
+      "group": "Passed pawns",
+      "intro": "Three against three on the kingside, and we have an extra a-pawn far away from everything. We don't have to make it a queen. We use it as bait."
+    },
+    {
+      "id": "connected",
+      "title": "Two connected pawns look after themselves",
+      "kind": "variation",
+      "start": "8/8/8/1Pk5/2P5/8/6K1/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kf3",
+          "text": "The idea: calmly bring the king. The pawns protect each other without any help.",
+          "hint": "The pawns don't need you yet. Bring your king."
+        },
+        {
+          "san": "Kb6",
+          "text": "Black doesn't take on c4, because then b6 and the pawn can't be caught."
+        },
+        {
+          "san": "Ke4",
+          "text": "Closer.",
+          "hint": "Keep walking."
+        },
+        {
+          "san": "Kc5",
+          "text": "Black waits next to the pawns."
+        },
+        {
+          "san": "Kd3",
+          "text": "The idea: protect the c4 pawn, so Black can't even think about taking it.",
+          "hint": "Get close enough to protect the pawn behind.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "c4",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kb6",
+          "text": "Black steps back in front of the b-pawn."
+        },
+        {
+          "san": "Kd4",
+          "text": "The idea: take away c5.",
+          "hint": "Take space from Black's king.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Ka5",
+          "text": "Black tries to go around."
+        },
+        {
+          "san": "Kc5",
+          "text": "The idea: our king has arrived, and the b-pawn is ready to run with its help.",
+          "hint": "Lead your pawns.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "b6",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push b6, b7 and b8. The king covers every important square.",
+        "them": "Black can only wait."
+      },
+      "group": "Passed pawns",
+      "intro": "Our king is far away and Black's king stands next to our pawns. Are they lost? No. If Black takes the one behind, the front one runs. So we have all the time in the world."
+    },
+    {
+      "id": "connected-greedy",
+      "title": "Why Black can't take the back pawn",
+      "kind": "variation",
+      "start": "8/8/8/1Pk5/2P5/8/6K1/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Kf3"
+        },
+        {
+          "san": "Kxc4",
+          "text": "Black takes the pawn that protects the other one. But now the king is behind our b-pawn."
+        },
+        {
+          "san": "b6",
+          "text": "The idea: run. The king on c4 is outside the pawn's square (b6, b8, d8, d6).",
+          "hint": "Can the king still catch your other pawn? Use the rule of the square.",
+          "arrows": [
+            {
+              "from": "b6",
+              "to": "b8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kc5",
+          "text": "Too late."
+        },
+        {
+          "san": "b7",
+          "text": "Next move it becomes a queen.",
+          "hint": "One more step.",
+          "arrows": [
+            {
+              "from": "b7",
+              "to": "b8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Make a queen and win with king and queen.",
+        "them": "Taking the back pawn lets the front one run. That's why connected pawns are so strong."
+      },
+      "group": "Passed pawns",
+      "intro": "The same position. This time Black gets impatient and takes. Check with the rule of the square whether that works."
+    }
+  ]
+}

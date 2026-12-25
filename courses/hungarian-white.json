@@ -1,0 +1,1378 @@
+{
+  "id": "hungarian-white",
+  "title": "Hungarian Opening (as White)",
+  "opening": "Hungarian Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.g3 and Bg2 is a calm start. We aim the bishop down the long diagonal and take the center later.",
+    "suits": "Players who want a flexible, low-risk start.",
+    "keyIdeas": [
+      "Put the bishop on g2 and castle early.",
+      "Take the center later with d4 and c4.",
+      "If Black pins with ...Bg4, ask with h3.",
+      "Against 1...e5, play a King's Indian with an extra move.",
+      "Take gambit pawns when it is safe."
+    ]
+  },
+  "lines": [
+    {
+      "id": "slav-formation",
+      "title": "1...d5 2.Bg2 c6 3.Nf3 Bg4 (Slav Formation)",
+      "kind": "main",
+      "group": "1...d5",
+      "opening": "Hungarian Opening: Slav Formation",
+      "intro": "1.g3 and 2.Bg2 is a calm start. Then we take the center with d4 and c4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "c6",
+          "text": "Black guards d5. This is the Slav Formation."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop what it wants.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4"
+            }
+          ]
+        },
+        {
+          "san": "Bh5",
+          "text": "Black keeps the pin."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "e6",
+          "text": "Black guards d5."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nd7",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5. Our bishop on g2 helps.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Qb3 and g4 to chase the bishop if we want.",
+        "them": "Black will play ...Ngf6 and ...Be7."
+      }
+    },
+    {
+      "id": "catalan-formation",
+      "title": "2...e6 3.Nf3 Nf6 4.d4 Be7 5.c4 (Catalan Formation)",
+      "kind": "variation",
+      "group": "1...d5",
+      "opening": "Hungarian Opening: Catalan Formation",
+      "intro": "Black plays 2...e6, and we reach a Catalan.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black guards d5. This is the Catalan Formation."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5. Now it's a Catalan.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        }
+      ],
+      "plans": {
+        "us": "Play Qc2 and Nbd2 or Nc3.",
+        "them": "Black will play ...c5 or ...dxc4."
+      }
+    },
+    {
+      "id": "reversed-modern",
+      "title": "2...c5 3.Nf3 Nf6 4.O-O g6 5.c4 (Reversed Modern)",
+      "kind": "variation",
+      "group": "1...d5",
+      "opening": "Hungarian Opening: Reversed Modern Defense",
+      "intro": "Black plays 2...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space. This is the Reversed Modern Defense."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "d4",
+          "text": "Black pushes past."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: hit d4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on d4 and play d3 and Re1.",
+        "them": "Black will play ...Nc6 and ...Bg7."
+      }
+    },
+    {
+      "id": "bucker",
+      "title": "2...e5 3.b4 (Bücker Gambit)",
+      "kind": "variation",
+      "group": "1...d5",
+      "opening": "Hungarian Opening: Bücker Gambit",
+      "intro": "Black builds a center with 2...e5. We can try the Bücker Gambit.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: offer a pawn to open lines on the queenside. This is the Bücker Gambit.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 3.b4 as a dubious gambit. 3.d3 or 3.c4 is calmer."
+        },
+        {
+          "san": "Bxb4",
+          "text": "Black takes."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: take.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit the bishop on b4.",
+          "hint": "Move your queen to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and Nf3, and use the b- and c-files.",
+        "them": "Black will play ...Na6 and ...Bc5."
+      }
+    },
+    {
+      "id": "winterberg",
+      "title": "2...e5 3.c4 dxc4 4.b3 (Winterberg Gambit)",
+      "kind": "variation",
+      "group": "1...d5",
+      "opening": "Hungarian Opening: Winterberg Gambit",
+      "intro": "We hit d5 with 3.c4 and then gambit with 4.b3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "dxc4",
+          "text": "Black takes."
+        },
+        {
+          "san": "b3",
+          "text": "The idea: offer a pawn to open lines. This is the Winterberg Gambit.",
+          "hint": "Push your b-pawn one square.",
+          "engineNote": "The engine prefers 4.Qa4+ to win the pawn back. 4.b3 is the named Winterberg Gambit."
+        },
+        {
+          "san": "cxb3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxb3",
+          "text": "The idea: take back.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your bishop to b2.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on c6 and hit e5 again.",
+        "them": "Black will play ...Bd6 and ...Nf6."
+      }
+    },
+    {
+      "id": "wiedenhagen-beta",
+      "title": "1...d5 2.Nf3 g5 3.Nxg5",
+      "kind": "variation",
+      "group": "1...d5",
+      "opening": "Hungarian Opening: Wiedenhagen-Beta Gambit",
+      "intro": "Black offers a pawn with 2...g5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "g5",
+          "text": "Black offers a pawn. This is the Wiedenhagen-Beta Gambit."
+        },
+        {
+          "san": "Nxg5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on g5 with your knight."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "Nh3",
+          "text": "The idea: move the knight. It will come to f4.",
+          "hint": "Move your knight to h3."
+        }
+      ],
+      "plans": {
+        "us": "Play Nf4, Bg2 and O-O. We are a pawn up.",
+        "them": "Black will play ...exd4 and ...Nf6."
+      }
+    },
+    {
+      "id": "e5-main",
+      "title": "1...e5 2.Bg2 d5 3.d3 Nf6 4.Nf3 Nc6 5.O-O",
+      "kind": "variation",
+      "group": "1...e5",
+      "opening": "Hungarian Opening",
+      "intro": "Against 1...e5 we play a King's Indian with an extra move.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: guard e4. This is a King's Indian set-up with colors reversed.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "h6",
+          "text": "Black stops Bg5."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: get ready for b4 to grab queenside space.",
+          "hint": "Push your a-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Push b4 and b5, and play Bb2.",
+        "them": "Black will play ...Bd6 and ...O-O."
+      }
+    },
+    {
+      "id": "reversed-norwegian",
+      "title": "2.Nf3 e4 3.Nh4 (Reversed Norwegian)",
+      "kind": "variation",
+      "group": "1...e5",
+      "opening": "Hungarian Opening: Reversed Norwegian Defense",
+      "intro": "1...e5 2.Nf3 e4: Black kicks our knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5. This is the Reversed Alekhine.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "Black kicks our knight, like an Alekhine Defense."
+        },
+        {
+          "san": "Nh4",
+          "text": "The idea: move the knight to the edge. This is the Reversed Norwegian.",
+          "hint": "Move your knight to h4."
+        },
+        {
+          "san": "d5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: hit e4.",
+          "hint": "Push your d-pawn one square.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "dxe4",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on e4."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, play c4 and Nf3.",
+        "them": "Black will play ...Be7 and ...c6."
+      }
+    },
+    {
+      "id": "brooklyn-benko",
+      "title": "3.Ng1 Nf6 4.b4 (Brooklyn Benko Gambit)",
+      "kind": "variation",
+      "group": "1...e5",
+      "opening": "Hungarian Opening: Reversed Brooklyn Defense, Brooklyn Benko Gambit",
+      "intro": "A silly line where White wastes lots of time.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5. This is the Reversed Alekhine.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "Black kicks our knight, like an Alekhine Defense."
+        },
+        {
+          "san": "Ng1",
+          "text": "The idea: send the knight home. This is the Reversed Brooklyn.",
+          "hint": "Move your knight back to g1."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "b4",
+          "text": "The idea: offer a pawn. This is the Brooklyn Benko Gambit.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates this gambit as very bad. Learn it only to know the name."
+        },
+        {
+          "san": "Bxb4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        }
+      ],
+      "plans": {
+        "us": "Play Nh3, O-O and Bb2.",
+        "them": "Black will castle and play ...Re8 with a big lead in development."
+      }
+    },
+    {
+      "id": "burk",
+      "title": "2.a3 d5 3.Nf3 e4 4.Nh4 Be7 5.d3 (Burk Gambit)",
+      "kind": "variation",
+      "group": "1...e5",
+      "opening": "Hungarian Opening: Burk Gambit",
+      "intro": "The Burk Gambit is a slow line.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: a quiet move that gets ready for b4.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black builds a big center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "Black kicks our knight."
+        },
+        {
+          "san": "Nh4",
+          "text": "The idea: move the knight to the edge.",
+          "hint": "Move your knight to h4."
+        },
+        {
+          "san": "Be7",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: offer a pawn to open lines. This is the Burk Gambit.",
+          "hint": "Push your d-pawn one square.",
+          "engineNote": "The engine prefers 5.Ng2. 5.d3 is the named Burk Gambit."
+        },
+        {
+          "san": "f5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: get ready for Ng2 and d4.",
+          "hint": "Push your e-pawn one square."
+        }
+      ],
+      "plans": {
+        "us": "Play Ng2, c4 and Nc3.",
+        "them": "Black will play ...Nf6 and ...c5."
+      }
+    },
+    {
+      "id": "paris",
+      "title": "2.Nh3 d5 3.f4 (Paris Gambit)",
+      "kind": "variation",
+      "group": "1...e5",
+      "opening": "Hungarian Opening: Paris Gambit",
+      "intro": "A wild gambit line.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nh3",
+          "text": "The idea: develop the knight to the edge, heading for f2 or f4.",
+          "hint": "Develop your knight to h3.",
+          "engineNote": "The engine prefers 2.c4 or 2.Bg2. 2.Nh3 leads to the named Paris Gambit."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: offer a pawn. This is the Paris Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "engineNote": "The engine rates the Paris Gambit as dubious. Learn it to know the name."
+        },
+        {
+          "san": "Bxh3",
+          "text": "Black takes our knight."
+        },
+        {
+          "san": "Bxh3",
+          "text": "The idea: take back.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "fxg3",
+          "text": "Black takes another pawn."
+        },
+        {
+          "san": "hxg3",
+          "text": "The idea: take back. The f-file is open for our rook.",
+          "hint": "Take back with your h-pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play d4, Qd3 and Nc3, and attack on the f-file.",
+        "them": "Black will play ...Be7, ...Nf6 and ...O-O."
+      }
+    },
+    {
+      "id": "asten",
+      "title": "1...Nc6 2.Nc3 d5 3.d4 e5 4.dxe5 d4 5.Ne4 f5 (Asten Gambit)",
+      "kind": "variation",
+      "group": "1...Nf6, 1...f5, 1...g6 and other moves",
+      "opening": "Hungarian Opening: Asten Gambit",
+      "intro": "Black plays 1...Nc6 and a gambit.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black offers a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "d4",
+          "text": "Black kicks our knight."
+        },
+        {
+          "san": "Ne4",
+          "text": "The idea: jump to the center.",
+          "hint": "Move your knight to e4."
+        },
+        {
+          "san": "f5",
+          "text": "Black kicks the knight again. This is the Asten Gambit."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: step back. We stay a pawn up.",
+          "hint": "Move your knight back to d2."
+        }
+      ],
+      "plans": {
+        "us": "Play Ngf3, Bg2 and O-O.",
+        "them": "Black will play ...Nxe5 and ...Bc5."
+      }
+    },
+    {
+      "id": "indian",
+      "title": "1...Nf6 2.Bg2 d5 3.Nf3 g6 4.O-O (Indian Defense)",
+      "kind": "variation",
+      "group": "1...Nf6, 1...f5, 1...g6 and other moves",
+      "opening": "Hungarian Opening: Indian Defense",
+      "intro": "Against 1...Nf6 we play our usual set-up.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops. This is the Indian Defense."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your c-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play d4 or Qa4+ to win c4 back if Black takes.",
+        "them": "Black will play ...O-O and ...c6."
+      }
+    },
+    {
+      "id": "dutch",
+      "title": "1...f5 2.d4 Nf6 3.Bg2 e6 4.c4",
+      "kind": "variation",
+      "group": "1...Nf6, 1...f5, 1...g6 and other moves",
+      "opening": "Hungarian Opening: Dutch Defense",
+      "intro": "Black plays a Dutch. We reach a Leningrad-style Dutch from White's side.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "f5",
+          "text": "Black plays a Dutch."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "e6",
+          "text": "Black opens the dark bishop."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block and offer a swap.",
+          "hint": "Block with your bishop on d2."
+        }
+      ],
+      "plans": {
+        "us": "Play Nh3 or Nf3, O-O and Nc3.",
+        "them": "Black will swap on d2 and play ...O-O and ...d6."
+      }
+    },
+    {
+      "id": "pachman-gambit",
+      "title": "1...f5 2.e4? fxe4 3.Qh5+ g6 (Pachman Gambit)",
+      "kind": "variation",
+      "group": "1...Nf6, 1...f5, 1...g6 and other moves",
+      "opening": "Hungarian Opening: Pachman Gambit",
+      "intro": "2.e4 is a gambit against the Dutch.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "f5",
+          "text": "Black plays a Dutch."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: offer a pawn. This is the Pachman Gambit.",
+          "hint": "Push your e-pawn two squares.",
+          "engineNote": "The engine rates this gambit as unsound. Learn it to know the name."
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qh5+",
+          "text": "The idea: check.",
+          "hint": "Move your queen to h5 with check.",
+          "engineNote": "The engine prefers 3.Bg2. 3.Qh5+ g6 is the named Pachman Gambit position."
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Qd1",
+          "text": "The idea: bring the queen back. Black's kingside is a bit loose.",
+          "hint": "Move your queen back to d1."
+        }
+      ],
+      "plans": {
+        "us": "Play d3 to win the pawn back, then Bg2.",
+        "them": "Black will play ...d5 and ...Bg7 and keep the extra pawn."
+      }
+    },
+    {
+      "id": "myers",
+      "title": "1...g5 2.d4 (Myers Defense)",
+      "kind": "variation",
+      "group": "1...Nf6, 1...f5, 1...g6 and other moves",
+      "opening": "Hungarian Opening: Myers Defense",
+      "intro": "Black plays 1...g5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g5",
+          "text": "Black pushes the g-pawn. This is the Myers Defense."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center and hit g5 with our bishop.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "h6",
+          "text": "Black guards g5."
+        },
+        {
+          "san": "h4",
+          "text": "The idea: hit g5 again.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "g4",
+          "text": "Black pushes past."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "e4",
+          "text": "The idea: hit d5.",
+          "hint": "Push your e-pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Bf4 and Qd2. Black's kingside pawns are weak.",
+        "them": "Black will play ...dxe4 and ...Bg7."
+      }
+    },
+    {
+      "id": "sicilian-invitation",
+      "title": "1...c5 2.c4 g6 3.Bg2 Bg7 4.Nc3",
+      "kind": "variation",
+      "group": "1...Nf6, 1...f5, 1...g6 and other moves",
+      "opening": "Hungarian Opening: Sicilian Invitation",
+      "intro": "Black plays 1...c5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space. This is the Sicilian Invitation."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space too. Now it's a Symmetrical English.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "Black will put a bishop on g7."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play d3 and a3.",
+        "them": "Black will play ...d6 and ...Rb8."
+      }
+    },
+    {
+      "id": "symmetrical",
+      "title": "1...g6 2.Bg2 Bg7 3.d4 d6 4.Nf3",
+      "kind": "variation",
+      "group": "1...Nf6, 1...f5, 1...g6 and other moves",
+      "opening": "Hungarian Opening: Symmetrical Variation",
+      "intro": "Black copies with 1...g6.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "g6",
+          "text": "Black copies us. This is the Symmetrical Variation."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        },
+        {
+          "san": "Bg7",
+          "text": "Black develops."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "d6",
+          "text": "Black gets ready for ...e5."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Nc3. It's a fianchetto King's Indian.",
+        "them": "Black will play ...O-O and ...e5."
+      }
+    },
+    {
+      "id": "van-kuijk",
+      "title": "1...h5 2.Nf3 h4 3.Nxh4 (Van Kuijk Gambit)",
+      "kind": "variation",
+      "group": "1...Nf6, 1...f5, 1...g6 and other moves",
+      "opening": "Hungarian Opening: Van Kuijk Gambit",
+      "intro": "Black plays 1...h5 and offers a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "g3",
+          "text": "The idea: get ready to put the bishop on g2. This is the Hungarian Opening (also called the King's Fianchetto).",
+          "hint": "Push your g-pawn one square."
+        },
+        {
+          "san": "h5",
+          "text": "Black pushes the h-pawn. This is the Lasker Simul Special."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "h4",
+          "text": "Black offers a pawn. This is the Van Kuijk Gambit."
+        },
+        {
+          "san": "Nxh4",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on h4."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bg2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to g2.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "b7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and win d4 back with Qxd4 or c3.",
+        "them": "Black will play ...Nc6 and ...Bc5."
+      }
+    }
+  ]
+}

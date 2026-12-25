@@ -1,0 +1,341 @@
+{
+  "id": "end-queen-pawn",
+  "title": "Queen Against a Pawn",
+  "opening": "",
+  "section": "endgame",
+  "topic": "Queen endings",
+  "order": 6,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "You make a queen, and your opponent has a pawn one step from becoming one too. Who wins? It depends on the file of the pawn and how far away your king is. This course shows the winning method and the famous exception.",
+    "suits": "Everyone. Pawn races end in this position all the time.",
+    "keyIdeas": [
+      "Bring your king closer. That's the whole plan, and the queen buys the time for it.",
+      "Check until the enemy king has to stand in front of its own pawn. That gives you one free move.",
+      "Against a pawn on the b, d, e or g-file, the queen wins, even if your king is far away.",
+      "Against a pawn on the a, c, f or h-file it's a draw, unless your king is close."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "The staircase",
+      "kind": "main",
+      "start": "8/8/8/1K6/8/5Q2/3p4/2k5 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qc3+",
+          "text": "The idea: check from close by, so Black's king has to choose between leaving the pawn and blocking it.",
+          "hint": "Check from as close as you can.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "c1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kd1",
+          "text": "The king blocks its own pawn. That's exactly what we want."
+        },
+        {
+          "san": "Kc4",
+          "text": "The idea: use the free move. The pawn can't move, so our king comes closer.",
+          "hint": "The pawn is blocked. Use your free move."
+        },
+        {
+          "san": "Ke2",
+          "text": "The king comes out, and the pawn threatens to run again."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: pin the pawn. If it becomes a queen, we take her.",
+          "hint": "Stop the pawn from the side: control d1 and pin it to the king.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "d1",
+              "color": "red"
+            },
+            {
+              "from": "c2",
+              "to": "d2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke1",
+          "text": "Black gets out of the pin and threatens to make a queen."
+        },
+        {
+          "san": "Qe4+",
+          "text": "The idea: come back toward the king with a check.",
+          "hint": "Check again, from the front.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kf2",
+          "text": "The king moves away from the pawn for a moment."
+        },
+        {
+          "san": "Qd3",
+          "text": "The idea: get right behind the pawn and attack it.",
+          "hint": "Stand on the pawn's file and attack it.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "d2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke1",
+          "text": "The king has to go back to protect it."
+        },
+        {
+          "san": "Qe3+",
+          "text": "The idea: the winning check. The king has to go in front of the pawn again.",
+          "hint": "The check that pushes the king in front of its pawn.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "e1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kd1",
+          "text": "Blocked again: another free move for us."
+        },
+        {
+          "san": "Kc3",
+          "text": "The idea: our king has arrived. The pawn is attacked twice and Black can't hold it.",
+          "hint": "Another free move. Bring your king next to the pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kc1",
+          "text": "Black steps out, but it's too late."
+        },
+        {
+          "san": "Qxd2+",
+          "text": "We take the pawn with check.",
+          "hint": "Take the pawn.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb1",
+          "text": "The last move."
+        },
+        {
+          "san": "Qb2#",
+          "text": "Checkmate, protected by our king.",
+          "hint": "Your king protects the square next to theirs.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "b1",
+              "color": "red"
+            },
+            {
+              "from": "c3",
+              "to": "b2",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Check, make the king block its pawn, one step with our king, repeat.",
+        "them": "Black can only delay."
+      },
+      "intro": "Black threatens to make a queen. Our queen has to come closer with checks and force Black's king in front of its own pawn. Each time that happens, our king gets a free move."
+    },
+    {
+      "id": "king-close",
+      "title": "An a-pawn, but our king is close",
+      "kind": "variation",
+      "start": "8/8/8/8/2K5/7Q/p7/1k6 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qd3+",
+          "text": "The idea: come closer with check.",
+          "hint": "Bring the queen in with check.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "b1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb2",
+          "text": "The king stays with the pawn."
+        },
+        {
+          "san": "Qd2+",
+          "text": "Another check, one step closer.",
+          "hint": "Keep checking from nearby.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb1",
+          "text": "If the king goes to the corner, we mate at once."
+        },
+        {
+          "san": "Kb3",
+          "text": "The idea: let Black make a queen! Our king and queen stand so well that it doesn't matter.",
+          "hint": "Bring your king next to theirs, even if the pawn gets through.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b2",
+              "color": "green"
+            },
+            {
+              "from": "b3",
+              "to": "a2",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "a1=Q",
+          "text": "Black has a queen for one move."
+        },
+        {
+          "san": "Qc2#",
+          "text": "Checkmate. Our king covers a2 and b2, and Black's new queen is in the way of its own king.",
+          "hint": "Give mate before the new queen can move.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "b1",
+              "color": "red"
+            },
+            {
+              "from": "b3",
+              "to": "c2",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Look at your king first: if it's within two or three moves, go for the mate instead of the draw.",
+        "them": "Making a knight instead of a queen holds out longer, but loses too."
+      },
+      "intro": "Normally an a-pawn saves the draw. But when our king is close enough, we can let Black make a queen and give mate anyway."
+    },
+    {
+      "id": "a-pawn-draw",
+      "title": "An a-pawn, and our king is far",
+      "kind": "variation",
+      "start": "8/8/8/8/7K/8/pk6/3Q4 w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Qd2+",
+          "text": "We start the usual way.",
+          "hint": "Start with a check from nearby.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "b2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb1",
+          "text": "Black stays next to the pawn."
+        },
+        {
+          "san": "Qb4+",
+          "text": "The idea: force the king in front of the pawn, just like in the staircase.",
+          "hint": "Check so the king has to step in front of the pawn.",
+          "arrows": [
+            {
+              "from": "b4",
+              "to": "b1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ka1",
+          "text": "The king blocks its pawn, but in the corner. If we use the free move to bring our king, Black has no legal move: stalemate!"
+        },
+        {
+          "san": "Qc3+",
+          "text": "So we have to let the king out again.",
+          "hint": "Don't stalemate. Give another check.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "a1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kb1",
+          "text": "And we're back where we started."
+        },
+        {
+          "san": "Qb3+",
+          "text": "Another try.",
+          "hint": "Try once more.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "b1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ka1",
+          "text": "The same problem again: any quiet king move is stalemate."
+        }
+      ],
+      "plans": {
+        "us": "Accept the draw. In a pawn race, remember it: aim for a pawn ending where the enemy pawn is not on the a, c, f or h-file.",
+        "them": "Black just goes into the corner every time."
+      },
+      "intro": "The famous exception. It has the same start as the staircase, but in the corner the trick doesn't work. Learn it so you know which race to avoid."
+    }
+  ]
+}

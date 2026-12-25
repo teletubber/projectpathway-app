@@ -1,0 +1,375 @@
+{
+  "id": "formation-black",
+  "title": "Hippopotamus and Shy set-ups: 1.a3 (as Black)",
+  "opening": "Formation",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "White makes small pawn moves and waits. We answer with common sense: pawns on e5 and d5, knights on f6 and c6, castle, then use our lead in development.",
+    "suits": "Everyone. This is how to punish slow openings.",
+    "keyIdeas": [
+      "Take the center with ...e5 and ...d5.",
+      "Develop all your pieces before attacking.",
+      "Castle early and put a rook on e8.",
+      "Don't rush. White's wall is firm, so prepare your break."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 1...e5 2.b3 d5 3.c3 Nf6 4.d3 Nc6 5.e3 Bd6 6.f3 O-O 7.g3 Re8",
+      "kind": "main",
+      "opening": "Formation",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a3",
+          "text": "White waits."
+        },
+        {
+          "san": "e5",
+          "text": "Take the center.",
+          "hint": "White gave you the center. Take it."
+        },
+        {
+          "san": "b3",
+          "text": "White waits again."
+        },
+        {
+          "san": "d5",
+          "text": "Take the rest.",
+          "hint": "Take the rest of the center."
+        },
+        {
+          "san": "c3",
+          "text": "White builds a wall."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        },
+        {
+          "san": "d3",
+          "text": "Another small step."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Develop your other knight.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "And another."
+        },
+        {
+          "san": "Bd6",
+          "text": "Support e5.",
+          "hint": "Develop and support e5.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "f3",
+          "text": "White has moved only pawns."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Your king first."
+        },
+        {
+          "san": "g3",
+          "text": "The full wall."
+        },
+        {
+          "san": "Re8",
+          "text": "The idea: put the rook where the center will open.",
+          "hint": "Put a rook behind your e-pawn.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Open the center with ...e4 or ...d4 when all pieces are ready.",
+        "them": "White hopes we attack too early."
+      }
+    },
+    {
+      "id": "g3",
+      "title": "2.g3 d5 3.Bg2 Nf6 4.d3 Nc6 5.Nd2 Be7",
+      "kind": "variation",
+      "group": "White's other set-ups",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "g3",
+          "text": "White prepares Bg2."
+        },
+        {
+          "san": "d5",
+          "text": "Take the center.",
+          "hint": "Take the rest of the center."
+        },
+        {
+          "san": "Bg2",
+          "text": "White looks at d5."
+        },
+        {
+          "san": "Nf6",
+          "text": "Guard it.",
+          "hint": "Develop and guard d5.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "d3",
+          "text": "White waits."
+        },
+        {
+          "san": "Nc6",
+          "text": "Develop.",
+          "hint": "Develop your other knight."
+        },
+        {
+          "san": "Nd2",
+          "text": "White develops behind the wall."
+        },
+        {
+          "san": "Be7",
+          "text": "Prepare to castle.",
+          "hint": "Clear the way to castle."
+        },
+        {
+          "san": "e3",
+          "text": "White waits."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Ne2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "Re8",
+          "text": "Support the center.",
+          "hint": "Put a rook behind your e-pawn.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Gain space with ...a5 and ...Bf8.",
+        "them": "White castles and plays c4 or b4."
+      }
+    },
+    {
+      "id": "b3bb2",
+      "title": "2.b3 d5 3.Bb2 Bd6 4.e3 Nf6 5.c4 c6",
+      "kind": "variation",
+      "group": "White's other set-ups",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "b3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Bb2",
+          "text": "White hits e5."
+        },
+        {
+          "san": "Bd6",
+          "text": "Guard it.",
+          "hint": "Guard e5 with a bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White opens the other bishop."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop.",
+          "hint": "Develop your king-side knight."
+        },
+        {
+          "san": "c4",
+          "text": "White hits d5."
+        },
+        {
+          "san": "c6",
+          "text": "Hold the center.",
+          "hint": "Support d5 with a pawn.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White attacks e5."
+        },
+        {
+          "san": "e4",
+          "text": "Gain space and time.",
+          "hint": "Push and hit the knight.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "f3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and attack on the king side.",
+        "them": "White attacks our center from the side."
+      }
+    },
+    {
+      "id": "n-fosh",
+      "title": "Shy Attack: 5.Nd2 Bd6 6.e3 O-O 7.h3",
+      "kind": "variation",
+      "group": "White's other set-ups",
+      "opening": "Formation: Shy Attack",
+      "intro": "White never goes past the third row. We simply take the center.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "a3"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "g3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Bg2"
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "d3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "Nd2"
+        },
+        {
+          "san": "Bd6",
+          "text": "Develop behind the pawns.",
+          "hint": "Bring out the bishop.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e3",
+          "text": "White makes another small move."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g8",
+              "to": "h8"
+            }
+          ]
+        },
+        {
+          "san": "h3",
+          "text": "White makes one more. This is the Shy Attack."
+        },
+        {
+          "san": "Be6",
+          "text": "Develop the last bishop.",
+          "hint": "Bring out the other bishop.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Ne2",
+          "text": "White gets ready to castle."
+        },
+        {
+          "san": "Qd7",
+          "text": "Connect the rooks and look at h3.",
+          "hint": "Bring the queen up one row.",
+          "arrows": [
+            {
+              "from": "d7",
+              "to": "h3"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Put the rooks in the center and push ...e4 or ...f5.",
+        "them": "White waits and hits back with c4 or f4."
+      }
+    }
+  ]
+}

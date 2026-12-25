@@ -1,0 +1,418 @@
+{
+  "id": "colle-pterodactyl-white",
+  "title": "Colle System vs the Pterodactyl (as White)",
+  "opening": "Colle System",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "These named lines are the Colle System (d4, Nf3, e3, Bd3) against Black's Pterodactyl set-up: ...g6, ...Bg7, ...c5 and an early queen check on a5. We block with Bd2 or c3 and stay calm; if Black grabs b2, we use the time to develop.",
+    "suits": "Colle and London players who face ...g6 and ...c5.",
+    "keyIdeas": [
+      "Keep the e3 pawn as a wall in front of d4.",
+      "Block ...Qa5+ with Bd2 or c3.",
+      "If Black's queen grabs b2, develop with tempo: Nc3 and Rb1.",
+      "Castle and then play c4 or e4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "pterodactyl",
+      "title": "1.d4 g6 2.Nf3 Bg7 3.e3 c5 4.Bd3 Qa5+ 5.Bd2 Qb6 6.c4",
+      "kind": "main",
+      "opening": "Colle System: Pterodactyl Variation",
+      "intro": "The Colle set-up meets the Pterodactyl queen check.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "Black prepares ...Bg7."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: build the Colle: a solid pawn on e3 guards d4.",
+          "hint": "Push your e-pawn one square.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop the bishop where it aims at Black's kingside.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks from a5. This is the Pterodactyl Variation."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block the check with a developing move.",
+          "hint": "Block with your bishop on d2."
+        },
+        {
+          "san": "Qb6",
+          "text": "Black hits b2 and d4."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: offer the b2 pawn. If Black takes, Nc3 and Rb1 chase the queen and we are far ahead in development.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, O-O and Rb1 if Black grabs b2.",
+        "them": "Black will take on b2 or play ...cxd4 and ...Nc6."
+      }
+    },
+    {
+      "id": "siroccopteryx",
+      "title": "4.Bd3 cxd4 5.Nxd4 Qa5+ 6.Bd2 Qb6 7.c4",
+      "kind": "variation",
+      "opening": "Colle System: Siroccopteryx Variation",
+      "intro": "Black swaps on d4 first, then checks.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g6",
+          "text": "Black prepares ...Bg7."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: guard d4 with a pawn.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "cxd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight, keeping the e3 pawn as a wall.",
+          "hint": "Take back on d4 with your knight."
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks. This is the Siroccopteryx Variation."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with a developing move.",
+          "hint": "Block with your bishop on d2."
+        },
+        {
+          "san": "Qb6",
+          "text": "Black hits b2 and the d4 knight."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: guard d5 and get ready for Nc3. If ...Qxb2, then Nc3 traps ideas on the queen.",
+          "hint": "Push your c-pawn two squares."
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, O-O and Bc3.",
+        "them": "Black will play ...Nf6, ...O-O and ...Nc6."
+      }
+    },
+    {
+      "id": "rhamphorhynchus",
+      "title": "1.Nf3 c5 2.e3 g6 3.d4 Bg7 4.dxc5 Qa5+ 5.c3 Qxc5 6.Be2",
+      "kind": "variation",
+      "opening": "Colle System: Rhamphorhynchus Variation",
+      "intro": "We take on c5 and Black wins it back with the queen.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and keep options open.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "c5",
+          "text": "Black takes space."
+        },
+        {
+          "san": "e3",
+          "text": "The idea: build the Colle wall.",
+          "hint": "Push your e-pawn one square."
+        },
+        {
+          "san": "g6",
+          "text": "Black prepares ...Bg7."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop aims at d4 and b2."
+        },
+        {
+          "san": "dxc5",
+          "text": "The idea: take the c5 pawn. Black has to spend time getting it back.",
+          "hint": "Take on c5."
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks. This is the Rhamphorhynchus Variation."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: block with a pawn and keep the long diagonal closed.",
+          "hint": "Push your c-pawn one square."
+        },
+        {
+          "san": "Qxc5",
+          "text": "Black wins the pawn back."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop calmly and get ready to castle. We are solid, and Black's queen will be chased later with b4 or Nbd2-b3.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Play O-O, b4 and Bb2, chasing the queen.",
+        "them": "Black will play ...Nf6, ...O-O and ...d6."
+      }
+    },
+    {
+      "id": "n-ptfq",
+      "title": "2.Nf3 Bg7 3.g3 c5 4.Bg2 Qa5+ (Fianchetto, Queen Pterodactyl)",
+      "kind": "variation",
+      "opening": "Pterodactyl Defense: Fianchetto, Queen Pterodactyl",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "g3",
+          "text": "Copy the fianchetto.",
+          "hint": "Get ready to fianchetto.",
+          "arrows": [
+            {
+              "from": "g3",
+              "to": "g2"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "Bg2",
+          "text": "Finish the fianchetto.",
+          "hint": "Put the bishop on the long diagonal.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Qa5+",
+          "text": "Black checks."
+        },
+        {
+          "san": "c3",
+          "text": "Block and hold d4.",
+          "hint": "Block with a pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "cxd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Take back and open the diagonal.",
+          "hint": "Take with the knight.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "O-O",
+          "text": "Castle.",
+          "hint": "Get your king safe.",
+          "arrows": [
+            {
+              "from": "g1",
+              "to": "h1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nb3 with gain of time on the queen.",
+        "them": "Black develops with ...Nf6 and castles."
+      }
+    },
+    {
+      "id": "n-qpcf",
+      "title": "2.Nf3 Bg7 3.Nc3 d5 (Chigorin, Fianchetto Defense)",
+      "kind": "variation",
+      "opening": "Queen's Pawn Game: Chigorin Variation, Fianchetto Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "d4"
+        },
+        {
+          "san": "g6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Bg7"
+        },
+        {
+          "san": "Nc3",
+          "text": "Plan e4.",
+          "hint": "Bring out the queen's knight.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black stops e4 for now."
+        },
+        {
+          "san": "Bf4",
+          "text": "Develop outside the pawns.",
+          "hint": "Develop the bishop first.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "c7"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e3",
+          "text": "Support d4.",
+          "hint": "Make a small pawn move.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "text": "Get ready to castle.",
+          "hint": "Make room to castle.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "f3"
+            }
+          ]
+        },
+        {
+          "san": "c5",
+          "text": "Black hits d4."
+        },
+        {
+          "san": "dxc5",
+          "text": "Take and make Black win it back.",
+          "hint": "Take the c-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "This is close to the Barry Attack: play Ne5 or h4.",
+        "them": "Black wins the pawn back with ...Nbd7 or ...Qa5."
+      }
+    }
+  ]
+}

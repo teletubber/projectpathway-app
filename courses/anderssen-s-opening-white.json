@@ -1,0 +1,173 @@
+{
+  "id": "anderssen-s-opening-white",
+  "title": "Anderssen's Opening: 1.a3 (as White)",
+  "opening": "Anderssen's Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "1.a3 is a waiting move. After it we take the center and play an opening a move up, with a3 stopping ...Bb4 tricks. Learn the gambit ideas with b4 as surprises.",
+    "suits": "Curious players who like waiting moves and reversed openings.",
+    "keyIdeas": [
+      "A quiet first move is fine if we take the center next with d4 or e4.",
+      "Develop knights and bishops before pushing more pawns.",
+      "Castle early.",
+      "a3 stops ...Bb4: use that if Black copies our opening."
+    ]
+  },
+  "lines": [
+    {
+      "id": "anderssen",
+      "title": "1.a3 e5 2.c4 (Anderssen's Opening)",
+      "kind": "main",
+      "opening": "Anderssen's Opening",
+      "intro": "1.a3 is a waiting move.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "a3",
+          "text": "The idea: a waiting move that stops ...Bb4. This is Anderssen's Opening.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: take space. It's an English where a3 is useful.",
+          "hint": "Push your c-pawn two squares."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: guard e4.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "cxd5",
+          "text": "The idea: swap pawns.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Nxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play e3 or g3, and Be2.",
+        "them": "Black will play ...Nc6 and ...Be7."
+      }
+    },
+    {
+      "id": "polish-gambit",
+      "title": "1...a5 2.b4 (Polish Gambit)",
+      "kind": "variation",
+      "opening": "Anderssen's Opening: Polish Gambit",
+      "intro": "Black plays 1...a5 and we gambit.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "a3",
+          "text": "The idea: a waiting move that stops ...Bb4. This is Anderssen's Opening.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "a5",
+          "text": "Black stops b4... or does it?"
+        },
+        {
+          "san": "b4",
+          "text": "The idea: offer a pawn. This is the Polish Gambit.",
+          "hint": "Push your b-pawn two squares.",
+          "engineNote": "The engine rates 2.b4 as a dubious gambit."
+        },
+        {
+          "san": "axb4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bb2",
+          "text": "The idea: develop on the long diagonal.",
+          "hint": "Develop your bishop to b2."
+        },
+        {
+          "san": "bxa3",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Nxa3",
+          "text": "The idea: take back.",
+          "hint": "Take back with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play e3, Be2 and Nb5.",
+        "them": "Black will play ...Nf6 and ...e6."
+      }
+    },
+    {
+      "id": "battambang",
+      "title": "1...e5 2.Nc3 (Battambang Variation)",
+      "kind": "variation",
+      "opening": "Van Geet Opening: Battambang Variation",
+      "intro": "Black plays 1...e5 and we develop the knight.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "a3",
+          "text": "The idea: a waiting move that stops ...Bb4. This is Anderssen's Opening.",
+          "hint": "Push your a-pawn one square."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop. This is the Battambang Variation.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "e4",
+          "text": "Black pushes past."
+        },
+        {
+          "san": "Bf4",
+          "text": "The idea: develop.",
+          "hint": "Develop your bishop to f4."
+        }
+      ],
+      "plans": {
+        "us": "Play e3, f3 and Nge2.",
+        "them": "Black will play ...f5 and ...Nf6."
+      }
+    }
+  ]
+}

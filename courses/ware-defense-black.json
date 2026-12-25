@@ -1,0 +1,337 @@
+{
+  "id": "ware-defense-black",
+  "title": "Ware Defense: 1...a5 (as Black)",
+  "opening": "Ware Defense",
+  "side": "black",
+  "status": "ready",
+  "overview": {
+    "summary": "1...a5 does little, so we use a French Defense set-up behind it: ...e6, ...d5 and ...c5. One small plus: White can't easily gain space with b4. White is a bit better.",
+    "suits": "French Defense players in the mood for something odd.",
+    "keyIdeas": [
+      "Play ...e6 and ...d5 right away.",
+      "When White pushes e5, answer ...c5.",
+      "If White swaps on d5, develop simply.",
+      "The a5 pawn stops b4."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 2.d4 e6 3.Nf3 d5 4.exd5 exd5 5.Bd3 Bd6",
+      "kind": "main",
+      "opening": "Ware Defense",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "White takes the center."
+        },
+        {
+          "san": "a5",
+          "text": "It takes space on the edge and little else.",
+          "hint": "Push the pawn at the far left by two.",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4",
+          "text": "White takes the full center."
+        },
+        {
+          "san": "e6",
+          "text": "The idea: prepare ...d5.",
+          "hint": "Support a push in the center.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Nf3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "Hit e4.",
+          "hint": "Hit White's e-pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "exd5",
+          "text": "The c8 bishop is free.",
+          "hint": "Take back."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "text": "Match White's bishop.",
+          "hint": "Develop your bishop actively.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "h2"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "White castles."
+        },
+        {
+          "san": "Ne7",
+          "text": "Get ready to castle and play ...Bf5.",
+          "hint": "Develop without blocking f5.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, then ...Bf5 to swap bishops.",
+        "them": "White uses the extra move to attack."
+      }
+    },
+    {
+      "id": "adv",
+      "title": "4.e5 c5 5.c3 Nc6 6.Bd3 cxd4 7.cxd4 Nge7",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "a5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "e5",
+          "text": "White gains space."
+        },
+        {
+          "san": "c5",
+          "text": "Attack the chain.",
+          "hint": "Attack d4.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "c3",
+          "text": "White supports d4."
+        },
+        {
+          "san": "Nc6",
+          "text": "Attack d4 again.",
+          "hint": "Add a piece against d4.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ]
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "cxd4",
+          "text": "Open the c-file.",
+          "hint": "Take in the center."
+        },
+        {
+          "san": "cxd4",
+          "text": "White takes back."
+        },
+        {
+          "san": "Nge7",
+          "text": "The idea: come to f5 and hit d4.",
+          "hint": "Bring the last knight toward f5.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play ...Nf5 and ...Qb6 against d4.",
+        "them": "White has space on the king side."
+      }
+    },
+    {
+      "id": "nc3",
+      "title": "3.Nc3 d5 4.exd5 exd5 5.Bd3 Nf6",
+      "kind": "variation",
+      "group": "White's other moves",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "a5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "e6"
+        },
+        {
+          "san": "Nc3",
+          "text": "White develops."
+        },
+        {
+          "san": "d5",
+          "text": "Hit e4.",
+          "hint": "Hit the center.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "exd5",
+          "text": "White swaps."
+        },
+        {
+          "san": "exd5",
+          "text": "Take back.",
+          "hint": "Take back."
+        },
+        {
+          "san": "Bd3",
+          "text": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "text": "Develop and prepare to castle.",
+          "hint": "Develop your king-side knight."
+        }
+      ],
+      "plans": {
+        "us": "Play ...Be7, castle and ...c6.",
+        "them": "White castles and uses the e-file."
+      }
+    },
+    {
+      "id": "n-wasn",
+      "title": "2.d4 Nc6 (Snagglepuss)",
+      "kind": "variation",
+      "group": "White's other moves",
+      "opening": "Ware Defense: Snagglepuss Defense",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "a5",
+          "engineNote": "This is the opening being taught. The course says plainly that it is worse for us."
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "Nc6",
+          "text": "Hit d4.",
+          "hint": "This line shows an odd knight move.",
+          "arrows": [
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "This named line is taught on purpose. The line's verdict says how it really stands."
+        },
+        {
+          "san": "Nf3",
+          "text": "White guards it."
+        },
+        {
+          "san": "e6",
+          "text": "Plan ...d5.",
+          "hint": "Make a small center move.",
+          "arrows": [
+            {
+              "from": "e6",
+              "to": "d5"
+            }
+          ]
+        },
+        {
+          "san": "Bb5",
+          "text": "White pins the knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Hit e4.",
+          "hint": "Bring out the king's knight.",
+          "arrows": [
+            {
+              "from": "f6",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Qe2",
+          "text": "White guards it."
+        },
+        {
+          "san": "Be7",
+          "text": "Get ready to castle.",
+          "hint": "Make room to castle.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "f6"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and strike with ...d5.",
+        "them": "White has more space."
+      }
+    }
+  ]
+}

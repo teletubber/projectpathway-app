@@ -1,0 +1,291 @@
+{
+  "id": "end-queen-with-pawn",
+  "title": "Queen and Pawn Against Queen",
+  "opening": "",
+  "section": "endgame",
+  "topic": "Queen endings",
+  "order": 10,
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "Queen endings are won by checks. The side that checks decides what happens, so they can feel endless. This course shows how to use checks to make a new queen, how to answer a check with a check, and how to save a lost queen ending with perpetual check.",
+    "suits": "Players who often reach queen endings and get lost in all the checks.",
+    "keyIdeas": [
+      "The passed pawn matters more than the number of pawns. The queen can push it through all alone.",
+      "Before you push, use checks to put your queen on a better square.",
+      "Answer a check by putting your queen in between, best of all with check or a pin. A queen trade usually wins for the side with the passed pawn.",
+      "If you're losing, look for a perpetual check: checks that never end are a draw."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Checks first, then the new queen",
+      "kind": "main",
+      "start": "8/2P5/1K6/8/4Q3/8/q7/6k1 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qe3+",
+          "text": "The idea: come closer with check. Black gets no time to do anything.",
+          "hint": "Don't push yet. Check first and bring your queen closer.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g1",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kh1",
+          "text": "The king steps into the corner."
+        },
+        {
+          "san": "Qc1+",
+          "text": "The idea: another check, and now the queen stands on the c-file behind our pawn.",
+          "hint": "Check again, on the file of your pawn.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "h1",
+              "color": "red"
+            },
+            {
+              "from": "c1",
+              "to": "c7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kh2",
+          "text": "The king steps away."
+        },
+        {
+          "san": "c8=Q",
+          "text": "The idea: now make the queen. We have two queens, and the c1 queen helps to block checks.",
+          "hint": "Your queen is on the best square. Now the pawn.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "c8",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Qf2+",
+          "text": "Black gives a check, the only hope."
+        },
+        {
+          "san": "Q8c5",
+          "text": "The idea: block the check with the new queen, protected by the other queen and the king. Black can only trade and lose.",
+          "hint": "You have two queens. Block with the new one, where it's protected.",
+          "arrows": [
+            {
+              "from": "c5",
+              "to": "f2",
+              "color": "red"
+            },
+            {
+              "from": "c1",
+              "to": "c5",
+              "color": "green"
+            }
+          ],
+          "engineNote": "This is still completely winning, so the difference is only in the number of moves. It's the clearest way to play."
+        }
+      ],
+      "plans": {
+        "us": "If Black takes, we take back and win with king and queen. If Black checks again, block again.",
+        "them": "Black hopes for a long row of checks, but two queens can block all of them."
+      },
+      "intro": "Our pawn is one step from becoming a queen. But if we rush, Black starts giving checks. First we improve our queen with checks of our own."
+    },
+    {
+      "id": "trade",
+      "title": "Answer a check with a pin",
+      "kind": "variation",
+      "start": "8/2K5/2P5/3Q4/8/6q1/7k/8 w - - 0 1",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "Qd6",
+          "text": "The idea: block the check and pin the queen at the same time. Black's queen stands between our queen and Black's king, so it can't leave the diagonal.",
+          "hint": "Put your queen in between. Then look at what stands behind Black's queen.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "g3",
+              "color": "red"
+            },
+            {
+              "from": "g3",
+              "to": "h2",
+              "color": "red"
+            }
+          ],
+          "engineNote": "This is still completely winning, so the difference is only in the number of moves. It's the clearest way to play."
+        },
+        {
+          "san": "Qxd6+",
+          "text": "Black takes. Other moves lose the queen."
+        },
+        {
+          "san": "Kxd6",
+          "text": "The idea: the queens are gone, and a pawn ending with a far advanced passed pawn is easy.",
+          "hint": "Take back with your king.",
+          "arrows": [
+            {
+              "from": "d6",
+              "to": "c7",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "san": "Kg3",
+          "text": "Black's king is much too far away. Use the rule of the square: the pawn is on c6 and the king isn't close."
+        },
+        {
+          "san": "c7",
+          "text": "The pawn runs.",
+          "hint": "Run."
+        },
+        {
+          "san": "Kf4",
+          "text": "Too late."
+        },
+        {
+          "san": "c8=Q",
+          "text": "A new queen, and now the basic checkmate with king and queen.",
+          "hint": "Make a queen.",
+          "arrows": [
+            {
+              "from": "c7",
+              "to": "c8",
+              "color": "green"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "With a passed pawn, look for a queen trade in every check.",
+        "them": "Black should check from a place where we can't answer with a pin."
+      },
+      "intro": "Black's queen gives check. We could walk away, but there's something better: look at the line from our king to Black's king."
+    },
+    {
+      "id": "perpetual",
+      "title": "Saving the game with perpetual check",
+      "kind": "variation",
+      "start": "6k1/6p1/7p/4Q3/8/8/qp4PP/7K w - - 0 1",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "Qe8+",
+          "text": "The idea: start checking and don't stop. Each check costs Black a move, so the pawn never moves.",
+          "hint": "You can't stop the pawn. Look for a check.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "g8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kh7",
+          "text": "The only square."
+        },
+        {
+          "san": "Qe4+",
+          "text": "The idea: check on the diagonal. Black has to weaken the shelter or go back.",
+          "hint": "Check on the light diagonal.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black blocks, but now the seventh row is open. If the king goes back to g8, we just check on e8 again."
+        },
+        {
+          "san": "Qe7+",
+          "text": "The idea: check on the open row.",
+          "hint": "The pawn has left g7. Check along the row.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kg8",
+          "text": "The king tries another square."
+        },
+        {
+          "san": "Qe8+",
+          "text": "The idea: the same check again. The king can't hide.",
+          "hint": "Go back to the check you started with.",
+          "arrows": [
+            {
+              "from": "e8",
+              "to": "g8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kg7",
+          "text": "Forward this time."
+        },
+        {
+          "san": "Qe5+",
+          "text": "The idea: check from the diagonal, and look at b2 at the same time.",
+          "hint": "Check on the long diagonal.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "g7",
+              "color": "red"
+            },
+            {
+              "from": "e5",
+              "to": "b2",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kh7",
+          "text": "Back again."
+        },
+        {
+          "san": "Qe7+",
+          "text": "The same position as before. It will repeat, and three times the same position is a draw.",
+          "hint": "You've seen this position before. Repeat it.",
+          "arrows": [
+            {
+              "from": "e7",
+              "to": "h7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Keep checking from e7, e8 and e5. After the same position three times, claim the draw.",
+        "them": "Black can't make the queen without a free move, and there's no free move."
+      },
+      "intro": "Black is about to make a second queen on b1, and we can't stop it. But Black's king has little shelter. If the checks never end, the game is a draw."
+    }
+  ]
+}

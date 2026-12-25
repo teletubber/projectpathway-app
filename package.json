@@ -1,0 +1,70 @@
+{
+  "name": "projectpathway",
+  "productName": "ProjectPathway",
+  "version": "1.14.1",
+  "description": "Desktop app for learning chess openings, midgames and endgames",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "engine": "node scripts/copy-engine.mjs",
+    "dev": "npm run engine && npm run openings && concurrently -k \"vite\" \"wait-on tcp:5173 && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 electron .\"",
+    "build": "npm run engine && npm run openings && tsc --noEmit && vite build",
+    "start": "npm run build && electron .",
+    "dist": "npm run build && electron-builder --win nsis portable --publish never",
+    "openings": "node scripts/build-openings.mjs",
+    "check-courses": "tsx scripts/check-courses.mts",
+    "test-checker": "tsx scripts/test-checker.mts",
+    "test-practice": "tsx scripts/test-practice.mts",
+    "test-saves": "tsx tests/test-saves.mts",
+    "test-coach": "tsx tests/test-coach.mts",
+    "test-analysis": "tsx tests/test-analysis.mts",
+    "test-dojo": "tsx tests/test-dojo.mts",
+    "test-sections": "tsx tests/test-sections.mts",
+    "test-puzzles": "tsx tests/test-puzzles.mts",
+    "test-play": "npm run openings && tsx tests/test-play.mts"
+  },
+  "build": {
+    "appId": "com.projectpathway.app",
+    "productName": "ProjectPathway",
+    "files": [
+      "dist/**",
+      "electron/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "ProjectPathway"
+    },
+    "portable": {
+      "artifactName": "ProjectPathway-${version}-portable.exe"
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "chess.js": "^1.4.0",
+    "chessground": "^9.2.1",
+    "concurrently": "^10.1.0",
+    "cross-env": "^10.1.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "stockfish": "^19.0.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "wait-on": "^9.5.1"
+  }
+}

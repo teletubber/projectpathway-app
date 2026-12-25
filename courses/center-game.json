@@ -1,0 +1,3331 @@
+{
+  "id": "center-game",
+  "title": "Center Game",
+  "opening": "Center Game",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Center Game starts 1.e4 e5 2.d4 exd4 3.Qxd4. We open the center at once, move the queen to e3 and castle long for a kingside attack. The last section shows White's gambits on move 3.",
+    "suits": "Players who like sharp positions with opposite-side castling. It is rare, so opponents often don't know it. Stockfish calls it about equal or a small edge for Black.",
+    "keyIdeas": [
+      "Open the center with 2.d4 and take back with the queen.",
+      "When ...Nc6 hits the queen, go to e3. It checks down the e-file if Black opens it.",
+      "Develop Nc3 and Bd2 and castle long.",
+      "Then push the kingside pawns at Black's king."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 4...Nf6 5.Nc3 Bb4",
+      "kind": "main",
+      "opening": "Center Game: Berger Variation",
+      "intro": "The main line. We castle long and attack. Stockfish calls it about equal.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and attacks e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 with a developing move.",
+          "hint": "Protect e4 with a knight."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: break the pin and get ready to castle long.",
+          "hint": "Develop your dark-squared bishop to break the pin."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long so our rook comes to the d-file and we can push the kingside pawns at Black's king.",
+          "hint": "Castle queenside.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Re8",
+          "text": "Black attacks e4."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and aim at f7. If Black takes on e4, the f7 pawn is weak.",
+          "hint": "Develop your bishop towards f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black stops e5 and opens the c8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop the last minor piece. Now we can push e5 or play Ng5.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Rhe1 and push e5, or Ng5 at f7. Push g4 and h4 later.",
+        "them": "Black will play ...Be6 to swap our bishop, or ...Na5."
+      }
+    },
+    {
+      "id": "nh3",
+      "title": "9.Nh3 (Kupreichik)",
+      "kind": "variation",
+      "group": "Main line: Black's other tries",
+      "opening": "Center Game: Kupreichik Variation",
+      "intro": "A sharper way to bring the knight out.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and attacks e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 with a developing move.",
+          "hint": "Protect e4 with a knight."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: break the pin and get ready to castle long.",
+          "hint": "Develop your dark-squared bishop to break the pin."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long so our rook comes to the d-file and we can push the kingside pawns at Black's king.",
+          "hint": "Castle queenside.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Re8",
+          "text": "Black attacks e4."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and aim at f7. If Black takes on e4, the f7 pawn is weak.",
+          "hint": "Develop your bishop towards f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black stops e5."
+        },
+        {
+          "san": "Nh3",
+          "text": "The Kupreichik Variation. The idea: the knight goes to f4, where it hits d5 and e6 and helps a kingside attack.",
+          "hint": "Develop your kingside knight to h3.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "f4"
+            }
+          ]
+        },
+        {
+          "san": "h6",
+          "text": "Black takes g5 away from our knight."
+        },
+        {
+          "san": "a3",
+          "text": "The idea: ask the b4 bishop to decide. If it takes on c3, our bishop is strong on the long diagonal.",
+          "hint": "Push your a-pawn one square.",
+          "arrows": [
+            {
+              "from": "a3",
+              "to": "b4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf4, Rhe1 and then f3 and g4.",
+        "them": "Black will play ...a5 and ...Ne5."
+      }
+    },
+    {
+      "id": "bxc3-8",
+      "title": "8...Bxc3 and ...Nxe4",
+      "kind": "variation",
+      "group": "Main line: Black's other tries",
+      "opening": "Center Game: Berger Variation",
+      "intro": "Black grabs e4. We hit the knight and f7 together.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and attacks e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 with a developing move.",
+          "hint": "Protect e4 with a knight."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: break the pin and get ready to castle long.",
+          "hint": "Develop your dark-squared bishop to break the pin."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long so our rook comes to the d-file and we can push the kingside pawns at Black's king.",
+          "hint": "Castle queenside.",
+          "arrows": [
+            {
+              "from": "d1",
+              "to": "d8"
+            }
+          ]
+        },
+        {
+          "san": "Re8",
+          "text": "Black attacks e4."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and aim at f7. If Black takes on e4, the f7 pawn is weak.",
+          "hint": "Develop your bishop towards f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Bxc3",
+          "text": "Black swaps on c3 to take e4."
+        },
+        {
+          "san": "Bxc3",
+          "text": "The idea: take back. Our bishop is now strong on the long diagonal.",
+          "hint": "Take back with your bishop."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes the e4 pawn."
+        },
+        {
+          "san": "Qf4",
+          "text": "The idea: hit the e4 knight and f7 at once. If Black guards with ...Re7, Bxf7+ wins the pawn back.",
+          "hint": "Move your queen to f4.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "f7",
+              "color": "red"
+            },
+            {
+              "from": "f4",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win back the pawn on f7 or e4. Our bishops are strong.",
+        "them": "Black will try ...Qg5+ to swap queens."
+      }
+    },
+    {
+      "id": "bb4",
+      "title": "Black checks: 4...Bb4+",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Center Game: Paulsen Attack Variation",
+      "intro": "Black swaps bishops. We develop and castle long anyway.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: block with a developing move.",
+          "hint": "Block the check with your bishop."
+        },
+        {
+          "san": "Bxd2+",
+          "text": "Black swaps."
+        },
+        {
+          "san": "Nxd2",
+          "text": "The idea: take back and develop.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Ngf3",
+          "text": "The idea: develop and get ready to castle long.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long. Our rook is already on the d-file.",
+          "hint": "Castle queenside."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4 or Bd3 and Rhe1, then push e5.",
+        "them": "Black will play ...d6 and ...Re8."
+      }
+    },
+    {
+      "id": "charousek",
+      "title": "4...Bb4+ 5.c3 (Charousek)",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Center Game: Charousek Variation",
+      "intro": "A calmer choice: block the check with c3 and castle short.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: block with a pawn and ask the bishop where it is going.",
+          "hint": "Block the check with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "b4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "The Charousek Variation. The bishop drops back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and get ready to castle short.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your bishop to d3 to guard e4."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle short. Our c3 pawn gives the king a calm game.",
+          "hint": "Castle kingside."
+        }
+      ],
+      "plans": {
+        "us": "Play Nbd2 and Re1, then push e5 or c4.",
+        "them": "Black will play ...d5 or ...Re8."
+      }
+    },
+    {
+      "id": "g6",
+      "title": "Black fianchettoes: 4...g6",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Center Game: Paulsen Attack Variation",
+      "intro": "Against a fianchetto, castle long and attack the king.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "g6",
+          "text": "Black wants ...Bg7."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: get ready to castle long.",
+          "hint": "Develop your dark-squared bishop."
+        },
+        {
+          "san": "Bg7",
+          "text": "Black's bishop goes to the long diagonal."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops the knight behind the pawns. This is too slow."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long. Our rook is on the d-file and we are ahead in development.",
+          "hint": "Castle queenside."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        }
+      ],
+      "plans": {
+        "us": "Push h4-h5 and use Bh6 to swap Black's g7 bishop.",
+        "them": "Black will play ...d6 and ...Ne5."
+      }
+    },
+    {
+      "id": "f5",
+      "title": "4...f5 5.exf5+ Be7 (l'Hermet)",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Center Game: l'Hermet Variation",
+      "intro": "4...f5 just loses a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The l'Hermet Variation. Black attacks e4 with a pawn."
+        },
+        {
+          "san": "exf5+",
+          "text": "The idea: take with check. The queen on e3 checks Black's king down the open e-file.",
+          "hint": "Take on f5. It's check.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks with the bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard the extra f5 pawn and develop.",
+          "hint": "Develop your bishop to d3, guarding f5.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "f5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Nc3. We are a pawn up.",
+        "them": "Black will castle and try ...d5 and ...Ne4."
+      }
+    },
+    {
+      "id": "f5-nge7",
+      "title": "4...f5 5.exf5+ Nge7",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Center Game: l'Hermet Variation",
+      "intro": "The knight block leaves Black stuck.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "The l'Hermet Variation. Black attacks e4 with a pawn."
+        },
+        {
+          "san": "exf5+",
+          "text": "The idea: take with check. The queen on e3 checks Black's king down the open e-file.",
+          "hint": "Take on f5. It's check.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nge7",
+          "text": "Black blocks with the knight."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: guard f5 and develop.",
+          "hint": "Develop your bishop to d3, guarding f5."
+        },
+        {
+          "san": "d5",
+          "text": "Black takes the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and castle next.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Castle, then Re1 against Black's king in the center.",
+        "them": "Black will try ...Nb4 to hit our bishop."
+      }
+    },
+    {
+      "id": "ne5",
+      "title": "4...Ne5?",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Center Game: Paulsen Attack Variation",
+      "intro": "A knight on e5 is an easy target for our f-pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Ne5",
+          "text": "Black puts the knight in the center, but it can be chased."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: get ready to castle long.",
+          "hint": "Develop your dark-squared bishop."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long. Now the pin is gone.",
+          "hint": "Castle queenside."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "f4",
+          "text": "The idea: chase the e5 knight with a pawn and take more space.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push e5 and attack. Black's pieces are pushed back.",
+        "them": "Black will move the knight to g4 or g6."
+      }
+    },
+    {
+      "id": "d6",
+      "title": "4...d6",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Center Game: Paulsen Attack Variation",
+      "intro": "Against a solid set-up we castle long and push the kingside pawns.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black plays solidly."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: get ready to castle long.",
+          "hint": "Develop your dark-squared bishop."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long.",
+          "hint": "Castle queenside."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "f3",
+          "text": "The idea: guard e4 and get ready to push g4 and h4.",
+          "hint": "Push your f-pawn one square.",
+          "arrows": [
+            {
+              "from": "g2",
+              "to": "g4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Push g4-g5 and h4-h5 at Black's king.",
+        "them": "Black will play ...d5 or ...Ne5 and ...c6."
+      }
+    },
+    {
+      "id": "be7",
+      "title": "4...Be7",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Center Game: Paulsen Attack Variation",
+      "intro": "Same set-up: Bd2, Nc3 and long castling.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops quietly."
+        },
+        {
+          "san": "Bd2",
+          "text": "The idea: get ready to castle long.",
+          "hint": "Develop your dark-squared bishop."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long.",
+          "hint": "Castle queenside."
+        },
+        {
+          "san": "d5",
+          "text": "Black strikes in the center."
+        }
+      ],
+      "plans": {
+        "us": "Take on d5 or push e5, then attack with Qg3.",
+        "them": "Black wants to open the center."
+      }
+    },
+    {
+      "id": "be7-5",
+      "title": "4...Nf6 5.Nc3 Be7",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Center Game: Berger Variation",
+      "intro": "Without the pin, we develop normally.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and attacks e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 with a developing move.",
+          "hint": "Protect e4 with a knight."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops quietly instead of pinning."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: with no pin, we can develop the bishop at once and aim at f7.",
+          "hint": "Develop your bishop towards f7."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Re8",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle short this time. Black's quiet play gives us no target for a pawn storm.",
+          "hint": "Castle kingside."
+        }
+      ],
+      "plans": {
+        "us": "Play Rd1 and Qd2 or Bd2. Our pieces are well placed.",
+        "them": "Black will play ...d6 and ...Bf8."
+      }
+    },
+    {
+      "id": "d5-5",
+      "title": "4...Nf6 5.Nc3 d5?",
+      "kind": "variation",
+      "group": "Black's 4th moves",
+      "opening": "Center Game: Berger Variation",
+      "intro": "5...d5? loses a pawn to exd5 with check.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and attacks e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 with a developing move.",
+          "hint": "Protect e4 with a knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4, but forgets the e-file."
+        },
+        {
+          "san": "exd5+",
+          "text": "The idea: take with check. The queen on e3 hits Black's king.",
+          "hint": "Take on d5. It's check.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ne7",
+          "text": "Black blocks with the knight."
+        },
+        {
+          "san": "Bb5+",
+          "text": "The idea: check again and get ready to castle.",
+          "hint": "Check with your bishop."
+        },
+        {
+          "san": "Bd7",
+          "text": "Black blocks."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: step back to e2 and keep the extra d5 pawn. On e2 the bishop is safe from Black's pieces.",
+          "hint": "Move your bishop back to e2."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Nf3 and Qd4. We are a pawn up.",
+        "them": "Black will try ...Nf5 and ...Bd6."
+      }
+    },
+    {
+      "id": "trap-be7",
+      "title": "Trap: 5...d5? 6.exd5+ Be7??",
+      "kind": "trap",
+      "group": "Black's 4th moves",
+      "trapFor": "us",
+      "opening": "Center Game: Berger Variation",
+      "intro": "If Black blocks the check with the bishop, our pawn takes the knight.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: take back with the queen. It is strong in the center, but Black can kick it with ...Nc6.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black attacks our queen with a developing move."
+        },
+        {
+          "san": "Qe3",
+          "text": "The Paulsen Attack. The idea: the queen steps aside to e3, where it is safe, watches e4 and can swing to g3 against Black's king.",
+          "hint": "Move your queen to e3.",
+          "arrows": [
+            {
+              "from": "e3",
+              "to": "g5"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and attacks e4."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 with a developing move.",
+          "hint": "Protect e4 with a knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "exd5+",
+          "text": "Take with check.",
+          "hint": "Take on d5. It's check."
+        },
+        {
+          "san": "Be7",
+          "text": "Black blocks with the bishop, but the c6 knight is now hanging."
+        },
+        {
+          "san": "dxc6",
+          "text": "The idea: our pawn takes the knight. We win a whole piece.",
+          "hint": "Take the c6 knight with your pawn.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Keep the extra piece and develop.",
+        "them": "Black has nothing for the piece."
+      }
+    },
+    {
+      "id": "nf6-3",
+      "title": "3...Nf6",
+      "kind": "variation",
+      "group": "Black's 2nd and 3rd moves",
+      "opening": "Center Game",
+      "intro": "A different move order that leads back to the main line.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops first, without hitting the queen."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4. Our queen can stay on d4 for now.",
+          "hint": "Develop your queenside knight to guard e4."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits the queen now."
+        },
+        {
+          "san": "Qe3",
+          "text": "The idea: the queen goes to e3, and we are back in our main line.",
+          "hint": "Move your queen to e3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd2 and O-O-O as in the main line.",
+        "them": "Black will play ...Bb4."
+      }
+    },
+    {
+      "id": "d6-3",
+      "title": "3...d6?",
+      "kind": "variation",
+      "group": "Black's 2nd and 3rd moves",
+      "opening": "Center Game",
+      "intro": "3...d6 is too passive. We develop fast and castle long.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "d6",
+          "text": "Black doesn't hit our queen."
+        },
+        {
+          "san": "Be3",
+          "text": "The idea: develop and get ready to castle long. Our queen is fine on d4.",
+          "hint": "Develop your dark-squared bishop to e3."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black hits the queen."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: the queen steps back behind the bishop.",
+          "hint": "Move your queen to d2."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop and guard e4.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long. Our rook is on the d-file with the d6 pawn as a target.",
+          "hint": "Castle queenside."
+        }
+      ],
+      "plans": {
+        "us": "Push f3, g4 and h4.",
+        "them": "Black will castle short."
+      }
+    },
+    {
+      "id": "qf6",
+      "title": "3...Qf6?",
+      "kind": "variation",
+      "group": "Black's 2nd and 3rd moves",
+      "opening": "Center Game",
+      "intro": "Black brings the queen out early. We keep ours and develop.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Qf6",
+          "text": "Black offers a queen swap."
+        },
+        {
+          "san": "Qc4",
+          "text": "The idea: avoid the swap and keep the queen. From c4 it hits c7 and f7.",
+          "hint": "Move your queen to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "c7",
+              "color": "red"
+            },
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qg6",
+          "text": "Black's queen hits e4 and g2."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your queenside knight to guard e4."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nge2",
+          "text": "The idea: develop and get ready for Nf4, which chases Black's queen.",
+          "hint": "Develop your kingside knight to e2.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "f4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nf4, Bd2 and O-O-O. Black's queen is in the way of its own pieces.",
+        "them": "Black will try ...Nf6 and ...b5 to chase our queen."
+      }
+    },
+    {
+      "id": "trap-qf6",
+      "title": "Trap: 3...Qf6 ... 5...Bb4??",
+      "kind": "trap",
+      "group": "Black's 2nd and 3rd moves",
+      "trapFor": "us",
+      "opening": "Center Game",
+      "intro": "Watch the b4 square: our queen on c4 sees it.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "Take back with the queen.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Qf6",
+          "text": "Black offers a queen swap."
+        },
+        {
+          "san": "Qc4",
+          "text": "The idea: avoid the swap and keep the queen. From c4 it hits c7 and f7.",
+          "hint": "Move your queen to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "c7",
+              "color": "red"
+            },
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qg6",
+          "text": "Black's queen hits e4 and g2."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: guard e4 and develop.",
+          "hint": "Develop your queenside knight to guard e4."
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins our knight, but the bishop has no guard."
+        },
+        {
+          "san": "Qxb4",
+          "text": "The idea: our queen on c4 takes the bishop.",
+          "hint": "Take the b4 bishop with your queen.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "b4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Keep the extra piece.",
+        "them": "Black is a piece down."
+      }
+    },
+    {
+      "id": "d6-2",
+      "title": "2...d6",
+      "kind": "variation",
+      "group": "Black's 2nd and 3rd moves",
+      "opening": "Center Game",
+      "intro": "Against 2...d6 we swap queens and Black's king can't castle.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5 with a pawn (a Philidor set-up)."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take and offer a queen swap. Black's king will lose the right to castle.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "dxe5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "The idea: swap queens with check.",
+          "hint": "Take Black's queen."
+        },
+        {
+          "san": "Kxd8",
+          "text": "Black has to take with the king."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and hit f7. Black's king is stuck in the middle.",
+          "hint": "Develop your bishop towards f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ke8",
+          "text": "Black's king guards f7."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight, hitting e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Be3 and O-O-O. Black can never castle.",
+        "them": "Black will play ...f6 and ...Nd7."
+      }
+    },
+    {
+      "id": "d5-2",
+      "title": "2...d5?",
+      "kind": "variation",
+      "group": "Black's 2nd and 3rd moves",
+      "opening": "Center Game",
+      "intro": "2...d5 loses a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits back in the center, but this loses a pawn."
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the e5 pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes on e4."
+        },
+        {
+          "san": "Qxd8+",
+          "text": "The idea: swap queens with check.",
+          "hint": "Take Black's queen."
+        },
+        {
+          "san": "Kxd8",
+          "text": "Black takes with the king."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: hit the e4 pawn. We will win it and stay a pawn up.",
+          "hint": "Develop your queenside knight, hitting e4.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the e4 pawn, then develop. Black's king can't castle.",
+        "them": "Black will try ...Bf5 to guard e4."
+      }
+    },
+    {
+      "id": "nc6-2",
+      "title": "2...Nc6?",
+      "kind": "variation",
+      "group": "Black's 2nd and 3rd moves",
+      "opening": "Center Game",
+      "intro": "2...Nc6 lets us gain space with d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black lets us push past."
+        },
+        {
+          "san": "d5",
+          "text": "The idea: push and hit the knight. We gain space and time.",
+          "hint": "Push your d-pawn, hitting the knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nce7",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight."
+        }
+      ],
+      "plans": {
+        "us": "Play c4, Nc3 and Bd3. We have a big space advantage.",
+        "them": "Black will play ...Ng6 and ...Bc5."
+      }
+    },
+    {
+      "id": "philidor-gambit",
+      "title": "2...d6 3.dxe5 Bd7 (Philidor Gambit)",
+      "kind": "variation",
+      "group": "Black's 2nd and 3rd moves",
+      "opening": "King's Pawn Game: Philidor Gambit",
+      "intro": "Black gives a pawn.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "d4",
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "d6"
+        },
+        {
+          "san": "dxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take on e5."
+        },
+        {
+          "san": "Bd7",
+          "text": "The Philidor Gambit. Black develops instead of taking back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard e5.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Bf4, Nc3 and Qd2. Keep the extra pawn.",
+        "them": "Black will play ...Nc6 and ...dxe5."
+      }
+    },
+    {
+      "id": "kieseritzky",
+      "title": "3.Nf3 c5 (Kieseritzky)",
+      "kind": "variation",
+      "group": "Other ways to play: gambits on move 3",
+      "opening": "Center Game: Kieseritzky Variation",
+      "intro": "3...c5 weakens the d5 square and d6. We develop and break with c3.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop first and win back d4 later. After 3...Nc6 this is the Scotch Game (see our Scotch course).",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "c5",
+          "text": "The Kieseritzky Variation. Black guards d4 with a pawn."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: develop and aim at f7.",
+          "hint": "Develop your bishop towards f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle and get ready for c3.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: open the center. Our pieces are faster than Black's.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take on d4 and play Re1 and Ng5. Black's d6 pawn is weak.",
+        "them": "Black will try ...Bg4 or ...Nf6."
+      }
+    },
+    {
+      "id": "lanc-arnold",
+      "title": "3.Nf3 Bc5 4.c3 (Lanc-Arnold)",
+      "kind": "variation",
+      "group": "Other ways to play: gambits on move 3",
+      "opening": "Center Game: Lanc-Arnold Gambit, Schippler Gambit",
+      "intro": "A double gambit. Our bishops become very strong.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop first.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black guards d4 with the bishop."
+        },
+        {
+          "san": "c3",
+          "text": "The Lanc-Arnold Gambit. The idea: offer a pawn to open lines.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxd4 by about 0.2; the Lanc-Arnold is a fun gambit that stays close to equal."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The Schippler Gambit. The idea: offer another pawn and aim both bishops at Black's king.",
+          "hint": "Develop your bishop towards f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our bishops hit f7 and g7.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: chase the knight from f6, where it guards Black's king.",
+          "hint": "Push your e-pawn, hitting the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black hits our bishop."
+        }
+      ],
+      "plans": {
+        "us": "Take the knight with exf6 and win back material on g7.",
+        "them": "Black will take our bishop on c4."
+      }
+    },
+    {
+      "id": "trap-schippler",
+      "title": "Trap: Schippler Gambit 6...d6??",
+      "kind": "trap",
+      "group": "Other ways to play: gambits on move 3",
+      "trapFor": "us",
+      "opening": "Center Game: Lanc-Arnold Gambit, Schippler Gambit",
+      "intro": "With our bishop on b2, the g7 pawn and the h8 rook are both targets.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop first.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black guards d4 with the bishop."
+        },
+        {
+          "san": "c3",
+          "text": "The Lanc-Arnold Gambit. The idea: offer a pawn to open lines.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxd4 by about 0.2; the Lanc-Arnold is a fun gambit that stays close to equal."
+        },
+        {
+          "san": "dxc3",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The Schippler Gambit. The idea: offer another pawn and aim both bishops at Black's king.",
+          "hint": "Develop your bishop towards f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "cxb2",
+          "text": "Black takes again."
+        },
+        {
+          "san": "Bxb2",
+          "text": "The idea: take back. Our bishops hit f7 and g7.",
+          "hint": "Take back with your bishop.",
+          "arrows": [
+            {
+              "from": "b2",
+              "to": "g7"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5, but forgets the g7 pawn."
+        },
+        {
+          "san": "Bxg7",
+          "text": "The idea: our bishop takes g7 and hits the h8 rook.",
+          "hint": "Take the g7 pawn with your bishop.",
+          "arrows": [
+            {
+              "from": "g7",
+              "to": "h8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ne7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bxh8",
+          "text": "The idea: win the rook.",
+          "hint": "Take the rook."
+        }
+      ],
+      "plans": {
+        "us": "We are a rook up. Castle and develop.",
+        "them": "Black has nothing for the rook."
+      }
+    },
+    {
+      "id": "lanc-nc6",
+      "title": "3.Nf3 Bc5 4.c3 Nc6?",
+      "kind": "variation",
+      "group": "Other ways to play: gambits on move 3",
+      "opening": "Center Game: Lanc-Arnold Gambit",
+      "intro": "If Black doesn't take, we get a big center.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nf3",
+          "text": "Develop first.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black guards d4 with the bishop."
+        },
+        {
+          "san": "c3",
+          "text": "The Lanc-Arnold Gambit. The idea: offer a pawn to open lines.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 4.Nxd4 by about 0.2; the Lanc-Arnold is a fun gambit that stays close to equal."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards d4 instead of taking."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take the pawn. We have a big center.",
+          "hint": "Take on d4."
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block with a developing move. Our center stays strong.",
+          "hint": "Block the check with your knight."
+        }
+      ],
+      "plans": {
+        "us": "Play Bd3, O-O and d5.",
+        "them": "Black will swap on c3."
+      }
+    },
+    {
+      "id": "ross",
+      "title": "3.Bd3 (Ross Gambit)",
+      "kind": "variation",
+      "group": "Other ways to play: gambits on move 3",
+      "opening": "Center Game: Ross Gambit",
+      "intro": "A quiet gambit. Stockfish gives Black a small edge.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bd3",
+          "text": "The Ross Gambit. The idea: guard e4 with the bishop and win back d4 later.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "d5",
+          "text": "Black strikes at e4."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and get ready to win back d4.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards d4."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Next Re1+ and Nc3 hit Black's queen and king.",
+          "hint": "Castle kingside."
+        }
+      ],
+      "plans": {
+        "us": "Play Re1+ and Nc3 with tempo on the queen.",
+        "them": "Black will play ...Nf6 and ...Be7."
+      }
+    },
+    {
+      "id": "ross-nc6",
+      "title": "3.Bd3 Nc6",
+      "kind": "variation",
+      "group": "Other ways to play: gambits on move 3",
+      "opening": "Center Game: Ross Gambit",
+      "intro": "Black guards the extra pawn. We castle and play c3.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bd3",
+          "text": "Guard e4 with the bishop.",
+          "hint": "Develop your bishop to d3."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards d4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black guards d4 again."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle, then c3 to open lines.",
+          "hint": "Castle kingside."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards c5."
+        }
+      ],
+      "plans": {
+        "us": "Play c3 and b4, or Re1 and Nbd2.",
+        "them": "Black will keep the d4 pawn with ...Nge7."
+      }
+    },
+    {
+      "id": "von-der-lasa",
+      "title": "3.Bc4 (von der Lasa Gambit)",
+      "kind": "variation",
+      "group": "Other ways to play: gambits on move 3",
+      "opening": "Center Game: von der Lasa Gambit",
+      "intro": "We are a pawn down for a moment, but we get it back with fast development.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "The von der Lasa Gambit. The idea: develop and aim at f7.",
+          "hint": "Develop your bishop towards f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and let e4 go. We win back d4 with the queen.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "text": "The idea: win back d4 and hit the e4 knight.",
+          "hint": "Take back on d4 with your queen.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black's knight goes home."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: develop.",
+          "hint": "Develop your queenside knight."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bg5",
+          "text": "The idea: pin the f6 knight and get ready to castle long.",
+          "hint": "Develop your bishop to g5."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "The idea: castle long. All our pieces are in play.",
+          "hint": "Castle queenside."
+        }
+      ],
+      "plans": {
+        "us": "Play Rhe1 and Qh4, then Bd3 at Black's king.",
+        "them": "Black will play ...c6 and ...d5."
+      }
+    },
+    {
+      "id": "lasa-nc6",
+      "title": "3.Bc4 Nc6",
+      "kind": "variation",
+      "group": "Other ways to play: gambits on move 3",
+      "opening": "Center Game: von der Lasa Gambit",
+      "intro": "This is a Scotch Gambit. See our Scotch Game course for more.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bc4",
+          "text": "Develop and aim at f7.",
+          "hint": "Develop your bishop towards f7."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards d4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop. This is now a Scotch Gambit.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black guards d4 again."
+        },
+        {
+          "san": "c3",
+          "text": "The idea: offer a pawn to open lines (the Göring idea).",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: chase the knight.",
+          "hint": "Push your e-pawn, hitting the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: the bishop steps aside and pins the c6 knight.",
+          "hint": "Move your bishop to b5.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "e8"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nxd4 or cxd4. Black's e4 knight will be chased.",
+        "them": "Black will play ...Ne4."
+      }
+    },
+    {
+      "id": "halasz",
+      "title": "3.f4 (Halasz-McDonnell)",
+      "kind": "variation",
+      "group": "Other ways to play: gambits on move 3",
+      "opening": "Center Game: Halasz-McDonnell Gambit, Crocodile Variation",
+      "intro": "A risky gambit. Stockfish says Black is better.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "d4",
+          "text": "The Center Game. The idea: open the center at once and get our pieces out fast.",
+          "hint": "Strike in the center with your d-pawn.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "f4",
+          "text": "The Halasz-McDonnell Gambit. The idea: guard e5 and get ready for Nf3 and c3.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5"
+            }
+          ],
+          "engineNote": "Stockfish gives Black about a pawn after 3.f4. It is a rare gambit, shown here because it has a name."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black guards d4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop.",
+          "hint": "Develop your kingside knight."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards d4 again."
+        },
+        {
+          "san": "c3",
+          "text": "The Crocodile Variation. The idea: hit d4 and open the c-file.",
+          "hint": "Push your c-pawn one square.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: push past and keep the center closed.",
+          "hint": "Push your e-pawn."
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our knight."
+        },
+        {
+          "san": "h3",
+          "text": "The idea: ask the bishop at once.",
+          "hint": "Push your h-pawn one square.",
+          "arrows": [
+            {
+              "from": "h3",
+              "to": "g4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play b4 and Bd3 and hope to win back d4.",
+        "them": "Black is a pawn up and better."
+      }
+    },
+    {
+      "id": "n-cwha",
+      "title": "4.Qc4 (Hall)",
+      "kind": "variation",
+      "group": "Other ways to play: other queen moves",
+      "opening": "Center Game: Hall Variation",
+      "intro": "The queen aims at f7, but Black develops with gain of time. 4.Qe3 is better.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "d4",
+          "engineNote": "Stockfish prefers 2.Nf3 by about 0.4; the Center Game is a sharp, rare choice."
+        },
+        {
+          "san": "exd4"
+        },
+        {
+          "san": "Qxd4"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "Qc4",
+          "text": "Aim at f7.",
+          "hint": "This line aims the queen at f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "text": "Guard e4.",
+          "hint": "Bring out a knight to guard e4.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "Bb4",
+          "text": "Black pins the knight."
+        },
+        {
+          "san": "Bd2",
+          "text": "Break the pin and plan to castle long.",
+          "hint": "Unpin with a bishop.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "c3"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O-O",
+          "text": "Castle long.",
+          "hint": "Get your king safe on the queenside.",
+          "arrows": [
+            {
+              "from": "c1",
+              "to": "b1"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play f3 and attack on the kingside.",
+        "them": "Black plays ...d5 or ...Re8 with quick play."
+      }
+    }
+  ]
+}

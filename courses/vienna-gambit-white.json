@@ -1,0 +1,1037 @@
+{
+  "id": "vienna-gambit-white",
+  "title": "Vienna Gambit: 2...Nc6 3.f4 (as White)",
+  "opening": "Vienna Gambit, with Max Lange Defense",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "After 1.e4 e5 2.Nc3 Nc6 we play 3.f4, a King's Gambit with our knight already on c3. If Black takes, we play Nf3 and Bc4 and use the open f-file. Some famous lines here are wild gambits where we give up a piece; the engine likes Black in those, so we learn them as attacking ideas with honest verdicts.",
+    "suits": "Attacking players who like the King's Gambit.",
+    "keyIdeas": [
+      "3.f4 hits e5 and opens the f-file.",
+      "After 3...exf4 4.Nf3, stop ...Qh4+ and develop fast with Bc4, d4 and O-O.",
+      "In the Steinitz Gambit our king walks to e2: it looks odd but holds.",
+      "Win the f4 pawn back with Bxf4 when you can.",
+      "The piece sacrifices on f7 or f3 are dangerous but risky: know them, don't rely on them."
+    ]
+  },
+  "lines": [
+    {
+      "id": "vg-cunningham",
+      "title": "3.f4 exf4 4.Nf3 Be7 (Cunningham)",
+      "kind": "main",
+      "group": "Main ideas",
+      "opening": "Vienna Gambit, with Max Lange Defense: Cunningham Defense",
+      "intro": "Black accepts and develops calmly.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. The idea: develop the knight first and keep the f-pawn free, so we can play f4 and attack e5, like a King's Gambit with more pieces ready.",
+          "hint": "Develop your queenside knight and keep your f-pawn free."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. The idea: hit e5 with the f-pawn, like a King's Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "The Knight Variation. The idea: develop and stop ...Qh4+.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "Be7",
+          "text": "The Cunningham Defense. Black wants ...Bh4+."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and hits e4."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: guard e4.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle. Then we can win back f4.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Na5",
+          "text": "Black hits our bishop."
+        },
+        {
+          "san": "Bxf4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take the f4 pawn with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Use the open f-file. Play Qe1-g3.",
+        "them": "Black will play ...d6 and ...Nxc4."
+      }
+    },
+    {
+      "id": "vg-steinitz-d5",
+      "title": "4.d4 Qh4+ 5.Ke2 d5 (Steinitz, Zukertort)",
+      "kind": "variation",
+      "group": "3...exf4 4.d4 Qh4+: the Steinitz Gambit",
+      "opening": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Zukertort Defense",
+      "intro": "Steinitz's famous king walk. The king is safer than it looks.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. The idea: develop the knight first and keep the f-pawn free, so we can play f4 and attack e5, like a King's Gambit with more pieces ready.",
+          "hint": "Develop your queenside knight and keep your f-pawn free."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. The idea: hit e5 with the f-pawn, like a King's Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The Steinitz Gambit. The idea: take the center and let Black check. Our king walks to e2 but Black can't reach it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Qh4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Ke2",
+          "text": "The idea: step up. The king looks odd, but Black has no more checks for now.",
+          "hint": "Move your king to e2."
+        },
+        {
+          "san": "d5",
+          "text": "The Zukertort Defense. Black opens lines at once."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take the d5 pawn."
+        },
+        {
+          "san": "Bg4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: block with a developing move.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "Nce7",
+          "text": "Black's knight steps away."
+        },
+        {
+          "san": "Bxf4",
+          "text": "The idea: win the pawn back.",
+          "hint": "Take the f4 pawn with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Bring the king back to safety with Kd2 or Ke1 later. We have the center.",
+        "them": "Black will play ...O-O-O and attack in the center."
+      }
+    },
+    {
+      "id": "vg-steinitz-d6",
+      "title": "5.Ke2 d6 (Steinitz, Paulsen)",
+      "kind": "variation",
+      "group": "3...exf4 4.d4 Qh4+: the Steinitz Gambit",
+      "opening": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Paulsen Defense",
+      "intro": "A calm defense to the Steinitz Gambit.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. The idea: develop the knight first and keep the f-pawn free, so we can play f4 and attack e5, like a King's Gambit with more pieces ready.",
+          "hint": "Develop your queenside knight and keep your f-pawn free."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. The idea: hit e5 with the f-pawn, like a King's Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The Steinitz Gambit. The idea: take the center and let Black check. Our king walks to e2 but Black can't reach it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Qh4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Ke2",
+          "text": "The idea: step up. The king looks odd, but Black has no more checks for now.",
+          "hint": "Move your king to e2."
+        },
+        {
+          "san": "d6",
+          "text": "The Paulsen Defense. Black opens the c8 bishop."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: hit the queen and develop.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "h4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins the knight."
+        },
+        {
+          "san": "Bxf4",
+          "text": "The idea: win back the pawn.",
+          "hint": "Take the f4 pawn with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2 and Kd1-c1 if needed. The center is ours.",
+        "them": "Black will play ...O-O-O and ...f5."
+      }
+    },
+    {
+      "id": "vg-steinitz-g5",
+      "title": "5.Ke2 g5 (Steinitz, Sörensen)",
+      "kind": "variation",
+      "group": "3...exf4 4.d4 Qh4+: the Steinitz Gambit",
+      "opening": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Sörensen Defense",
+      "intro": "Black holds the f4 pawn with ...g5.",
+      "verdict": "playable",
+      "engineNote": "Stockfish rates Black a little better here. Our king on e2 is a long-term worry.",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. The idea: develop the knight first and keep the f-pawn free, so we can play f4 and attack e5, like a King's Gambit with more pieces ready.",
+          "hint": "Develop your queenside knight and keep your f-pawn free."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. The idea: hit e5 with the f-pawn, like a King's Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The Steinitz Gambit. The idea: take the center and let Black check. Our king walks to e2 but Black can't reach it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Qh4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Ke2",
+          "text": "The idea: step up. The king looks odd, but Black has no more checks for now.",
+          "hint": "Move your king to e2."
+        },
+        {
+          "san": "g5",
+          "text": "The Sörensen Defense. Black guards f4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: hit the queen.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "h4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qh5",
+          "text": "Black's queen moves."
+        },
+        {
+          "san": "Nd5",
+          "text": "The idea: hit c7.",
+          "hint": "Jump your knight to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Kd8",
+          "text": "Black guards c7 with the king."
+        }
+      ],
+      "plans": {
+        "us": "Play Kf2 and Be2. Then attack the g5 pawn with h4.",
+        "them": "Black will play ...Nge7 and ...Qg6."
+      }
+    },
+    {
+      "id": "vg-steinitz-b6",
+      "title": "5.Ke2 b6 (Steinitz, Fraser-Minckwitz)",
+      "kind": "variation",
+      "group": "3...exf4 4.d4 Qh4+: the Steinitz Gambit",
+      "opening": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Fraser-Minckwitz Defense",
+      "intro": "Black aims the bishop at our king.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. The idea: develop the knight first and keep the f-pawn free, so we can play f4 and attack e5, like a King's Gambit with more pieces ready.",
+          "hint": "Develop your queenside knight and keep your f-pawn free."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. The idea: hit e5 with the f-pawn, like a King's Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The Steinitz Gambit. The idea: take the center and let Black check. Our king walks to e2 but Black can't reach it.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "Qh4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Ke2",
+          "text": "The idea: step up. The king looks odd, but Black has no more checks for now.",
+          "hint": "Move your king to e2."
+        },
+        {
+          "san": "b6",
+          "text": "The Fraser-Minckwitz Defense. Black wants ...Ba6+."
+        },
+        {
+          "san": "Qd2",
+          "text": "The idea: hit the f4 pawn and make room for the king to step to d1.",
+          "hint": "Move your queen to d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "f4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bb7",
+          "text": "Black aims the bishop at e4."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: hit the queen.",
+          "hint": "Develop your knight to f3.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "h4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Kd1 and Bd3. Win back the f4 pawn later.",
+        "them": "Black will play ...O-O-O and ...g5."
+      }
+    },
+    {
+      "id": "vg-quelle",
+      "title": "3.f4 Bc5 4.fxe5 d6 (Quelle Gambit)",
+      "kind": "variation",
+      "group": "Main ideas",
+      "opening": "Vienna Gambit, with Max Lange Defense: Quelle Gambit",
+      "intro": "Black ignores the gambit and sacrifices a pawn of their own.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. The idea: develop the knight first and keep the f-pawn free, so we can play f4 and attack e5, like a King's Gambit with more pieces ready.",
+          "hint": "Develop your queenside knight and keep your f-pawn free."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. The idea: hit e5 with the f-pawn, like a King's Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "Black ignores the pawn and aims at g1."
+        },
+        {
+          "san": "fxe5",
+          "text": "The idea: take the pawn.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "d6",
+          "text": "The Quelle Gambit. Black opens lines for fast development."
+        },
+        {
+          "san": "exd6",
+          "text": "The idea: take again.",
+          "hint": "Take the d6 pawn."
+        },
+        {
+          "san": "Qxd6",
+          "text": "Black takes back and eyes g3."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: open the c1 bishop and guard e4.",
+          "hint": "Push your d-pawn one square."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and guard g1 and h4.",
+          "hint": "Develop your knight to f3."
+        }
+      ],
+      "plans": {
+        "us": "Play Qd2 and Be2. Then castle. We are a pawn up.",
+        "them": "Black will play ...Bg4 and ...O-O-O."
+      }
+    },
+    {
+      "id": "vg-alapin",
+      "title": "5.h4 g4 6.Ng5 d6 (Hamppe-Allgaier, Alapin)",
+      "kind": "variation",
+      "group": "3...exf4 4.Nf3 g5: the wild gambits",
+      "opening": "Vienna Gambit, with Max Lange Defense: Hamppe-Allgaier Gambit, Alapin Variation",
+      "intro": "A very sharp knight sacrifice. Good to know, but risky.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. The idea: develop the knight first and keep the f-pawn free, so we can play f4 and attack e5, like a King's Gambit with more pieces ready.",
+          "hint": "Develop your queenside knight and keep your f-pawn free."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. The idea: hit e5 with the f-pawn, like a King's Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and stop ...Qh4+.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "g5",
+          "text": "Black guards f4 with the g-pawn."
+        },
+        {
+          "san": "h4",
+          "text": "The Hamppe-Allgaier Gambit. The idea: hit the g5 pawn at once.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "g5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 5.d4. After 5.h4 g4 6.Ng5 Black is better."
+        },
+        {
+          "san": "g4",
+          "text": "Black pushes past and hits our knight."
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: the knight jumps to g5. If ...h6 we give it up on f7 to drag the king out.",
+          "hint": "Jump your knight to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "The Alapin Variation. Black opens the c8 bishop first."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center and free the c1 bishop.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "h6",
+          "text": "Black hits the knight."
+        },
+        {
+          "san": "Nxf7",
+          "text": "The idea: give the knight for the f7 pawn. Black's king is dragged out.",
+          "hint": "Take on f7 with your knight."
+        },
+        {
+          "san": "Kxf7",
+          "text": "Black takes."
+        },
+        {
+          "san": "Bxf4",
+          "text": "The idea: win a pawn back and point at d6.",
+          "hint": "Take the f4 pawn with your bishop."
+        }
+      ],
+      "plans": {
+        "us": "Play Bc4+, O-O and Qd2. Go after the king.",
+        "them": "Black is a piece up and will try ...Kg7 and ...Nf6."
+      }
+    },
+    {
+      "id": "vg-thorold",
+      "title": "6...h6 7.Nxf7 Kxf7 8.d4 (Thorold)",
+      "kind": "variation",
+      "group": "3...exf4 4.Nf3 g5: the wild gambits",
+      "opening": "Vienna Gambit, with Max Lange Defense: Hamppe-Allgaier Gambit, Thorold Variation",
+      "intro": "The main Hamppe-Allgaier line. Black is better with good defense.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. The idea: develop the knight first and keep the f-pawn free, so we can play f4 and attack e5, like a King's Gambit with more pieces ready.",
+          "hint": "Develop your queenside knight and keep your f-pawn free."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. The idea: hit e5 with the f-pawn, like a King's Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and stop ...Qh4+.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "g5",
+          "text": "Black guards f4 with the g-pawn."
+        },
+        {
+          "san": "h4",
+          "text": "The Hamppe-Allgaier Gambit. The idea: hit the g5 pawn at once.",
+          "hint": "Push your h-pawn two squares.",
+          "arrows": [
+            {
+              "from": "h4",
+              "to": "g5",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 5.d4. After 5.h4 g4 6.Ng5 Black is better."
+        },
+        {
+          "san": "g4",
+          "text": "Black pushes past and hits our knight."
+        },
+        {
+          "san": "Ng5",
+          "text": "The idea: the knight jumps to g5. If ...h6 we give it up on f7 to drag the king out.",
+          "hint": "Jump your knight to g5.",
+          "arrows": [
+            {
+              "from": "g5",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "h6",
+          "text": "Black hits the knight at once."
+        },
+        {
+          "san": "Nxf7",
+          "text": "The idea: give the knight for f7 and pull the king out.",
+          "hint": "Take on f7 with your knight."
+        },
+        {
+          "san": "Kxf7",
+          "text": "Black takes."
+        },
+        {
+          "san": "d4",
+          "text": "The Thorold Variation. The idea: take the center. Bxf4 and Bc4+ come next.",
+          "hint": "Push your d-pawn two squares.",
+          "engineNote": "Stockfish prefers 8.Bc4+ first. After 8.d4 Black is better."
+        },
+        {
+          "san": "f3",
+          "text": "Black gives a pawn back to keep lines shut."
+        },
+        {
+          "san": "gxf3",
+          "text": "The idea: take, and open the g-file.",
+          "hint": "Take the f3 pawn."
+        }
+      ],
+      "plans": {
+        "us": "Play Be3, Qd2 and O-O-O. Use open lines against the king.",
+        "them": "Black is a piece up and wants to swap pieces."
+      }
+    },
+    {
+      "id": "vg-pierce",
+      "title": "5.d4 g4 6.Bc4 (Pierce Gambit, Rushmere)",
+      "kind": "variation",
+      "group": "3...exf4 4.Nf3 g5: the wild gambits",
+      "opening": "Vienna Game: Pierce Gambit, Rushmere Attack",
+      "intro": "A named line that does not work. See the trick so you never fall for it.",
+      "verdict": "bad-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. The idea: develop the knight first and keep the f-pawn free, so we can play f4 and attack e5, like a King's Gambit with more pieces ready.",
+          "hint": "Develop your queenside knight and keep your f-pawn free."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. The idea: hit e5 with the f-pawn, like a King's Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and stop ...Qh4+.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "g5",
+          "text": "Black guards f4."
+        },
+        {
+          "san": "d4",
+          "text": "The Pierce Gambit. The idea: take the center and let the knight go.",
+          "hint": "Push your d-pawn two squares."
+        },
+        {
+          "san": "g4",
+          "text": "Black hits the knight."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7 and leave the knight to its fate.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "gxf3",
+          "text": "Black takes the knight."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle and open the f-file.",
+          "hint": "Castle.",
+          "engineNote": "Stockfish prefers 7.Qxf3. 7.O-O is the Pierce Gambit's main idea, but Black is clearly better."
+        },
+        {
+          "san": "d5",
+          "text": "Black gives back a pawn to block the bishop."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take the d5 pawn."
+        },
+        {
+          "san": "Bg4",
+          "text": "Black pins our queen."
+        },
+        {
+          "san": "dxc6",
+          "text": "The Rushmere Attack. We take the knight, but Black's attack comes first.",
+          "hint": "Take the c6 knight.",
+          "mistake": true,
+          "engineNote": "This loses. Stockfish prefers 9.Qd2. After 9.dxc6 f2+ Black wins material."
+        },
+        {
+          "san": "f2+",
+          "text": "Black checks and uncovers the g4 bishop on our queen."
+        }
+      ],
+      "plans": {
+        "us": "Learn this one to know why it fails.",
+        "them": "Black wins our queen for a bishop."
+      }
+    },
+    {
+      "id": "vg-muzio",
+      "title": "5.Bc4 g4 6.O-O (Hamppe-Muzio)",
+      "kind": "variation",
+      "group": "3...exf4 4.Nf3 g5: the wild gambits",
+      "opening": "Vienna Game: Hamppe-Muzio, Dubois Variation",
+      "intro": "The Muzio idea in the Vienna. Very risky against good defense.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for our queen and light-squared bishop.",
+          "hint": "Push your king's pawn two squares."
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nc3",
+          "text": "The Vienna. The idea: develop the knight first and keep the f-pawn free, so we can play f4 and attack e5, like a King's Gambit with more pieces ready.",
+          "hint": "Develop your queenside knight and keep your f-pawn free."
+        },
+        {
+          "san": "Nc6",
+          "text": "Black develops."
+        },
+        {
+          "san": "f4",
+          "text": "The Vienna Gambit. The idea: hit e5 with the f-pawn, like a King's Gambit.",
+          "hint": "Push your f-pawn two squares.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exf4",
+          "text": "Black takes the pawn."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and stop ...Qh4+.",
+          "hint": "Develop your knight to f3."
+        },
+        {
+          "san": "g5",
+          "text": "Black guards f4."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: aim at f7 at once.",
+          "hint": "Develop your bishop to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7",
+              "color": "red"
+            }
+          ],
+          "engineNote": "Stockfish prefers 5.g3. 5.Bc4 is the classic gambit try and leads to the Hamppe-Muzio."
+        },
+        {
+          "san": "g4",
+          "text": "Black hits the knight."
+        },
+        {
+          "san": "O-O",
+          "text": "The Hamppe-Muzio Gambit. The idea: let the knight go and castle. Our rook and queen hit f7.",
+          "hint": "Castle.",
+          "engineNote": "Stockfish prefers 6.Ng1. After 6.O-O gxf3 Black is better."
+        },
+        {
+          "san": "gxf3",
+          "text": "Black takes the knight."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: take back. We have open lines and Black's king has no shelter.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Ne5",
+          "text": "Black's knight hits the queen and c4."
+        },
+        {
+          "san": "Qxf4",
+          "text": "The idea: win a pawn back and keep the queen on the f-file.",
+          "hint": "Take the f4 pawn with your queen.",
+          "arrows": [
+            {
+              "from": "f4",
+              "to": "f7",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qf6",
+          "text": "The Dubois Variation. Black offers a queen swap to stop the attack."
+        },
+        {
+          "san": "Qxf6",
+          "text": "The idea: swap queens. We are still behind, so play actively.",
+          "hint": "Take the queen."
+        },
+        {
+          "san": "Nxf6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: save the bishop from ...Nxc4.",
+          "hint": "Move your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Play d4 and Nd5. Use the open f-file in the endgame.",
+        "them": "Black is a piece for two pawns up and wants to keep it simple."
+      }
+    }
+  ]
+}

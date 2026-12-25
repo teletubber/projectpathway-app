@@ -1,0 +1,1789 @@
+{
+  "id": "ponziani-opening",
+  "title": "Ponziani Opening",
+  "opening": "Ponziani Opening",
+  "side": "white",
+  "status": "ready",
+  "overview": {
+    "summary": "The Ponziani starts 1.e4 e5 2.Nf3 Nc6 3.c3. We prepare d4 to take the center with two pawns, and the queen can pin from a4. It is rare, so opponents often don't know it.",
+    "suits": "Players who want a surprise weapon after 2...Nc6 instead of the Ruy Lopez or Italian.",
+    "keyIdeas": [
+      "Play c3 to prepare d4.",
+      "Against 3...Nf6, play 4.d4, and after ...exd4 kick the knight with e5.",
+      "Against 3...d5, pin the c6 knight with Qa4.",
+      "If Black's knight takes e4, hit it with Bd3.",
+      "Use pins on the c6 knight: Qa4 and Bb5."
+    ]
+  },
+  "lines": [
+    {
+      "id": "main",
+      "title": "Main line: 3...Nf6 4.d4 exd4 5.e5",
+      "kind": "main",
+      "opening": "Ponziani Opening: Jaenisch Counterattack",
+      "intro": "The main line. We get a big center, and Black's knight sits on d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our e4 pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center and hit e5 at the same time.",
+          "hint": "Push your d-pawn into the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: kick the f6 knight before taking back on d4.",
+          "hint": "Push your e-pawn to kick the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nd5",
+          "text": "Black's knight jumps to the center."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take back. Now we have pawns on d4 and e5.",
+          "hint": "Take back on d4 with your c-pawn."
+        },
+        {
+          "san": "d6",
+          "text": "Black hits our e5 pawn."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the c6 knight, which hits d4 and e5.",
+          "hint": "Pin the knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Nc3 to challenge the d5 knight.",
+        "them": "Black will play ...Bd7 and ...dxe5."
+      }
+    },
+    {
+      "id": "ne4-5",
+      "title": "5...Ne4",
+      "kind": "variation",
+      "group": "3...Nf6: Black's choices",
+      "opening": "Ponziani Opening: Jaenisch Counterattack",
+      "intro": "Black puts the knight on e4. We hit it with the queen.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our e4 pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center and hit e5 at the same time.",
+          "hint": "Push your d-pawn into the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "e5",
+          "text": "The idea: kick the f6 knight before taking back on d4.",
+          "hint": "Push your e-pawn to kick the knight.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "f6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ne4",
+          "text": "Black's knight jumps forward instead."
+        },
+        {
+          "san": "Qe2",
+          "text": "The idea: hit the knight and pin the e-file. Black has to look after it.",
+          "hint": "Move your queen to e2 and hit the knight.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f5",
+          "text": "Black guards the knight with a pawn."
+        },
+        {
+          "san": "exf6",
+          "text": "The idea: take en passant. This opens the e-file towards Black's king.",
+          "hint": "Take the f5 pawn en passant."
+        },
+        {
+          "san": "d5",
+          "text": "Black guards the knight again."
+        },
+        {
+          "san": "Nbd2",
+          "text": "The idea: hit the e4 knight a third time.",
+          "hint": "Develop your knight to d2, hitting e4.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Win the e4 knight or take on e4 and play Qe2 checks. Black's king is open.",
+        "them": "Black's king is stuck in the middle."
+      }
+    },
+    {
+      "id": "nxe4",
+      "title": "4...Nxe4",
+      "kind": "variation",
+      "group": "3...Nf6: Black's choices",
+      "opening": "Ponziani Opening: Jaenisch Counterattack",
+      "intro": "Black grabs a pawn. We hit the knight and win it back.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits our e4 pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center and hit e5 at the same time.",
+          "hint": "Push your d-pawn into the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes our e4 pawn."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: hit the e4 knight while we keep our center.",
+          "hint": "Develop your bishop with an attack on the e4 knight.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black guards the knight."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: win back the pawn.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "Bd6",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: swap. Black's pawns get broken.",
+          "hint": "Take the c6 knight."
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: hit the e4 knight again.",
+          "hint": "Develop your knight to d2, hitting e4.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle, take on e4 and play Re1. Black's c-pawns are weak.",
+        "them": "Black has the bishop pair."
+      }
+    },
+    {
+      "id": "d5",
+      "title": "3...d5 4.Qa4 f6",
+      "kind": "variation",
+      "group": "3...d5: Black's choices",
+      "opening": "Ponziani Opening: Steinitz Variation",
+      "intro": "Black strikes back in the center. Our queen pins from a4.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "d5",
+          "text": "Black strikes in the center, because c3 took the knight's best square."
+        },
+        {
+          "san": "Qa4",
+          "text": "The idea: pin the c6 knight against the king, so e5 is weak.",
+          "hint": "Pin the c6 knight with your queen.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "f6",
+          "text": "Black guards e5 with a pawn."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: add a second attacker on the c6 knight.",
+          "hint": "Add a second piece against the c6 knight.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Ne7",
+          "text": "Black guards c6."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take on d5.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Bd7",
+          "text": "Black unpins."
+        }
+      ],
+      "plans": {
+        "us": "Play d4 to open the center while Black's king is still in the middle.",
+        "them": "Black will castle long."
+      }
+    },
+    {
+      "id": "leonhardt",
+      "title": "3...d5 4.Qa4 Nf6",
+      "kind": "variation",
+      "group": "3...d5: Black's choices",
+      "opening": "Ponziani Opening: Leonhardt Variation",
+      "intro": "Black gives up e5 for fast development.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "d5",
+          "text": "Black strikes in the center, because c3 took the knight's best square."
+        },
+        {
+          "san": "Qa4",
+          "text": "The idea: pin the c6 knight against the king, so e5 is weak.",
+          "hint": "Pin the c6 knight with your queen.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops and leaves e5 to us (the Leonhardt Variation)."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take the e5 pawn. The c6 knight is pinned.",
+          "hint": "Take the e5 pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd6",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: swap before Black takes our knight.",
+          "hint": "Take the c6 knight."
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "d3",
+          "text": "The idea: guard e4 and open our bishop.",
+          "hint": "Push your d-pawn one square.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        },
+        {
+          "san": "O-O",
+          "text": "Black castles."
+        },
+        {
+          "san": "Nd2",
+          "text": "The idea: develop and guard e4 again.",
+          "hint": "Develop your knight to d2.",
+          "arrows": [
+            {
+              "from": "d2",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Be2 and castle. Black has play for the pawn.",
+        "them": "Black has the bishop pair and open lines."
+      }
+    },
+    {
+      "id": "caro",
+      "title": "3...d5 4.Qa4 Bd7",
+      "kind": "variation",
+      "group": "3...d5: Black's choices",
+      "opening": "Ponziani Opening: Caro Gambit",
+      "intro": "Black unpins with ...Bd7. We take on d5.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "d5",
+          "text": "Black strikes in the center, because c3 took the knight's best square."
+        },
+        {
+          "san": "Qa4",
+          "text": "The idea: pin the c6 knight against the king, so e5 is weak.",
+          "hint": "Pin the c6 knight with your queen.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd7",
+          "text": "Black unpins at once (the Caro Gambit)."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take on d5.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Nd4",
+          "text": "Black's knight jumps and hits our queen's escape squares."
+        },
+        {
+          "san": "Qd1",
+          "text": "The idea: the queen goes home to guard f3.",
+          "hint": "Move your queen back to d1."
+        },
+        {
+          "san": "Nxf3+",
+          "text": "Black swaps on f3."
+        },
+        {
+          "san": "Qxf3",
+          "text": "The idea: take back. We are a pawn up.",
+          "hint": "Take back with your queen."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "c4",
+          "text": "The idea: guard the d5 pawn.",
+          "hint": "Push your c-pawn to c4.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3, Be2 and castle. Keep the d5 pawn.",
+        "them": "Black has the bishop pair for the pawn."
+      }
+    },
+    {
+      "id": "d5-bb5",
+      "title": "3...d5 4.Bb5 dxe4 5.Nxe5 Qd5 6.Qa4 (Nikitin Gambit)",
+      "kind": "variation",
+      "group": "3...d5: Black's choices",
+      "opening": "Ponziani Opening: Spanish Variation, Harrwitz Attack, Nikitin Gambit",
+      "intro": "A sharp sideline against 3...d5. It's about equal.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3",
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "d5"
+        },
+        {
+          "san": "Bb5",
+          "text": "The Spanish Variation. The idea: pin the c6 knight, which guards e5.",
+          "hint": "Develop your bishop to b5.",
+          "engineNote": "Stockfish prefers 4.d3. 4.Bb5 is the named Spanish Variation; it lets Black take a small edge."
+        },
+        {
+          "san": "dxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take e5.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "Qd5",
+          "text": "Black hits our knight and b5 bishop."
+        },
+        {
+          "san": "Qa4",
+          "text": "The Nikitin Gambit. The idea: guard the bishop and pin c6.",
+          "hint": "Move your queen to a4."
+        },
+        {
+          "san": "Ne7",
+          "text": "Black guards c6."
+        }
+      ],
+      "plans": {
+        "us": "Play f4 and Bc4 to push the queen away.",
+        "them": "Black will play ...Be6 and ...O-O-O."
+      }
+    },
+    {
+      "id": "trap-dxe4",
+      "title": "Trap: 3...d5 4.Qa4 dxe4? 5.Nxe5",
+      "kind": "trap",
+      "group": "Traps you can set",
+      "trapFor": "us",
+      "opening": "Ponziani Opening",
+      "intro": "If Black grabs e4, the pin on the c6 knight costs them.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "d5",
+          "text": "Black strikes in the center, because c3 took the knight's best square."
+        },
+        {
+          "san": "Qa4",
+          "text": "The idea: pin the c6 knight against the king, so e5 is weak.",
+          "hint": "Pin the c6 knight with your queen.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "e8",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "dxe4",
+          "text": "Black grabs e4 and leaves the pinned knight unguarded."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: win back the pawn. Now the c6 knight is pinned and attacked.",
+          "hint": "Take the e5 pawn.",
+          "arrows": [
+            {
+              "from": "e5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Qd5",
+          "text": "Black guards the knight with the queen."
+        },
+        {
+          "san": "Nxc6",
+          "text": "The idea: take the knight.",
+          "hint": "Take the c6 knight."
+        },
+        {
+          "san": "bxc6",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Bc4",
+          "text": "The idea: hit the queen with a developing move. Black's pawns are a mess.",
+          "hint": "Develop your bishop with an attack on the queen.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "d5",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play d4. Black's queenside pawns are weak.",
+        "them": "Black is clearly worse."
+      }
+    },
+    {
+      "id": "f5",
+      "title": "3...f5",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Ponziani Opening: Ponziani Countergambit",
+      "intro": "Black hits e4 with ...f5. We hit back in the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "f5",
+          "text": "The Ponziani Countergambit. Black hits e4."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: hit e5 and open the center against Black's loose king.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes on e4."
+        },
+        {
+          "san": "Nxe5",
+          "text": "The idea: take back a pawn. Our knight is strong on e5.",
+          "hint": "Take the e5 pawn."
+        },
+        {
+          "san": "Qf6",
+          "text": "Black hits our knight."
+        },
+        {
+          "san": "Qc2",
+          "text": "The idea: hit the e4 pawn while guarding c3 and e4.",
+          "hint": "Move your queen to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d5",
+          "text": "Black guards e4."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the c6 knight, which hits our e5 knight.",
+          "hint": "Pin the c6 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play f3 to open lines.",
+        "them": "Black's king is loose."
+      }
+    },
+    {
+      "id": "be7",
+      "title": "3...Be7",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Ponziani Opening: Romanishin Variation",
+      "intro": "Black plays quietly. We take the center.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "Be7",
+          "text": "Black develops quietly (the Romanishin Variation)."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the knight that guards e5.",
+          "hint": "Pin the c6 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Bd7",
+          "text": "Black unpins."
+        },
+        {
+          "san": "O-O",
+          "text": "The idea: castle.",
+          "hint": "Castle."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "text": "The idea: the bishop steps back to guard e4. We have a big center.",
+          "hint": "Move your bishop back to d3.",
+          "arrows": [
+            {
+              "from": "d3",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play h3, Re1 and Nbd2.",
+        "them": "Black is solid but cramped."
+      }
+    },
+    {
+      "id": "nge7",
+      "title": "3...Nge7",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Ponziani Opening: Réti Variation",
+      "intro": "Black develops the knight to e7. We take the center.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "Nge7",
+          "text": "Black develops the knight to e7 (the Réti Variation)."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "text": "The idea: take back with the knight.",
+          "hint": "Take back with your knight."
+        },
+        {
+          "san": "Nxd4",
+          "text": "Black swaps."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take back. We have a strong center.",
+          "hint": "Take back with your c-pawn."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Qb3",
+          "text": "The idea: hit d5 and b7.",
+          "hint": "Move your queen to b3.",
+          "arrows": [
+            {
+              "from": "b3",
+              "to": "d5",
+              "color": "red"
+            },
+            {
+              "from": "b3",
+              "to": "b7",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Play Nc3 and Be3. Black's d5 pawn is under fire.",
+        "them": "Black will swap on e4."
+      }
+    },
+    {
+      "id": "d6",
+      "title": "3...d6",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Ponziani Opening",
+      "intro": "Black guards e5 with ...d6. We take the center.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5 with a pawn."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nf6",
+          "text": "Black develops."
+        },
+        {
+          "san": "Bb5",
+          "text": "The idea: pin the knight that guards e5.",
+          "hint": "Pin the c6 knight with your bishop.",
+          "arrows": [
+            {
+              "from": "b5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "a6",
+          "text": "Black hits the bishop."
+        },
+        {
+          "san": "Ba4",
+          "text": "The idea: keep the pin.",
+          "hint": "Move your bishop back to a4.",
+          "arrows": [
+            {
+              "from": "a4",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Bd7",
+          "text": "Black unpins."
+        },
+        {
+          "san": "Bc2",
+          "text": "The idea: the bishop goes to c2, where it guards e4.",
+          "hint": "Move your bishop to c2.",
+          "arrows": [
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play h3 and Nbd2. We have a big center.",
+        "them": "Black is solid but cramped."
+      }
+    },
+    {
+      "id": "bc5",
+      "title": "3...Bc5?",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Ponziani Opening",
+      "intro": "Black develops the bishop to c5, where d4 hits it.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4",
+          "text": "The idea: take the center and open lines for the queen and the light-squared bishop.",
+          "hint": "Push your king's pawn two squares.",
+          "arrows": [
+            {
+              "from": "e4",
+              "to": "d5"
+            },
+            {
+              "from": "e4",
+              "to": "f5"
+            }
+          ]
+        },
+        {
+          "san": "e5",
+          "text": "Black takes an equal share of the center."
+        },
+        {
+          "san": "Nf3",
+          "text": "The idea: develop and hit e5.",
+          "hint": "Develop your kingside knight with an attack on e5.",
+          "arrows": [
+            {
+              "from": "f3",
+              "to": "e5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "Nc6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "c3",
+          "text": "The Ponziani. The idea: prepare d4, so we can take the center with two pawns. The queen can also come to a4 or b3.",
+          "hint": "Prepare d4 with your c-pawn.",
+          "arrows": [
+            {
+              "from": "c3",
+              "to": "d4"
+            }
+          ],
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "Bc5",
+          "text": "Black develops the bishop, but d4 will hit it."
+        },
+        {
+          "san": "d4",
+          "text": "The idea: take the center with gain of time on the bishop.",
+          "hint": "Push your d-pawn two squares.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "c5",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "exd4",
+          "text": "Black takes."
+        },
+        {
+          "san": "cxd4",
+          "text": "The idea: take back. Now we have two pawns in the center.",
+          "hint": "Take back with your c-pawn."
+        },
+        {
+          "san": "Bb4+",
+          "text": "Black checks."
+        },
+        {
+          "san": "Nc3",
+          "text": "The idea: block with a developing move.",
+          "hint": "Block with your knight."
+        },
+        {
+          "san": "d5",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "exd5",
+          "text": "The idea: take.",
+          "hint": "Take on d5."
+        },
+        {
+          "san": "Qxd5",
+          "text": "Black takes back."
+        },
+        {
+          "san": "Be2",
+          "text": "The idea: develop and get ready to castle.",
+          "hint": "Develop your bishop to e2."
+        }
+      ],
+      "plans": {
+        "us": "Castle and play a3 or Bd2. We are ahead in development.",
+        "them": "Black's pieces are loose."
+      }
+    },
+    {
+      "id": "f5-d6",
+      "title": "3...f5 4.d4 d6 5.d5 (Schmidt Attack)",
+      "kind": "variation",
+      "group": "Black's other 3rd moves",
+      "opening": "Ponziani Opening: Ponziani Countergambit, Schmidt Attack",
+      "intro": "Against 3...f5 we can kick the knight with d5.",
+      "verdict": "good-for-us",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3",
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "f5"
+        },
+        {
+          "san": "d4"
+        },
+        {
+          "san": "d6",
+          "text": "Black guards e5."
+        },
+        {
+          "san": "d5",
+          "text": "The Schmidt Attack. The idea: kick the c6 knight.",
+          "hint": "Push your d-pawn to d5.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "san": "fxe4",
+          "text": "Black takes on e4."
+        },
+        {
+          "san": "Nfd2",
+          "text": "The idea: step back and hit e4 again.",
+          "hint": "Move your knight to d2."
+        },
+        {
+          "san": "Nce7",
+          "text": "Black's knight steps back."
+        },
+        {
+          "san": "Nxe4",
+          "text": "The idea: win back the pawn.",
+          "hint": "Take the e4 pawn."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black offers a swap."
+        }
+      ],
+      "plans": {
+        "us": "Swap on f6 and play Qh5+ and Bd3. Black's king is weak.",
+        "them": "Black will play ...Nxe4 or ...Bf5."
+      }
+    },
+    {
+      "id": "z-neum",
+      "title": "3...Nf6 4.Bc4 (Neumann Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Ponziani Opening: Neumann Gambit",
+      "intro": "4.d4 is the right move.",
+      "verdict": "playable",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3",
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "Nf6",
+          "text": "Black hits e4."
+        },
+        {
+          "san": "Bc4",
+          "text": "Develop and let e4 go.",
+          "hint": "Develop toward f7.",
+          "arrows": [
+            {
+              "from": "c4",
+              "to": "f7"
+            }
+          ]
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "d4",
+          "text": "Open the center.",
+          "hint": "Open the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Castle and play Re1.",
+        "them": "Black strikes with ...d5 and holds the pawn."
+      }
+    },
+    {
+      "id": "z-vuk",
+      "title": "3...Nf6 4.d4 Nxe4 5.d5 Bc5 (Vukovic Gambit)",
+      "kind": "variation",
+      "group": "More gambits to know",
+      "opening": "Ponziani Opening: Vukovic Gambit",
+      "intro": "Black gives a knight for an attack on f2.",
+      "verdict": "equal",
+      "moves": [
+        {
+          "san": "e4"
+        },
+        {
+          "san": "e5"
+        },
+        {
+          "san": "Nf3"
+        },
+        {
+          "san": "Nc6"
+        },
+        {
+          "san": "c3",
+          "engineNote": "Stockfish prefers 3.Bb5 or 3.Bc4 by about 0.4; the Ponziani is a rare, tricky choice that is still close to equal."
+        },
+        {
+          "san": "Nf6"
+        },
+        {
+          "san": "d4",
+          "text": "Open the center.",
+          "hint": "Open the center.",
+          "arrows": [
+            {
+              "from": "d4",
+              "to": "e5"
+            }
+          ]
+        },
+        {
+          "san": "Nxe4",
+          "text": "Black takes."
+        },
+        {
+          "san": "d5",
+          "text": "Chase the knight.",
+          "hint": "Chase the knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Bc5",
+          "text": "Black ignores it and hits f2."
+        },
+        {
+          "san": "dxc6",
+          "text": "Take.",
+          "hint": "Take the knight.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "c6"
+            }
+          ]
+        },
+        {
+          "san": "Bxf2+",
+          "text": "Black takes with check."
+        },
+        {
+          "san": "Ke2",
+          "text": "Step up.",
+          "hint": "Step up with the king.",
+          "arrows": [
+            {
+              "from": "e2",
+              "to": "f2"
+            }
+          ]
+        },
+        {
+          "san": "Bb6",
+          "text": "Black keeps the attack."
+        },
+        {
+          "san": "Qd5",
+          "text": "Fork e4 and f7.",
+          "hint": "One queen move, two targets.",
+          "arrows": [
+            {
+              "from": "d5",
+              "to": "e4"
+            },
+            {
+              "from": "d5",
+              "to": "f7"
+            }
+          ]
+        }
+      ],
+      "plans": {
+        "us": "Take e4 and hide the king.",
+        "them": "Black castles and attacks our king."
+      }
+    }
+  ]
+}
